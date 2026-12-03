@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430"><style>.h{font:700 20px Arial,sans-serif;fill:#111827}.m{font:700 15px Arial,sans-serif;fill:#111827}.s{font:13px Arial,sans-serif;fill:#374151}.g{fill:#f1f5f9;stroke:#64748b;stroke-width:2}.gold{fill:#fef3c7;stroke:#c39a43;stroke-width:2}.line{stroke:#475569;stroke-width:2.5;fill:none;marker-end:url(#mkr)}</style><defs><marker id="mkr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 z" fill="#475569"/></marker></defs>
+<rect x="255" y="18" width="250" height="64" rx="12" class="g"/><text x="380" y="46" text-anchor="middle" class="h">Robotcop</text><text x="380" y="66" text-anchor="middle" class="s">Prison Key disponível • encontro em Triada</text>
+<path d="M380 82 V120 H170 V145" class="line"/><path d="M380 120 H590 V145" class="line"/>
+<rect x="40" y="145" width="260" height="62" rx="10" class="g"/><rect x="460" y="145" width="260" height="62" rx="10" class="g"/>
+<text x="170" y="171" text-anchor="middle" class="m">Evitar combate</text><text x="170" y="191" text-anchor="middle" class="s">seguir o conselho do detonado</text>
+<text x="590" y="171" text-anchor="middle" class="m">Enfrentar Robotcop</text><text x="590" y="191" text-anchor="middle" class="s">alternativa escolhida na campanha</text>
+<path d="M170 207 V240" class="line"/><path d="M590 207 V240" class="line"/>
+<rect x="40" y="240" width="260" height="70" rx="10" class="g"/><rect x="460" y="240" width="260" height="70" rx="10" class="g"/>
+<text x="170" y="268" text-anchor="middle" class="m">Prosseguir sem luta</text><text x="170" y="288" text-anchor="middle" class="s">menor custo imediato</text>
+<text x="590" y="268" text-anchor="middle" class="m">Vitória no combate</text><text x="590" y="288" text-anchor="middle" class="s">continuidade possível da história</text>
+<path d="M590 310 V340" stroke="#c39a43" stroke-width="3" fill="none" marker-end="url(#mkr)"/>
+<rect x="460" y="340" width="260" height="68" rx="10" class="gold"/>
+<text x="590" y="366" text-anchor="middle" style="font:700 14px Arial;fill:#92400e">CAMADA RETROACHIEVEMENTS</text><text x="590" y="387" text-anchor="middle" class="m">Law and Disorder</text><text x="590" y="404" text-anchor="middle" class="s">+5 pontos • progresso do set</text>
+</svg>
