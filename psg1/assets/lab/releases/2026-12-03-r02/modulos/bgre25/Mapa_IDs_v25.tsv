@@ -1,0 +1,782 @@
+﻿id	canonical_id	active	layer	decision	sequence_status
+C01-001	C01-001	1	ref	preservado	ordem editorial
+C01-002	C01-002	1	ref	preservado	ordem editorial
+C01-003	C01-003	1	ref	preservado	ordem editorial
+C01-004	C01-004	1	ref	preservado	ordem editorial
+C01-005	C01-005	1	ref	preservado	ordem editorial
+C01-006	C01-006	1	ref	preservado	ordem editorial
+C01-007	C01-007	1	ref	preservado	ordem editorial
+C01-008	C01-008	1	ref	preservado	ordem editorial
+C01-009	C01-009	1	ref	preservado	ordem editorial
+C01-010	C01-010	1	ref	preservado	ordem editorial
+C01-011	C01-011	1	ref	preservado	ordem editorial
+C01-012	C01-012	1	ref	preservado	ordem editorial
+C01-013	C01-013	1	ref	preservado	ordem editorial
+C01-014	C01-014	1	ref	preservado	ordem editorial
+C01-015	C01-015	1	ref	preservado	ordem editorial
+C01-016	C01-016	1	ref	preservado	ordem editorial
+C01-017	C01-017	1	ref	preservado	ordem editorial
+C01-018	C01-018	1	ref	preservado	ordem editorial
+C01-019	C01-019	1	ref	preservado	ordem editorial
+C01-020	C01-020	1	ref	preservado	ordem editorial
+C01-021	C01-021	1	ref	preservado	ordem editorial
+C01-022	C01-022	1	ref	preservado	ordem editorial
+C01-023	C01-023	1	ref	preservado	ordem editorial
+C01-024	C01-024	1	ref	preservado	ordem editorial
+C01-025	C01-025	1	ref	preservado	ordem editorial
+C01-026	C01-026	1	ref	preservado	ordem editorial
+C01-027	C01-027	1	ref	preservado	ordem editorial
+C01-028	C01-028	1	ref	preservado	ordem editorial
+C01-029	C01-029	1	ref	preservado	ordem editorial
+C01-030	C01-030	1	ref	preservado	ordem editorial
+C01-031	C01-031	1	ref	preservado	ordem editorial
+C01-032	C01-032	1	ref	preservado	ordem editorial
+C01-033	C01-033	1	ref	preservado	ordem editorial
+C01-034	C01-034	1	ref	preservado	ordem editorial
+C01-035	C01-035	1	ref	preservado	ordem editorial
+C01-036	C01-036	0	ref	preservado	fora da referência
+C01-037	C01-037	1	opt	preservado	fora da referência
+C01-038	C01-038	1	opt	preservado	fora da referência
+C01-039	C01-039	1	opt	preservado	fora da referência
+C01-040	C01-040	1	opt	preservado	fora da referência
+C01-041	C01-041	1	opt	preservado	fora da referência
+C01-042	C01-042	1	opt	preservado	fora da referência
+C01-043	C01-043	1	opt	preservado	fora da referência
+C01-044	C01-044	1	opt	preservado	fora da referência
+C01-045	C01-045	1	opt	preservado	fora da referência
+C01-046	C01-046	1	opt	preservado	fora da referência
+C01-047	C01-047	1	opt	preservado	fora da referência
+C01-048	C01-048	1	opt	preservado	fora da referência
+C01-049	C01-049	1	opt	preservado	fora da referência
+C01-050	C01-050	0	branch	preservado	fora da referência
+C01-051	C01-051	1	branch	preservado	fora da referência
+C01-052	C01-052	1	branch	preservado	fora da referência
+C02-001	C02-001	1	ref	preservado	ordem editorial
+C02-002	C02-002	1	ref	preservado	ordem editorial
+C02-003	C02-003	1	ref	preservado	ordem editorial
+C02-004	C02-004	1	ref	preservado	ordem editorial
+C02-005	C02-005	1	ref	preservado	ordem editorial
+C02-006	C02-006	1	ref	preservado	ordem editorial
+C02-007	C02-008	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C02-008	C02-008	1	ref	episodio agregado	ordem editorial
+C02-009	C02-009	1	ref	preservado	ordem editorial
+C02-010	C02-010	1	ref	preservado	ordem editorial
+C02-011	C02-011	1	ref	preservado	ordem editorial
+C02-012	C02-013	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C02-013	C02-013	1	ref	episodio agregado	ordem editorial
+C02-014	C02-014	1	ref	preservado	ordem editorial
+C02-015	C02-015	1	ref	preservado	ordem editorial
+C02-016	C02-016	1	opt	preservado	fora da referência
+C02-017	C02-017	1	opt	preservado	fora da referência
+C02-018	C02-018	1	opt	preservado	fora da referência
+C02-019	C02-019	1	opt	preservado	fora da referência
+C02-020	C02-020	1	opt	preservado	fora da referência
+C02-021	C02-021	1	branch	preservado	fora da referência
+C02-022	C02-022	1	branch	preservado	fora da referência
+C02-023	C02-023	1	branch	preservado	fora da referência
+C02-024	C02-024	1	branch	preservado	fora da referência
+C02-025	C02-025	0	branch	preservado	fora da referência
+C02-026	C02-026	1	branch	preservado	fora da referência
+C02-027	C02-027	1	branch	preservado	fora da referência
+C01-053	C01-053	1	branch	preservado	fora da referência
+C03-001	C03-001	1	ref	preservado	ordem editorial
+C03-002	C03-002	1	ref	preservado	ordem editorial
+C03-003	C03-003	1	ref	preservado	ordem editorial
+C03-004	C03-004	1	ref	preservado	ordem editorial
+C03-005	C03-005	1	ref	preservado	ordem editorial
+C03-006	C03-006	1	ref	preservado	ordem editorial
+C03-007	C03-007	1	ref	preservado	ordem editorial
+C03-008	C03-008	1	ref	preservado	ordem editorial
+C03-009	C03-009	1	ref	preservado	ordem editorial
+C03-010	C03-010	1	ref	preservado	ordem editorial
+C03-011	C03-011	1	ref	preservado	ordem editorial
+C03-012	C03-012	1	ref	preservado	ordem editorial
+C03-013	C03-013	1	ref	preservado	ordem editorial
+C03-014	C03-015	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C03-015	C03-015	1	ref	episodio agregado	ordem editorial
+C03-016	C03-016	1	ref	preservado	ordem editorial
+C03-017	C03-017	1	ref	preservado	ordem editorial
+C03-018	C03-018	1	ref	preservado	ordem editorial
+C03-019	C03-019	1	ref	preservado	ordem editorial
+C03-020	C03-020	1	ref	preservado	ordem editorial
+C03-021	C03-021	1	ref	preservado	ordem editorial
+C03-022	C03-022	1	ref	preservado	ordem editorial
+C03-023	C03-023	1	ref	preservado	ordem editorial
+C03-024	C03-024	1	ref	preservado	ordem editorial
+C03-025	C03-025	1	ref	preservado	ordem editorial
+C03-026	C03-026	1	ref	preservado	ordem editorial
+C03-027	C03-027	1	ref	preservado	ordem editorial
+C03-028	C03-028	1	ref	preservado	ordem editorial
+C03-029	C03-029	1	ref	preservado	ordem editorial
+C03-030	C03-030	1	ref	preservado	ordem editorial
+C03-031	C03-031	1	branch	preservado	fora da referência
+C03-032	C03-032	1	ref	preservado	ordem editorial
+C03-033	C03-033	1	opt	preservado	fora da referência
+C03-034	C03-034	1	opt	preservado	fora da referência
+C03-035	C03-035	1	opt	preservado	fora da referência
+C03-036	C03-036	1	opt	preservado	fora da referência
+C03-037	C03-037	0	opt	preservado	fora da referência
+C03-038	C03-038	0	opt	preservado	fora da referência
+C03-039	C03-039	1	branch	preservado	fora da referência
+C03-040	C03-040	1	branch	preservado	fora da referência
+C04-001	C04-001	1	ref	preservado	ordem editorial
+C04-002	C04-002	1	ref	preservado	ordem editorial
+C04-003	C04-003	1	ref	preservado	ordem editorial
+C04-004	C04-005	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C04-005	C04-005	1	ref	episodio agregado	ordem editorial
+C04-006	C04-006	1	ref	preservado	ordem editorial
+C04-007	C04-007	1	ref	preservado	ordem editorial
+C04-008	C04-008	1	ref	preservado	ordem editorial
+C04-009	C04-009	1	ref	preservado	ordem editorial
+C04-010	C04-010	1	ref	preservado	ordem editorial
+C04-011	C04-011	1	ref	preservado	ordem editorial
+C04-012	C04-012	1	ref	preservado	ordem editorial
+C04-013	C04-013	1	ref	preservado	ordem editorial
+C04-014	C04-014	1	ref	preservado	ordem editorial
+C04-015	C04-015	1	ref	preservado	ordem editorial
+C04-016	C04-016	1	ref	preservado	ordem editorial
+C04-017	C04-017	1	ref	preservado	ordem editorial
+C04-018	C04-018	1	ref	preservado	ordem editorial
+C04-019	C04-019	1	ref	preservado	ordem editorial
+C04-020	C04-020	1	ref	preservado	ordem editorial
+C04-021	C04-021	1	ref	preservado	ordem editorial
+C04-022	C04-022	0	opt	preservado	fora da referência
+C04-023	C04-023	1	opt	preservado	fora da referência
+C04-024	C04-024	1	opt	preservado	fora da referência
+C04-025	C04-025	0	opt	preservado	fora da referência
+C04-026	C04-026	0	opt	preservado	fora da referência
+C04-027	C04-027	1	branch	preservado	fora da referência
+C04-028	C04-028	1	branch	preservado	fora da referência
+C04-029	C04-029	1	branch	preservado	fora da referência
+C04-030	C04-030	1	branch	preservado	fora da referência
+C04-031	C04-031	0	branch	preservado	fora da referência
+C05-001	C05-001	1	ref	preservado	ordem editorial
+C05-002	C05-002	1	ref	preservado	ordem editorial
+C05-003	C05-003	1	ref	preservado	ordem editorial
+C05-004	C05-004	1	ref	preservado	ordem editorial
+C05-005	C05-005	1	ref	preservado	ordem editorial
+C05-006	C05-006	1	ref	preservado	ordem editorial
+C05-007	C05-007	1	ref	preservado	ordem editorial
+C05-008	C05-008	1	ref	preservado	ordem editorial
+C05-009	C05-009	1	ref	preservado	ordem editorial
+C05-010	C05-010	1	ref	preservado	ordem editorial
+C05-011	C05-011	1	ref	preservado	ordem editorial
+C05-012	C05-012	1	ref	preservado	ordem editorial
+C05-013	C05-013	1	ref	preservado	ordem editorial
+C05-014	C05-014	1	ref	preservado	ordem editorial
+C05-015	C05-015	1	ref	preservado	ordem editorial
+C05-016	C05-016	1	ref	preservado	ordem editorial
+C05-017	C05-017	1	ref	preservado	ordem editorial
+C05-018	C05-018	1	ref	preservado	ordem editorial
+C05-019	C05-019	1	ref	preservado	ordem editorial
+C05-020	C05-020	1	ref	preservado	ordem editorial
+C05-021	C05-021	1	ref	preservado	ordem editorial
+C05-022	C05-022	1	opt	preservado	fora da referência
+C05-023	C05-023	1	opt	preservado	fora da referência
+C05-024	C05-024	1	opt	preservado	fora da referência
+C05-025	C05-025	0	opt	preservado	fora da referência
+C05-026	C05-026	1	opt	preservado	fora da referência
+C05-027	C05-027	0	opt	preservado	fora da referência
+C05-028	C05-028	1	branch	preservado	fora da referência
+C05-029	C05-029	1	branch	preservado	fora da referência
+C05-030	C05-030	1	branch	preservado	fora da referência
+C05-031	C05-031	0	branch	preservado	fora da referência
+C05-032	C05-032	0	branch	preservado	fora da referência
+C05-033	C05-033	0	branch	preservado	fora da referência
+C06-001	C06-001	1	ref	preservado	ordem editorial
+C06-002	C06-002	1	ref	preservado	ordem editorial
+C06-003	C06-003	1	ref	preservado	ordem editorial
+C06-004	C06-004	1	ref	preservado	ordem editorial
+C06-005	C06-005	1	ref	preservado	ordem editorial
+C06-006	C06-006	1	ref	preservado	ordem editorial
+C06-007	C06-007	1	ref	preservado	ordem editorial
+C06-008	C06-008	1	ref	preservado	ordem editorial
+C06-009	C06-009	1	ref	preservado	ordem editorial
+C06-010	C06-010	1	ref	preservado	ordem editorial
+C06-011	C06-011	1	ref	preservado	ordem editorial
+C06-012	C06-012	1	ref	preservado	ordem editorial
+C06-013	C06-013	1	ref	preservado	ordem editorial
+C06-014	C06-014	1	ref	preservado	ordem editorial
+C06-015	C06-015	1	ref	preservado	ordem editorial
+C06-016	C06-016	1	ref	preservado	ordem editorial
+C06-017	C06-017	1	ref	preservado	ordem editorial
+C06-018	C06-018	1	ref	descricao qualificada	ordem editorial
+C06-019	C06-019	1	ref	preservado	ordem editorial
+C06-020	C06-020	1	ref	preservado	ordem editorial
+C06-021	C06-021	1	ref	preservado	ordem editorial
+C06-022	C06-022	1	ref	preservado	ordem editorial
+C06-023	C06-023	1	ref	preservado	ordem editorial
+C06-024	C06-024	1	ref	preservado	ordem editorial
+C06-025	C06-025	1	ref	preservado	ordem editorial
+C06-026	C06-026	1	ref	preservado	ordem editorial
+C06-027	C06-027	1	ref	preservado	ordem editorial
+C06-028	C06-028	1	ref	preservado	ordem editorial
+C06-029	C06-029	1	ref	preservado	ordem editorial
+C06-030	C06-030	1	ref	preservado	ordem editorial
+C06-031	C06-031	1	ref	preservado	ordem editorial
+C06-032	C06-032	1	ref	preservado	ordem editorial
+C06-033	C06-033	1	ref	preservado	ordem editorial
+C06-034	C06-034	1	ref	preservado	ordem editorial
+C06-035	C06-035	1	ref	preservado	ordem editorial
+C06-036	C06-036	1	ref	inicio preservado	ordem editorial
+C06-037	C06-037	1	ref	preservado	ordem editorial
+C06-038	C06-038	1	ref	preservado	ordem editorial
+C06-039	C06-039	1	ref	preservado	ordem editorial
+C06-040	C06-040	1	ref	preservado	ordem editorial
+C06-041	C06-041	1	ref	preservado	ordem editorial
+C06-042	C06-042	1	ref	preservado	ordem editorial
+C06-043	C06-043	1	ref	preservado	ordem editorial
+C06-044	C06-044	1	ref	preservado	ordem editorial
+C06-045	C06-045	1	ref	preservado	ordem editorial
+C06-046	C06-046	1	opt	preservado	fora da referência
+C06-047	C06-047	1	opt	preservado	fora da referência
+C06-048	C06-048	1	opt	preservado	fora da referência
+C06-049	C06-049	1	opt	preservado	fora da referência
+C06-050	C06-050	1	opt	preservado	fora da referência
+C06-051	C06-051	1	branch	preservado	fora da referência
+C06-052	C06-052	1	branch	preservado	fora da referência
+C06-053	C06-053	1	branch	preservado	fora da referência
+C06-054	C06-054	0	branch	preservado	fora da referência
+C07-001	C07-001	1	ref	preservado	ordem editorial
+C07-002	C07-002	1	ref	preservado	ordem editorial
+C07-003	C07-003	1	ref	preservado	ordem editorial
+C07-004	C07-004	1	ref	preservado	ordem editorial
+C07-005	C07-005	1	ref	preservado	ordem editorial
+C07-006	C07-006	1	ref	preservado	ordem editorial
+C07-007	C07-007	1	ref	preservado	ordem editorial
+C07-008	C07-008	1	ref	preservado	ordem editorial
+C07-009	C07-009	1	ref	preservado	ordem editorial
+C07-010	C07-010	1	ref	preservado	ordem editorial
+C07-011	C07-011	1	ref	preservado	ordem editorial
+C07-012	C07-012	1	ref	preservado	ordem editorial
+C07-013	C07-013	1	ref	preservado	ordem editorial
+C07-014	C07-014	1	ref	preservado	ordem editorial
+C07-015	C07-015	1	ref	preservado	ordem editorial
+C07-016	C07-016	1	ref	preservado	ordem editorial
+C07-017	C07-017	1	ref	preservado	ordem editorial
+C07-018	C07-018	1	ref	preservado	ordem editorial
+C07-019	C07-019	1	ref	preservado	ordem editorial
+C07-020	C07-020	1	ref	preservado	ordem editorial
+C07-021	C07-021	1	ref	preservado	ordem editorial
+C07-022	C07-022	1	ref	preservado	ordem editorial
+C07-023	C07-023	1	ref	preservado	ordem editorial
+C07-024	C07-024	1	ref	preservado	ordem editorial
+C07-025	C07-025	1	ref	preservado	ordem editorial
+C07-026	C07-026	1	ref	preservado	ordem editorial
+C07-027	C07-027	1	ref	preservado	ordem editorial
+C07-028	C07-028	1	ref	preservado	ordem editorial
+C07-029	C07-029	1	ref	preservado	ordem editorial
+C07-030	C07-030	1	ref	preservado	ordem editorial
+C07-031	C07-031	1	ref	preservado	ordem editorial
+C07-032	C07-032	1	ref	preservado	ordem editorial
+C07-033	C07-033	1	ref	preservado	ordem editorial
+C07-034	C07-035	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C07-035	C07-035	1	ref	episodio agregado	ordem editorial
+C07-036	C07-036	1	ref	preservado	ordem editorial
+C07-037	C07-037	1	ref	preservado	ordem editorial
+C07-038	C07-038	1	ref	preservado	ordem editorial
+C07-039	C07-039	1	ref	preservado	ordem editorial
+C07-040	C07-040	1	ref	preservado	ordem editorial
+C07-041	C07-041	1	ref	preservado	ordem editorial
+C07-042	C07-042	1	ref	preservado	ordem editorial
+C07-043	C07-043	1	ref	preservado	ordem editorial
+C07-044	C07-044	1	ref	preservado	ordem editorial
+C07-045	C07-045	1	ref	preservado	ordem editorial
+C07-046	C07-046	1	ref	preservado	ordem editorial
+C07-047	C07-047	1	ref	preservado	ordem editorial
+C07-048	C07-048	1	ref	preservado	ordem editorial
+C07-049	C07-049	1	ref	preservado	ordem editorial
+C07-050	C07-050	1	ref	preservado	ordem editorial
+C07-051	C07-051	1	ref	preservado	ordem editorial
+C07-052	C07-052	1	ref	preservado	ordem editorial
+C07-053	C07-053	1	ref	preservado	ordem editorial
+C07-054	C07-054	1	ref	preservado	ordem editorial
+C07-055	C07-055	1	ref	preservado	ordem editorial
+C07-056	C07-056	1	ref	preservado	ordem editorial
+C07-057	C07-057	1	ref	preservado	ordem editorial
+C07-058	C07-058	1	ref	preservado	ordem editorial
+C07-059	C07-059	1	ref	preservado	ordem editorial
+C07-060	C07-060	1	ref	preservado	ordem editorial
+C07-061	C07-061	1	ref	preservado	ordem editorial
+C07-062	C07-062	1	ref	preservado	ordem editorial
+C07-063	C07-063	1	ref	preservado	ordem editorial
+C07-064	C07-064	1	ref	preservado	ordem editorial
+C07-065	C07-065	1	ref	preservado	ordem editorial
+C07-066	C07-066	1	ref	preservado	ordem editorial
+C07-067	C07-067	1	ref	preservado	ordem editorial
+C07-068	C07-068	1	ref	preservado	ordem editorial
+C07-069	C07-069	1	ref	preservado	ordem editorial
+C07-070	C07-070	1	ref	preservado	ordem editorial
+C07-071	C07-072	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C07-072	C07-072	1	ref	episodio agregado	ordem editorial
+C07-073	C07-073	1	ref	preservado	ordem editorial
+C07-074	C07-074	1	ref	preservado	ordem editorial
+C07-075	C07-075	1	opt	preservado	fora da referência
+C07-076	C07-076	1	opt	preservado	fora da referência
+C07-077	C07-077	1	opt	preservado	fora da referência
+C07-078	C07-078	1	opt	preservado	fora da referência
+C07-079	C07-079	1	opt	preservado	fora da referência
+C07-080	C07-080	1	opt	preservado	fora da referência
+C07-081	C07-081	1	branch	preservado	fora da referência
+C07-082	C07-082	1	branch	preservado	fora da referência
+C07-083	C07-083	0	branch	preservado	fora da referência
+C07-084	C07-084	1	branch	preservado	fora da referência
+C07-085	C07-085	1	branch	preservado	fora da referência
+C07-086	C07-086	1	branch	preservado	fora da referência
+C07-087	C07-087	1	branch	preservado	fora da referência
+C07-088	C07-088	1	branch	preservado	fora da referência
+C07-089	C07-089	1	branch	preservado	fora da referência
+C07-090	C07-090	1	branch	preservado	fora da referência
+C08-001	C08-001	1	ref	preservado	ordem editorial
+C08-002	C08-002	1	ref	preservado	ordem editorial
+C08-003	C08-003	1	ref	preservado	ordem editorial
+C08-004	C08-004	1	ref	preservado	ordem editorial
+C08-005	C08-005	1	ref	preservado	ordem editorial
+C08-006	C08-006	1	ref	preservado	ordem editorial
+C08-007	C08-007	1	ref	preservado	ordem editorial
+C08-008	C08-008	1	ref	preservado	ordem editorial
+C08-009	C08-009	1	ref	preservado	ordem editorial
+C08-010	C08-010	1	ref	preservado	ordem editorial
+C08-011	C08-011	1	ref	preservado	ordem editorial
+C08-012	C08-012	1	ref	preservado	ordem editorial
+C08-013	C08-013	1	ref	preservado	ordem editorial
+C08-014	C08-014	1	ref	preservado	ordem editorial
+C08-015	C08-015	1	ref	preservado	ordem editorial
+C08-016	C08-016	1	ref	preservado	ordem editorial
+C08-017	C08-017	1	ref	preservado	ordem editorial
+C08-018	C08-018	1	ref	preservado	ordem editorial
+C08-019	C08-019	1	ref	preservado	ordem editorial
+C08-020	C08-020	1	ref	preservado	ordem editorial
+C08-021	C08-021	1	ref	preservado	ordem editorial
+C08-022	C08-022	1	ref	preservado	ordem editorial
+C08-023	C08-023	1	ref	preservado	ordem editorial
+C08-024	C08-024	1	ref	preservado	ordem editorial
+C08-025	C08-025	1	ref	preservado	ordem editorial
+C08-026	C08-026	1	ref	preservado	ordem editorial
+C08-027	C08-027	1	ref	preservado	ordem editorial
+C08-028	C08-028	1	ref	preservado	ordem editorial
+C08-029	C08-029	1	ref	preservado	ordem editorial
+C08-030	C08-030	1	ref	descricao corrigida	ordem editorial
+C08-031	C08-031	1	ref	descricao corrigida	ordem editorial
+C08-032	C08-032	1	ref	descricao corrigida	ordem editorial
+C08-033	C08-033	1	ref	descricao corrigida	ordem editorial
+C08-034	C08-034	1	ref	descricao corrigida	ordem editorial
+C08-035	C08-035	1	ref	descricao corrigida	ordem editorial
+C08-036	C08-036	1	ref	preservado	ordem editorial
+C08-037	C08-037	1	ref	preservado	ordem editorial
+C08-038	C08-038	1	ref	preservado	ordem editorial
+C08-039	C08-039	1	branch	preservado	fora da referência
+C08-040	C08-040	1	branch	preservado	fora da referência
+C08-041	C08-041	1	branch	preservado	fora da referência
+C08-042	C08-042	1	opt	preservado	fora da referência
+C09-001	C09-004	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C09-002	C09-004	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C09-003	C09-004	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C09-004	C09-004	1	ref	episodio agregado	ordem editorial
+C09-005	C09-005	1	ref	preservado	ordem editorial
+C09-006	C09-006	1	ref	preservado	ordem editorial
+C09-007	C09-007	1	ref	descricao qualificada	ordem editorial
+C09-008	C09-008	1	ref	preservado	ordem editorial
+C09-009	C09-009	1	ref	preservado	ordem editorial
+C09-010	C09-010	1	ref	preservado	ordem editorial
+C09-011	C09-011	1	ref	preservado	ordem editorial
+C09-012	C09-012	1	ref	preservado	ordem editorial
+C09-013	C09-013	1	ref	preservado	ordem editorial
+C09-014	C09-014	1	ref	preservado	ordem editorial
+C09-015	C09-015	1	ref	preservado	ordem editorial
+C09-016	C09-016	1	ref	preservado	ordem editorial
+C09-017	C09-017	1	ref	preservado	ordem editorial
+C09-018	C09-018	1	ref	preservado	ordem editorial
+C09-019	C09-019	1	ref	preservado	ordem editorial
+C09-020	C09-020	1	ref	preservado	ordem editorial
+C09-021	C09-021	1	ref	preservado	ordem editorial
+C09-022	C09-022	1	ref	preservado	ordem editorial
+C09-023	C09-023	1	ref	preservado	ordem editorial
+C09-024	C09-024	1	ref	preservado	ordem editorial
+C09-025	C09-025	1	ref	preservado	ordem editorial
+C09-026	C09-026	1	ref	preservado	ordem editorial
+C09-027	C09-027	1	ref	preservado	ordem editorial
+C09-028	C09-028	1	ref	inicio preservado	ordem editorial
+C09-029	C09-029	1	ref	preservado	ordem editorial
+C09-030	C09-030	1	branch	preservado	fora da referência
+C09-031	C09-031	1	branch	preservado	fora da referência
+C09-032	C09-032	1	branch	preservado	fora da referência
+C09-033	C09-033	1	ref	preservado	ordem editorial
+C09-034	C09-034	1	ref	preservado	ordem editorial
+C09-035	C09-035	1	ref	preservado	ordem editorial
+C09-036	C09-036	1	ref	preservado	ordem editorial
+C09-037	C09-037	1	ref	preservado	ordem editorial
+C09-038	C09-038	1	ref	preservado	ordem editorial
+C09-039	C09-039	1	ref	preservado	ordem editorial
+C09-040	C09-040	1	ref	preservado	ordem editorial
+C09-041	C09-041	1	ref	preservado	ordem editorial
+C09-042	C09-042	1	ref	preservado	ordem editorial
+C09-043	C09-043	1	ref	preservado	ordem editorial
+C09-044	C09-044	1	ref	preservado	ordem editorial
+C09-045	C09-045	1	ref	preservado	ordem editorial
+C09-046	C09-046	1	ref	preservado	ordem editorial
+C09-047	C09-047	1	ref	preservado	ordem editorial
+C09-048	C09-048	1	ref	preservado	ordem editorial
+C09-049	C09-049	1	ref	preservado	ordem editorial
+C09-050	C09-050	1	ref	preservado	ordem editorial
+C09-051	C09-051	1	ref	preservado	ordem editorial
+C09-052	C09-052	1	ref	preservado	ordem editorial
+C09-053	C09-053	1	ref	preservado	ordem editorial
+C09-054	C09-054	1	ref	preservado	ordem editorial
+C09-055	C09-055	1	ref	preservado	ordem editorial
+C09-056	C09-056	1	ref	preservado	ordem editorial
+C09-057	C09-057	1	ref	preservado	ordem editorial
+C09-058	C09-058	1	ref	preservado	ordem editorial
+C09-059	C09-059	1	ref	preservado	ordem editorial
+C09-060	C09-060	1	ref	preservado	ordem editorial
+C09-061	C09-061	1	ref	preservado	ordem editorial
+C09-062	C09-062	1	ref	preservado	ordem editorial
+C09-063	C09-063	1	ref	preservado	ordem editorial
+C09-064	C09-064	1	ref	preservado	ordem editorial
+C09-065	C09-065	1	ref	preservado	ordem editorial
+C09-066	C09-067	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C09-067	C09-067	1	ref	episodio agregado	ordem editorial
+C09-068	C09-068	1	ref	preservado	ordem editorial
+C09-069	C09-069	1	ref	preservado	ordem editorial
+C09-070	C09-070	1	ref	preservado	ordem editorial
+C09-071	C09-071	1	ref	preservado	ordem editorial
+C09-072	C09-072	1	ref	preservado	ordem editorial
+C09-073		0	ref	suspenso da referencia	candidato não individualizado
+C09-074	C09-074	1	ref	preservado	ordem editorial
+C09-075	C09-075	1	ref	preservado	ordem editorial
+C09-076	C09-076	1	ref	preservado	ordem editorial
+C09-077	C09-077	1	ref	preservado	ordem editorial
+C09-078	C09-078	1	ref	preservado	ordem editorial
+C09-079	C09-079	1	ref	preservado	ordem editorial
+C09-080	C09-080	1	ref	preservado	ordem editorial
+C09-081	C09-081	1	ref	preservado	ordem editorial
+C09-082	C09-082	1	ref	preservado	ordem editorial
+C09-083	C09-083	1	ref	preservado	ordem editorial
+C09-084	C09-084	1	ref	preservado	ordem editorial
+C09-085	C09-085	1	ref	preservado	ordem editorial
+C09-086	C09-086	1	ref	preservado	ordem editorial
+C09-087	C09-087	1	ref	preservado	ordem editorial
+C09-088	C09-088	1	ref	preservado	ordem editorial
+C09-089	C09-089	1	ref	preservado	ordem editorial
+C09-090	C09-090	1	ref	preservado	ordem editorial
+C09-091	C09-091	1	ref	preservado	ordem editorial
+C09-092	C09-092	1	ref	preservado	ordem editorial
+C09-093	C09-093	1	ref	preservado	ordem editorial
+C09-094	C09-094	1	ref	preservado	ordem editorial
+C09-095	C09-095	1	ref	preservado	ordem editorial
+C09-096	C09-096	1	ref	preservado	ordem editorial
+C09-097	C09-097	1	ref	preservado	ordem editorial
+C09-098	C09-098	1	ref	preservado	ordem editorial
+C09-099	C09-099	1	ref	preservado	ordem editorial
+C09-100	C09-100	1	ref	preservado	ordem editorial
+C09-101	C09-101	1	ref	preservado	ordem editorial
+C09-102	C09-102	1	ref	preservado	ordem editorial
+C09-103	C09-103	1	ref	preservado	ordem editorial
+C09-104	C09-104	1	ref	preservado	ordem editorial
+C09-105	C09-105	1	ref	preservado	ordem editorial
+C09-106	C09-106	1	ref	preservado	ordem editorial
+C09-107	C09-107	1	ref	preservado	ordem editorial
+C09-108	C09-108	1	ref	preservado	ordem editorial
+C09-109	C09-109	1	ref	preservado	ordem editorial
+C09-110	C09-110	1	ref	inicio preservado	ordem editorial
+C09-111	C09-111	1	ref	preservado	ordem editorial
+C09-112	C09-112	1	ref	preservado	ordem editorial
+C09-113	C09-113	1	ref	preservado	ordem editorial
+C09-114	C09-114	1	ref	preservado	ordem editorial
+C09-115	C09-115	1	ref	preservado	ordem editorial
+C09-116	C09-116	1	branch	preservado	fora da referência
+C09-117	C09-117	1	opt	preservado	fora da referência
+C09-118	C09-118	1	branch	preservado	fora da referência
+C09-119	C09-119	1	opt	preservado	fora da referência
+C10-001	C10-001	1	ref	preservado	ordem editorial
+C10-002	C10-002	1	ref	preservado	ordem editorial
+C10-003	C10-003	1	ref	preservado	ordem editorial
+C10-004	C10-004	1	ref	preservado	ordem editorial
+C10-005	C10-005	1	ref	preservado	ordem editorial
+C10-006	C10-006	1	ref	preservado	ordem editorial
+C10-007	C10-007	1	ref	preservado	ordem editorial
+C10-008	C10-008	1	ref	preservado	ordem editorial
+C10-009	C10-009	1	ref	preservado	ordem editorial
+C10-010	C10-010	1	ref	preservado	ordem editorial
+C10-011	C10-011	1	ref	preservado	ordem editorial
+C10-012	C10-012	1	ref	preservado	ordem editorial
+C10-013	C10-013	1	ref	preservado	ordem editorial
+C10-014	C10-014	1	ref	preservado	ordem editorial
+C10-015	C10-015	1	ref	preservado	ordem editorial
+C10-016	C10-016	1	ref	preservado	ordem editorial
+C10-017	C10-017	1	ref	preservado	ordem editorial
+C10-018	C10-018	1	ref	preservado	ordem editorial
+C10-019	C10-019	1	ref	preservado	ordem editorial
+C10-020	C10-020	1	ref	preservado	ordem editorial
+C10-021	C10-021	1	ref	preservado	ordem editorial
+C10-022	C10-022	1	ref	preservado	ordem editorial
+C10-023	C10-023	1	ref	preservado	ordem editorial
+C10-024	C10-024	1	ref	preservado	ordem editorial
+C10-025	C10-025	1	ref	preservado	ordem editorial
+C10-026	C10-026	1	ref	preservado	ordem editorial
+C10-027	C10-027	1	ref	preservado	ordem editorial
+C10-028	C10-028	1	ref	preservado	ordem editorial
+C10-029	C10-029	1	ref	preservado	ordem editorial
+C10-030	C10-030	1	ref	preservado	ordem editorial
+C10-031	C10-031	1	ref	preservado	ordem editorial
+C10-032	C10-032	1	ref	preservado	ordem editorial
+C10-033	C10-033	1	ref	preservado	ordem editorial
+C10-034	C10-034	1	ref	preservado	ordem editorial
+C10-035	C10-035	1	ref	preservado	ordem editorial
+C10-036	C10-036	1	ref	preservado	ordem editorial
+C10-037	C10-037	1	ref	preservado	ordem editorial
+C10-038	C10-038	1	ref	preservado	ordem editorial
+C10-039	C10-039	1	ref	preservado	ordem editorial
+C10-040	C10-040	1	ref	preservado	ordem editorial
+C10-041	C10-041	1	ref	preservado	ordem editorial
+C10-042	C10-042	1	ref	preservado	ordem editorial
+C10-043	C10-043	1	ref	preservado	ordem editorial
+C10-044	C10-044	1	ref	preservado	ordem editorial
+C10-045	C10-045	1	ref	preservado	ordem editorial
+C10-046	C10-046	1	ref	preservado	ordem editorial
+C10-047	C10-047	1	ref	preservado	ordem editorial
+C10-048	C10-048	1	ref	preservado	ordem editorial
+C10-049	C10-049	1	ref	preservado	ordem editorial
+C10-050	C10-050	1	ref	preservado	ordem editorial
+C10-051		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-052	C10-052	1	ref	preservado	ordem editorial
+C10-053	C10-053	1	ref	preservado	ordem editorial
+C10-054	C10-054	1	ref	preservado	ordem editorial
+C10-055	C10-055	1	ref	preservado	ordem editorial
+C10-056	C10-056	1	ref	preservado	ordem editorial
+C10-057	C10-057	1	ref	preservado	ordem editorial
+C10-058	C10-058	1	ref	preservado	ordem editorial
+C10-059	C10-059	1	ref	preservado	ordem editorial
+C10-060	C10-061	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C10-061	C10-061	1	ref	episodio agregado	ordem editorial
+C10-062	C10-062	1	ref	preservado	ordem editorial
+C10-063	C10-063	1	ref	preservado	ordem editorial
+C10-064	C10-064	1	ref	preservado	ordem editorial
+C10-065	C10-065	1	ref	preservado	ordem editorial
+C10-066	C10-066	1	ref	preservado	ordem editorial
+C10-067	C10-067	1	ref	preservado	ordem editorial
+C10-068	C10-068	1	ref	preservado	ordem editorial
+C10-069	C10-069	1	ref	preservado	ordem editorial
+C10-070	C10-070	1	ref	preservado	ordem editorial
+C10-071	C10-071	1	ref	preservado	ordem editorial
+C10-072	C10-072	1	ref	preservado	ordem editorial
+C10-073		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-074	C10-074	1	ref	preservado	ordem editorial
+C10-075		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-076		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-077	C10-077	1	ref	preservado	ordem editorial
+C10-078		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-079		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-080	C10-080	1	ref	preservado	ordem editorial
+C10-081	C10-081	1	ref	preservado	ordem editorial
+C10-082		0	ref	marco cartografico separado	módulo espacial; fora da contagem
+C10-083	C10-083	1	ref	preservado	ordem editorial
+C10-084	C10-084	1	ref	preservado	ordem editorial
+C10-085	C10-085	1	ref	preservado	ordem editorial
+C10-086	C10-086	1	ref	preservado	ordem editorial
+C10-087	C10-087	1	ref	preservado	ordem editorial
+C10-088	C10-088	1	ref	preservado	ordem editorial
+C10-089	C10-089	1	ref	preservado	ordem editorial
+C10-090	C10-090	1	ref	preservado	ordem editorial
+C10-091	C10-091	1	ref	preservado	ordem editorial
+C10-092	C10-092	1	ref	preservado	ordem editorial
+C10-093	C10-093	1	ref	preservado	ordem editorial
+C10-094	C10-094	1	ref	preservado	ordem editorial
+C10-095	C10-095	1	ref	preservado	ordem editorial
+C10-096	C10-096	1	ref	preservado	ordem editorial
+C10-097	C10-097	1	ref	preservado	ordem editorial
+C10-098	C10-098	1	ref	preservado	ordem editorial
+C10-099	C10-099	1	ref	preservado	ordem editorial
+C10-100	C10-100	1	ref	preservado	ordem editorial
+C10-101	C10-101	1	ref	preservado	ordem editorial
+C10-102	C10-102	1	ref	preservado	ordem editorial
+C10-103	C10-103	1	ref	preservado	ordem editorial
+C10-104	C10-104	1	ref	preservado	ordem editorial
+C10-105	C10-105	1	ref	preservado	ordem editorial
+C10-106	C10-106	1	ref	preservado	ordem editorial
+C10-107	C10-107	1	ref	preservado	ordem editorial
+C10-108	C10-108	1	opt	preservado	fora da referência
+C10-109	C10-109	1	opt	preservado	fora da referência
+C10-110	C10-110	1	opt	preservado	fora da referência
+C10-111	C10-111	1	branch	preservado	fora da referência
+C10-112	C10-112	1	branch	preservado	fora da referência
+C11-001	C11-001	0	opt	preservado	fora da referência
+C11-002	C11-002	1	opt	preservado	fora da referência
+C11-003	C11-003	1	opt	preservado	fora da referência
+C11-004	C11-004	1	opt	preservado	fora da referência
+C11-005	C11-005	0	opt	preservado	fora da referência
+C12-001	C12-001	1	ref	preservado	ordem editorial
+C12-002	C12-002	1	ref	preservado	ordem editorial
+C12-003	C12-003	1	ref	preservado	ordem editorial
+C12-004	C12-004	1	ref	preservado	ordem editorial
+C12-005	C12-005	1	ref	preservado	ordem editorial
+C12-006	C12-006	1	ref	preservado	ordem editorial
+C12-007	C12-007	1	ref	inicio preservado	ordem editorial
+C12-008	C12-008	1	ref	preservado	ordem editorial
+C12-009	C12-009	1	ref	preservado	ordem editorial
+C12-010	C12-010	1	ref	preservado	ordem editorial
+C12-011	C12-011	1	ref	preservado	ordem editorial
+C12-012	C12-012	1	ref	preservado	ordem editorial
+C12-013	C12-013	1	ref	preservado	ordem editorial
+C12-014	C12-014	1	ref	preservado	ordem editorial
+C12-015	C12-015	1	ref	preservado	ordem editorial
+C12-016	C12-016	1	ref	preservado	ordem editorial
+C12-017	C12-017	1	ref	preservado	ordem editorial
+C12-018	C12-018	1	ref	preservado	ordem editorial
+C12-019	C12-019	1	ref	preservado	ordem editorial
+C12-020	C12-020	1	ref	preservado	ordem editorial
+C12-021	C12-021	1	ref	preservado	ordem editorial
+C12-022	C12-022	1	ref	preservado	ordem editorial
+C12-023	C12-023	1	ref	preservado	ordem editorial
+C12-024	C12-024	1	ref	preservado	ordem editorial
+C12-025		0	ref	suspenso da referencia	candidato não individualizado
+C12-026	C12-026	1	ref	preservado	ordem editorial
+C12-027	C12-027	1	ref	preservado	ordem editorial
+C12-028	C12-028	1	ref	preservado	ordem editorial
+C12-029	C12-029	1	ref	preservado	ordem editorial
+C12-030	C12-030	1	ref	preservado	ordem editorial
+C12-031	C12-031	1	ref	preservado	ordem editorial
+C12-032	C12-032	1	ref	preservado	ordem editorial
+C12-033	C12-033	1	ref	preservado	ordem editorial
+C12-034	C12-034	1	ref	preservado	ordem editorial
+C12-035	C12-035	1	ref	preservado	ordem editorial
+C12-036	C12-036	1	ref	preservado	ordem editorial
+C12-037	C12-037	1	ref	preservado	ordem editorial
+C12-038	C12-038	1	ref	preservado	ordem editorial
+C12-039	C12-039	1	ref	preservado	ordem editorial
+C12-040	C12-040	1	ref	preservado	ordem editorial
+C12-041	C12-041	1	opt	preservado	fora da referência
+C12-042	C12-042	1	opt	preservado	fora da referência
+C12-043	C12-043	1	ref	preservado	ordem editorial
+C12-044	C12-044	1	ref	preservado	ordem editorial
+C12-045	C12-045	1	ref	preservado	ordem editorial
+C12-046	C12-046	1	ref	preservado	ordem editorial
+C12-047	C12-047	1	ref	preservado	ordem editorial
+C12-048	C12-048	1	ref	preservado	ordem editorial
+C12-049	C12-049	1	ref	preservado	ordem editorial
+C12-050	C12-050	1	ref	preservado	ordem editorial
+C12-051	C12-051	1	ref	preservado	ordem editorial
+C12-052	C12-052	1	ref	preservado	ordem editorial
+C12-053	C12-053	1	ref	preservado	ordem editorial
+C12-054	C12-054	1	ref	preservado	ordem editorial
+C12-055	C12-055	1	ref	preservado	ordem editorial
+C12-056	C12-056	1	ref	preservado	ordem editorial
+C12-057	C12-057	1	ref	preservado	ordem editorial
+C12-058	C12-058	1	ref	preservado	ordem editorial
+C12-059	C12-059	1	ref	preservado	ordem editorial
+C12-060	C12-060	1	ref	preservado	ordem editorial
+C12-061	C12-061	1	ref	preservado	ordem editorial
+C12-062	C12-062	1	ref	preservado	ordem editorial
+C12-063	C12-063	1	ref	preservado	ordem editorial
+C12-064	C12-064	1	ref	preservado	ordem editorial
+C12-065	C12-065	1	ref	preservado	ordem editorial
+C12-066	C12-066	1	ref	preservado	ordem editorial
+C12-067	C12-067	1	ref	preservado	ordem editorial
+C12-068	C12-068	1	ref	preservado	ordem editorial
+C12-069	C12-069	1	ref	preservado	ordem editorial
+C12-070	C12-070	1	ref	preservado	ordem editorial
+C12-071	C12-071	1	ref	preservado	ordem editorial
+C12-072	C12-072	1	ref	preservado	ordem editorial
+C12-073	C12-073	1	ref	preservado	ordem editorial
+C12-074	C12-074	1	ref	preservado	ordem editorial
+C12-075	C12-075	1	ref	preservado	ordem editorial
+C12-076	C12-076	1	ref	preservado	ordem editorial
+C12-077	C12-077	1	ref	preservado	ordem editorial
+C12-078	C12-078	1	ref	preservado	ordem editorial
+C12-079	C12-079	1	ref	preservado	ordem editorial
+C12-080	C12-080	1	ref	preservado	ordem editorial
+C12-081	C12-081	1	ref	preservado	ordem editorial
+C12-082	C12-082	1	ref	preservado	ordem editorial
+C12-083	C12-083	1	ref	preservado	ordem editorial
+C12-084	C12-084	1	ref	preservado	ordem editorial
+C12-085	C12-085	1	ref	preservado	ordem editorial
+C12-086	C12-086	1	ref	preservado	ordem editorial
+C12-087	C12-088	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C12-088	C12-088	1	ref	episodio agregado	ordem editorial
+C12-089	C12-089	1	ref	preservado	ordem editorial
+C12-090	C12-090	1	ref	preservado	ordem editorial
+C12-091	C12-091	1	ref	preservado	ordem editorial
+C12-092	C12-092	1	ref	preservado	ordem editorial
+C12-093	C12-093	1	ref	preservado	ordem editorial
+C12-094	C12-094	1	ref	preservado	ordem editorial
+C12-095	C12-095	1	ref	preservado	ordem editorial
+C12-096	C12-096	1	ref	preservado	ordem editorial
+C12-097	C12-097	1	ref	preservado	ordem editorial
+C12-098	C12-098	1	ref	preservado	ordem editorial
+C12-099	C12-099	1	ref	preservado	ordem editorial
+C12-100	C12-100	1	ref	preservado	ordem editorial
+C12-101	C12-101	1	ref	preservado	ordem editorial
+C12-102	C12-102	1	ref	preservado	ordem editorial
+C12-103	C12-103	1	ref	preservado	ordem editorial
+C12-104	C12-104	1	ref	preservado	ordem editorial
+C12-105	C12-105	1	ref	preservado	ordem editorial
+C12-106	C12-106	1	ref	preservado	ordem editorial
+C12-107	C12-107	1	ref	preservado	ordem editorial
+C12-108	C12-108	1	ref	preservado	ordem editorial
+C12-109	C12-109	1	ref	preservado	ordem editorial
+C12-110	C12-110	1	ref	preservado	ordem editorial
+C12-111	C12-111	1	ref	preservado	ordem editorial
+C12-112	C12-112	1	ref	preservado	ordem editorial
+C12-113	C12-113	1	ref	preservado	ordem editorial
+C12-114	C12-114	1	ref	preservado	ordem editorial
+C12-115	C12-115	1	ref	preservado	ordem editorial
+C12-116	C12-116	1	ref	preservado	ordem editorial
+C12-117	C12-117	1	ref	preservado	ordem editorial
+C12-118	C12-118	1	ref	preservado	ordem editorial
+C12-119	C12-120	0	ref	subepisodio integrado	componente histórico; fora da contagem
+C12-120	C12-120	1	ref	episodio agregado	ordem editorial
+C12-121	C12-121	1	ref	preservado	ordem editorial
+C12-122	C12-122	1	ref	preservado	ordem editorial
+C12-123	C12-123	1	branch	preservado	fora da referência
+C12-124	C12-124	1	branch	preservado	fora da referência
+C12-125	C12-125	1	branch	preservado	fora da referência
+C12-126	C12-126	1	opt	preservado	fora da referência
+C12-127	C12-127	1	opt	preservado	fora da referência
+C12-128	C12-128	1	branch	preservado	fora da referência
+C12-129	C12-129	1	opt	preservado	fora da referência
+C12-130	C12-130	1	branch	preservado	fora da referência
+C12-131	C12-131	1	branch	preservado	fora da referência
+C12-132	C12-132	1	branch	preservado	fora da referência
+C12-133	C12-133	1	branch	preservado	fora da referência
+C12-134	C12-134	1	opt	preservado	fora da referência
+C12-135	C12-135	1	opt	preservado	fora da referência
+C12-136	C12-136	1	opt	preservado	fora da referência
+C12-137	C12-137	1	opt	preservado	fora da referência
+C12-138	C12-138	1	branch	preservado	fora da referência
+C12-139	C12-139	1	branch	preservado	fora da referência
+C13-001	C13-001	1	ref	preservado	ordem editorial
+C13-002	C13-002	1	ref	preservado	ordem editorial
+C13-003	C13-003	1	ref	preservado	ordem editorial
+C13-004	C13-004	1	ref	preservado	ordem editorial
+C13-005	C13-005	1	ref	preservado	ordem editorial
+C13-006	C13-006	1	ref	preservado	ordem editorial
+C13-007	C13-007	1	ref	preservado	ordem editorial
+C13-008	C13-008	1	ref	preservado	ordem editorial
+C13-009	C13-009	1	ref	preservado	ordem editorial
+C13-010	C13-010	1	ref	preservado	ordem editorial
+C13-011	C13-011	1	ref	preservado	ordem editorial
+C13-012	C13-012	1	ref	preservado	ordem editorial
+C13-013	C13-013	1	ref	preservado	ordem editorial
+C13-014	C13-014	1	ref	preservado	ordem editorial
+C13-015	C13-015	1	ref	preservado	ordem editorial
+C13-016	C13-016	1	ref	preservado	ordem editorial
+C13-017	C13-017	1	ref	preservado	ordem editorial
+C13-018	C13-018	1	ref	preservado	ordem editorial
+C13-019	C13-019	1	opt	preservado	fora da referência
+C13-020	C13-020	1	opt	preservado	fora da referência
+C13-021	C13-021	1	opt	preservado	fora da referência
+C13-022	C13-022	1	opt	preservado	fora da referência
+C13-023	C13-023	1	opt	preservado	fora da referência
+C13-024	C13-024	1	opt	preservado	fora da referência
+C13-025	C13-025	1	opt	preservado	fora da referência
+C13-026	C13-026	1	branch	preservado	fora da referência
+C13-027	C13-027	1	branch	preservado	fora da referência
+C13-028	C13-028	1	branch	preservado	fora da referência
+C13-029	C13-029	1	branch	preservado	fora da referência
+C13-030	C13-030	1	branch	preservado	fora da referência
+C13-031	C13-031	1	branch	preservado	fora da referência
+C10-COL-01	C10-COL-01	0	branch	novo candidato sem ordem	fora da referência; ordem desconhecida
+C10-COL-02	C10-COL-02	0	branch	novo candidato sem ordem	fora da referência; ordem desconhecida
+C10-COL-03	C10-COL-03	0	branch	novo candidato sem ordem	fora da referência; ordem desconhecida
+C10-COL-04	C10-COL-04	0	branch	novo candidato sem ordem	fora da referência; ordem desconhecida
+C10-COL-05	C10-COL-05	0	branch	novo candidato sem ordem	fora da referência; ordem desconhecida

@@ -1,0 +1,5 @@
+﻿case	comparison	baseline	alternative	delta	percent_reduction	qualification
+Gasman	anúncio inicial 4 máscaras vs oferta final	288000	7200	280800	97.5	preço anunciado não é alternativa executável demonstrada
+Gasman	anúncio inicial vs oferta + compra Roginine	288000	7350	280650	97.4479	condicional ao estoque; ignora custo de oportunidade
+Hospital	repor 400 HP vs 42 MP após Ra-Heal	400	42	358	89.5	exemplo de Engleth parte 5 linhas 73–74; hipótese de tarifa 1 M por ponto; não observado
+Light Pendant	preço pendente vs 80 por Searchlight	46800	80			equivalência nominal a 585 unidades; não é ponto de equilíbrio demonstrado; consumo e duração não verificados

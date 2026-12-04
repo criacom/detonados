@@ -1,0 +1,25 @@
+﻿canonical_id	component_id	kind	response	outcome	codes	source	locator	moves
+C02-008	C02-007	menu	Abrir menu e acessar itens	Opções de uso disponíveis	X	P2; G5	P2 104–107; G5 158–159	
+C02-008	C02-008	menu	Usar Searchlight	Iluminação e remoção da restrição à navegação	R G	P2; G5; A	P2 104–107; G5 158–159; etapa 01	
+C02-013	C02-012	menu	Abrir menu e acessar inventário de Myau	Seleção de Alsulin disponível	X	P2; G5; A	P2 113; G5 162; etapa 03	
+C02-013	C02-013	menu	Usar Alsulin e concluir diálogo	Tyrone despetrificado e recrutado; pista sobre Hashim e Compass	R I G	D; A; P2; G5; Q	cap.02; etapa 03; P2 113–115; G5 162–165	
+C03-015	C03-014	menu	Abrir menu de itens	Comando de uso selecionável	X	PS Cave parte 2; Atlas v109; Diário v108 cap.03	143; 104–107	
+C03-015	C03-015	menu	Usar Searchlight	Iluminação habilita exploração	R G	PS Cave parte 2; Atlas v109; Diário v108 cap.03	143	
+C04-005	C04-004	menu	Abrir menu de itens	Acesso ao comando de utilização		Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 149; procedimento 104–107	
+C04-005	C04-005	menu	Utilizar Searchlight	Iluminação; exploração habilitada	R G	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 149; procedimento 104–107	
+C07-035	C07-034	combate	Aproximar-se do encontro	Combate disponível	G X	Atlas v109; Engleth (E); Diário v43 (D)	casba-100-19	31
+C07-035	C07-035	combate	Vencer chefe	Amber Eye	R G	Atlas v109; Engleth (E); Diário v43 (D)	casba-100-19; E78	0
+C07-072	C07-071	combate	Aproximar-se do encontro	Combate disponível	G X	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-23	14
+C07-072	C07-072	combate	Vencer chefe	Iron Claw	R G	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-23; E87-88	0
+C09-067	C09-066	combate	Aproximar-se e iniciar confronto	Combate de grupo disponível	X	Atlas v109; Engleth	abion-100-24; parte 7, 29–32	56
+C09-067	C09-067	combate	Vencer confronto	Laconian Sword	R G	Engleth	parte 7, 29–32	
+C10-061	C10-060	combate	Iniciar confronto	Frost Dragon disponível	X	Atlas v109	iceberg-100-03	22
+C10-061	C10-061	combate	Vencer Frost Dragon	Aeroprism	R G	Engleth	parte 8, 113–118	
+C12-088	C12-087	combate	Avançar até Gold Drake	Combate disponível	X	Engleth; Diário v108	parte 9, 53; Diário v108 cap.12	
+C12-088	C12-088	combate	Vencer Gold Drake	Acesso ao setor dos guardiões	R G	Engleth	parte 9, 54–58	
+C12-120	C12-119	combate	Avançar novamente	Combate iniciado	X	Engleth	parte 10, 34–35	
+C12-120	C12-120	combate	Vencer LaShiec	Derrota do antagonista	R G	Engleth	parte 10, 36–38	
+C09-004	C09-001	consult	Acionar Consult até diálogo de preocupação	Myau comenta estado de Lutz	I	Engleth	parte 5, 71	
+C09-004	C09-002	consult	Prosseguir Consult	Lutz reluta em compartilhar o problema	I	Engleth	parte 5, 71	
+C09-004	C09-003	consult	Prosseguir Consult	Odin expressa apoio do grupo	I	Engleth	parte 5, 71	
+C09-004	C09-004	consult	Prosseguir Consult até entrega	Tajim Key	R G	Engleth	parte 5, 71–72	

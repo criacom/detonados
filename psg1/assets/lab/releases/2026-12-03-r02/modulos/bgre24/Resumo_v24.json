@@ -1,0 +1,31 @@
+{
+  "base": 776,
+  "triagem": 141,
+  "incluidos": 126,
+  "ativos": 120,
+  "referencia": 102,
+  "consult_total": 17,
+  "consult_ativos": 14,
+  "consult_ref": 11,
+  "modalidades": {
+    "narrativa_automatica": 1,
+    "NPC_evento_dialogico_ou_escolha": 108,
+    "interface_nao_dialogica": 12,
+    "Consult": 17,
+    "limite_nao_incluir": 3
+  },
+  "produtos_ref": {
+    "orientacao": 48,
+    "narrativo": 10,
+    "oferta_preco": 17,
+    "alteracao_estado": 35,
+    "bloqueio_recusa": 4,
+    "conteudo_nao_individualizado": 16,
+    "metainformacao_confiabilidade": 1
+  },
+  "pendentes": [],
+  "I_ref": 78,
+  "I_e_dialogico": 75,
+  "sha256_base": "909a61fae02501c93a7ea53c081a02f08e92c2194c52a89c4ccdd9016ba084a0",
+  "sha256_diario": "15bc376bfb1975672c74251c818f1f3f005a347301df2e5f79bbcd61e806e1ae"
+}

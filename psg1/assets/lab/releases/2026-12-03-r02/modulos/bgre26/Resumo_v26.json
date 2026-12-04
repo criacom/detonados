@@ -1,0 +1,62 @@
+{
+  "floors": 75,
+  "dungeons": 31,
+  "routes": 37,
+  "steps": 423,
+  "moves": 5831,
+  "floor_totals": {
+    "cells": 4850,
+    "edges": 4774,
+    "components": 147,
+    "cycles": 71,
+    "isolated": 8,
+    "terminal": 539,
+    "junctions": 384,
+    "doors": 328,
+    "secrets": 16,
+    "components_no_door_secret": 483,
+    "disabled": 12,
+    "invalid_edges": 0,
+    "duplicates": 0,
+    "uncertain_cells": 1,
+    "hazards": 35,
+    "pois": 460,
+    "chests": 176,
+    "stairs": 199
+  },
+  "route_totals": {
+    "invalid_steps": 2,
+    "nonshortest_valid": 2,
+    "extra_moves_valid": 20,
+    "doors": 396,
+    "secrets": 22,
+    "trap_steps": 12,
+    "external_steps": 7,
+    "optional_walking_moves": 256,
+    "arrival_steps": 116,
+    "discontinuities": 1,
+    "repeated_edge_traversals": 1949
+  },
+  "links_by_source": {
+    "floorLinks": 80,
+    "floorConnections": 26,
+    "rejectedFloorLinks": 2
+  },
+  "links_invalid": 0,
+  "crosswalk": {
+    "pairs": 381,
+    "linked_steps": 352,
+    "active_steps": 342,
+    "reference_steps": 327,
+    "reference_linked_moves": 4895,
+    "unique_ecps": 381,
+    "reference_unique_ecps": 350
+  },
+  "conditional_candidates": 2,
+  "arrival_catalog_match": 116,
+  "chest_crosswalk": {
+    "rows": 171,
+    "unique_points": 171,
+    "active_reference_points": 170
+  }
+}

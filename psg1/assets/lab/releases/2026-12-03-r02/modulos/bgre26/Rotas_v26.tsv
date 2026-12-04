@@ -1,0 +1,38 @@
+﻿dungeon	route	name	steps	moves	invalid_steps	nonshortest_valid	extra_moves_valid	doors	secrets	trap_steps	external_steps	optional_walking_moves	arrival_steps	discontinuities	unique_edges	repeated_edge_traversals
+camineet	camineet-100	Rota 100% — Camineet North Warehouse	5	56	0	0	0	2	0	0	1	0	0	0	21	35
+medusa-cave	medusa-cave-100	Rota 100% — Medusa’s Cave (Odin)	5	84	0	0	0	0	0	0	0	0	0	0	55	29
+paseo-pass	paseo-pass-100	Rota 100% — Paseo Pass	4	22	0	0	0	2	0	0	2	0	0	0	11	11
+gothic-pass	gothic-pass-100	Rota 100% — Gothic Pass	5	25	0	0	0	2	0	0	2	0	0	0	15	10
+triada	triada-100	Rota 100% — Triada Prison	6	64	0	0	0	8	0	0	0	17	0	0	32	32
+naula	naula-100	Rota 100% — Naula Cave	12	160	0	0	0	14	0	0	0	0	6	0	80	80
+mahal	mahal-100	Rota 100% — Mahal Cave	16	368	0	0	0	12	2	0	0	0	4	0	199	169
+bartevo	bartevo-100	Rota 100% — Bartevo Cave	7	151	0	0	0	2	0	0	0	0	0	0	88	63
+abion-pass	abion-pass-100	Rota 100% — Passageway (Abion Pass)	5	95	0	0	0	5	0	0	0	0	0	0	60	35
+casba	casba-100	Rota 100% — Casba Pass	24	350	0	0	0	24	4	0	2	0	12	1	169	181
+iala	iala-100	Rota 100%	28	438	2	0	0	32	0	2	0	105	6	0	236	202
+drasgow	drasgow-100	Rota 100%	6	66	0	0	0	2	0	0	0	28	0	0	47	19
+medusa-temple	medusa-100	Rota 100% — Medusa’s Temple	40	565	0	0	0	56	0	0	0	0	14	0	359	206
+abion-tower	abion-tower-100	Rota 100% — Abion Tower	25	491	0	2	20	31	0	0	0	0	10	0	340	151
+torua	torua-100	Rota 100% — celas e travessia	11	75	0	0	0	15	0	0	0	0	0	0	61	14
+torua	torua-direct	Travessia direta — poupar MP	4	47	0	0	0	1	0	0	0	0	0	0	47	0
+torua	torua-recovery	Prisão — fuga condicional (B1)	2	11	0	0	0	0	1	0	0	0	0	0	11	0
+baya-cave	baya-cave-100	Rota 100% — Baya Malay Cave	2	17	0	0	0	0	0	0	0	0	0	0	14	3
+baya-cave	baya-cave-direct	Travessia direta — sem baú	1	11	0	0	0	0	0	0	0	0	0	0	11	0
+baya-cave	baya-cave-explore	Exploração cartográfica — todos os corredores	7	39	0	0	0	0	0	0	0	0	0	0	31	8
+baya-tower	baya-100-v103	Rota 100% — Baya Malay Tower	70	833	0	0	0	95	0	3	0	0	32	0	565	268
+air-castle	air-castle-100	Rota 100% — 16 baús antes de Lassic	29	338	0	0	0	18	0	0	0	0	8	0	278	60
+air-castle	air-castle-direct	Travessia direta — Black Dragon e Lassic	13	206	0	0	0	18	0	0	0	0	8	0	206	0
+tajim	tajim-100	Rota 100%	22	386	0	0	0	16	4	0	0	106	4	0	201	185
+paseo-dungeon	paseo-dungeon-100	Rota 100% — Dark Walz (Dark Falz)	7	140	0	0	0	9	1	0	0	0	2	0	140	0
+caucus	caucus-100	Rota 100% — Caucus Pass	5	55	0	0	0	0	2	0	0	0	0	0	42	13
+tino	tino-100	Rota 100% — Tino Pass	5	48	0	0	0	0	2	0	0	0	0	0	31	17
+troia	troia-100	Rota 100% — Troia Pass	3	38	0	0	0	0	2	0	0	0	0	0	25	13
+raquel	raquel-100	Rota 100% — Raquel Pass	5	94	0	0	0	0	2	0	0	0	0	0	59	35
+corona-pass	corona-pass-100	Rota 100% — Corona Pass	4	14	0	0	0	4	0	0	0	0	2	0	14	0
+skure	skure-100	Rota 100% — Skure Pass	4	28	0	0	0	0	2	0	0	0	0	0	14	14
+aukbar	aukbar-100	Rota 100% — Aukbar Pass	2	41	0	0	0	0	0	0	0	0	0	0	41	0
+corona-tower	corona-tower-100	Rota 100% — Corona Tower	20	273	0	0	0	11	0	6	0	0	3	0	229	44
+guaran	guaran-100	Rota 100% — Guaran Morgue	12	108	0	0	0	10	0	1	0	0	4	0	76	32
+dezorian	dezorian-live-v93	B2F: descida G4	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+dezorian	dezorian-validated-v93	Entrada até B2F G5	2	10	0	0	0	2	0	0	0	0	1	0	10	0
+iceberg	iceberg-100	Rota 100% — Iceberg Cave	4	84	0	0	0	5	0	0	0	0	0	0	64	20

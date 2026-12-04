@@ -1,0 +1,382 @@
+﻿step	ecp	canonical_id	active	layer	chapter	normalization	ecp_moves	locator
+medusa-cave-100-01	C02-009	C02-009	1	ref	2	preservado	7	medusa-cave-100-01; legenda 2; revisão v49
+medusa-cave-100-02	C02-010	C02-010	1	ref	2	preservado	11	medusa-cave-100-02; cap.02; legenda 3
+medusa-cave-100-03	C02-011	C02-011	1	ref	2	preservado	19	medusa-cave-100-03; P2 113; G5 162
+medusa-cave-100-04	C02-014	C02-014	1	ref	2	preservado	19	medusa-cave-100-04, prerequisite=odin_recruited; P2 116; G5 166
+medusa-cave-100-05	C02-015	C02-015	1	ref	2	preservado	28	medusa-cave-100-05; P2 116; cap.02
+camineet-100-04	C03-006	C03-006	1	ref	3	preservado	16	139; camineet-100-04
+camineet-100-05	C03-007	C03-007	1	ref	3	preservado	16	139–140; camineet-100-05
+naula-100-02	C03-016	C03-016	1	ref	3	preservado	8	naula-100-02; 141–143
+naula-100-03	C03-017	C03-017	1	ref	3	preservado	6	naula-100-03
+naula-100-04	C03-018	C03-018	1	ref	3	preservado	13	naula-100-04
+naula-100-05	C03-019	C03-019	1	ref	3	preservado	17	naula-100-05
+naula-100-06	C03-020	C03-020	1	ref	3	preservado	10	naula-100-06
+naula-100-07	C03-021	C03-021	1	ref	3	preservado	27	naula-100-07
+naula-100-08	C03-022	C03-022	1	ref	3	preservado	30	143–144; naula-100-08
+naula-100-09	C03-023	C03-023	1	ref	3	preservado	49	145; naula-100-09 a 12
+paseo-pass-100-01	C03-027	C03-027	1	ref	3	preservado		146; paseo-pass-100-01/02
+paseo-pass-100-02	C03-028	C03-028	1	ref	3	preservado		146; paseo-pass-100-02
+paseo-pass-100-03	C03-029	C03-029	1	ref	3	preservado		147; paseo-pass-100-03
+paseo-pass-100-04	C03-032	C03-032	1	ref	3	preservado	11	147; paseo-pass-100-04
+naula-100-01	C03-036	C03-036	1	opt	3	preservado		Diário v108 cap.03; naula-100-01
+mahal-100-02	C04-006	C04-006	1	ref	4	preservado	24	mahal-100-02; mapa PS Cave
+mahal-100-03	C04-007	C04-007	1	ref	4	preservado	31	mahal-100-03
+mahal-100-04	C04-008	C04-008	1	ref	4	preservado	16	mahal-100-04
+mahal-100-05	C04-009	C04-009	1	ref	4	preservado	11	mahal-100-05; guia 151
+mahal-100-06	C04-010	C04-010	1	ref	4	preservado	11	mahal-100-06
+mahal-100-07	C04-011	C04-011	1	ref	4	preservado	40	mahal-100-07
+mahal-100-08	C04-012	C04-012	1	ref	4	preservado	39	mahal-100-08
+mahal-100-09	C04-013	C04-013	1	ref	4	preservado	23	mahal-100-09
+mahal-100-10	C04-014	C04-014	1	ref	4	preservado	6	mahal-100-10
+mahal-100-11	C04-015	C04-015	1	ref	4	preservado	22	mahal-100-11
+mahal-100-12	C04-016	C04-016	1	ref	4	preservado	11	mahal-100-12
+mahal-100-13	C04-017	C04-017	1	ref	4	preservado	14	mahal-100-13
+mahal-100-14	C04-018	C04-018	1	ref	4	preservado	24	mahal-100-14; guia 151,169
+mahal-100-15	C04-019	C04-019	1	ref	4	preservado	96	mahal-100-15/16
+gothic-pass-100-01	C05-003	C05-003	1	ref	5	preservado		Atlas gothic-pass-100-01; Orakio Rob 2010
+gothic-pass-100-01	C05-004	C05-004	1	ref	5	preservado	13	Atlas gothic-pass-100-01
+triada-100-01	C05-009	C05-009	1	ref	5	preservado		Atlas triada-100-01; Engleth 53
+triada-100-02	C05-011	C05-011	1	ref	5	preservado	14	Atlas triada-100-02
+triada-100-03	C05-012	C05-012	1	ref	5	preservado	20	Atlas triada-100-03
+triada-100-04	C05-013	C05-013	1	ref	5	preservado	8	Atlas triada-100-04; Engleth 53–54
+triada-100-04	C05-014	C05-014	1	ref	5	preservado	0	Atlas triada-100-04
+triada-100-05	C05-017	C05-017	1	ref	5	preservado	0	Engleth 54; Atlas triada-100-05
+triada-100-06	C05-019	C05-019	1	ref	5	preservado	17	Atlas triada-100-06
+triada-100-06	C05-029	C05-029	1	branch	5	preservado	0	Engleth 54–55; Atlas triada-100-06
+gothic-pass-100-03	C06-002	C06-002	1	ref	6	preservado		A gothic-pass-100-03
+gothic-pass-100-03	C06-003	C06-003	1	ref	6	preservado	6	A gothic-pass-100-03; E56; I324
+gothic-pass-100-04	C06-004	C06-004	1	ref	6	preservado	6	A gothic-pass-100-04
+bartevo-100-01	C06-016	C06-016	1	ref	6	preservado		I338-339; A bartevo-100-01
+bartevo-100-01	C06-017	C06-017	1	ref	6	preservado	0	A bartevo-100-01; E83
+bartevo-100-02	C06-019	C06-019	1	ref	6	preservado	21	A bartevo-100-02; E85-86; I346
+bartevo-100-03	C06-020	C06-020	1	ref	6	preservado	25	A bartevo-100-03; E85
+bartevo-100-04	C06-021	C06-021	1	ref	6	preservado	24	A bartevo-100-04; E85
+bartevo-100-05	C06-022	C06-022	1	ref	6	preservado	31	A bartevo-100-05; I344
+bartevo-100-06	C06-023	C06-023	1	ref	6	preservado	35	A bartevo-100-06
+bartevo-100-07	C06-024	C06-024	1	ref	6	preservado	15	A bartevo-100-07; E86
+abion-pass-100-01	C06-029	C06-029	1	ref	6	preservado	0	A abion-pass-100-01; I352
+abion-pass-100-02	C06-030	C06-030	1	ref	6	preservado	12	A abion-pass-100-02; E131
+abion-pass-100-02	C06-031	C06-031	1	ref	6	preservado	0	A abion-pass-100-02; I357
+abion-pass-100-03	C06-032	C06-032	1	ref	6	preservado	13	A abion-pass-100-03; E131
+abion-pass-100-03	C06-033	C06-033	1	ref	6	preservado	0	A abion-pass-100-03; I357
+abion-pass-100-04	C06-034	C06-034	1	ref	6	preservado	28	A abion-pass-100-04
+abion-pass-100-05	C06-035	C06-035	1	ref	6	preservado	42	A abion-pass-100-05; E132
+casba-100-01	C07-006	C07-006	1	ref	7	preservado		casba-100-01
+casba-100-02	C07-007	C07-007	1	ref	7	preservado	13	casba-100-02
+casba-100-03	C07-008	C07-008	1	ref	7	preservado	19	casba-100-03
+casba-100-04	C07-009	C07-009	1	ref	7	preservado	8	casba-100-04
+casba-100-05	C07-010	C07-010	1	ref	7	preservado	26	casba-100-05
+casba-100-06	C07-011	C07-011	1	ref	7	preservado	23	casba-100-06
+casba-100-06	C07-012	C07-012	1	ref	7	preservado	0	casba-100-06
+casba-100-07	C07-013	C07-013	1	ref	7	preservado	30	casba-100-07
+casba-100-08	C07-014	C07-014	1	ref	7	preservado	26	casba-100-08
+casba-100-09	C07-015	C07-015	1	ref	7	preservado	10	casba-100-09
+casba-100-10	C07-016	C07-016	1	ref	7	preservado	13	casba-100-10
+casba-100-11	C07-017	C07-017	1	ref	7	preservado	11	casba-100-11
+casba-100-12	C07-018	C07-018	1	ref	7	preservado	9	casba-100-12
+casba-100-13	C07-019	C07-019	1	ref	7	preservado	13	casba-100-13
+casba-100-14	C07-020	C07-020	1	ref	7	preservado	11	casba-100-14
+casba-100-15	C07-021	C07-021	1	ref	7	preservado	12	casba-100-15
+casba-100-16	C07-031	C07-031	1	ref	7	preservado		casba-100-16
+casba-100-17	C07-032	C07-032	1	ref	7	preservado	24	casba-100-17
+casba-100-18	C07-033	C07-033	1	ref	7	preservado	8	casba-100-18
+casba-100-19	C07-034	C07-035	0	ref	7	subepisodio integrado	31	casba-100-19
+casba-100-19	C07-035	C07-035	1	ref	7	episodio agregado	31	casba-100-19; E78
+iala-100-01	C07-044	C07-044	1	ref	7	preservado		iala-100-01; E83
+iala-100-02	C07-045	C07-045	1	ref	7	preservado	3	iala-100-02
+iala-100-03	C07-046	C07-046	1	ref	7	preservado	15	iala-100-03
+iala-100-04	C07-047	C07-047	1	ref	7	preservado	27	iala-100-04
+iala-100-05	C07-048	C07-048	1	ref	7	preservado	37	iala-100-05
+iala-100-06	C07-049	C07-049	1	ref	7	preservado	8	iala-100-06
+iala-100-07	C07-050	C07-050	1	ref	7	preservado	10	iala-100-07
+iala-100-08	C07-051	C07-051	1	ref	7	preservado	17	iala-100-08
+iala-100-09	C07-052	C07-052	1	ref	7	preservado	14	iala-100-09
+iala-100-09	C07-053	C07-053	1	ref	7	preservado	0	iala-100-09
+iala-100-10	C07-054	C07-054	1	ref	7	preservado	0	iala-100-10; E85
+iala-100-10	C07-055	C07-055	1	ref	7	preservado	23	iala-100-10
+iala-100-11	C07-056	C07-056	1	ref	7	preservado	2	iala-100-11
+iala-100-11	C07-057	C07-057	1	ref	7	preservado	0	iala-100-11
+iala-100-12	C07-058	C07-058	1	ref	7	preservado	0	iala-100-12; E85
+iala-100-12	C07-059	C07-059	1	ref	7	preservado	2	iala-100-12
+iala-100-13	C07-060	C07-060	1	ref	7	preservado	11	iala-100-13
+iala-100-14	C07-061	C07-061	1	ref	7	preservado	10	iala-100-14
+iala-100-15	C07-062	C07-062	1	ref	7	preservado	24	iala-100-15
+iala-100-16	C07-063	C07-063	1	ref	7	preservado	10	iala-100-16
+iala-100-17	C07-064	C07-064	1	ref	7	preservado	21	iala-100-17
+iala-100-18	C07-065	C07-065	1	ref	7	preservado	8	iala-100-18
+iala-100-19	C07-066	C07-066	1	ref	7	preservado	13	iala-100-19
+iala-100-19	C07-067	C07-067	1	ref	7	preservado	0	iala-100-19
+iala-100-20	C07-068	C07-068	1	ref	7	preservado	32	iala-100-20
+iala-100-21	C07-069	C07-069	1	ref	7	preservado	11	iala-100-21
+iala-100-22	C07-070	C07-070	1	ref	7	preservado	21	iala-100-22
+iala-100-23	C07-071	C07-072	0	ref	7	subepisodio integrado	14	iala-100-23
+iala-100-23	C07-072	C07-072	1	ref	7	episodio agregado	14	iala-100-23; E87-88
+casba-100-21	C07-084	C07-084	1	branch	7	preservado	31	casba-100-21
+casba-100-22	C07-085	C07-085	1	branch	7	preservado	8	casba-100-22
+casba-100-23	C07-086	C07-086	1	branch	7	preservado	24	casba-100-23
+iala-100-25	C07-087	C07-087	1	branch	7	preservado	19	iala-100-25
+iala-100-26	C07-088	C07-088	1	branch	7	preservado	27	iala-100-26
+iala-100-27	C07-089	C07-089	1	branch	7	preservado	29	iala-100-27
+iala-100-28	C07-090	C07-090	1	branch	7	preservado	30	iala-100-28
+drasgow-100-02	C08-014	C08-014	1	ref	8	preservado	11	drasgow-100-02
+drasgow-100-03	C08-015	C08-015	1	ref	8	preservado	18	drasgow-100-03
+drasgow-100-04	C08-016	C08-016	1	ref	8	preservado	9	drasgow-100-04
+drasgow-100-06	C08-039	C08-039	1	branch	8	preservado	28	drasgow-100-06
+tajim-100-02	C09-008	C09-008	1	ref	9	preservado	9	tajim-100-02
+tajim-100-03	C09-009	C09-009	1	ref	9	preservado	23	tajim-100-03
+tajim-100-04	C09-010	C09-010	1	ref	9	preservado	21	tajim-100-04
+tajim-100-05	C09-011	C09-011	1	ref	9	preservado	24	tajim-100-05
+tajim-100-06	C09-012	C09-012	1	ref	9	preservado	12	tajim-100-06
+tajim-100-07	C09-013	C09-013	1	ref	9	preservado	13	tajim-100-07
+tajim-100-08	C09-014	C09-014	1	ref	9	preservado	17	tajim-100-08
+tajim-100-09	C09-015	C09-015	1	ref	9	preservado		tajim-100-09
+tajim-100-09	C09-016	C09-016	1	ref	9	preservado	14	tajim-100-09
+tajim-100-10	C09-017	C09-017	1	ref	9	preservado	35	tajim-100-10
+tajim-100-11	C09-018	C09-018	1	ref	9	preservado		tajim-100-11
+tajim-100-11	C09-019	C09-019	1	ref	9	preservado	9	tajim-100-11
+tajim-100-12	C09-020	C09-020	1	ref	9	preservado	26	tajim-100-12
+tajim-100-13	C09-021	C09-021	1	ref	9	preservado	18	tajim-100-13
+tajim-100-14	C09-022	C09-022	1	ref	9	preservado		tajim-100-14
+tajim-100-14	C09-023	C09-023	1	ref	9	preservado	7	tajim-100-14
+tajim-100-15	C09-024	C09-024	1	ref	9	preservado	13	tajim-100-15
+tajim-100-16	C09-025	C09-025	1	ref	9	preservado		tajim-100-16
+tajim-100-16	C09-026	C09-026	1	ref	9	preservado	26	tajim-100-16
+tajim-100-18	C09-028	C09-028	1	ref	9	inicio preservado	13	tajim-100-18; parte 6, 29–35
+tajim-100-20	C09-030	C09-030	1	branch	9	preservado	20	tajim-100-20
+tajim-100-21	C09-031	C09-031	1	branch	9	preservado	43	tajim-100-21
+tajim-100-22	C09-032	C09-032	1	branch	9	preservado	43	tajim-100-22
+abion-100-01	C09-043	C09-043	1	ref	9	preservado	17	abion-100-01
+abion-100-02	C09-044	C09-044	1	ref	9	preservado	41	abion-100-02
+abion-100-03	C09-045	C09-045	1	ref	9	preservado	5	abion-100-03
+abion-100-04	C09-046	C09-046	1	ref	9	preservado	8	abion-100-04
+abion-100-05	C09-047	C09-047	1	ref	9	preservado	36	abion-100-05
+abion-100-06	C09-048	C09-048	1	ref	9	preservado	10	abion-100-06
+abion-100-07	C09-049	C09-049	1	ref	9	preservado	14	abion-100-07
+abion-100-08	C09-050	C09-050	1	ref	9	preservado	22	abion-100-08
+abion-100-09	C09-051	C09-051	1	ref	9	preservado	22	abion-100-09
+abion-100-10	C09-052	C09-052	1	ref	9	preservado	19	abion-100-10
+abion-100-11	C09-053	C09-053	1	ref	9	preservado	4	abion-100-11
+abion-100-12	C09-054	C09-054	1	ref	9	preservado	14	abion-100-12
+abion-100-13	C09-055	C09-055	1	ref	9	preservado	13	abion-100-13
+abion-100-14	C09-056	C09-056	1	ref	9	preservado	7	abion-100-14
+abion-100-15	C09-057	C09-057	1	ref	9	preservado	31	abion-100-15
+abion-100-16	C09-058	C09-058	1	ref	9	preservado	19	abion-100-16
+abion-100-17	C09-059	C09-059	1	ref	9	preservado	17	abion-100-17
+abion-100-18	C09-060	C09-060	1	ref	9	preservado	25	abion-100-18
+abion-100-19	C09-061	C09-061	1	ref	9	preservado	8	abion-100-19
+abion-100-20	C09-062	C09-062	1	ref	9	preservado	30	abion-100-20
+abion-100-21	C09-063	C09-063	1	ref	9	preservado	14	abion-100-21
+abion-100-22	C09-064	C09-064	1	ref	9	preservado	7	abion-100-22
+abion-100-23	C09-065	C09-065	1	ref	9	preservado	52	abion-100-23
+abion-100-24	C09-066	C09-067	0	ref	9	subepisodio integrado	56	abion-100-24; parte 7, 29–32
+medusa-100-02	C09-073		0	ref	9	suspenso da referencia	14	medusa-100-02
+medusa-100-03	C09-074	C09-074	1	ref	9	preservado	19	medusa-100-03
+medusa-100-04	C09-075	C09-075	1	ref	9	preservado	15	medusa-100-04
+medusa-100-05	C09-076	C09-076	1	ref	9	preservado	21	medusa-100-05
+medusa-100-06	C09-077	C09-077	1	ref	9	preservado	3	medusa-100-06
+medusa-100-07	C09-078	C09-078	1	ref	9	preservado	16	medusa-100-07
+medusa-100-08	C09-079	C09-079	1	ref	9	preservado	2	medusa-100-08
+medusa-100-09	C09-080	C09-080	1	ref	9	preservado	19	medusa-100-09
+medusa-100-10	C09-081	C09-081	1	ref	9	preservado	26	medusa-100-10
+medusa-100-11	C09-082	C09-082	1	ref	9	preservado	27	medusa-100-11
+medusa-100-12	C09-083	C09-083	1	ref	9	preservado	14	medusa-100-12
+medusa-100-13	C09-084	C09-084	1	ref	9	preservado	16	medusa-100-13
+medusa-100-14	C09-085	C09-085	1	ref	9	preservado	27	medusa-100-14
+medusa-100-15	C09-086	C09-086	1	ref	9	preservado	6	medusa-100-15
+medusa-100-16	C09-087	C09-087	1	ref	9	preservado	10	medusa-100-16
+medusa-100-17	C09-088	C09-088	1	ref	9	preservado	10	medusa-100-17
+medusa-100-18	C09-089	C09-089	1	ref	9	preservado	13	medusa-100-18
+medusa-100-19	C09-090	C09-090	1	ref	9	preservado		medusa-100-19
+medusa-100-19	C09-091	C09-091	1	ref	9	preservado	31	medusa-100-19
+medusa-100-20	C09-092	C09-092	1	ref	9	preservado	4	medusa-100-20
+medusa-100-21	C09-093	C09-093	1	ref	9	preservado	15	medusa-100-21
+medusa-100-22	C09-094	C09-094	1	ref	9	preservado	16	medusa-100-22
+medusa-100-23	C09-095	C09-095	1	ref	9	preservado	10	medusa-100-23
+medusa-100-24	C09-096	C09-096	1	ref	9	preservado	45	medusa-100-24
+medusa-100-25	C09-097	C09-097	1	ref	9	preservado	25	medusa-100-25
+medusa-100-26	C09-098	C09-098	1	ref	9	preservado	28	medusa-100-26
+medusa-100-27	C09-099	C09-099	1	ref	9	preservado	12	medusa-100-27
+medusa-100-28	C09-100	C09-100	1	ref	9	preservado	33	medusa-100-28
+medusa-100-29	C09-101	C09-101	1	ref	9	preservado	9	medusa-100-29
+medusa-100-30	C09-102	C09-102	1	ref	9	preservado	6	medusa-100-30
+medusa-100-31	C09-103	C09-103	1	ref	9	preservado	18	medusa-100-31
+medusa-100-32	C09-104	C09-104	1	ref	9	preservado	9	medusa-100-32
+medusa-100-33	C09-105	C09-105	1	ref	9	preservado	7	medusa-100-33
+medusa-100-34	C09-106	C09-106	1	ref	9	preservado	12	medusa-100-34
+medusa-100-35	C09-107	C09-107	1	ref	9	preservado	6	medusa-100-35
+medusa-100-36	C09-108	C09-108	1	ref	9	preservado	6	medusa-100-36
+medusa-100-37	C09-109	C09-109	1	ref	9	preservado	8	medusa-100-37
+medusa-100-39	C09-110	C09-110	1	ref	9	inicio preservado	7	medusa-100-39; parte 7, 36–42
+skure-100-02	C10-003	C10-003	1	ref	10	preservado	7	skure-100-02
+skure-100-03	C10-004	C10-004	1	ref	10	preservado	7	skure-100-03
+skure-100-04	C10-005	C10-005	1	ref	10	preservado	14	skure-100-04
+caucus-100-02	C10-010	C10-010	1	ref	10	preservado	20	caucus-100-02
+caucus-100-03	C10-011	C10-011	1	ref	10	preservado	11	caucus-100-03
+caucus-100-04	C10-012	C10-012	1	ref	10	preservado	19	caucus-100-04
+caucus-100-05	C10-013	C10-013	1	ref	10	preservado	5	caucus-100-05
+tino-100-02	C10-016	C10-016	1	ref	10	preservado	12	tino-100-02
+tino-100-03	C10-017	C10-017	1	ref	10	preservado	12	tino-100-03
+tino-100-04	C10-018	C10-018	1	ref	10	preservado	8	tino-100-04
+tino-100-05	C10-019	C10-019	1	ref	10	preservado	16	tino-100-05
+troia-100-01	C10-022	C10-022	1	ref	10	preservado	2	troia-100-01
+troia-100-02	C10-023	C10-023	1	ref	10	preservado	13	troia-100-02
+troia-100-03	C10-024	C10-024	1	ref	10	preservado	23	troia-100-03
+raquel-100-01	C10-027	C10-027	1	ref	10	preservado	23	raquel-100-01
+raquel-100-02	C10-028	C10-028	1	ref	10	preservado	30	raquel-100-02
+raquel-100-03	C10-029	C10-029	1	ref	10	preservado	20	raquel-100-03
+raquel-100-04	C10-030	C10-030	1	ref	10	preservado	11	raquel-100-04
+raquel-100-05	C10-031	C10-031	1	ref	10	preservado	10	raquel-100-05
+aukbar-100-01	C10-034	C10-034	1	ref	10	preservado	27	aukbar-100-01
+aukbar-100-02	C10-035	C10-035	1	ref	10	preservado	14	aukbar-100-02
+guaran-100-01	C10-042	C10-042	1	ref	10	preservado	16	guaran-100-01
+guaran-100-02	C10-043	C10-043	1	ref	10	preservado	10	guaran-100-02
+guaran-100-03	C10-044	C10-044	1	ref	10	preservado	6	guaran-100-03
+guaran-100-04	C10-045	C10-045	1	ref	10	preservado	17	guaran-100-04
+guaran-100-05	C10-046	C10-046	1	ref	10	preservado	6	guaran-100-05
+guaran-100-06	C10-047	C10-047	1	ref	10	preservado	6	guaran-100-06
+guaran-100-07	C10-048	C10-048	1	ref	10	preservado	19	guaran-100-07
+guaran-100-08	C10-049	C10-049	1	ref	10	preservado	6	guaran-100-08
+guaran-100-09	C10-050	C10-050	1	ref	10	preservado	6	guaran-100-09
+guaran-100-10	C10-051		0	ref	10	marco cartografico separado	12	guaran-100-10
+guaran-100-11	C10-052	C10-052	1	ref	10	preservado	4	guaran-100-11
+guaran-100-12	C10-053	C10-053	1	ref	10	preservado	0	guaran-100-12
+iceberg-100-01	C10-058	C10-058	1	ref	10	preservado	16	iceberg-100-01
+iceberg-100-02	C10-059	C10-059	1	ref	10	preservado	46	iceberg-100-02
+iceberg-100-03	C10-060	C10-061	0	ref	10	subepisodio integrado	22	iceberg-100-03
+iceberg-100-04	C10-062	C10-062	1	ref	10	preservado	0	iceberg-100-04
+corona-pass-100-01	C10-066	C10-066	1	ref	10	preservado	6	corona-pass-100-01
+corona-pass-100-02	C10-067	C10-067	1	ref	10	preservado	2	corona-pass-100-02
+corona-pass-100-03	C10-068	C10-068	1	ref	10	preservado	2	corona-pass-100-03
+corona-pass-100-04	C10-069	C10-069	1	ref	10	preservado	4	corona-pass-100-04
+corona-tower-100-01	C10-071	C10-071	1	ref	10	preservado	29	corona-tower-100-01
+corona-tower-100-02	C10-072	C10-072	1	ref	10	preservado	20	corona-tower-100-02
+corona-tower-100-03	C10-073		0	ref	10	marco cartografico separado	5	corona-tower-100-03
+corona-tower-100-04	C10-074	C10-074	1	ref	10	preservado	5	corona-tower-100-04
+corona-tower-100-05	C10-075		0	ref	10	marco cartografico separado	3	corona-tower-100-05
+corona-tower-100-06	C10-076		0	ref	10	marco cartografico separado	8	corona-tower-100-06
+corona-tower-100-07	C10-077	C10-077	1	ref	10	preservado	5	corona-tower-100-07
+corona-tower-100-08	C10-078		0	ref	10	marco cartografico separado	3	corona-tower-100-08
+corona-tower-100-09	C10-079		0	ref	10	marco cartografico separado	7	corona-tower-100-09
+corona-tower-100-10	C10-080	C10-080	1	ref	10	preservado		corona-tower-100-10
+corona-tower-100-10	C10-081	C10-081	1	ref	10	preservado	4	corona-tower-100-10
+corona-tower-100-11	C10-082		0	ref	10	marco cartografico separado	2	corona-tower-100-11
+corona-tower-100-12	C10-083	C10-083	1	ref	10	preservado	20	corona-tower-100-12
+corona-tower-100-13	C10-084	C10-084	1	ref	10	preservado	13	corona-tower-100-13
+corona-tower-100-14	C10-085	C10-085	1	ref	10	preservado	14	corona-tower-100-14
+corona-tower-100-15	C10-086	C10-086	1	ref	10	preservado	12	corona-tower-100-15
+corona-tower-100-16	C10-087	C10-087	1	ref	10	preservado		corona-tower-100-16
+corona-tower-100-16	C10-088	C10-088	1	ref	10	preservado	10	corona-tower-100-16
+corona-tower-100-17	C10-089	C10-089	1	ref	10	preservado	8	corona-tower-100-17
+corona-tower-100-18	C10-090	C10-090	1	ref	10	preservado	18	corona-tower-100-18
+corona-tower-100-19	C10-091	C10-091	1	ref	10	preservado	87	corona-tower-100-19
+corona-tower-100-20	C10-095	C10-095	1	ref	10	preservado	0	corona-tower-100-20
+torua-direct-02	C12-005	C12-005	1	ref	12	preservado	4	torua-direct-02
+torua-direct-03	C12-006	C12-006	1	ref	12	preservado	40	torua-direct-03
+torua-direct-04	C12-009	C12-009	1	ref	12	preservado	3	torua-direct-04
+baya-cave-100-01	C12-011	C12-011	1	ref	12	preservado	5	baya-cave-100-01
+baya-cave-100-02	C12-012	C12-012	1	ref	12	preservado	12	baya-cave-100-02
+baya-v103-002	C12-015	C12-015	1	ref	12	preservado	3	baya-v103-002
+baya-v103-004	C12-016	C12-016	1	ref	12	preservado	17	baya-v103-004
+baya-v103-005	C12-017	C12-017	1	ref	12	preservado	7	baya-v103-005
+baya-v103-006	C12-018	C12-018	1	ref	12	preservado	4	baya-v103-006
+baya-v103-007	C12-019	C12-019	1	ref	12	preservado		baya-v103-007
+baya-v103-007	C12-020	C12-020	1	ref	12	preservado	20	baya-v103-007
+baya-v103-008	C12-021	C12-021	1	ref	12	preservado	6	baya-v103-008
+baya-v103-009	C12-022	C12-022	1	ref	12	preservado	8	baya-v103-009
+baya-v103-009	C12-023	C12-023	1	ref	12	preservado		baya-v103-009; parte 9, 46
+baya-v103-009	C12-025		0	ref	12	suspenso da referencia		Diário v108 cap.12; Atlas baya-v103-009
+baya-v103-010	C12-026	C12-026	1	ref	12	preservado	8	baya-v103-010
+baya-v103-011	C12-027	C12-027	1	ref	12	preservado	26	baya-v103-011
+baya-v103-012	C12-028	C12-028	1	ref	12	preservado	4	baya-v103-012
+baya-v103-013	C12-029	C12-029	1	ref	12	preservado	7	baya-v103-013
+baya-v103-014	C12-030	C12-030	1	ref	12	preservado		baya-v103-014
+baya-v103-014	C12-031	C12-031	1	ref	12	preservado	34	baya-v103-014
+baya-v103-015	C12-032	C12-032	1	ref	12	preservado	7	baya-v103-015
+baya-v103-017	C12-033	C12-033	1	ref	12	preservado	3	baya-v103-017
+baya-v103-018	C12-034	C12-034	1	ref	12	preservado	2	baya-v103-018
+baya-v103-020	C12-035	C12-035	1	ref	12	preservado	10	baya-v103-020
+baya-v103-021	C12-036	C12-036	1	ref	12	preservado	9	baya-v103-021
+baya-v103-022	C12-037	C12-037	1	ref	12	preservado	4	baya-v103-022
+baya-v103-023	C12-038	C12-038	1	ref	12	preservado	12	baya-v103-023
+baya-v103-024	C12-039	C12-039	1	ref	12	preservado	6	baya-v103-024
+baya-v103-025	C12-040	C12-040	1	ref	12	preservado	10	baya-v103-025
+baya-v103-026	C12-041	C12-041	1	opt	12	preservado	18	baya-v103-026
+baya-v103-027	C12-042	C12-042	1	opt	12	preservado	18	baya-v103-027
+baya-v103-028	C12-043	C12-043	1	ref	12	preservado	10	baya-v103-028
+baya-v103-029	C12-044	C12-044	1	ref	12	preservado	4	baya-v103-029
+baya-v103-030	C12-045	C12-045	1	ref	12	preservado	15	baya-v103-030
+baya-v103-031	C12-046	C12-046	1	ref	12	preservado	15	baya-v103-031
+baya-v103-032	C12-047	C12-047	1	ref	12	preservado	15	baya-v103-032
+baya-v103-033	C12-048	C12-048	1	ref	12	preservado	10	baya-v103-033
+baya-v103-034	C12-049	C12-049	1	ref	12	preservado		baya-v103-034
+baya-v103-034	C12-050	C12-050	1	ref	12	preservado	13	baya-v103-034
+baya-v103-035	C12-051	C12-051	1	ref	12	preservado	13	baya-v103-035
+baya-v103-036	C12-052	C12-052	1	ref	12	preservado	13	baya-v103-036
+baya-v103-037	C12-053	C12-053	1	ref	12	preservado	8	baya-v103-037
+baya-v103-038	C12-054	C12-054	1	ref	12	preservado	12	baya-v103-038
+baya-v103-039	C12-055	C12-055	1	ref	12	preservado	25	baya-v103-039
+baya-v103-040	C12-056	C12-056	1	ref	12	preservado	14	baya-v103-040
+baya-v103-041	C12-057	C12-057	1	ref	12	preservado	10	baya-v103-041
+baya-v103-042	C12-058	C12-058	1	ref	12	preservado	6	baya-v103-042
+baya-v103-043	C12-059	C12-059	1	ref	12	preservado	12	baya-v103-043
+baya-v103-044	C12-060	C12-060	1	ref	12	preservado	12	baya-v103-044
+baya-v103-045	C12-061	C12-061	1	ref	12	preservado	10	baya-v103-045
+baya-v103-046	C12-062	C12-062	1	ref	12	preservado	6	baya-v103-046
+baya-v103-047	C12-063	C12-063	1	ref	12	preservado	10	baya-v103-047
+baya-v103-049	C12-064	C12-064	1	ref	12	preservado	24	baya-v103-049
+baya-v103-050	C12-065	C12-065	1	ref	12	preservado	10	baya-v103-050
+baya-v103-051	C12-066	C12-066	1	ref	12	preservado	16	baya-v103-051
+baya-v103-052	C12-067	C12-067	1	ref	12	preservado	4	baya-v103-052
+baya-v103-053	C12-068	C12-068	1	ref	12	preservado	15	baya-v103-053
+baya-v103-054	C12-069	C12-069	1	ref	12	preservado	13	baya-v103-054
+baya-v103-055	C12-070	C12-070	1	ref	12	preservado	4	baya-v103-055
+baya-v103-056	C12-071	C12-071	1	ref	12	preservado	5	baya-v103-056
+baya-v103-057	C12-072	C12-072	1	ref	12	preservado	14	baya-v103-057
+baya-v103-058	C12-073	C12-073	1	ref	12	preservado	15	baya-v103-058
+baya-v103-059	C12-074	C12-074	1	ref	12	preservado	14	baya-v103-059
+baya-v103-060	C12-075	C12-075	1	ref	12	preservado	30	baya-v103-060
+baya-v103-061	C12-076	C12-076	1	ref	12	preservado	14	baya-v103-061
+baya-v103-062	C12-077	C12-077	1	ref	12	preservado	17	baya-v103-062
+baya-v103-063	C12-078	C12-078	1	ref	12	preservado	16	baya-v103-063
+baya-v103-064	C12-079	C12-079	1	ref	12	preservado	27	baya-v103-064
+baya-v103-065	C12-080	C12-080	1	ref	12	preservado	5	baya-v103-065
+baya-v103-066	C12-081	C12-081	1	ref	12	preservado	5	baya-v103-066
+baya-v103-067	C12-082	C12-082	1	ref	12	preservado	35	baya-v103-067
+baya-v103-068	C12-083	C12-083	1	ref	12	preservado	5	baya-v103-068
+baya-v103-070	C12-084	C12-084	1	ref	12	preservado	42	baya-v103-070
+air-castle-100-02	C12-091	C12-091	1	ref	12	preservado	2	air-castle-100-02
+air-castle-100-03	C12-092	C12-092	1	ref	12	preservado	3	air-castle-100-03
+air-castle-100-04	C12-093	C12-093	1	ref	12	preservado	3	air-castle-100-04
+air-castle-100-05	C12-094	C12-094	1	ref	12	preservado	3	air-castle-100-05
+air-castle-100-06	C12-095	C12-095	1	ref	12	preservado	3	air-castle-100-06
+air-castle-100-07	C12-096	C12-096	1	ref	12	preservado	3	air-castle-100-07
+air-castle-100-08	C12-097	C12-097	1	ref	12	preservado	3	air-castle-100-08
+air-castle-100-09	C12-098	C12-098	1	ref	12	preservado	4	air-castle-100-09
+air-castle-100-black-dragon-v108	C12-099	C12-099	1	ref	12	preservado	4	air-castle-100-black-dragon-v108
+air-castle-100-11	C12-101	C12-101	1	ref	12	preservado	17	air-castle-100-11
+air-castle-100-12	C12-102	C12-102	1	ref	12	preservado	10	air-castle-100-12
+air-castle-100-13	C12-103	C12-103	1	ref	12	preservado	19	air-castle-100-13
+air-castle-100-14	C12-104	C12-104	1	ref	12	preservado	26	air-castle-100-14
+air-castle-100-15	C12-105	C12-105	1	ref	12	preservado	22	air-castle-100-15
+air-castle-100-16	C12-106	C12-106	1	ref	12	preservado	2	air-castle-100-16
+air-castle-100-17	C12-107	C12-107	1	ref	12	preservado	15	air-castle-100-17
+air-castle-100-18	C12-108	C12-108	1	ref	12	preservado	57	air-castle-100-18
+air-castle-100-19	C12-109	C12-109	1	ref	12	preservado	12	air-castle-100-19
+air-castle-100-20	C12-110	C12-110	1	ref	12	preservado	2	air-castle-100-20
+air-castle-100-21	C12-111	C12-111	1	ref	12	preservado	24	air-castle-100-21
+air-castle-100-22	C12-112	C12-112	1	ref	12	preservado	26	air-castle-100-22
+air-castle-100-23	C12-113	C12-113	1	ref	12	preservado	19	air-castle-100-23
+air-castle-100-24	C12-114	C12-114	1	ref	12	preservado	10	air-castle-100-24
+air-castle-100-25	C12-115	C12-115	1	ref	12	preservado	21	air-castle-100-25
+air-castle-100-26	C12-116	C12-116	1	ref	12	preservado	17	air-castle-100-26
+air-castle-100-28	C12-117	C12-117	1	ref	12	preservado	11	air-castle-100-28
+torua-recovery-02	C12-125	C12-125	1	branch	12	preservado	11	parte 9, 30; torua-recovery-02
+baya-v103-009	C12-130	C12-130	1	branch	12	preservado		Atlas baya-v103-009; Diário cap.12
+baya-v103-009	C12-131	C12-131	1	branch	12	preservado		Atlas baya-v103-009
+paseo-dungeon-100-01	C13-007	C13-007	1	ref	13	preservado	1	paseo-dungeon-100-01; Engleth 11:29–33; Iudico 327–331
+paseo-dungeon-100-02	C13-008	C13-008	1	ref	13	preservado	30	paseo-dungeon-100-02; Engleth 11:29–33; Iudico 327–331
+paseo-dungeon-100-03	C13-009	C13-009	1	ref	13	preservado	85	paseo-dungeon-100-03; Engleth 11:29–33; Iudico 327–331
+paseo-dungeon-100-04	C13-010	C13-010	1	ref	13	preservado	14	paseo-dungeon-100-04; Engleth 11:29–33; Iudico 327–331
+paseo-dungeon-100-05	C13-011	C13-011	1	ref	13	preservado	1	paseo-dungeon-100-05; Engleth 11:29–33; Iudico 327–331
+paseo-dungeon-100-06	C13-012	C13-012	1	ref	13	preservado	8	paseo-dungeon-100-06; Engleth 11:29–33; Iudico 327–331
+paseo-dungeon-100-07	C13-013	C13-013	1	ref	13	preservado	1	paseo-dungeon-100-07; Engleth 11:29–33; Iudico 327–331
