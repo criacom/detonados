@@ -1,0 +1,27 @@
+﻿scenario	position	id	response	outcome	next_types
+A_nucleo	0	C03-003	Falar com Hashim	Pista sobre governador e disponibilidade da chave no depósito	habilitação
+A_nucleo	1	C03-006	Abrir baú B6	Hashim’s Key	recurso
+A_nucleo	2	C03-027	Abrir acesso com Hashim’s Key	Passagem disponível	habilitação
+A_nucleo	3	C03-028	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	habilitação
+A_nucleo	4	C03-029	Falar com governador	Letter para Lutz	recurso
+A_nucleo	5	C04-018	Apresentar Letter a Lutz	Recrutamento e orientação para Gothic/Luveno	
+B_nucleo_orientacao	0	C03-003	Falar com Hashim	Pista sobre governador e disponibilidade da chave no depósito	habilitação
+B_nucleo_orientacao	1	C03-006	Abrir baú B6	Hashim’s Key	recurso
+B_nucleo_orientacao	2	C03-027	Abrir acesso com Hashim’s Key	Passagem disponível	habilitação
+B_nucleo_orientacao	3	C03-028	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	habilitação
+B_nucleo_orientacao	4	C03-029	Falar com governador	Letter para Lutz	recurso
+B_nucleo_orientacao	5	C04-018	Apresentar Letter a Lutz	Recrutamento e orientação para Gothic/Luveno	orientação
+B_nucleo_orientacao	6	C05-001	Deslocar-se ao espaçoporto	Acesso ao transporte	
+C_ampliado	0	C03-003	Falar com Hashim	Pista sobre governador e disponibilidade da chave no depósito	habilitação
+C_ampliado	1	C03-006	Abrir baú B6	Hashim’s Key	recurso
+C_ampliado	2	C03-027	Abrir acesso com Hashim’s Key	Passagem disponível	habilitação
+C_ampliado	3	C03-028	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	habilitação
+C_ampliado	4	C03-029	Falar com governador	Letter para Lutz	recurso
+C_ampliado	5	C04-018	Apresentar Letter a Lutz	Recrutamento e orientação para Gothic/Luveno	habilitação candidata
+C_ampliado	6	C04-027	Usar Exit em vez de retornar a pé	Saída da dungeon por 4 MP, se disponível	
+A_sem_projecao	0	C03-003	Falar com Hashim	Pista sobre governador e disponibilidade da chave no depósito	habilitação
+A_sem_projecao	1	C03-006	Abrir baú B6	Hashim’s Key	recurso
+A_sem_projecao	2	C03-027	Abrir acesso com Hashim’s Key	Passagem disponível	habilitação
+A_sem_projecao	3	C03-028	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	habilitação
+A_sem_projecao	4	C03-029	Falar com governador	Letter para Lutz	recurso
+A_sem_projecao	5	C04-018	Apresentar Letter a Lutz	Recrutamento e orientação para Gothic/Luveno	
