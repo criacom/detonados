@@ -1,0 +1,7 @@
+﻿scenario	typed_edges	unique_pairs	incident_nodes	isolated_nodes	weak_components_nontrivial	largest_weak_component	cyclic_scc	interchapter_typed	interchapter_pairs	dag	longest_path_edges
+A_nucleo	81	80	123	613	43	8	0	15	14	True	5
+B_nucleo_orientacao	102	101	155	581	54	8	0	17	16	True	6
+C_ampliado	146	145	196	540	51	20	0	23	22	True	6
+D_nao_sequencial	217	216	270	466	58	32	2	25	24	False	NA
+E_rede_integral	831	780	678	58	3	674	3	36	34	False	NA
+A_sem_projecao	80	80	123	613	43	8	0	14	14	True	5

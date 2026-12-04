@@ -1,0 +1,7 @@
+﻿ids	caso	produto	fonte	limite
+C07-003;C07-004;C07-023;C07-024;C07-025;C07-026;C07-028;C07-029;C07-030	Casba	interações distribuídas; encontro posterior habilitado	Engleth parte 4, 47–75	não inferir efeito isolado de cada fala
+C08-003;C08-005;C08-040	FlowMover	YES no HINTS; NO no guia histórico; Consult recomendado	Diário v108, 274, 414, 1723; Engleth parte 4, 73–74	necessidade de Consult não testada; alternativa não validada na versão
+C09-001;C09-002;C09-003;C09-004	Tajim Key	quatro marcos de conteúdo/produto, não quatro acionamentos	Engleth parte 5, 71–72	bloco com cardinalidade de acionamentos desconhecida
+C10-037;C10-038	Aukbar	advertência e informações de fontes heterogêneas	Engleth parte 8, 96–101	guia repete lado direito para ambos os grupos; não homologar lado nem falsidade de cada fala
+C12-023;C12-024;C12-025;C12-041	Damoah/Cero	Crystal entregue após perguntas; Consult e revisitação no roteiro da sidequest	Engleth parte 9, 41–48; Diário v108, 3829, 3976, 3992	não imputar flag de Consult; efeito de permanecer na torre é relato histórico
+C08-030;C08-031;C08-032;C08-033;C08-034;C08-035	Sopia	um informante, três ofertas e três pagamentos	Engleth parte 5, 68–69; Correcoes_Sopia_v23.tsv	corrigir descrições na futura base; manter IDs

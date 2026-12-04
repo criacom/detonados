@@ -1,0 +1,76 @@
+﻿dungeon	floor	label	status	cells	edges	components	cycles	isolated	terminal	degree2	junctions	doors	secrets	components_no_door_secret	disabled	invalid_edges	duplicates	uncertain_cells	hazards	pois	chests	stairs
+camineet	camineet-1	Mapa único	transcribed_provisional	22	21	1	0	0	3	18	1	1	0	2	0	0	0	0	0	3	2	0
+medusa-cave	medusa-cave-1	Mapa único	transcribed_provisional	61	62	1	2	0	8	43	10	1	1	3	0	0	0	0	0	6	3	1
+paseo-pass	paseo-pass-1	Mapa único	transcribed_provisional	12	11	1	0	0	2	10	0	1	0	2	0	0	0	0	0	2	0	0
+gothic-pass	gothic-pass-1	Mapa único	transcribed_provisional	16	15	1	0	0	3	12	1	1	0	2	0	0	0	0	0	3	0	0
+triada	triada-1	Mapa único	transcribed_provisional	48	47	1	0	0	10	30	8	10	0	11	0	0	0	0	0	5	3	0
+naula	naula-sheet1	B1F–B3F (setores)	transcribed_provisional	63	60	3	0	0	13	44	6	6	0	9	0	0	0	0	0	8	2	5
+naula	naula-final	B4F; B3 na fonte	transcribed_provisional	41	40	1	0	0	4	35	2	1	0	2	0	0	0	0	0	3	1	1
+mahal	mahal-1	B1F	transcribed_provisional	108	110	2	4	1	5	91	11	1	0	3	1	0	0	0	1	4	2	1
+mahal	mahal-2	B2F	transcribed_provisional	109	108	1	0	0	16	79	14	2	1	4	0	0	0	0	0	8	5	2
+mahal	mahal-3	B3F	transcribed_provisional	54	53	1	0	0	4	48	2	3	0	4	0	0	0	0	0	3	2	1
+bartevo	bartevo-1	B1F	transcribed_provisional	102	102	1	1	0	9	85	8	1	0	2	0	0	0	0	0	7	4	0
+abion-pass	abion-pass-1	B1F	transcribed_provisional	82	81	2	1	1	5	72	4	4	0	5	2	0	0	1	0	5	3	0
+casba	casba-1	B1F	transcribed_provisional	61	58	3	0	0	9	49	3	4	2	9	0	0	0	0	0	7	1	4
+casba	casba-2	B2F	transcribed_provisional	47	43	4	0	0	9	37	1	8	1	13	0	0	0	0	0	9	1	8
+casba	casba-3	B3F	transcribed_provisional	90	88	2	0	0	11	73	6	4	0	6	0	0	0	0	0	8	3	4
+iala	iala-1	B1F	historical_draft	97	99	2	4	1	7	77	12	4	0	6	2	0	0	0	1	6	4	1
+iala	iala-2	B2F	historical_draft	74	71	4	1	2	13	48	11	6	0	10	3	0	0	0	2	8	5	3
+iala	iala-3	B3F	historical_draft	65	59	6	0	3	13	42	7	6	0	12	4	0	0	0	3	6	3	3
+iala	iala-4	B4F	historical_draft	66	67	1	2	0	8	49	9	4	0	5	0	0	0	0	0	6	4	1
+drasgow	drasgow-1	Mapa único	historical_draft	67	69	1	3	0	5	53	9	1	0	2	0	0	0	0	0	4	2	0
+medusa-temple	medusa-temple-1f	1F	historical_transcription_field_partial	84	86	1	3	0	10	61	13	5	0	6	0	0	0	0	1	7	3	3
+medusa-temple	medusa-temple-b1f	B1F	historical_transcription_field_partial	94	98	1	5	0	6	75	13	6	1	7	0	0	0	0	0	8	6	2
+medusa-temple	medusa-temple-2f	2F	transcribed_provisional	86	88	2	4	0	9	64	13	9	0	9	0	0	0	0	1	8	4	4
+medusa-temple	medusa-temple-3f	3F	transcribed_provisional	68	66	2	0	0	7	58	3	6	0	8	0	0	0	0	0	6	3	3
+medusa-temple	medusa-temple-4f	4F	transcribed_provisional	58	58	1	1	0	6	46	6	6	0	7	0	0	0	0	0	5	3	2
+medusa-temple	medusa-temple-5f	5F	transcribed_provisional	25	24	1	0	0	3	21	1	4	0	5	0	0	0	0	0	3	1	2
+medusa-temple	medusa-temple-6f	6F	transcribed_provisional	21	20	1	0	0	4	15	2	3	0	4	0	0	0	0	0	4	1	3
+medusa-temple	medusa-temple-7f	7F	transcribed_provisional	16	14	2	0	0	5	10	1	4	0	6	0	0	0	0	0	4	1	2
+abion-tower	abion-tower-1	1F	historical_transcription_provisional	89	89	1	1	0	5	79	5	9	0	9	0	0	0	0	0	5	1	3
+abion-tower	abion-tower-2	2F	historical_transcription_provisional	96	96	3	3	0	10	76	10	6	0	9	0	0	0	0	1	6	1	5
+abion-tower	abion-tower-3	3F	historical_transcription_provisional	102	100	2	0	0	16	75	11	5	0	7	0	0	0	0	2	10	6	4
+abion-tower	abion-tower-4	4F	historical_transcription_provisional	105	111	2	8	0	4	85	16	3	0	4	0	0	0	0	1	7	4	3
+abion-tower	abion-tower-5	5F	historical_transcription_provisional	104	103	1	0	0	3	100	1	6	0	7	0	0	0	0	0	3	1	1
+torua	torua-1f	1F	transcribed_provisional	62	61	1	0	0	9	48	5	8	0	9	0	0	0	0	0	10	0	0
+torua	torua-b1	B1 — prisão	transcribed_provisional	33	32	1	0	0	4	27	2	1	1	3	0	0	0	0	0	2	0	0
+baya-cave	baya-cave-1	1F	transcribed_provisional	31	31	1	1	0	3	25	3	0	0	1	0	0	0	0	0	3	1	0
+baya-tower	baya-tower-b3	B3F	player_reference_transcribed	74	75	2	3	0	9	54	11	7	0	9	0	0	0	0	0	7	3	3
+baya-tower	baya-tower-b2	B2F	player_reference_transcribed	66	62	5	1	0	11	52	3	9	0	14	0	0	0	0	0	10	2	7
+baya-tower	baya-tower-b1	B1F	player_reference_transcribed	70	67	3	0	0	15	47	8	8	0	11	0	0	0	0	1	14	5	8
+baya-tower	baya-tower-1f	1F	player_reference_transcribed	97	95	3	1	0	16	69	12	9	0	12	0	0	0	0	0	12	4	7
+baya-tower	baya-tower-2f	2F	player_reference_transcribed	96	93	4	1	0	13	77	6	9	0	13	0	0	0	0	0	11	3	8
+baya-tower	baya-tower-3f	3F	player_reference_transcribed	101	100	3	2	0	14	75	12	7	0	10	0	0	0	0	0	10	4	6
+baya-tower	baya-tower-4f	4F	player_reference_transcribed	99	97	2	0	0	11	81	7	9	0	11	0	0	0	0	0	10	4	6
+baya-tower	baya-tower-5f	5F	player_reference_transcribed	90	87	3	0	0	8	80	2	12	0	15	0	0	0	0	2	9	1	4
+air-castle	air-castle-1f	1F	source_rechecked	74	74	2	2	0	5	64	5	3	0	5	0	0	0	0	0	12	8	2
+air-castle	air-castle-2f	2F	source_rechecked	82	82	2	2	0	4	74	4	4	0	6	0	0	0	0	0	7	2	4
+air-castle	air-castle-3f	3F	source_rechecked	68	66	2	0	0	6	60	2	4	0	6	0	0	0	0	0	6	2	4
+air-castle	air-castle-4f	4F	source_rechecked	59	57	2	0	0	6	51	2	4	0	6	0	0	0	0	0	8	4	4
+air-castle	air-castle-5f	5F	source_rechecked	58	57	1	0	0	2	56	0	3	0	4	0	0	0	0	0	2	0	2
+tajim	tajim-1	B1F	transcribed_provisional	76	75	1	0	0	9	61	6	3	1	5	0	0	0	0	0	6	4	1
+tajim	tajim-2	B2F	transcribed_provisional	97	100	1	4	0	5	81	11	2	0	3	0	0	0	0	0	5	3	2
+tajim	tajim-3	B3F	transcribed_provisional	67	66	1	0	0	8	53	6	3	1	5	0	0	0	0	0	8	6	1
+paseo-dungeon	paseo-dungeon-b1	B1F	transcribed_provisional	32	31	1	0	0	2	30	0	3	0	4	0	0	0	0	1	3	0	0
+paseo-dungeon	paseo-dungeon-b2	B2F	transcribed_provisional	86	85	1	0	0	2	84	0	5	0	6	0	0	0	0	1	2	0	0
+paseo-dungeon	paseo-dungeon-b3	B3F	transcribed_provisional	37	37	1	1	0	2	33	2	1	1	3	0	0	0	0	0	2	0	0
+caucus	caucus-1	B1F	transcribed_provisional	43	42	1	0	0	4	37	2	0	1	2	0	0	0	0	0	4	2	0
+tino	tino-1	B1F	transcribed_provisional	32	31	1	0	0	4	26	2	0	1	2	0	0	0	0	0	4	2	0
+troia	troia-1	B1F	transcribed_provisional	26	25	1	0	0	3	22	1	0	1	2	0	0	0	0	0	3	1	0
+raquel	raquel-1	B1F	field_confirmed_entry_historical_layout	60	59	1	0	0	6	50	4	0	1	2	0	0	0	0	0	6	4	0
+corona-pass	corona-pass-1	B1F	transcribed_provisional	17	14	3	0	0	6	11	0	4	0	7	0	0	0	0	0	7	1	4
+skure	skure-1	Mapa único	transcribed_provisional	36	35	1	0	0	3	32	1	0	1	2	0	0	0	0	0	3	1	0
+aukbar	aukbar-1	B1F	transcribed_provisional	42	41	1	0	0	2	40	0	0	0	1	0	0	0	0	0	3	1	0
+corona-tower	corona-tower-1f	1F	transcribed_provisional	68	68	1	1	0	5	58	5	4	0	5	0	0	0	0	0	3	1	1
+corona-tower	corona-tower-2f	2F	transcribed_provisional	86	89	1	4	0	4	75	7	5	0	4	0	0	0	0	6	5	3	2
+corona-tower	corona-tower-3f	3F	transcribed_provisional	76	76	1	1	0	11	54	11	2	0	3	0	0	0	0	0	7	5	2
+corona-tower	corona-tower-4f	4F	transcribed_provisional	88	87	1	0	0	2	86	0	3	0	4	0	0	0	0	0	2	0	1
+guaran	guaran-1f	1F	transcribed_provisional	95	94	3	2	0	10	77	8	6	0	9	0	0	0	0	2	9	4	4
+guaran	guaran-b1f	B1F	transcribed_provisional	30	28	2	0	0	8	20	2	4	0	6	0	0	0	0	0	6	2	4
+dezorian	dezorian-b1	B1F	transcribed_provisional	104	101	3	0	0	11	88	5	5	0	8	0	0	0	0	1	9	3	4
+dezorian	dezorian-b2	B2F	transcribed_provisional	65	60	5	0	0	12	51	2	8	0	13	0	0	0	0	2	9	1	8
+dezorian	dezorian-b3	B3F	transcribed_provisional	32	27	5	0	0	10	22	0	8	0	13	0	0	0	0	2	8	0	8
+dezorian	dezorian-b4	B4F	transcribed_provisional	28	23	5	0	0	10	18	0	8	0	13	0	0	0	0	2	8	0	8
+dezorian	dezorian-b5	B5F	transcribed_provisional	26	21	5	0	0	10	16	0	8	0	13	0	0	0	0	2	8	0	8
+dezorian	dezorian-b6	B6F	transcribed_provisional	43	42	3	2	0	5	35	3	5	1	9	0	0	0	0	0	6	2	4
+iceberg	iceberg-1f	1F	transcribed_provisional	65	64	1	0	0	4	59	2	3	0	4	0	0	0	0	0	4	2	0
