@@ -1,0 +1,12 @@
+﻿portador	relacoes	fontes	mediana_delta	max_delta	entre_blocos
+acesso_estado_local	8	7	1.0	2	1
+estado_equipado	1	1	102.0	102	1
+estado_progresso	2	2	3.0	4	0
+iluminacao	4	3	1.0	3	0
+informacao	17	17	2.0	4	7
+instrumento_ou_recurso_disponivel	38	29	6.5	322	28
+moeda_fungivel	12	10	10.5	34	9
+objeto_entregue_consumo_ou_uso	7	7	11.0	85	5
+oferta_permissao	6	6	1.0	3	2
+protecao_local	8	8	1.0	1	0
+recuperacao_grupo	2	2	6.5	12	1

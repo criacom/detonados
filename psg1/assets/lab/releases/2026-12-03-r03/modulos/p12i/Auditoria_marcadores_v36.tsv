@@ -1,0 +1,172 @@
+﻿route	step	point_id	label	chest_ref_point	chest_ref_step	ids_ref_ponto
+camineet-100	camineet-100-01	camineet-1-A1	2.000 mesetas	True	False	C01-005
+camineet-100	camineet-100-04	camineet-1-B6	Hashim’s Key	True	True	C03-006
+medusa-cave-100	medusa-cave-100-01	medusa-cave-1-L6	3.000 mesetas	True	True	C02-009
+medusa-cave-100	medusa-cave-100-02	medusa-cave-1-H13	Leather Loincloth	True	True	C02-010
+medusa-cave-100	medusa-cave-100-04	medusa-cave-1-F1	Compass	True	True	C02-014
+triada-100	triada-100-02	triada-1-I8	Silver Tusk	True	True	C05-011
+triada-100	triada-100-03	triada-1-F1	Light Cape	True	True	C05-012
+triada-100	triada-100-04	triada-1-K4	4.000 mesetas — Skeletons	True	True	C05-014
+naula-100	naula-100-03	naula-sheet1-A11	4.000 mesetas	True	True	C03-017
+naula-100	naula-100-05	naula-sheet1-O10	Ruoginin / Roginine	True	True	C03-019
+naula-100	naula-100-07	naula-final-C1	Wood Shield	True	True	C03-021
+mahal-100	mahal-100-02	mahal-1-A14	Submachine Gun	True	True	C04-006
+mahal-100	mahal-100-03	mahal-1-A1	1.000 mesetas	True	True	C04-007
+mahal-100	mahal-100-06	mahal-3-B14	2.000 mesetas	True	True	C04-010
+mahal-100	mahal-100-07	mahal-3-G7	5.000 mesetas	True	True	C04-011
+mahal-100	mahal-100-09	mahal-2-H3	Searchlight	True	True	C04-013
+mahal-100	mahal-100-10	mahal-2-L5	2.000 mesetas	True	True	C04-014
+mahal-100	mahal-100-11	mahal-2-A4	Consumível	True	True	C04-015
+mahal-100	mahal-100-12	mahal-2-B14	Consumível	True	True	C04-016
+mahal-100	mahal-100-13	mahal-2-D14	Consumível	True	True	C04-017
+bartevo-100	bartevo-100-03	bartevo-1-A8	Magnun	True	True	C06-020
+bartevo-100	bartevo-100-04	bartevo-1-N3	4.000 mesetas	True	True	C06-021
+bartevo-100	bartevo-100-05	bartevo-1-H12	Ceramic Sword	True	True	C06-022
+bartevo-100	bartevo-100-06	bartevo-1-N5	3.000 mesetas — baú adicional	True	True	C06-023
+abion-pass-100	abion-pass-100-02	abion-pass-1-C5	15.000 mesetas — armadilha	True	True	C06-031
+abion-pass-100	abion-pass-100-03	abion-pass-1-F11	10.000 mesetas — armadilha	True	True	C06-033
+abion-pass-100	abion-pass-100-04	abion-pass-1-N9	5.000 mesetas	True	True	C06-034
+casba-100	casba-100-02	casba-1-A7	1.000 mesetas	True	True	C07-007
+casba-100	casba-100-05	casba-3-N3	9.000 mesetas	True	True	C07-010
+casba-100	casba-100-06	casba-3-J8	5.000 mesetas — Trap	True	True	C07-012
+casba-100	casba-100-07	casba-3-F8	10.000 mesetas	True	True	C07-013
+casba-100	casba-100-09	casba-2-J7	5.000 mesetas	True	True	C07-015
+iala-100	iala-100-02	iala-1-L14	1.000 mesetas	True	True	C07-045
+iala-100	iala-100-03	iala-1-N1	500 mesetas	True	True	C07-046
+iala-100	iala-100-04	iala-1-C3	Perolimate	True	True	C07-047
+iala-100	iala-100-05	iala-1-E10	500 mesetas	True	True	C07-048
+iala-100	iala-100-07	iala-2-B10	2.500 mesetas	True	True	C07-050
+iala-100	iala-100-08	iala-2-K12	Perolimate	True	True	C07-051
+iala-100	iala-100-09	iala-2-D9	Long Mace — Trap	True	True	C07-053
+iala-100	iala-100-11	iala-2-I1	10.000 mesetas — Trap	True	True	C07-057
+iala-100	iala-100-13	iala-2-N1	3.000 mesetas	True	True	C07-060
+iala-100	iala-100-15	iala-3-K7	10.000 mesetas	True	True	C07-062
+iala-100	iala-100-16	iala-3-M5	5.000 mesetas	True	True	C07-063
+iala-100	iala-100-17	iala-3-A8	2.500 mesetas	True	True	C07-064
+iala-100	iala-100-19	iala-4-A14	5.000 mesetas — baú com armadilha	True	True	C07-067
+iala-100	iala-100-20	iala-4-L9	Search Light	True	True	C07-068
+iala-100	iala-100-21	iala-4-O1	Roginine	True	True	C07-069
+iala-100	iala-100-22	iala-4-M10	Perolimate	True	True	C07-070
+drasgow-100	drasgow-100-02	drasgow-1-C5	5.000 mesetas	True	True	C08-014
+drasgow-100	drasgow-100-03	drasgow-1-J4	20.000 mesetas	True	True	C08-015
+medusa-100	medusa-100-02	medusa-temple-1f-E14	Baú nº 3 — 2.000 mesetas? (não localizado)	False	False	
+medusa-100	medusa-100-04	medusa-temple-b1f-H13	Searchlight	True	True	C09-075
+medusa-100	medusa-100-05	medusa-temple-b1f-L8	500 mesetas	True	True	C09-076
+medusa-100	medusa-100-06	medusa-temple-b1f-O8	1.000 mesetas	True	True	C09-077
+medusa-100	medusa-100-07	medusa-temple-b1f-F5	1.000 mesetas	True	True	C09-078
+medusa-100	medusa-100-08	medusa-temple-b1f-H5	Escaper	True	True	C09-079
+medusa-100	medusa-100-09	medusa-temple-b1f-A13	Roginine	True	True	C09-080
+medusa-100	medusa-100-11	medusa-temple-1f-B1	Perolimate	True	True	C09-082
+medusa-100	medusa-100-13	medusa-temple-2f-O5	1.000 mesetas	True	True	C09-084
+medusa-100	medusa-100-14	medusa-temple-2f-A10	Roginine	True	True	C09-085
+medusa-100	medusa-100-16	medusa-temple-3f-E5	3.000 mesetas	True	True	C09-087
+medusa-100	medusa-100-19	medusa-temple-1f-M1	10 mesetas — Trap	True	True	C09-091
+medusa-100	medusa-100-21	medusa-temple-2f-C10	500 mesetas	True	True	C09-093
+medusa-100	medusa-100-22	medusa-temple-2f-L13	1.000 mesetas	True	True	C09-094
+medusa-100	medusa-100-24	medusa-temple-3f-C9	3.000 mesetas	True	True	C09-096
+medusa-100	medusa-100-25	medusa-temple-3f-I2	2.000 mesetas (posição provável)	True	True	C09-097
+medusa-100	medusa-100-27	medusa-temple-4f-L10	Roginine	True	True	C09-099
+medusa-100	medusa-100-28	medusa-temple-4f-H7	10.000 mesetas	True	True	C09-100
+medusa-100	medusa-100-29	medusa-temple-4f-E5	5.000 mesetas	True	True	C09-101
+medusa-100	medusa-100-31	medusa-temple-5f-E4	10 mesetas (previstas) — Trap: combate	True	True	C09-103
+medusa-100	medusa-100-33	medusa-temple-6f-D5	Perolimate	True	True	C09-105
+medusa-100	medusa-100-35	medusa-temple-7f-A4	10 mesetas	True	True	C09-107
+abion-tower-100	abion-100-01	abion-tower-1-I10	1.000 mesetas	True	True	C09-043
+abion-tower-100	abion-100-03	abion-tower-2-E1	500 mesetas (possível armadilha)	True	True	C09-045
+abion-tower-100	abion-100-05	abion-tower-3-E3	1 meseta (possível armadilha)	True	True	C09-047
+abion-tower-100	abion-100-07	abion-tower-4-C3	Roginine	True	True	C09-049
+abion-tower-100	abion-100-08	abion-tower-4-A5	Roginine	True	True	C09-050
+abion-tower-100	abion-100-10	abion-tower-3-D7	1.000 mesetas	True	True	C09-052
+abion-tower-100	abion-100-11	abion-tower-3-C10	Roginine	True	True	C09-053
+abion-tower-100	abion-100-12	abion-tower-3-C12	1.000 mesetas	True	True	C09-054
+abion-tower-100	abion-100-17	abion-tower-3-I11	1.000 mesetas	True	True	C09-059
+abion-tower-100	abion-100-18	abion-tower-3-J1	500 mesetas (possível armadilha)	True	True	C09-060
+abion-tower-100	abion-100-20	abion-tower-4-N1	1.000 mesetas	True	True	C09-062
+abion-tower-100	abion-100-21	abion-tower-4-K12	2.000 mesetas	True	True	C09-063
+abion-tower-100	abion-100-23	abion-tower-5-B14	3.000 mesetas	True	True	C09-065
+baya-cave-100	baya-cave-100-01	baya-cave-1-H1	Difluid	True	True	C12-011
+baya-cave-explore	baya-cave-explore-01	baya-cave-1-H1	Difluid	True	False	C12-011
+baya-100-v103	baya-v103-002	baya-tower-1f-A7	Iron Gloves	True	True	C12-015
+baya-100-v103	baya-v103-007	baya-tower-4f-I14	Atlas	True	True	C12-020
+baya-100-v103	baya-v103-014	baya-tower-1f-L2	1.000 mesetas — baú (Trap)	True	True	C12-031
+baya-100-v103	baya-v103-018	baya-tower-b1-G1	Difluid	True	True	C12-034
+baya-100-v103	baya-v103-020	baya-tower-b1-K10	5000 mesetas	True	True	C12-035
+baya-100-v103	baya-v103-023	baya-tower-b3-C12	500 mesetas	True	True	C12-038
+baya-100-v103	baya-v103-024	baya-tower-b3-E12	Monofluid	True	True	C12-039
+baya-100-v103	baya-v103-025	baya-tower-b3-M14	Crystal Mail	True	True	C12-040
+baya-100-v103	baya-v103-032	baya-tower-2f-E10	Ruoginin	True	True	C12-047
+baya-100-v103	baya-v103-034	baya-tower-3f-H6	1000 mesetas	True	True	C12-050
+baya-100-v103	baya-v103-035	baya-tower-3f-K14	Ruoginin	True	True	C12-051
+baya-100-v103	baya-v103-036	baya-tower-3f-H14	Crystal Claw	True	True	C12-052
+baya-100-v103	baya-v103-038	baya-tower-2f-A1	Ruoginin	True	True	C12-054
+baya-100-v103	baya-v103-040	baya-tower-1f-C6	Monofluid	True	True	C12-056
+baya-100-v103	baya-v103-043	baya-tower-b2-A10	Monofluid	True	True	C12-059
+baya-100-v103	baya-v103-045	baya-tower-b1-I10	Miracle Key	True	True	C12-061
+baya-100-v103	baya-v103-050	baya-tower-b2-M14	Difluid	True	True	C12-065
+baya-100-v103	baya-v103-052	baya-tower-b1-C14	Monofluid	True	True	C12-067
+baya-100-v103	baya-v103-053	baya-tower-b1-N14	Monofluid	True	True	C12-068
+baya-100-v103	baya-v103-055	baya-tower-1f-M14	Monofluid	True	True	C12-070
+baya-100-v103	baya-v103-057	baya-tower-2f-L2	Atlas	True	True	C12-072
+baya-100-v103	baya-v103-059	baya-tower-3f-N13	Atlas	True	True	C12-074
+baya-100-v103	baya-v103-061	baya-tower-4f-A1	Ruoginin	True	True	C12-076
+baya-100-v103	baya-v103-062	baya-tower-4f-A4	2000 mesetas	True	True	C12-077
+baya-100-v103	baya-v103-063	baya-tower-4f-K10	Difluid	True	True	C12-078
+baya-100-v103	baya-v103-065	baya-tower-5f-N14	Psycho Wand	True	True	C12-080
+air-castle-100	air-castle-100-02	air-castle-1f-F12	Trifluid	True	True	C12-091
+air-castle-100	air-castle-100-03	air-castle-1f-C12	Trifluid	True	True	C12-092
+air-castle-100	air-castle-100-04	air-castle-1f-A11	Trifluid	True	True	C12-093
+air-castle-100	air-castle-100-05	air-castle-1f-A8	Trifluid	True	True	C12-094
+air-castle-100	air-castle-100-06	air-castle-1f-A5	Trifluid	True	True	C12-095
+air-castle-100	air-castle-100-07	air-castle-1f-A2	Trifluid	True	True	C12-096
+air-castle-100	air-castle-100-08	air-castle-1f-C1	Trifluid	True	True	C12-097
+air-castle-100	air-castle-100-11	air-castle-2f-F7	Trifluid	True	True	C12-101
+air-castle-100	air-castle-100-13	air-castle-3f-E10	Trifluid	True	True	C12-103
+air-castle-100	air-castle-100-15	air-castle-4f-A6	Trifluid	True	True	C12-105
+air-castle-100	air-castle-100-16	air-castle-4f-A8	Trifluid	True	True	C12-106
+air-castle-100	air-castle-100-19	air-castle-4f-H6	Trifluid	True	True	C12-109
+air-castle-100	air-castle-100-20	air-castle-4f-H8	Trifluid	True	True	C12-110
+air-castle-100	air-castle-100-22	air-castle-3f-L10	Trifluid	True	True	C12-112
+air-castle-100	air-castle-100-24	air-castle-2f-M7	Trifluid	True	True	C12-114
+air-castle-100	air-castle-100-26	air-castle-1f-H12	Trifluid	True	True	C12-116
+tajim-100	tajim-100-02	tajim-1-N14	Roginine	True	True	C09-008
+tajim-100	tajim-100-03	tajim-1-N1	Frozhe Crystal	True	True	C09-009
+tajim-100	tajim-100-04	tajim-1-A1	Perolimate	True	True	C09-010
+tajim-100	tajim-100-05	tajim-1-G5	Heal Crystal	True	True	C09-011
+tajim-100	tajim-100-07	tajim-2-A12	Roginine	True	True	C09-013
+tajim-100	tajim-100-08	tajim-2-I7	Searchlight	True	True	C09-014
+tajim-100	tajim-100-09	tajim-2-A9	1.000 mesetas — Trap	True	True	C09-016
+tajim-100	tajim-100-11	tajim-3-N14	1.000 mesetas — Trap	True	True	C09-019
+tajim-100	tajim-100-12	tajim-3-A1	5.000 mesetas	True	True	C09-020
+tajim-100	tajim-100-13	tajim-3-A9	1.000 mesetas	True	True	C09-021
+tajim-100	tajim-100-14	tajim-3-C14	1.000 mesetas — Trap	True	True	C09-023
+tajim-100	tajim-100-15	tajim-3-J14	Crystal Rod	True	True	C09-024
+tajim-100	tajim-100-16	tajim-3-N6	1.000 mesetas — Trap	True	True	C09-026
+caucus-100	caucus-100-03	caucus-1-L10	Vulcan Ring — Odin	True	True	C10-011
+caucus-100	caucus-100-04	caucus-1-A6	5.000 mesetas	True	True	C10-012
+tino-100	tino-100-02	tino-1-A1	5.000 mesetas	True	True	C10-016
+tino-100	tino-100-04	tino-1-I13	Europa’s Earrings — Alis	True	True	C10-018
+troia-100	troia-100-02	troia-1-C1	Helen’s Necklace — Myau	True	True	C10-023
+raquel-100	raquel-100-01	raquel-1-I7	5.000 mesetas — baú nº 3	True	True	C10-027
+raquel-100	raquel-100-02	raquel-1-E13	5.000 mesetas — baú nº 4	True	True	C10-028
+raquel-100	raquel-100-03	raquel-1-G7	Lucia’s Mirror — Lutz (baú nº 2)	True	True	C10-029
+raquel-100	raquel-100-04	raquel-1-B1	5.000 mesetas — baú nº 1	True	True	C10-030
+corona-pass-100	corona-pass-100-02	corona-pass-1-F7	Monofluid	True	True	C10-067
+skure-100	skure-100-03	skure-1-K1	20.000 mesetas — baú secreto	True	True	C10-004
+aukbar-100	aukbar-100-01	aukbar-1-F1	10.000 mesetas	True	True	C10-034
+corona-tower-100	corona-tower-100-01	corona-tower-1f-I7	Escaper	True	True	C10-071
+corona-tower-100	corona-tower-100-04	corona-tower-2f-D4	10 mesetas	True	True	C10-074
+corona-tower-100	corona-tower-100-07	corona-tower-2f-H4	Ruoginin	True	True	C10-077
+corona-tower-100	corona-tower-100-10	corona-tower-2f-J14	5.000 mesetas — Trap	True	True	C10-081
+corona-tower-100	corona-tower-100-13	corona-tower-3f-F1	Monofluid	True	True	C10-084
+corona-tower-100	corona-tower-100-14	corona-tower-3f-A8	Perolimate	True	True	C10-085
+corona-tower-100	corona-tower-100-15	corona-tower-3f-K10	Thick Fur / Toglis Claw (nome a conferir)	True	True	C10-086
+corona-tower-100	corona-tower-100-16	corona-tower-3f-A10	10 mesetas — Trap	True	True	C10-088
+corona-tower-100	corona-tower-100-17	corona-tower-3f-A14	Golden Tusk	True	True	C10-089
+guaran-100	guaran-100-01	guaran-1f-C1	10.000 mesetas	True	True	C10-042
+guaran-100	guaran-100-02	guaran-1f-G3	Ripper	True	True	C10-043
+guaran-100	guaran-100-03	guaran-1f-I3	5.000 mesetas	True	True	C10-044
+guaran-100	guaran-100-05	guaran-b1f-D1	10.000 mesetas	True	True	C10-046
+guaran-100	guaran-100-08	guaran-b1f-D9	Pale Divinity Key	True	True	C10-049
+guaran-100	guaran-100-11	guaran-1f-D10	Laconian Armor — Odin	True	True	C10-052
+iceberg-100	iceberg-100-01	iceberg-1f-B7	Corona Key	True	True	C10-058
+iceberg-100	iceberg-100-02	iceberg-1f-G8	Sawcer	True	True	C10-059

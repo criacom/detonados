@@ -1,0 +1,9 @@
+﻿alvo_id	logica_alvo	qualificacao	pares
+C01-026	limiar_e_oferta	saldo suficiente + oferta; fonte monetária fungível	1
+C01-031	limiar_e_oferta	saldo suficiente + elegibilidade; fonte monetária fungível	1
+C01-035	conjuncao_candidata	pote disponível e oferta; troca específica não necessariamente única	1
+C03-016	requisito_e_facilitacao	chave candidata e iluminação facilitadora; não AND de duas necessidades	1
+C03-028	conjuncao_candidata	bolo e acesso ao guardião pela via descrita	1
+C06-039	limiar_e_comercio	saldo suficiente e comércio disponível; baús não são requisitos separados	15
+C08-021	limiar_fungivel	dois créditos possíveis de uma mesma moeda; não AND	1
+C10-105	conjuncao_candidata	pote e tocha; acesso à árvore é outra condição candidata	1

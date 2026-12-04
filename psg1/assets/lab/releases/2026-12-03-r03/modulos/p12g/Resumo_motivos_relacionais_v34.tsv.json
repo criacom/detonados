@@ -1,0 +1,1 @@
+[{"tipo":"convergencia","instancias":"22","somente_N":"3","multi_blocos":"21","mediana_extensao":"16.0","max_extensao":"322"},{"tipo":"divergencia","instancias":"22","somente_N":"16","multi_blocos":"20","mediana_extensao":"56.5","max_extensao":"322"},{"tipo":"serial","instancias":"50","somente_N":"13","multi_blocos":"42","mediana_extensao":"11.5","max_extensao":"176"}]

@@ -1,0 +1,3 @@
+# BGRE v35 — P12h
+
+Começar por Protocolo_P12h_v35.md. Portadores_105_v35.tsv conserva a rede e acrescenta a adjudicação sem substituir classes históricas. Cortes_dependencias_v35.tsv contém o perfil ordinal (não inventário). Convergencias_22_v35.tsv e Convergencias_alvos_v35.tsv distinguem pares topológicos e mecanismos candidatos. Trajetorias_exemplares_v35.tsv preserva a proveniência e os limites de cada ECP. Sensibilidade_v35.tsv documenta a concentração nos vínculos de longa extensão. Contrastes_experimentais_v35.tsv são hipóteses, não resultados. Entradas congeladas em inputs. Reproduzir com construir_v35.py; conferir manifesto SHA256. P12i é a próxima etapa; P17 permanece pausado.

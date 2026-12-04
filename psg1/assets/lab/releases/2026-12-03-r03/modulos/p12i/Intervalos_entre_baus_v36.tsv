@@ -1,0 +1,702 @@
+﻿cenario	route	dungeon	segmento	origem	destino	label_origem	label_destino	x_inicio	x_fim	moves	delta_etapas	doors	secrets	verticais	verticais_sem_confirmacao_campo	protecao	invalidas	protecao_na_origem	mesma_folha_sem_transicao	outros_marcos
+declarado	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-02	3.000 mesetas	Leather Loincloth	7	18	11	1	0	0	0	0	0	0	0	True	0
+declarado	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-02	medusa-cave-100-04	Leather Loincloth	Compass	18	56	38	2	0	0	0	0	0	0	0	True	1
+declarado	triada-100	triada	triada-100:1	triada-100-02	triada-100-03	Silver Tusk	Light Cape	14	34	20	1	2	0	0	0	0	0	0	True	0
+declarado	triada-100	triada	triada-100:1	triada-100-03	triada-100-04	Light Cape	4.000 mesetas — Skeletons	34	42	8	1	2	0	0	0	0	0	0	True	0
+declarado	naula-100	naula	naula-100:1	naula-100-03	naula-100-05	4.000 mesetas	Ruoginin / Roginine	14	44	30	2	2	0	1	1	0	0	0	False	0
+declarado	naula-100	naula	naula-100:1	naula-100-05	naula-100-07	Ruoginin / Roginine	Wood Shield	44	81	37	2	2	0	1	1	0	0	0	False	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-02	mahal-100-03	Submachine Gun	1.000 mesetas	24	55	31	1	0	0	0	0	0	0	0	True	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-03	mahal-100-06	1.000 mesetas	2.000 mesetas	55	93	38	3	3	1	2	2	0	0	0	False	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-06	mahal-100-07	2.000 mesetas	5.000 mesetas	93	133	40	1	2	0	0	0	0	0	0	True	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-07	mahal-100-09	5.000 mesetas	Searchlight	133	195	62	2	3	1	1	1	0	0	0	False	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-09	mahal-100-10	Searchlight	2.000 mesetas	195	201	6	1	0	0	0	0	0	0	0	True	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-10	mahal-100-11	2.000 mesetas	Consumível	201	223	22	1	0	0	0	0	0	0	0	True	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-11	mahal-100-12	Consumível	Consumível	223	234	11	1	0	0	0	0	0	0	0	True	0
+declarado	mahal-100	mahal	mahal-100:1	mahal-100-12	mahal-100-13	Consumível	Consumível	234	248	14	1	0	0	0	0	0	0	0	True	0
+declarado	bartevo-100	bartevo	bartevo-100:1	bartevo-100-03	bartevo-100-04	Magnun	4.000 mesetas	46	70	24	1	0	0	0	0	0	0	0	True	0
+declarado	bartevo-100	bartevo	bartevo-100:1	bartevo-100-04	bartevo-100-05	4.000 mesetas	Ceramic Sword	70	101	31	1	0	0	0	0	0	0	0	True	0
+declarado	bartevo-100	bartevo	bartevo-100:1	bartevo-100-05	bartevo-100-06	Ceramic Sword	3.000 mesetas — baú adicional	101	136	35	1	0	0	0	0	0	0	0	True	0
+declarado	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-02	abion-pass-100-03	15.000 mesetas — armadilha	10.000 mesetas — armadilha	12	25	13	1	1	0	0	0	0	0	0	True	0
+declarado	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-03	abion-pass-100-04	10.000 mesetas — armadilha	5.000 mesetas	25	53	28	1	1	0	0	0	0	0	0	True	0
+declarado	casba-100	casba	casba-100:1	casba-100-02	casba-100-05	1.000 mesetas	9.000 mesetas	13	66	53	3	4	1	2	2	0	0	0	False	0
+declarado	casba-100	casba	casba-100:1	casba-100-05	casba-100-06	9.000 mesetas	5.000 mesetas — Trap	66	89	23	1	0	0	0	0	0	0	0	True	0
+declarado	casba-100	casba	casba-100:1	casba-100-06	casba-100-07	5.000 mesetas — Trap	10.000 mesetas	89	119	30	1	0	0	0	0	0	0	0	True	0
+declarado	casba-100	casba	casba-100:1	casba-100-07	casba-100-09	10.000 mesetas	5.000 mesetas	119	155	36	2	2	1	1	1	0	0	0	False	0
+declarado	iala-100	iala	iala-100:1	iala-100-02	iala-100-03	1.000 mesetas	500 mesetas	3	18	15	1	1	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-03	iala-100-04	500 mesetas	Perolimate	18	45	27	1	1	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-04	iala-100-05	Perolimate	500 mesetas	45	82	37	1	0	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-05	iala-100-07	500 mesetas	2.500 mesetas	82	100	18	2	3	0	1	1	0	0	0	False	0
+declarado	iala-100	iala	iala-100:1	iala-100-07	iala-100-08	2.500 mesetas	Perolimate	100	117	17	1	2	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-08	iala-100-09	Perolimate	Long Mace — Trap	117	131	14	1	1	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-09	iala-100-11	Long Mace — Trap	10.000 mesetas — Trap	131	156	25	2	1	0	0	0	1	1	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-11	iala-100-13	10.000 mesetas — Trap	3.000 mesetas	156	169	13	2	0	0	0	0	1	1	1	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-13	iala-100-15	3.000 mesetas	10.000 mesetas	169	203	34	2	4	0	1	1	0	0	0	False	0
+declarado	iala-100	iala	iala-100:1	iala-100-15	iala-100-16	10.000 mesetas	5.000 mesetas	203	213	10	1	1	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-16	iala-100-17	5.000 mesetas	2.500 mesetas	213	234	21	1	1	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-17	iala-100-19	2.500 mesetas	5.000 mesetas — baú com armadilha	234	255	21	2	4	0	1	1	0	0	0	False	0
+declarado	iala-100	iala	iala-100:1	iala-100-19	iala-100-20	5.000 mesetas — baú com armadilha	Search Light	255	287	32	1	2	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-20	iala-100-21	Search Light	Roginine	287	298	11	1	0	0	0	0	0	0	0	True	0
+declarado	iala-100	iala	iala-100:1	iala-100-21	iala-100-22	Roginine	Perolimate	298	319	21	1	1	0	0	0	0	0	0	True	0
+declarado	drasgow-100	drasgow	drasgow-100:1	drasgow-100-02	drasgow-100-03	5.000 mesetas	20.000 mesetas	11	29	18	1	0	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-02	medusa-100-04	Baú nº 3 — 2.000 mesetas? (não localizado)	Searchlight	14	48	34	2	4	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-04	medusa-100-05	Searchlight	500 mesetas	48	69	21	1	2	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-05	medusa-100-06	500 mesetas	1.000 mesetas	69	72	3	1	0	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-06	medusa-100-07	1.000 mesetas	1.000 mesetas	72	88	16	1	1	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-07	medusa-100-08	1.000 mesetas	Escaper	88	90	2	1	0	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-08	medusa-100-09	Escaper	Roginine	90	109	19	1	1	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-09	medusa-100-11	Roginine	Perolimate	109	162	53	2	4	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-11	medusa-100-13	Perolimate	1.000 mesetas	162	192	30	2	2	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-13	medusa-100-14	1.000 mesetas	Roginine	192	219	27	1	1	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-14	medusa-100-16	Roginine	3.000 mesetas	219	235	16	2	3	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-16	medusa-100-19	3.000 mesetas	10 mesetas — Trap	235	289	54	3	4	0	2	2	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-19	medusa-100-21	10 mesetas — Trap	500 mesetas	289	308	19	2	3	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-21	medusa-100-22	500 mesetas	1.000 mesetas	308	324	16	1	1	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-22	medusa-100-24	1.000 mesetas	3.000 mesetas	324	379	55	2	4	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-24	medusa-100-25	3.000 mesetas	2.000 mesetas (posição provável)	379	404	25	1	1	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-25	medusa-100-27	2.000 mesetas (posição provável)	Roginine	404	444	40	2	5	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-27	medusa-100-28	Roginine	10.000 mesetas	444	477	33	1	2	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-28	medusa-100-29	10.000 mesetas	5.000 mesetas	477	486	9	1	1	0	0	0	0	0	0	True	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-29	medusa-100-31	5.000 mesetas	10 mesetas (previstas) — Trap: combate	486	510	24	2	3	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-31	medusa-100-33	10 mesetas (previstas) — Trap: combate	Perolimate	510	526	16	2	4	0	1	1	0	0	0	False	0
+declarado	medusa-100	medusa-temple	medusa-100:1	medusa-100-33	medusa-100-35	Perolimate	10 mesetas	526	544	18	2	3	0	1	1	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-01	abion-100-03	1.000 mesetas	500 mesetas (possível armadilha)	17	63	46	2	4	0	1	1	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-03	abion-100-05	500 mesetas (possível armadilha)	1 meseta (possível armadilha)	63	107	44	2	2	0	1	1	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-05	abion-100-07	1 meseta (possível armadilha)	Roginine	107	131	24	2	2	0	1	1	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-07	abion-100-08	Roginine	Roginine	131	153	22	1	0	0	0	0	0	0	0	True	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-08	abion-100-10	Roginine	1.000 mesetas	153	194	41	2	2	0	1	1	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-10	abion-100-11	1.000 mesetas	Roginine	194	198	4	1	0	0	0	0	0	0	0	True	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-11	abion-100-12	Roginine	1.000 mesetas	198	212	14	1	0	0	0	0	0	0	0	True	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-12	abion-100-17	1.000 mesetas	1.000 mesetas	212	299	87	5	10	0	4	4	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-17	abion-100-18	1.000 mesetas	500 mesetas (possível armadilha)	299	324	25	1	0	0	0	0	0	0	0	True	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-18	abion-100-20	500 mesetas (possível armadilha)	1.000 mesetas	324	362	38	2	2	0	1	1	0	0	0	False	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-20	abion-100-21	1.000 mesetas	2.000 mesetas	362	376	14	1	0	0	0	0	0	0	0	True	0
+declarado	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-21	abion-100-23	2.000 mesetas	3.000 mesetas	376	435	59	2	4	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-002	baya-v103-007	Iron Gloves	Atlas	18	69	51	5	6	0	3	2	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-007	baya-v103-014	Atlas	1.000 mesetas — baú (Trap)	69	162	93	7	13	0	5	4	0	0	0	False	1
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-014	baya-v103-018	1.000 mesetas — baú (Trap)	Difluid	162	178	16	4	3	0	1	1	1	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-018	baya-v103-020	Difluid	5000 mesetas	178	193	15	2	0	0	0	0	1	0	1	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-020	baya-v103-023	5000 mesetas	500 mesetas	193	218	25	3	5	0	2	2	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-023	baya-v103-024	500 mesetas	Monofluid	218	224	6	1	0	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-024	baya-v103-025	Monofluid	Crystal Mail	224	234	10	1	1	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-025	baya-v103-032	Crystal Mail	Ruoginin	234	329	95	7	14	0	4	4	0	0	0	False	1
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-032	baya-v103-034	Ruoginin	1000 mesetas	329	352	23	2	2	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-034	baya-v103-035	1000 mesetas	Ruoginin	352	365	13	1	0	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-035	baya-v103-036	Ruoginin	Crystal Claw	365	378	13	1	0	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-036	baya-v103-038	Crystal Claw	Ruoginin	378	398	20	2	2	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-038	baya-v103-040	Ruoginin	Monofluid	398	437	39	2	2	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-040	baya-v103-043	Monofluid	Monofluid	437	465	28	3	4	0	2	2	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-043	baya-v103-045	Monofluid	Miracle Key	465	487	22	2	2	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-045	baya-v103-050	Miracle Key	Difluid	487	537	50	5	8	0	3	3	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-050	baya-v103-052	Difluid	Monofluid	537	557	20	2	3	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-052	baya-v103-053	Monofluid	Monofluid	557	572	15	1	0	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-053	baya-v103-055	Monofluid	Monofluid	572	589	17	2	2	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-055	baya-v103-057	Monofluid	Atlas	589	608	19	2	3	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-057	baya-v103-059	Atlas	Atlas	608	637	29	2	4	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-059	baya-v103-061	Atlas	Ruoginin	637	681	44	2	3	0	1	1	0	0	0	False	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-061	baya-v103-062	Ruoginin	2000 mesetas	681	698	17	1	0	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-062	baya-v103-063	2000 mesetas	Difluid	698	714	16	1	1	0	0	0	0	0	0	True	0
+declarado	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-063	baya-v103-065	Difluid	Psycho Wand	714	746	32	2	4	0	1	1	0	0	0	False	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-02	air-castle-100-03	Trifluid	Trifluid	2	5	3	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-03	air-castle-100-04	Trifluid	Trifluid	5	8	3	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-04	air-castle-100-05	Trifluid	Trifluid	8	11	3	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-05	air-castle-100-06	Trifluid	Trifluid	11	14	3	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-06	air-castle-100-07	Trifluid	Trifluid	14	17	3	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-07	air-castle-100-08	Trifluid	Trifluid	17	20	3	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-08	air-castle-100-11	Trifluid	Trifluid	20	45	25	4	2	0	1	1	0	0	0	False	1
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-11	air-castle-100-13	Trifluid	Trifluid	45	74	29	2	2	0	1	1	0	0	0	False	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-13	air-castle-100-15	Trifluid	Trifluid	74	122	48	2	2	0	1	1	0	0	0	False	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-15	air-castle-100-16	Trifluid	Trifluid	122	124	2	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-16	air-castle-100-19	Trifluid	Trifluid	124	208	84	3	5	0	2	2	0	0	0	False	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-19	air-castle-100-20	Trifluid	Trifluid	208	210	2	1	0	0	0	0	0	0	0	True	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-20	air-castle-100-22	Trifluid	Trifluid	210	260	50	2	2	0	1	1	0	0	0	False	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-22	air-castle-100-24	Trifluid	Trifluid	260	289	29	2	2	0	1	1	0	0	0	False	0
+declarado	air-castle-100	air-castle	air-castle-100:1	air-castle-100-24	air-castle-100-26	Trifluid	Trifluid	289	327	38	2	2	0	1	1	0	0	0	False	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-02	tajim-100-03	Roginine	Frozhe Crystal	9	32	23	1	1	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-03	tajim-100-04	Frozhe Crystal	Perolimate	32	53	21	1	0	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-04	tajim-100-05	Perolimate	Heal Crystal	53	77	24	1	1	1	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-05	tajim-100-07	Heal Crystal	Roginine	77	102	25	2	3	1	1	1	0	0	0	False	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-07	tajim-100-08	Roginine	Searchlight	102	119	17	1	0	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-08	tajim-100-09	Searchlight	1.000 mesetas — Trap	119	133	14	1	0	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-09	tajim-100-11	1.000 mesetas — Trap	1.000 mesetas — Trap	133	177	44	2	2	0	1	1	0	0	0	False	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-11	tajim-100-12	1.000 mesetas — Trap	5.000 mesetas	177	203	26	1	0	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-12	tajim-100-13	5.000 mesetas	1.000 mesetas	203	221	18	1	0	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-13	tajim-100-14	1.000 mesetas	1.000 mesetas — Trap	221	228	7	1	0	1	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-14	tajim-100-15	1.000 mesetas — Trap	Crystal Rod	228	241	13	1	0	0	0	0	0	0	0	True	0
+declarado	tajim-100	tajim	tajim-100:1	tajim-100-15	tajim-100-16	Crystal Rod	1.000 mesetas — Trap	241	267	26	1	0	1	0	0	0	0	0	True	0
+declarado	caucus-100	caucus	caucus-100:1	caucus-100-03	caucus-100-04	Vulcan Ring — Odin	5.000 mesetas	31	50	19	1	0	1	0	0	0	0	0	True	0
+declarado	tino-100	tino	tino-100:1	tino-100-02	tino-100-04	5.000 mesetas	Europa’s Earrings — Alis	12	32	20	2	0	1	0	0	0	0	0	True	0
+declarado	raquel-100	raquel	raquel-100:1	raquel-100-01	raquel-100-02	5.000 mesetas — baú nº 3	5.000 mesetas — baú nº 4	23	53	30	1	0	0	0	0	0	0	0	True	0
+declarado	raquel-100	raquel	raquel-100:1	raquel-100-02	raquel-100-03	5.000 mesetas — baú nº 4	Lucia’s Mirror — Lutz (baú nº 2)	53	73	20	1	0	1	0	0	0	0	0	True	0
+declarado	raquel-100	raquel	raquel-100:1	raquel-100-03	raquel-100-04	Lucia’s Mirror — Lutz (baú nº 2)	5.000 mesetas — baú nº 1	73	84	11	1	0	1	0	0	0	0	0	True	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-01	corona-tower-100-04	Escaper	10 mesetas	29	59	30	3	2	0	1	1	1	0	0	False	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-04	corona-tower-100-07	10 mesetas	Ruoginin	59	75	16	3	0	0	0	0	2	0	1	True	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-07	corona-tower-100-10	Ruoginin	5.000 mesetas — Trap	75	89	14	3	1	0	0	0	2	0	1	True	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-10	corona-tower-100-13	5.000 mesetas — Trap	Monofluid	89	124	35	3	3	0	1	1	1	0	1	False	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-13	corona-tower-100-14	Monofluid	Perolimate	124	138	14	1	0	0	0	0	0	0	0	True	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-14	corona-tower-100-15	Perolimate	Thick Fur / Toglis Claw (nome a conferir)	138	150	12	1	0	0	0	0	0	0	0	True	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-15	corona-tower-100-16	Thick Fur / Toglis Claw (nome a conferir)	10 mesetas — Trap	150	160	10	1	0	0	0	0	0	0	0	True	0
+declarado	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-16	corona-tower-100-17	10 mesetas — Trap	Golden Tusk	160	168	8	1	0	0	0	0	0	0	0	True	0
+declarado	guaran-100	guaran	guaran-100:1	guaran-100-01	guaran-100-02	10.000 mesetas	Ripper	16	26	10	1	0	0	0	0	0	0	0	True	0
+declarado	guaran-100	guaran	guaran-100:1	guaran-100-02	guaran-100-03	Ripper	5.000 mesetas	26	32	6	1	0	0	0	0	0	0	0	True	0
+declarado	guaran-100	guaran	guaran-100:1	guaran-100-03	guaran-100-05	5.000 mesetas	10.000 mesetas	32	55	23	2	2	0	1	1	0	0	0	False	0
+declarado	guaran-100	guaran	guaran-100:1	guaran-100-05	guaran-100-08	10.000 mesetas	Pale Divinity Key	55	86	31	3	4	0	2	2	0	0	0	False	0
+declarado	guaran-100	guaran	guaran-100:1	guaran-100-08	guaran-100-11	Pale Divinity Key	Laconian Armor — Odin	86	108	22	3	3	0	1	1	1	0	0	False	0
+declarado	iceberg-100	iceberg	iceberg-100:1	iceberg-100-01	iceberg-100-02	Corona Key	Sawcer	16	62	46	1	3	0	0	0	0	0	0	True	0
+estatico	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-02	3.000 mesetas	Leather Loincloth	7	18	11	1	0	0	0	0	0	0	0	True	0
+estatico	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-02	medusa-cave-100-04	Leather Loincloth	Compass	18	56	38	2	0	0	0	0	0	0	0	True	1
+estatico	triada-100	triada	triada-100:1	triada-100-02	triada-100-03	Silver Tusk	Light Cape	14	34	20	1	2	0	0	0	0	0	0	True	0
+estatico	triada-100	triada	triada-100:1	triada-100-03	triada-100-04	Light Cape	4.000 mesetas — Skeletons	34	42	8	1	2	0	0	0	0	0	0	True	0
+estatico	naula-100	naula	naula-100:1	naula-100-03	naula-100-05	4.000 mesetas	Ruoginin / Roginine	14	44	30	2	2	0	1	1	0	0	0	False	0
+estatico	naula-100	naula	naula-100:1	naula-100-05	naula-100-07	Ruoginin / Roginine	Wood Shield	44	81	37	2	2	0	1	1	0	0	0	False	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-02	mahal-100-03	Submachine Gun	1.000 mesetas	24	55	31	1	0	0	0	0	0	0	0	True	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-03	mahal-100-06	1.000 mesetas	2.000 mesetas	55	93	38	3	3	1	2	2	0	0	0	False	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-06	mahal-100-07	2.000 mesetas	5.000 mesetas	93	133	40	1	2	0	0	0	0	0	0	True	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-07	mahal-100-09	5.000 mesetas	Searchlight	133	195	62	2	3	1	1	1	0	0	0	False	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-09	mahal-100-10	Searchlight	2.000 mesetas	195	201	6	1	0	0	0	0	0	0	0	True	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-10	mahal-100-11	2.000 mesetas	Consumível	201	223	22	1	0	0	0	0	0	0	0	True	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-11	mahal-100-12	Consumível	Consumível	223	234	11	1	0	0	0	0	0	0	0	True	0
+estatico	mahal-100	mahal	mahal-100:1	mahal-100-12	mahal-100-13	Consumível	Consumível	234	248	14	1	0	0	0	0	0	0	0	True	0
+estatico	bartevo-100	bartevo	bartevo-100:1	bartevo-100-03	bartevo-100-04	Magnun	4.000 mesetas	46	70	24	1	0	0	0	0	0	0	0	True	0
+estatico	bartevo-100	bartevo	bartevo-100:1	bartevo-100-04	bartevo-100-05	4.000 mesetas	Ceramic Sword	70	101	31	1	0	0	0	0	0	0	0	True	0
+estatico	bartevo-100	bartevo	bartevo-100:1	bartevo-100-05	bartevo-100-06	Ceramic Sword	3.000 mesetas — baú adicional	101	136	35	1	0	0	0	0	0	0	0	True	0
+estatico	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-02	abion-pass-100-03	15.000 mesetas — armadilha	10.000 mesetas — armadilha	12	25	13	1	1	0	0	0	0	0	0	True	0
+estatico	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-03	abion-pass-100-04	10.000 mesetas — armadilha	5.000 mesetas	25	53	28	1	1	0	0	0	0	0	0	True	0
+estatico	casba-100	casba	casba-100:1	casba-100-02	casba-100-05	1.000 mesetas	9.000 mesetas	13	66	53	3	4	1	2	2	0	0	0	False	0
+estatico	casba-100	casba	casba-100:1	casba-100-05	casba-100-06	9.000 mesetas	5.000 mesetas — Trap	66	89	23	1	0	0	0	0	0	0	0	True	0
+estatico	casba-100	casba	casba-100:1	casba-100-06	casba-100-07	5.000 mesetas — Trap	10.000 mesetas	89	119	30	1	0	0	0	0	0	0	0	True	0
+estatico	casba-100	casba	casba-100:1	casba-100-07	casba-100-09	10.000 mesetas	5.000 mesetas	119	155	36	2	2	1	1	1	0	0	0	False	0
+estatico	iala-100	iala	iala-100:1	iala-100-02	iala-100-03	1.000 mesetas	500 mesetas	3	18	15	1	1	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:1	iala-100-03	iala-100-04	500 mesetas	Perolimate	18	45	27	1	1	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:1	iala-100-04	iala-100-05	Perolimate	500 mesetas	45	82	37	1	0	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:1	iala-100-05	iala-100-07	500 mesetas	2.500 mesetas	82	100	18	2	3	0	1	1	0	0	0	False	0
+estatico	iala-100	iala	iala-100:1	iala-100-07	iala-100-08	2.500 mesetas	Perolimate	100	117	17	1	2	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:1	iala-100-08	iala-100-09	Perolimate	Long Mace — Trap	117	131	14	1	1	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:2	iala-100-13	iala-100-15	3.000 mesetas	10.000 mesetas	11	45	34	2	4	0	1	1	0	0	0	False	0
+estatico	iala-100	iala	iala-100:2	iala-100-15	iala-100-16	10.000 mesetas	5.000 mesetas	45	55	10	1	1	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:2	iala-100-16	iala-100-17	5.000 mesetas	2.500 mesetas	55	76	21	1	1	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:2	iala-100-17	iala-100-19	2.500 mesetas	5.000 mesetas — baú com armadilha	76	97	21	2	4	0	1	1	0	0	0	False	0
+estatico	iala-100	iala	iala-100:2	iala-100-19	iala-100-20	5.000 mesetas — baú com armadilha	Search Light	97	129	32	1	2	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:2	iala-100-20	iala-100-21	Search Light	Roginine	129	140	11	1	0	0	0	0	0	0	0	True	0
+estatico	iala-100	iala	iala-100:2	iala-100-21	iala-100-22	Roginine	Perolimate	140	161	21	1	1	0	0	0	0	0	0	True	0
+estatico	drasgow-100	drasgow	drasgow-100:1	drasgow-100-02	drasgow-100-03	5.000 mesetas	20.000 mesetas	11	29	18	1	0	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-02	medusa-100-04	Baú nº 3 — 2.000 mesetas? (não localizado)	Searchlight	14	48	34	2	4	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-04	medusa-100-05	Searchlight	500 mesetas	48	69	21	1	2	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-05	medusa-100-06	500 mesetas	1.000 mesetas	69	72	3	1	0	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-06	medusa-100-07	1.000 mesetas	1.000 mesetas	72	88	16	1	1	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-07	medusa-100-08	1.000 mesetas	Escaper	88	90	2	1	0	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-08	medusa-100-09	Escaper	Roginine	90	109	19	1	1	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-09	medusa-100-11	Roginine	Perolimate	109	162	53	2	4	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-11	medusa-100-13	Perolimate	1.000 mesetas	162	192	30	2	2	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-13	medusa-100-14	1.000 mesetas	Roginine	192	219	27	1	1	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-14	medusa-100-16	Roginine	3.000 mesetas	219	235	16	2	3	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-16	medusa-100-19	3.000 mesetas	10 mesetas — Trap	235	289	54	3	4	0	2	2	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-19	medusa-100-21	10 mesetas — Trap	500 mesetas	289	308	19	2	3	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-21	medusa-100-22	500 mesetas	1.000 mesetas	308	324	16	1	1	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-22	medusa-100-24	1.000 mesetas	3.000 mesetas	324	379	55	2	4	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-24	medusa-100-25	3.000 mesetas	2.000 mesetas (posição provável)	379	404	25	1	1	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-25	medusa-100-27	2.000 mesetas (posição provável)	Roginine	404	444	40	2	5	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-27	medusa-100-28	Roginine	10.000 mesetas	444	477	33	1	2	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-28	medusa-100-29	10.000 mesetas	5.000 mesetas	477	486	9	1	1	0	0	0	0	0	0	True	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-29	medusa-100-31	5.000 mesetas	10 mesetas (previstas) — Trap: combate	486	510	24	2	3	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-31	medusa-100-33	10 mesetas (previstas) — Trap: combate	Perolimate	510	526	16	2	4	0	1	1	0	0	0	False	0
+estatico	medusa-100	medusa-temple	medusa-100:1	medusa-100-33	medusa-100-35	Perolimate	10 mesetas	526	544	18	2	3	0	1	1	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-01	abion-100-03	1.000 mesetas	500 mesetas (possível armadilha)	17	63	46	2	4	0	1	1	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-03	abion-100-05	500 mesetas (possível armadilha)	1 meseta (possível armadilha)	63	107	44	2	2	0	1	1	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-05	abion-100-07	1 meseta (possível armadilha)	Roginine	107	131	24	2	2	0	1	1	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-07	abion-100-08	Roginine	Roginine	131	153	22	1	0	0	0	0	0	0	0	True	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-08	abion-100-10	Roginine	1.000 mesetas	153	194	41	2	2	0	1	1	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-10	abion-100-11	1.000 mesetas	Roginine	194	198	4	1	0	0	0	0	0	0	0	True	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-11	abion-100-12	Roginine	1.000 mesetas	198	212	14	1	0	0	0	0	0	0	0	True	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-12	abion-100-17	1.000 mesetas	1.000 mesetas	212	299	87	5	10	0	4	4	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-17	abion-100-18	1.000 mesetas	500 mesetas (possível armadilha)	299	324	25	1	0	0	0	0	0	0	0	True	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-18	abion-100-20	500 mesetas (possível armadilha)	1.000 mesetas	324	362	38	2	2	0	1	1	0	0	0	False	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-20	abion-100-21	1.000 mesetas	2.000 mesetas	362	376	14	1	0	0	0	0	0	0	0	True	0
+estatico	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-21	abion-100-23	2.000 mesetas	3.000 mesetas	376	435	59	2	4	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-002	baya-v103-007	Iron Gloves	Atlas	18	69	51	5	6	0	3	2	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-007	baya-v103-014	Atlas	1.000 mesetas — baú (Trap)	69	162	93	7	13	0	5	4	0	0	0	False	1
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-014	baya-v103-018	1.000 mesetas — baú (Trap)	Difluid	162	178	16	4	3	0	1	1	1	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-018	baya-v103-020	Difluid	5000 mesetas	178	193	15	2	0	0	0	0	1	0	1	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-020	baya-v103-023	5000 mesetas	500 mesetas	193	218	25	3	5	0	2	2	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-023	baya-v103-024	500 mesetas	Monofluid	218	224	6	1	0	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-024	baya-v103-025	Monofluid	Crystal Mail	224	234	10	1	1	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-025	baya-v103-032	Crystal Mail	Ruoginin	234	329	95	7	14	0	4	4	0	0	0	False	1
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-032	baya-v103-034	Ruoginin	1000 mesetas	329	352	23	2	2	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-034	baya-v103-035	1000 mesetas	Ruoginin	352	365	13	1	0	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-035	baya-v103-036	Ruoginin	Crystal Claw	365	378	13	1	0	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-036	baya-v103-038	Crystal Claw	Ruoginin	378	398	20	2	2	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-038	baya-v103-040	Ruoginin	Monofluid	398	437	39	2	2	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-040	baya-v103-043	Monofluid	Monofluid	437	465	28	3	4	0	2	2	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-043	baya-v103-045	Monofluid	Miracle Key	465	487	22	2	2	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-045	baya-v103-050	Miracle Key	Difluid	487	537	50	5	8	0	3	3	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-050	baya-v103-052	Difluid	Monofluid	537	557	20	2	3	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-052	baya-v103-053	Monofluid	Monofluid	557	572	15	1	0	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-053	baya-v103-055	Monofluid	Monofluid	572	589	17	2	2	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-055	baya-v103-057	Monofluid	Atlas	589	608	19	2	3	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-057	baya-v103-059	Atlas	Atlas	608	637	29	2	4	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-059	baya-v103-061	Atlas	Ruoginin	637	681	44	2	3	0	1	1	0	0	0	False	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-061	baya-v103-062	Ruoginin	2000 mesetas	681	698	17	1	0	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-062	baya-v103-063	2000 mesetas	Difluid	698	714	16	1	1	0	0	0	0	0	0	True	0
+estatico	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-063	baya-v103-065	Difluid	Psycho Wand	714	746	32	2	4	0	1	1	0	0	0	False	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-02	air-castle-100-03	Trifluid	Trifluid	2	5	3	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-03	air-castle-100-04	Trifluid	Trifluid	5	8	3	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-04	air-castle-100-05	Trifluid	Trifluid	8	11	3	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-05	air-castle-100-06	Trifluid	Trifluid	11	14	3	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-06	air-castle-100-07	Trifluid	Trifluid	14	17	3	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-07	air-castle-100-08	Trifluid	Trifluid	17	20	3	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-08	air-castle-100-11	Trifluid	Trifluid	20	45	25	4	2	0	1	1	0	0	0	False	1
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-11	air-castle-100-13	Trifluid	Trifluid	45	74	29	2	2	0	1	1	0	0	0	False	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-13	air-castle-100-15	Trifluid	Trifluid	74	122	48	2	2	0	1	1	0	0	0	False	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-15	air-castle-100-16	Trifluid	Trifluid	122	124	2	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-16	air-castle-100-19	Trifluid	Trifluid	124	208	84	3	5	0	2	2	0	0	0	False	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-19	air-castle-100-20	Trifluid	Trifluid	208	210	2	1	0	0	0	0	0	0	0	True	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-20	air-castle-100-22	Trifluid	Trifluid	210	260	50	2	2	0	1	1	0	0	0	False	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-22	air-castle-100-24	Trifluid	Trifluid	260	289	29	2	2	0	1	1	0	0	0	False	0
+estatico	air-castle-100	air-castle	air-castle-100:1	air-castle-100-24	air-castle-100-26	Trifluid	Trifluid	289	327	38	2	2	0	1	1	0	0	0	False	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-02	tajim-100-03	Roginine	Frozhe Crystal	9	32	23	1	1	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-03	tajim-100-04	Frozhe Crystal	Perolimate	32	53	21	1	0	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-04	tajim-100-05	Perolimate	Heal Crystal	53	77	24	1	1	1	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-05	tajim-100-07	Heal Crystal	Roginine	77	102	25	2	3	1	1	1	0	0	0	False	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-07	tajim-100-08	Roginine	Searchlight	102	119	17	1	0	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-08	tajim-100-09	Searchlight	1.000 mesetas — Trap	119	133	14	1	0	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-09	tajim-100-11	1.000 mesetas — Trap	1.000 mesetas — Trap	133	177	44	2	2	0	1	1	0	0	0	False	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-11	tajim-100-12	1.000 mesetas — Trap	5.000 mesetas	177	203	26	1	0	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-12	tajim-100-13	5.000 mesetas	1.000 mesetas	203	221	18	1	0	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-13	tajim-100-14	1.000 mesetas	1.000 mesetas — Trap	221	228	7	1	0	1	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-14	tajim-100-15	1.000 mesetas — Trap	Crystal Rod	228	241	13	1	0	0	0	0	0	0	0	True	0
+estatico	tajim-100	tajim	tajim-100:1	tajim-100-15	tajim-100-16	Crystal Rod	1.000 mesetas — Trap	241	267	26	1	0	1	0	0	0	0	0	True	0
+estatico	caucus-100	caucus	caucus-100:1	caucus-100-03	caucus-100-04	Vulcan Ring — Odin	5.000 mesetas	31	50	19	1	0	1	0	0	0	0	0	True	0
+estatico	tino-100	tino	tino-100:1	tino-100-02	tino-100-04	5.000 mesetas	Europa’s Earrings — Alis	12	32	20	2	0	1	0	0	0	0	0	True	0
+estatico	raquel-100	raquel	raquel-100:1	raquel-100-01	raquel-100-02	5.000 mesetas — baú nº 3	5.000 mesetas — baú nº 4	23	53	30	1	0	0	0	0	0	0	0	True	0
+estatico	raquel-100	raquel	raquel-100:1	raquel-100-02	raquel-100-03	5.000 mesetas — baú nº 4	Lucia’s Mirror — Lutz (baú nº 2)	53	73	20	1	0	1	0	0	0	0	0	True	0
+estatico	raquel-100	raquel	raquel-100:1	raquel-100-03	raquel-100-04	Lucia’s Mirror — Lutz (baú nº 2)	5.000 mesetas — baú nº 1	73	84	11	1	0	1	0	0	0	0	0	True	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-01	corona-tower-100-04	Escaper	10 mesetas	29	59	30	3	2	0	1	1	1	0	0	False	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-04	corona-tower-100-07	10 mesetas	Ruoginin	59	75	16	3	0	0	0	0	2	0	1	True	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-07	corona-tower-100-10	Ruoginin	5.000 mesetas — Trap	75	89	14	3	1	0	0	0	2	0	1	True	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-10	corona-tower-100-13	5.000 mesetas — Trap	Monofluid	89	124	35	3	3	0	1	1	1	0	1	False	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-13	corona-tower-100-14	Monofluid	Perolimate	124	138	14	1	0	0	0	0	0	0	0	True	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-14	corona-tower-100-15	Perolimate	Thick Fur / Toglis Claw (nome a conferir)	138	150	12	1	0	0	0	0	0	0	0	True	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-15	corona-tower-100-16	Thick Fur / Toglis Claw (nome a conferir)	10 mesetas — Trap	150	160	10	1	0	0	0	0	0	0	0	True	0
+estatico	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-16	corona-tower-100-17	10 mesetas — Trap	Golden Tusk	160	168	8	1	0	0	0	0	0	0	0	True	0
+estatico	guaran-100	guaran	guaran-100:1	guaran-100-01	guaran-100-02	10.000 mesetas	Ripper	16	26	10	1	0	0	0	0	0	0	0	True	0
+estatico	guaran-100	guaran	guaran-100:1	guaran-100-02	guaran-100-03	Ripper	5.000 mesetas	26	32	6	1	0	0	0	0	0	0	0	True	0
+estatico	guaran-100	guaran	guaran-100:1	guaran-100-03	guaran-100-05	5.000 mesetas	10.000 mesetas	32	55	23	2	2	0	1	1	0	0	0	False	0
+estatico	guaran-100	guaran	guaran-100:1	guaran-100-05	guaran-100-08	10.000 mesetas	Pale Divinity Key	55	86	31	3	4	0	2	2	0	0	0	False	0
+estatico	guaran-100	guaran	guaran-100:1	guaran-100-08	guaran-100-11	Pale Divinity Key	Laconian Armor — Odin	86	108	22	3	3	0	1	1	1	0	0	False	0
+estatico	iceberg-100	iceberg	iceberg-100:1	iceberg-100-01	iceberg-100-02	Corona Key	Sawcer	16	62	46	1	3	0	0	0	0	0	0	True	0
+sem_protecao	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-02	3.000 mesetas	Leather Loincloth	7	18	11	1	0	0	0	0	0	0	0	True	0
+sem_protecao	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-02	medusa-cave-100-04	Leather Loincloth	Compass	18	56	38	2	0	0	0	0	0	0	0	True	1
+sem_protecao	triada-100	triada	triada-100:1	triada-100-02	triada-100-03	Silver Tusk	Light Cape	14	34	20	1	2	0	0	0	0	0	0	True	0
+sem_protecao	triada-100	triada	triada-100:1	triada-100-03	triada-100-04	Light Cape	4.000 mesetas — Skeletons	34	42	8	1	2	0	0	0	0	0	0	True	0
+sem_protecao	naula-100	naula	naula-100:1	naula-100-03	naula-100-05	4.000 mesetas	Ruoginin / Roginine	14	44	30	2	2	0	1	1	0	0	0	False	0
+sem_protecao	naula-100	naula	naula-100:1	naula-100-05	naula-100-07	Ruoginin / Roginine	Wood Shield	44	81	37	2	2	0	1	1	0	0	0	False	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-02	mahal-100-03	Submachine Gun	1.000 mesetas	24	55	31	1	0	0	0	0	0	0	0	True	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-03	mahal-100-06	1.000 mesetas	2.000 mesetas	55	93	38	3	3	1	2	2	0	0	0	False	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-06	mahal-100-07	2.000 mesetas	5.000 mesetas	93	133	40	1	2	0	0	0	0	0	0	True	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-07	mahal-100-09	5.000 mesetas	Searchlight	133	195	62	2	3	1	1	1	0	0	0	False	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-09	mahal-100-10	Searchlight	2.000 mesetas	195	201	6	1	0	0	0	0	0	0	0	True	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-10	mahal-100-11	2.000 mesetas	Consumível	201	223	22	1	0	0	0	0	0	0	0	True	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-11	mahal-100-12	Consumível	Consumível	223	234	11	1	0	0	0	0	0	0	0	True	0
+sem_protecao	mahal-100	mahal	mahal-100:1	mahal-100-12	mahal-100-13	Consumível	Consumível	234	248	14	1	0	0	0	0	0	0	0	True	0
+sem_protecao	bartevo-100	bartevo	bartevo-100:1	bartevo-100-03	bartevo-100-04	Magnun	4.000 mesetas	46	70	24	1	0	0	0	0	0	0	0	True	0
+sem_protecao	bartevo-100	bartevo	bartevo-100:1	bartevo-100-04	bartevo-100-05	4.000 mesetas	Ceramic Sword	70	101	31	1	0	0	0	0	0	0	0	True	0
+sem_protecao	bartevo-100	bartevo	bartevo-100:1	bartevo-100-05	bartevo-100-06	Ceramic Sword	3.000 mesetas — baú adicional	101	136	35	1	0	0	0	0	0	0	0	True	0
+sem_protecao	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-02	abion-pass-100-03	15.000 mesetas — armadilha	10.000 mesetas — armadilha	12	25	13	1	1	0	0	0	0	0	0	True	0
+sem_protecao	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-03	abion-pass-100-04	10.000 mesetas — armadilha	5.000 mesetas	25	53	28	1	1	0	0	0	0	0	0	True	0
+sem_protecao	casba-100	casba	casba-100:1	casba-100-02	casba-100-05	1.000 mesetas	9.000 mesetas	13	66	53	3	4	1	2	2	0	0	0	False	0
+sem_protecao	casba-100	casba	casba-100:1	casba-100-05	casba-100-06	9.000 mesetas	5.000 mesetas — Trap	66	89	23	1	0	0	0	0	0	0	0	True	0
+sem_protecao	casba-100	casba	casba-100:1	casba-100-06	casba-100-07	5.000 mesetas — Trap	10.000 mesetas	89	119	30	1	0	0	0	0	0	0	0	True	0
+sem_protecao	casba-100	casba	casba-100:1	casba-100-07	casba-100-09	10.000 mesetas	5.000 mesetas	119	155	36	2	2	1	1	1	0	0	0	False	0
+sem_protecao	iala-100	iala	iala-100:1	iala-100-02	iala-100-03	1.000 mesetas	500 mesetas	3	18	15	1	1	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:1	iala-100-03	iala-100-04	500 mesetas	Perolimate	18	45	27	1	1	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:1	iala-100-04	iala-100-05	Perolimate	500 mesetas	45	82	37	1	0	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:1	iala-100-05	iala-100-07	500 mesetas	2.500 mesetas	82	100	18	2	3	0	1	1	0	0	0	False	0
+sem_protecao	iala-100	iala	iala-100:1	iala-100-07	iala-100-08	2.500 mesetas	Perolimate	100	117	17	1	2	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:1	iala-100-08	iala-100-09	Perolimate	Long Mace — Trap	117	131	14	1	1	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-13	iala-100-15	3.000 mesetas	10.000 mesetas	11	45	34	2	4	0	1	1	0	0	0	False	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-15	iala-100-16	10.000 mesetas	5.000 mesetas	45	55	10	1	1	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-16	iala-100-17	5.000 mesetas	2.500 mesetas	55	76	21	1	1	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-17	iala-100-19	2.500 mesetas	5.000 mesetas — baú com armadilha	76	97	21	2	4	0	1	1	0	0	0	False	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-19	iala-100-20	5.000 mesetas — baú com armadilha	Search Light	97	129	32	1	2	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-20	iala-100-21	Search Light	Roginine	129	140	11	1	0	0	0	0	0	0	0	True	0
+sem_protecao	iala-100	iala	iala-100:2	iala-100-21	iala-100-22	Roginine	Perolimate	140	161	21	1	1	0	0	0	0	0	0	True	0
+sem_protecao	drasgow-100	drasgow	drasgow-100:1	drasgow-100-02	drasgow-100-03	5.000 mesetas	20.000 mesetas	11	29	18	1	0	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-02	medusa-100-04	Baú nº 3 — 2.000 mesetas? (não localizado)	Searchlight	14	48	34	2	4	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-04	medusa-100-05	Searchlight	500 mesetas	48	69	21	1	2	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-05	medusa-100-06	500 mesetas	1.000 mesetas	69	72	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-06	medusa-100-07	1.000 mesetas	1.000 mesetas	72	88	16	1	1	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-07	medusa-100-08	1.000 mesetas	Escaper	88	90	2	1	0	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-08	medusa-100-09	Escaper	Roginine	90	109	19	1	1	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-09	medusa-100-11	Roginine	Perolimate	109	162	53	2	4	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-11	medusa-100-13	Perolimate	1.000 mesetas	162	192	30	2	2	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-13	medusa-100-14	1.000 mesetas	Roginine	192	219	27	1	1	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-14	medusa-100-16	Roginine	3.000 mesetas	219	235	16	2	3	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-16	medusa-100-19	3.000 mesetas	10 mesetas — Trap	235	289	54	3	4	0	2	2	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-19	medusa-100-21	10 mesetas — Trap	500 mesetas	289	308	19	2	3	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-21	medusa-100-22	500 mesetas	1.000 mesetas	308	324	16	1	1	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-22	medusa-100-24	1.000 mesetas	3.000 mesetas	324	379	55	2	4	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-24	medusa-100-25	3.000 mesetas	2.000 mesetas (posição provável)	379	404	25	1	1	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-25	medusa-100-27	2.000 mesetas (posição provável)	Roginine	404	444	40	2	5	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-27	medusa-100-28	Roginine	10.000 mesetas	444	477	33	1	2	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-28	medusa-100-29	10.000 mesetas	5.000 mesetas	477	486	9	1	1	0	0	0	0	0	0	True	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-29	medusa-100-31	5.000 mesetas	10 mesetas (previstas) — Trap: combate	486	510	24	2	3	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-31	medusa-100-33	10 mesetas (previstas) — Trap: combate	Perolimate	510	526	16	2	4	0	1	1	0	0	0	False	0
+sem_protecao	medusa-100	medusa-temple	medusa-100:1	medusa-100-33	medusa-100-35	Perolimate	10 mesetas	526	544	18	2	3	0	1	1	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-01	abion-100-03	1.000 mesetas	500 mesetas (possível armadilha)	17	63	46	2	4	0	1	1	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-03	abion-100-05	500 mesetas (possível armadilha)	1 meseta (possível armadilha)	63	107	44	2	2	0	1	1	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-05	abion-100-07	1 meseta (possível armadilha)	Roginine	107	131	24	2	2	0	1	1	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-07	abion-100-08	Roginine	Roginine	131	153	22	1	0	0	0	0	0	0	0	True	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-08	abion-100-10	Roginine	1.000 mesetas	153	194	41	2	2	0	1	1	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-10	abion-100-11	1.000 mesetas	Roginine	194	198	4	1	0	0	0	0	0	0	0	True	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-11	abion-100-12	Roginine	1.000 mesetas	198	212	14	1	0	0	0	0	0	0	0	True	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-12	abion-100-17	1.000 mesetas	1.000 mesetas	212	299	87	5	10	0	4	4	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-17	abion-100-18	1.000 mesetas	500 mesetas (possível armadilha)	299	324	25	1	0	0	0	0	0	0	0	True	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-18	abion-100-20	500 mesetas (possível armadilha)	1.000 mesetas	324	362	38	2	2	0	1	1	0	0	0	False	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-20	abion-100-21	1.000 mesetas	2.000 mesetas	362	376	14	1	0	0	0	0	0	0	0	True	0
+sem_protecao	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-21	abion-100-23	2.000 mesetas	3.000 mesetas	376	435	59	2	4	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-002	baya-v103-007	Iron Gloves	Atlas	18	69	51	5	6	0	3	2	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-007	baya-v103-014	Atlas	1.000 mesetas — baú (Trap)	69	162	93	7	13	0	5	4	0	0	0	False	1
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-020	baya-v103-023	5000 mesetas	500 mesetas	10	35	25	3	5	0	2	2	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-023	baya-v103-024	500 mesetas	Monofluid	35	41	6	1	0	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-024	baya-v103-025	Monofluid	Crystal Mail	41	51	10	1	1	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-025	baya-v103-032	Crystal Mail	Ruoginin	51	146	95	7	14	0	4	4	0	0	0	False	1
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-032	baya-v103-034	Ruoginin	1000 mesetas	146	169	23	2	2	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-034	baya-v103-035	1000 mesetas	Ruoginin	169	182	13	1	0	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-035	baya-v103-036	Ruoginin	Crystal Claw	182	195	13	1	0	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-036	baya-v103-038	Crystal Claw	Ruoginin	195	215	20	2	2	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-038	baya-v103-040	Ruoginin	Monofluid	215	254	39	2	2	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-040	baya-v103-043	Monofluid	Monofluid	254	282	28	3	4	0	2	2	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-043	baya-v103-045	Monofluid	Miracle Key	282	304	22	2	2	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-045	baya-v103-050	Miracle Key	Difluid	304	354	50	5	8	0	3	3	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-050	baya-v103-052	Difluid	Monofluid	354	374	20	2	3	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-052	baya-v103-053	Monofluid	Monofluid	374	389	15	1	0	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-053	baya-v103-055	Monofluid	Monofluid	389	406	17	2	2	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-055	baya-v103-057	Monofluid	Atlas	406	425	19	2	3	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-057	baya-v103-059	Atlas	Atlas	425	454	29	2	4	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-059	baya-v103-061	Atlas	Ruoginin	454	498	44	2	3	0	1	1	0	0	0	False	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-061	baya-v103-062	Ruoginin	2000 mesetas	498	515	17	1	0	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-062	baya-v103-063	2000 mesetas	Difluid	515	531	16	1	1	0	0	0	0	0	0	True	0
+sem_protecao	baya-100-v103	baya-tower	baya-100-v103:2	baya-v103-063	baya-v103-065	Difluid	Psycho Wand	531	563	32	2	4	0	1	1	0	0	0	False	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-02	air-castle-100-03	Trifluid	Trifluid	2	5	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-03	air-castle-100-04	Trifluid	Trifluid	5	8	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-04	air-castle-100-05	Trifluid	Trifluid	8	11	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-05	air-castle-100-06	Trifluid	Trifluid	11	14	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-06	air-castle-100-07	Trifluid	Trifluid	14	17	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-07	air-castle-100-08	Trifluid	Trifluid	17	20	3	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-08	air-castle-100-11	Trifluid	Trifluid	20	45	25	4	2	0	1	1	0	0	0	False	1
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-11	air-castle-100-13	Trifluid	Trifluid	45	74	29	2	2	0	1	1	0	0	0	False	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-13	air-castle-100-15	Trifluid	Trifluid	74	122	48	2	2	0	1	1	0	0	0	False	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-15	air-castle-100-16	Trifluid	Trifluid	122	124	2	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-16	air-castle-100-19	Trifluid	Trifluid	124	208	84	3	5	0	2	2	0	0	0	False	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-19	air-castle-100-20	Trifluid	Trifluid	208	210	2	1	0	0	0	0	0	0	0	True	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-20	air-castle-100-22	Trifluid	Trifluid	210	260	50	2	2	0	1	1	0	0	0	False	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-22	air-castle-100-24	Trifluid	Trifluid	260	289	29	2	2	0	1	1	0	0	0	False	0
+sem_protecao	air-castle-100	air-castle	air-castle-100:1	air-castle-100-24	air-castle-100-26	Trifluid	Trifluid	289	327	38	2	2	0	1	1	0	0	0	False	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-02	tajim-100-03	Roginine	Frozhe Crystal	9	32	23	1	1	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-03	tajim-100-04	Frozhe Crystal	Perolimate	32	53	21	1	0	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-04	tajim-100-05	Perolimate	Heal Crystal	53	77	24	1	1	1	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-05	tajim-100-07	Heal Crystal	Roginine	77	102	25	2	3	1	1	1	0	0	0	False	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-07	tajim-100-08	Roginine	Searchlight	102	119	17	1	0	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-08	tajim-100-09	Searchlight	1.000 mesetas — Trap	119	133	14	1	0	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-09	tajim-100-11	1.000 mesetas — Trap	1.000 mesetas — Trap	133	177	44	2	2	0	1	1	0	0	0	False	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-11	tajim-100-12	1.000 mesetas — Trap	5.000 mesetas	177	203	26	1	0	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-12	tajim-100-13	5.000 mesetas	1.000 mesetas	203	221	18	1	0	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-13	tajim-100-14	1.000 mesetas	1.000 mesetas — Trap	221	228	7	1	0	1	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-14	tajim-100-15	1.000 mesetas — Trap	Crystal Rod	228	241	13	1	0	0	0	0	0	0	0	True	0
+sem_protecao	tajim-100	tajim	tajim-100:1	tajim-100-15	tajim-100-16	Crystal Rod	1.000 mesetas — Trap	241	267	26	1	0	1	0	0	0	0	0	True	0
+sem_protecao	caucus-100	caucus	caucus-100:1	caucus-100-03	caucus-100-04	Vulcan Ring — Odin	5.000 mesetas	31	50	19	1	0	1	0	0	0	0	0	True	0
+sem_protecao	tino-100	tino	tino-100:1	tino-100-02	tino-100-04	5.000 mesetas	Europa’s Earrings — Alis	12	32	20	2	0	1	0	0	0	0	0	True	0
+sem_protecao	raquel-100	raquel	raquel-100:1	raquel-100-01	raquel-100-02	5.000 mesetas — baú nº 3	5.000 mesetas — baú nº 4	23	53	30	1	0	0	0	0	0	0	0	True	0
+sem_protecao	raquel-100	raquel	raquel-100:1	raquel-100-02	raquel-100-03	5.000 mesetas — baú nº 4	Lucia’s Mirror — Lutz (baú nº 2)	53	73	20	1	0	1	0	0	0	0	0	True	0
+sem_protecao	raquel-100	raquel	raquel-100:1	raquel-100-03	raquel-100-04	Lucia’s Mirror — Lutz (baú nº 2)	5.000 mesetas — baú nº 1	73	84	11	1	0	1	0	0	0	0	0	True	0
+sem_protecao	corona-tower-100	corona-tower	corona-tower-100:5	corona-tower-100-13	corona-tower-100-14	Monofluid	Perolimate	13	27	14	1	0	0	0	0	0	0	0	True	0
+sem_protecao	corona-tower-100	corona-tower	corona-tower-100:5	corona-tower-100-14	corona-tower-100-15	Perolimate	Thick Fur / Toglis Claw (nome a conferir)	27	39	12	1	0	0	0	0	0	0	0	True	0
+sem_protecao	corona-tower-100	corona-tower	corona-tower-100:5	corona-tower-100-15	corona-tower-100-16	Thick Fur / Toglis Claw (nome a conferir)	10 mesetas — Trap	39	49	10	1	0	0	0	0	0	0	0	True	0
+sem_protecao	corona-tower-100	corona-tower	corona-tower-100:5	corona-tower-100-16	corona-tower-100-17	10 mesetas — Trap	Golden Tusk	49	57	8	1	0	0	0	0	0	0	0	True	0
+sem_protecao	guaran-100	guaran	guaran-100:1	guaran-100-01	guaran-100-02	10.000 mesetas	Ripper	16	26	10	1	0	0	0	0	0	0	0	True	0
+sem_protecao	guaran-100	guaran	guaran-100:1	guaran-100-02	guaran-100-03	Ripper	5.000 mesetas	26	32	6	1	0	0	0	0	0	0	0	True	0
+sem_protecao	guaran-100	guaran	guaran-100:1	guaran-100-03	guaran-100-05	5.000 mesetas	10.000 mesetas	32	55	23	2	2	0	1	1	0	0	0	False	0
+sem_protecao	guaran-100	guaran	guaran-100:1	guaran-100-05	guaran-100-08	10.000 mesetas	Pale Divinity Key	55	86	31	3	4	0	2	2	0	0	0	False	0
+sem_protecao	iceberg-100	iceberg	iceberg-100:1	iceberg-100-01	iceberg-100-02	Corona Key	Sawcer	16	62	46	1	3	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-02	3.000 mesetas	Leather Loincloth	7	18	11	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-02	medusa-cave-100-04	Leather Loincloth	Compass	18	56	38	2	0	0	0	0	0	0	0	True	1
+marcadores_ref	triada-100	triada	triada-100:1	triada-100-02	triada-100-03	Silver Tusk	Light Cape	14	34	20	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	triada-100	triada	triada-100:1	triada-100-03	triada-100-04	Light Cape	4.000 mesetas — Skeletons	34	42	8	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	naula-100	naula	naula-100:1	naula-100-03	naula-100-05	4.000 mesetas	Ruoginin / Roginine	14	44	30	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	naula-100	naula	naula-100:1	naula-100-05	naula-100-07	Ruoginin / Roginine	Wood Shield	44	81	37	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-02	mahal-100-03	Submachine Gun	1.000 mesetas	24	55	31	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-03	mahal-100-06	1.000 mesetas	2.000 mesetas	55	93	38	3	3	1	2	2	0	0	0	False	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-06	mahal-100-07	2.000 mesetas	5.000 mesetas	93	133	40	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-07	mahal-100-09	5.000 mesetas	Searchlight	133	195	62	2	3	1	1	1	0	0	0	False	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-09	mahal-100-10	Searchlight	2.000 mesetas	195	201	6	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-10	mahal-100-11	2.000 mesetas	Consumível	201	223	22	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-11	mahal-100-12	Consumível	Consumível	223	234	11	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	mahal-100	mahal	mahal-100:1	mahal-100-12	mahal-100-13	Consumível	Consumível	234	248	14	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	bartevo-100	bartevo	bartevo-100:1	bartevo-100-03	bartevo-100-04	Magnun	4.000 mesetas	46	70	24	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	bartevo-100	bartevo	bartevo-100:1	bartevo-100-04	bartevo-100-05	4.000 mesetas	Ceramic Sword	70	101	31	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	bartevo-100	bartevo	bartevo-100:1	bartevo-100-05	bartevo-100-06	Ceramic Sword	3.000 mesetas — baú adicional	101	136	35	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-02	abion-pass-100-03	15.000 mesetas — armadilha	10.000 mesetas — armadilha	12	25	13	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-03	abion-pass-100-04	10.000 mesetas — armadilha	5.000 mesetas	25	53	28	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	casba-100	casba	casba-100:1	casba-100-02	casba-100-05	1.000 mesetas	9.000 mesetas	13	66	53	3	4	1	2	2	0	0	0	False	0
+marcadores_ref	casba-100	casba	casba-100:1	casba-100-05	casba-100-06	9.000 mesetas	5.000 mesetas — Trap	66	89	23	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	casba-100	casba	casba-100:1	casba-100-06	casba-100-07	5.000 mesetas — Trap	10.000 mesetas	89	119	30	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	casba-100	casba	casba-100:1	casba-100-07	casba-100-09	10.000 mesetas	5.000 mesetas	119	155	36	2	2	1	1	1	0	0	0	False	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-02	iala-100-03	1.000 mesetas	500 mesetas	3	18	15	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-03	iala-100-04	500 mesetas	Perolimate	18	45	27	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-04	iala-100-05	Perolimate	500 mesetas	45	82	37	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-05	iala-100-07	500 mesetas	2.500 mesetas	82	100	18	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-07	iala-100-08	2.500 mesetas	Perolimate	100	117	17	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-08	iala-100-09	Perolimate	Long Mace — Trap	117	131	14	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-09	iala-100-11	Long Mace — Trap	10.000 mesetas — Trap	131	156	25	2	1	0	0	0	1	1	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-11	iala-100-13	10.000 mesetas — Trap	3.000 mesetas	156	169	13	2	0	0	0	0	1	1	1	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-13	iala-100-15	3.000 mesetas	10.000 mesetas	169	203	34	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-15	iala-100-16	10.000 mesetas	5.000 mesetas	203	213	10	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-16	iala-100-17	5.000 mesetas	2.500 mesetas	213	234	21	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-17	iala-100-19	2.500 mesetas	5.000 mesetas — baú com armadilha	234	255	21	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-19	iala-100-20	5.000 mesetas — baú com armadilha	Search Light	255	287	32	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-20	iala-100-21	Search Light	Roginine	287	298	11	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	iala-100	iala	iala-100:1	iala-100-21	iala-100-22	Roginine	Perolimate	298	319	21	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	drasgow-100	drasgow	drasgow-100:1	drasgow-100-02	drasgow-100-03	5.000 mesetas	20.000 mesetas	11	29	18	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-04	medusa-100-05	Searchlight	500 mesetas	48	69	21	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-05	medusa-100-06	500 mesetas	1.000 mesetas	69	72	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-06	medusa-100-07	1.000 mesetas	1.000 mesetas	72	88	16	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-07	medusa-100-08	1.000 mesetas	Escaper	88	90	2	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-08	medusa-100-09	Escaper	Roginine	90	109	19	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-09	medusa-100-11	Roginine	Perolimate	109	162	53	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-11	medusa-100-13	Perolimate	1.000 mesetas	162	192	30	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-13	medusa-100-14	1.000 mesetas	Roginine	192	219	27	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-14	medusa-100-16	Roginine	3.000 mesetas	219	235	16	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-16	medusa-100-19	3.000 mesetas	10 mesetas — Trap	235	289	54	3	4	0	2	2	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-19	medusa-100-21	10 mesetas — Trap	500 mesetas	289	308	19	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-21	medusa-100-22	500 mesetas	1.000 mesetas	308	324	16	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-22	medusa-100-24	1.000 mesetas	3.000 mesetas	324	379	55	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-24	medusa-100-25	3.000 mesetas	2.000 mesetas (posição provável)	379	404	25	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-25	medusa-100-27	2.000 mesetas (posição provável)	Roginine	404	444	40	2	5	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-27	medusa-100-28	Roginine	10.000 mesetas	444	477	33	1	2	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-28	medusa-100-29	10.000 mesetas	5.000 mesetas	477	486	9	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-29	medusa-100-31	5.000 mesetas	10 mesetas (previstas) — Trap: combate	486	510	24	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-31	medusa-100-33	10 mesetas (previstas) — Trap: combate	Perolimate	510	526	16	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	medusa-100	medusa-temple	medusa-100:1	medusa-100-33	medusa-100-35	Perolimate	10 mesetas	526	544	18	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-01	abion-100-03	1.000 mesetas	500 mesetas (possível armadilha)	17	63	46	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-03	abion-100-05	500 mesetas (possível armadilha)	1 meseta (possível armadilha)	63	107	44	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-05	abion-100-07	1 meseta (possível armadilha)	Roginine	107	131	24	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-07	abion-100-08	Roginine	Roginine	131	153	22	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-08	abion-100-10	Roginine	1.000 mesetas	153	194	41	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-10	abion-100-11	1.000 mesetas	Roginine	194	198	4	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-11	abion-100-12	Roginine	1.000 mesetas	198	212	14	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-12	abion-100-17	1.000 mesetas	1.000 mesetas	212	299	87	5	10	0	4	4	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-17	abion-100-18	1.000 mesetas	500 mesetas (possível armadilha)	299	324	25	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-18	abion-100-20	500 mesetas (possível armadilha)	1.000 mesetas	324	362	38	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-20	abion-100-21	1.000 mesetas	2.000 mesetas	362	376	14	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-21	abion-100-23	2.000 mesetas	3.000 mesetas	376	435	59	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-002	baya-v103-007	Iron Gloves	Atlas	18	69	51	5	6	0	3	2	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-007	baya-v103-014	Atlas	1.000 mesetas — baú (Trap)	69	162	93	7	13	0	5	4	0	0	0	False	1
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-014	baya-v103-018	1.000 mesetas — baú (Trap)	Difluid	162	178	16	4	3	0	1	1	1	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-018	baya-v103-020	Difluid	5000 mesetas	178	193	15	2	0	0	0	0	1	0	1	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-020	baya-v103-023	5000 mesetas	500 mesetas	193	218	25	3	5	0	2	2	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-023	baya-v103-024	500 mesetas	Monofluid	218	224	6	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-024	baya-v103-025	Monofluid	Crystal Mail	224	234	10	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-025	baya-v103-032	Crystal Mail	Ruoginin	234	329	95	7	14	0	4	4	0	0	0	False	1
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-032	baya-v103-034	Ruoginin	1000 mesetas	329	352	23	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-034	baya-v103-035	1000 mesetas	Ruoginin	352	365	13	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-035	baya-v103-036	Ruoginin	Crystal Claw	365	378	13	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-036	baya-v103-038	Crystal Claw	Ruoginin	378	398	20	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-038	baya-v103-040	Ruoginin	Monofluid	398	437	39	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-040	baya-v103-043	Monofluid	Monofluid	437	465	28	3	4	0	2	2	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-043	baya-v103-045	Monofluid	Miracle Key	465	487	22	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-045	baya-v103-050	Miracle Key	Difluid	487	537	50	5	8	0	3	3	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-050	baya-v103-052	Difluid	Monofluid	537	557	20	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-052	baya-v103-053	Monofluid	Monofluid	557	572	15	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-053	baya-v103-055	Monofluid	Monofluid	572	589	17	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-055	baya-v103-057	Monofluid	Atlas	589	608	19	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-057	baya-v103-059	Atlas	Atlas	608	637	29	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-059	baya-v103-061	Atlas	Ruoginin	637	681	44	2	3	0	1	1	0	0	0	False	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-061	baya-v103-062	Ruoginin	2000 mesetas	681	698	17	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-062	baya-v103-063	2000 mesetas	Difluid	698	714	16	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-063	baya-v103-065	Difluid	Psycho Wand	714	746	32	2	4	0	1	1	0	0	0	False	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-02	air-castle-100-03	Trifluid	Trifluid	2	5	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-03	air-castle-100-04	Trifluid	Trifluid	5	8	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-04	air-castle-100-05	Trifluid	Trifluid	8	11	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-05	air-castle-100-06	Trifluid	Trifluid	11	14	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-06	air-castle-100-07	Trifluid	Trifluid	14	17	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-07	air-castle-100-08	Trifluid	Trifluid	17	20	3	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-08	air-castle-100-11	Trifluid	Trifluid	20	45	25	4	2	0	1	1	0	0	0	False	1
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-11	air-castle-100-13	Trifluid	Trifluid	45	74	29	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-13	air-castle-100-15	Trifluid	Trifluid	74	122	48	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-15	air-castle-100-16	Trifluid	Trifluid	122	124	2	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-16	air-castle-100-19	Trifluid	Trifluid	124	208	84	3	5	0	2	2	0	0	0	False	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-19	air-castle-100-20	Trifluid	Trifluid	208	210	2	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-20	air-castle-100-22	Trifluid	Trifluid	210	260	50	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-22	air-castle-100-24	Trifluid	Trifluid	260	289	29	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	air-castle-100	air-castle	air-castle-100:1	air-castle-100-24	air-castle-100-26	Trifluid	Trifluid	289	327	38	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-02	tajim-100-03	Roginine	Frozhe Crystal	9	32	23	1	1	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-03	tajim-100-04	Frozhe Crystal	Perolimate	32	53	21	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-04	tajim-100-05	Perolimate	Heal Crystal	53	77	24	1	1	1	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-05	tajim-100-07	Heal Crystal	Roginine	77	102	25	2	3	1	1	1	0	0	0	False	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-07	tajim-100-08	Roginine	Searchlight	102	119	17	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-08	tajim-100-09	Searchlight	1.000 mesetas — Trap	119	133	14	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-09	tajim-100-11	1.000 mesetas — Trap	1.000 mesetas — Trap	133	177	44	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-11	tajim-100-12	1.000 mesetas — Trap	5.000 mesetas	177	203	26	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-12	tajim-100-13	5.000 mesetas	1.000 mesetas	203	221	18	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-13	tajim-100-14	1.000 mesetas	1.000 mesetas — Trap	221	228	7	1	0	1	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-14	tajim-100-15	1.000 mesetas — Trap	Crystal Rod	228	241	13	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	tajim-100	tajim	tajim-100:1	tajim-100-15	tajim-100-16	Crystal Rod	1.000 mesetas — Trap	241	267	26	1	0	1	0	0	0	0	0	True	0
+marcadores_ref	caucus-100	caucus	caucus-100:1	caucus-100-03	caucus-100-04	Vulcan Ring — Odin	5.000 mesetas	31	50	19	1	0	1	0	0	0	0	0	True	0
+marcadores_ref	tino-100	tino	tino-100:1	tino-100-02	tino-100-04	5.000 mesetas	Europa’s Earrings — Alis	12	32	20	2	0	1	0	0	0	0	0	True	0
+marcadores_ref	raquel-100	raquel	raquel-100:1	raquel-100-01	raquel-100-02	5.000 mesetas — baú nº 3	5.000 mesetas — baú nº 4	23	53	30	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	raquel-100	raquel	raquel-100:1	raquel-100-02	raquel-100-03	5.000 mesetas — baú nº 4	Lucia’s Mirror — Lutz (baú nº 2)	53	73	20	1	0	1	0	0	0	0	0	True	0
+marcadores_ref	raquel-100	raquel	raquel-100:1	raquel-100-03	raquel-100-04	Lucia’s Mirror — Lutz (baú nº 2)	5.000 mesetas — baú nº 1	73	84	11	1	0	1	0	0	0	0	0	True	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-01	corona-tower-100-04	Escaper	10 mesetas	29	59	30	3	2	0	1	1	1	0	0	False	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-04	corona-tower-100-07	10 mesetas	Ruoginin	59	75	16	3	0	0	0	0	2	0	1	True	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-07	corona-tower-100-10	Ruoginin	5.000 mesetas — Trap	75	89	14	3	1	0	0	0	2	0	1	True	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-10	corona-tower-100-13	5.000 mesetas — Trap	Monofluid	89	124	35	3	3	0	1	1	1	0	1	False	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-13	corona-tower-100-14	Monofluid	Perolimate	124	138	14	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-14	corona-tower-100-15	Perolimate	Thick Fur / Toglis Claw (nome a conferir)	138	150	12	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-15	corona-tower-100-16	Thick Fur / Toglis Claw (nome a conferir)	10 mesetas — Trap	150	160	10	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-16	corona-tower-100-17	10 mesetas — Trap	Golden Tusk	160	168	8	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	guaran-100	guaran	guaran-100:1	guaran-100-01	guaran-100-02	10.000 mesetas	Ripper	16	26	10	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	guaran-100	guaran	guaran-100:1	guaran-100-02	guaran-100-03	Ripper	5.000 mesetas	26	32	6	1	0	0	0	0	0	0	0	True	0
+marcadores_ref	guaran-100	guaran	guaran-100:1	guaran-100-03	guaran-100-05	5.000 mesetas	10.000 mesetas	32	55	23	2	2	0	1	1	0	0	0	False	0
+marcadores_ref	guaran-100	guaran	guaran-100:1	guaran-100-05	guaran-100-08	10.000 mesetas	Pale Divinity Key	55	86	31	3	4	0	2	2	0	0	0	False	0
+marcadores_ref	guaran-100	guaran	guaran-100:1	guaran-100-08	guaran-100-11	Pale Divinity Key	Laconian Armor — Odin	86	108	22	3	3	0	1	1	1	0	0	False	0
+marcadores_ref	iceberg-100	iceberg	iceberg-100:1	iceberg-100-01	iceberg-100-02	Corona Key	Sawcer	16	62	46	1	3	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-02	3.000 mesetas	Leather Loincloth	7	18	11	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-cave-100	medusa-cave	medusa-cave-100:1	medusa-cave-100-02	medusa-cave-100-04	Leather Loincloth	Compass	18	56	38	2	0	0	0	0	0	0	0	True	1
+estatico_sem_retorno	triada-100	triada	triada-100:1	triada-100-02	triada-100-03	Silver Tusk	Light Cape	14	34	20	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	triada-100	triada	triada-100:1	triada-100-03	triada-100-04	Light Cape	4.000 mesetas — Skeletons	34	42	8	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	naula-100	naula	naula-100:1	naula-100-03	naula-100-05	4.000 mesetas	Ruoginin / Roginine	14	44	30	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	naula-100	naula	naula-100:1	naula-100-05	naula-100-07	Ruoginin / Roginine	Wood Shield	44	81	37	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-02	mahal-100-03	Submachine Gun	1.000 mesetas	24	55	31	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-03	mahal-100-06	1.000 mesetas	2.000 mesetas	55	93	38	3	3	1	2	2	0	0	0	False	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-06	mahal-100-07	2.000 mesetas	5.000 mesetas	93	133	40	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-07	mahal-100-09	5.000 mesetas	Searchlight	133	195	62	2	3	1	1	1	0	0	0	False	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-09	mahal-100-10	Searchlight	2.000 mesetas	195	201	6	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-10	mahal-100-11	2.000 mesetas	Consumível	201	223	22	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-11	mahal-100-12	Consumível	Consumível	223	234	11	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	mahal-100	mahal	mahal-100:1	mahal-100-12	mahal-100-13	Consumível	Consumível	234	248	14	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	bartevo-100	bartevo	bartevo-100:1	bartevo-100-03	bartevo-100-04	Magnun	4.000 mesetas	46	70	24	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	bartevo-100	bartevo	bartevo-100:1	bartevo-100-04	bartevo-100-05	4.000 mesetas	Ceramic Sword	70	101	31	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	bartevo-100	bartevo	bartevo-100:1	bartevo-100-05	bartevo-100-06	Ceramic Sword	3.000 mesetas — baú adicional	101	136	35	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-02	abion-pass-100-03	15.000 mesetas — armadilha	10.000 mesetas — armadilha	12	25	13	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-pass-100	abion-pass	abion-pass-100:1	abion-pass-100-03	abion-pass-100-04	10.000 mesetas — armadilha	5.000 mesetas	25	53	28	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	casba-100	casba	casba-100:1	casba-100-02	casba-100-05	1.000 mesetas	9.000 mesetas	13	66	53	3	4	1	2	2	0	0	0	False	0
+estatico_sem_retorno	casba-100	casba	casba-100:1	casba-100-05	casba-100-06	9.000 mesetas	5.000 mesetas — Trap	66	89	23	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	casba-100	casba	casba-100:1	casba-100-06	casba-100-07	5.000 mesetas — Trap	10.000 mesetas	89	119	30	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	casba-100	casba	casba-100:1	casba-100-07	casba-100-09	10.000 mesetas	5.000 mesetas	119	155	36	2	2	1	1	1	0	0	0	False	0
+estatico_sem_retorno	iala-100	iala	iala-100:1	iala-100-02	iala-100-03	1.000 mesetas	500 mesetas	3	18	15	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:1	iala-100-03	iala-100-04	500 mesetas	Perolimate	18	45	27	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:1	iala-100-04	iala-100-05	Perolimate	500 mesetas	45	82	37	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:1	iala-100-05	iala-100-07	500 mesetas	2.500 mesetas	82	100	18	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	iala-100	iala	iala-100:1	iala-100-07	iala-100-08	2.500 mesetas	Perolimate	100	117	17	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:1	iala-100-08	iala-100-09	Perolimate	Long Mace — Trap	117	131	14	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-13	iala-100-15	3.000 mesetas	10.000 mesetas	11	45	34	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-15	iala-100-16	10.000 mesetas	5.000 mesetas	45	55	10	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-16	iala-100-17	5.000 mesetas	2.500 mesetas	55	76	21	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-17	iala-100-19	2.500 mesetas	5.000 mesetas — baú com armadilha	76	97	21	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-19	iala-100-20	5.000 mesetas — baú com armadilha	Search Light	97	129	32	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-20	iala-100-21	Search Light	Roginine	129	140	11	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	iala-100	iala	iala-100:2	iala-100-21	iala-100-22	Roginine	Perolimate	140	161	21	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	drasgow-100	drasgow	drasgow-100:1	drasgow-100-02	drasgow-100-03	5.000 mesetas	20.000 mesetas	11	29	18	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-02	medusa-100-04	Baú nº 3 — 2.000 mesetas? (não localizado)	Searchlight	14	48	34	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-04	medusa-100-05	Searchlight	500 mesetas	48	69	21	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-05	medusa-100-06	500 mesetas	1.000 mesetas	69	72	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-06	medusa-100-07	1.000 mesetas	1.000 mesetas	72	88	16	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-07	medusa-100-08	1.000 mesetas	Escaper	88	90	2	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-08	medusa-100-09	Escaper	Roginine	90	109	19	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-09	medusa-100-11	Roginine	Perolimate	109	162	53	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-11	medusa-100-13	Perolimate	1.000 mesetas	162	192	30	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-13	medusa-100-14	1.000 mesetas	Roginine	192	219	27	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-14	medusa-100-16	Roginine	3.000 mesetas	219	235	16	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-16	medusa-100-19	3.000 mesetas	10 mesetas — Trap	235	289	54	3	4	0	2	2	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-19	medusa-100-21	10 mesetas — Trap	500 mesetas	289	308	19	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-21	medusa-100-22	500 mesetas	1.000 mesetas	308	324	16	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-22	medusa-100-24	1.000 mesetas	3.000 mesetas	324	379	55	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-24	medusa-100-25	3.000 mesetas	2.000 mesetas (posição provável)	379	404	25	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-25	medusa-100-27	2.000 mesetas (posição provável)	Roginine	404	444	40	2	5	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-27	medusa-100-28	Roginine	10.000 mesetas	444	477	33	1	2	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-28	medusa-100-29	10.000 mesetas	5.000 mesetas	477	486	9	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-29	medusa-100-31	5.000 mesetas	10 mesetas (previstas) — Trap: combate	486	510	24	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-31	medusa-100-33	10 mesetas (previstas) — Trap: combate	Perolimate	510	526	16	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	medusa-100	medusa-temple	medusa-100:1	medusa-100-33	medusa-100-35	Perolimate	10 mesetas	526	544	18	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-01	abion-100-03	1.000 mesetas	500 mesetas (possível armadilha)	17	63	46	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-03	abion-100-05	500 mesetas (possível armadilha)	1 meseta (possível armadilha)	63	107	44	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-05	abion-100-07	1 meseta (possível armadilha)	Roginine	107	131	24	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-07	abion-100-08	Roginine	Roginine	131	153	22	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-08	abion-100-10	Roginine	1.000 mesetas	153	194	41	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-10	abion-100-11	1.000 mesetas	Roginine	194	198	4	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-11	abion-100-12	Roginine	1.000 mesetas	198	212	14	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-12	abion-100-17	1.000 mesetas	1.000 mesetas	212	299	87	5	10	0	4	4	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-17	abion-100-18	1.000 mesetas	500 mesetas (possível armadilha)	299	324	25	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-18	abion-100-20	500 mesetas (possível armadilha)	1.000 mesetas	324	362	38	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-20	abion-100-21	1.000 mesetas	2.000 mesetas	362	376	14	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	abion-tower-100	abion-tower	abion-tower-100:1	abion-100-21	abion-100-23	2.000 mesetas	3.000 mesetas	376	435	59	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-002	baya-v103-007	Iron Gloves	Atlas	18	69	51	5	6	0	3	2	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-007	baya-v103-014	Atlas	1.000 mesetas — baú (Trap)	69	162	93	7	13	0	5	4	0	0	0	False	1
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-014	baya-v103-018	1.000 mesetas — baú (Trap)	Difluid	162	178	16	4	3	0	1	1	1	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-018	baya-v103-020	Difluid	5000 mesetas	178	193	15	2	0	0	0	0	1	0	1	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-020	baya-v103-023	5000 mesetas	500 mesetas	193	218	25	3	5	0	2	2	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-023	baya-v103-024	500 mesetas	Monofluid	218	224	6	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-024	baya-v103-025	Monofluid	Crystal Mail	224	234	10	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-025	baya-v103-032	Crystal Mail	Ruoginin	234	329	95	7	14	0	4	4	0	0	0	False	1
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-032	baya-v103-034	Ruoginin	1000 mesetas	329	352	23	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-034	baya-v103-035	1000 mesetas	Ruoginin	352	365	13	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-035	baya-v103-036	Ruoginin	Crystal Claw	365	378	13	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-036	baya-v103-038	Crystal Claw	Ruoginin	378	398	20	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-038	baya-v103-040	Ruoginin	Monofluid	398	437	39	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-040	baya-v103-043	Monofluid	Monofluid	437	465	28	3	4	0	2	2	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-043	baya-v103-045	Monofluid	Miracle Key	465	487	22	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-045	baya-v103-050	Miracle Key	Difluid	487	537	50	5	8	0	3	3	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-050	baya-v103-052	Difluid	Monofluid	537	557	20	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-052	baya-v103-053	Monofluid	Monofluid	557	572	15	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-053	baya-v103-055	Monofluid	Monofluid	572	589	17	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-055	baya-v103-057	Monofluid	Atlas	589	608	19	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-057	baya-v103-059	Atlas	Atlas	608	637	29	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-059	baya-v103-061	Atlas	Ruoginin	637	681	44	2	3	0	1	1	0	0	0	False	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-061	baya-v103-062	Ruoginin	2000 mesetas	681	698	17	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-062	baya-v103-063	2000 mesetas	Difluid	698	714	16	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	baya-100-v103	baya-tower	baya-100-v103:1	baya-v103-063	baya-v103-065	Difluid	Psycho Wand	714	746	32	2	4	0	1	1	0	0	0	False	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-02	air-castle-100-03	Trifluid	Trifluid	2	5	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-03	air-castle-100-04	Trifluid	Trifluid	5	8	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-04	air-castle-100-05	Trifluid	Trifluid	8	11	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-05	air-castle-100-06	Trifluid	Trifluid	11	14	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-06	air-castle-100-07	Trifluid	Trifluid	14	17	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-07	air-castle-100-08	Trifluid	Trifluid	17	20	3	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-08	air-castle-100-11	Trifluid	Trifluid	20	45	25	4	2	0	1	1	0	0	0	False	1
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-11	air-castle-100-13	Trifluid	Trifluid	45	74	29	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-13	air-castle-100-15	Trifluid	Trifluid	74	122	48	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-15	air-castle-100-16	Trifluid	Trifluid	122	124	2	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-16	air-castle-100-19	Trifluid	Trifluid	124	208	84	3	5	0	2	2	0	0	0	False	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-19	air-castle-100-20	Trifluid	Trifluid	208	210	2	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-20	air-castle-100-22	Trifluid	Trifluid	210	260	50	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-22	air-castle-100-24	Trifluid	Trifluid	260	289	29	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	air-castle-100	air-castle	air-castle-100:1	air-castle-100-24	air-castle-100-26	Trifluid	Trifluid	289	327	38	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-02	tajim-100-03	Roginine	Frozhe Crystal	9	32	23	1	1	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-03	tajim-100-04	Frozhe Crystal	Perolimate	32	53	21	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-04	tajim-100-05	Perolimate	Heal Crystal	53	77	24	1	1	1	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-05	tajim-100-07	Heal Crystal	Roginine	77	102	25	2	3	1	1	1	0	0	0	False	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-07	tajim-100-08	Roginine	Searchlight	102	119	17	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-08	tajim-100-09	Searchlight	1.000 mesetas — Trap	119	133	14	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-09	tajim-100-11	1.000 mesetas — Trap	1.000 mesetas — Trap	133	177	44	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-11	tajim-100-12	1.000 mesetas — Trap	5.000 mesetas	177	203	26	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-12	tajim-100-13	5.000 mesetas	1.000 mesetas	203	221	18	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-13	tajim-100-14	1.000 mesetas	1.000 mesetas — Trap	221	228	7	1	0	1	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-14	tajim-100-15	1.000 mesetas — Trap	Crystal Rod	228	241	13	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	tajim-100	tajim	tajim-100:1	tajim-100-15	tajim-100-16	Crystal Rod	1.000 mesetas — Trap	241	267	26	1	0	1	0	0	0	0	0	True	0
+estatico_sem_retorno	caucus-100	caucus	caucus-100:1	caucus-100-03	caucus-100-04	Vulcan Ring — Odin	5.000 mesetas	31	50	19	1	0	1	0	0	0	0	0	True	0
+estatico_sem_retorno	tino-100	tino	tino-100:1	tino-100-02	tino-100-04	5.000 mesetas	Europa’s Earrings — Alis	12	32	20	2	0	1	0	0	0	0	0	True	0
+estatico_sem_retorno	raquel-100	raquel	raquel-100:1	raquel-100-01	raquel-100-02	5.000 mesetas — baú nº 3	5.000 mesetas — baú nº 4	23	53	30	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	raquel-100	raquel	raquel-100:1	raquel-100-02	raquel-100-03	5.000 mesetas — baú nº 4	Lucia’s Mirror — Lutz (baú nº 2)	53	73	20	1	0	1	0	0	0	0	0	True	0
+estatico_sem_retorno	raquel-100	raquel	raquel-100:1	raquel-100-03	raquel-100-04	Lucia’s Mirror — Lutz (baú nº 2)	5.000 mesetas — baú nº 1	73	84	11	1	0	1	0	0	0	0	0	True	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-01	corona-tower-100-04	Escaper	10 mesetas	29	59	30	3	2	0	1	1	1	0	0	False	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-04	corona-tower-100-07	10 mesetas	Ruoginin	59	75	16	3	0	0	0	0	2	0	1	True	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-07	corona-tower-100-10	Ruoginin	5.000 mesetas — Trap	75	89	14	3	1	0	0	0	2	0	1	True	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-10	corona-tower-100-13	5.000 mesetas — Trap	Monofluid	89	124	35	3	3	0	1	1	1	0	1	False	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-13	corona-tower-100-14	Monofluid	Perolimate	124	138	14	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-14	corona-tower-100-15	Perolimate	Thick Fur / Toglis Claw (nome a conferir)	138	150	12	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-15	corona-tower-100-16	Thick Fur / Toglis Claw (nome a conferir)	10 mesetas — Trap	150	160	10	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	corona-tower-100	corona-tower	corona-tower-100:1	corona-tower-100-16	corona-tower-100-17	10 mesetas — Trap	Golden Tusk	160	168	8	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	guaran-100	guaran	guaran-100:1	guaran-100-01	guaran-100-02	10.000 mesetas	Ripper	16	26	10	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	guaran-100	guaran	guaran-100:1	guaran-100-02	guaran-100-03	Ripper	5.000 mesetas	26	32	6	1	0	0	0	0	0	0	0	True	0
+estatico_sem_retorno	guaran-100	guaran	guaran-100:1	guaran-100-03	guaran-100-05	5.000 mesetas	10.000 mesetas	32	55	23	2	2	0	1	1	0	0	0	False	0
+estatico_sem_retorno	guaran-100	guaran	guaran-100:1	guaran-100-05	guaran-100-08	10.000 mesetas	Pale Divinity Key	55	86	31	3	4	0	2	2	0	0	0	False	0
+estatico_sem_retorno	guaran-100	guaran	guaran-100:1	guaran-100-08	guaran-100-11	Pale Divinity Key	Laconian Armor — Odin	86	108	22	3	3	0	1	1	1	0	0	False	0
+estatico_sem_retorno	iceberg-100	iceberg	iceberg-100:1	iceberg-100-01	iceberg-100-02	Corona Key	Sawcer	16	62	46	1	3	0	0	0	0	0	0	True	0

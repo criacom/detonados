@@ -1,0 +1,8 @@
+exemplar	VI_candidata	VD_ambiental	VD_comportamental_se_dados_novos	controle
+Pote	Disponibilidade pote e tocha em arranjo fatorial; acesso constante	Disponibilização de fruto	Tentativas, escolhas, latência	Não confundir origem de item com posse; manter demais requisitos
+Polymetryl	Saldo abaixo/acima do preço e comércio fechado/aberto	Oferta e transação disponíveis; débito	Escolhas de obtenção de recursos e retorno	Moeda fungível; controlar estoque inicial e preço
+Roginine	Entrega vs repetição de diálogo com estoque e estado inicial equivalentes	Oferta e preço apresentados	Escolha de entrega ou compra	Não confundir oferta nominal com transação executável
+Flauta	Disponibilidade da flauta e contexto que admite saída rápida	Saída e mudanças de recursos	Distribuição das escolhas entre flauta, magia e caminhada	Controlar estado espacial e demais opções
+Miracle Key	Disponibilidade de chave e custo de Open	Abertura, débito de MP e estado da porta	Escolha e repetição de modalidade	Controlar tipo de porta e persistência de abertura
+Trap	Proteção ativa/ausente em alçapão horizontal/vertical	Permanência ou queda; acesso ao destino	Escolha de proteção e travessia	Controlar posição, vigência e outras condições
+Aeroprism e fruto	Disponibilidade individual e combinada dos recursos; outros estados equivalentes	Eventos automáticos, retirada e acesso	Atividades de preparação e retorno	Crystal e diálogos como hipóteses separadas; não atribuir resposta a evento automático

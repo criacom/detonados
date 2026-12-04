@@ -1,0 +1,186 @@
+﻿cenario	route	dungeon	scope	segmentos	moves_retidos	baus	intervalos	mediana	maximo	minimo	media	cv	densidade_100	etapas_excluidas
+declarado	camineet-100	camineet	principal editorial	2	56	2	0						3.5714285714285716	1
+declarado	medusa-cave-100	medusa-cave	principal editorial	1	84	3	2	24.5	38	11	24.5	0.5510204081632653	3.5714285714285716	0
+declarado	paseo-pass-100	paseo-pass	principal editorial	2	22	0	0						0.0	2
+declarado	gothic-pass-100	gothic-pass	principal editorial	2	25	0	0						0.0	2
+declarado	triada-100	triada	principal editorial	1	64	3	2	14.0	20	8	14.0	0.42857142857142855	4.6875	0
+declarado	naula-100	naula	principal editorial	1	160	3	2	33.5	37	30	33.5	0.1044776119402985	1.875	0
+declarado	mahal-100	mahal	principal editorial	1	368	9	8	26.5	62	6	28.0	0.6203911702157218	2.4456521739130435	0
+declarado	bartevo-100	bartevo	principal editorial	1	151	4	3	31.0	35	24	30.0	0.15153535218873174	2.6490066225165565	0
+declarado	abion-pass-100	abion-pass	principal editorial	1	95	3	2	20.5	28	13	20.5	0.36585365853658536	3.1578947368421053	0
+declarado	casba-100	casba	principal editorial	2	350	5	4	33.0	53	23	35.5	0.3127268071996411	1.4285714285714286	2
+declarado	iala-100	iala	principal editorial	1	438	16	15	21.0	37	10	21.066666666666666	0.3862056225475722	3.65296803652968	0
+declarado	drasgow-100	drasgow	principal editorial	1	66	2	1	18.0	18	18	18.0		3.0303030303030303	0
+declarado	medusa-100	medusa-temple	principal editorial	1	565	22	21	21.0	55	2	25.238095238095237	0.5898452410000158	3.893805309734513	0
+declarado	abion-tower-100	abion-tower	principal editorial	1	491	13	12	31.5	87	4	34.833333333333336	0.6289455029537672	2.6476578411405294	0
+declarado	torua-100	torua	principal editorial	1	75	0	0						0.0	0
+declarado	torua-direct	torua	alternativa	1	47	0	0						0.0	0
+declarado	torua-recovery	torua	alternativa	1	11	0	0						0.0	0
+declarado	baya-cave-100	baya-cave	principal editorial	1	17	1	0						5.882352941176471	0
+declarado	baya-cave-direct	baya-cave	alternativa	1	11	0	0						0.0	0
+declarado	baya-cave-explore	baya-cave	alternativa	1	39	1	0						2.5641025641025643	0
+declarado	baya-100-v103	baya-tower	principal editorial	1	833	26	25	20.0	95	6	29.12	0.7677158355499043	3.12124849939976	0
+declarado	air-castle-100	air-castle	principal editorial	1	338	16	15	3.0	84	2	21.666666666666668	1.107136612749276	4.733727810650888	0
+declarado	air-castle-direct	air-castle	alternativa	1	206	0	0						0.0	0
+declarado	tajim-100	tajim	principal editorial	1	386	13	12	22.0	44	7	21.5	0.4114373491384682	3.3678756476683938	0
+declarado	paseo-dungeon-100	paseo-dungeon	principal editorial	1	140	0	0						0.0	0
+declarado	caucus-100	caucus	principal editorial	1	55	2	1	19.0	19	19	19.0		3.6363636363636362	0
+declarado	tino-100	tino	principal editorial	1	48	2	1	20.0	20	20	20.0		4.166666666666667	0
+declarado	troia-100	troia	principal editorial	1	38	1	0						2.6315789473684212	0
+declarado	raquel-100	raquel	principal editorial	1	94	4	3	20.0	30	11	20.333333333333332	0.38165399104337105	4.25531914893617	0
+declarado	corona-pass-100	corona-pass	principal editorial	1	14	1	0						7.142857142857143	0
+declarado	skure-100	skure	principal editorial	1	28	1	0						3.5714285714285716	0
+declarado	aukbar-100	aukbar	principal editorial	1	41	1	0						2.4390243902439024	0
+declarado	corona-tower-100	corona-tower	principal editorial	1	273	9	8	14.0	35	8	17.375	0.5250812955707258	3.2967032967032965	0
+declarado	guaran-100	guaran	principal editorial	1	108	6	5	22.0	31	6	18.4	0.4964429237682278	5.555555555555555	0
+declarado	dezorian-live-v93	dezorian	parcial	1	0	0	0							0
+declarado	dezorian-validated-v93	dezorian	parcial	1	10	0	0						0.0	0
+declarado	iceberg-100	iceberg	principal editorial	1	84	2	1	46.0	46	46	46.0		2.380952380952381	0
+estatico	camineet-100	camineet	principal editorial	2	56	2	0						3.5714285714285716	1
+estatico	medusa-cave-100	medusa-cave	principal editorial	1	84	3	2	24.5	38	11	24.5	0.5510204081632653	3.5714285714285716	0
+estatico	paseo-pass-100	paseo-pass	principal editorial	2	22	0	0						0.0	2
+estatico	gothic-pass-100	gothic-pass	principal editorial	2	25	0	0						0.0	2
+estatico	triada-100	triada	principal editorial	1	64	3	2	14.0	20	8	14.0	0.42857142857142855	4.6875	0
+estatico	naula-100	naula	principal editorial	1	160	3	2	33.5	37	30	33.5	0.1044776119402985	1.875	0
+estatico	mahal-100	mahal	principal editorial	1	368	9	8	26.5	62	6	28.0	0.6203911702157218	2.4456521739130435	0
+estatico	bartevo-100	bartevo	principal editorial	1	151	4	3	31.0	35	24	30.0	0.15153535218873174	2.6490066225165565	0
+estatico	abion-pass-100	abion-pass	principal editorial	1	95	3	2	20.5	28	13	20.5	0.36585365853658536	3.1578947368421053	0
+estatico	casba-100	casba	principal editorial	2	350	5	4	33.0	53	23	35.5	0.3127268071996411	1.4285714285714286	2
+estatico	iala-100	iala	principal editorial	2	434	15	13	21.0	37	10	21.384615384615383	0.39147533411259827	3.456221198156682	2
+estatico	drasgow-100	drasgow	principal editorial	1	66	2	1	18.0	18	18	18.0		3.0303030303030303	0
+estatico	medusa-100	medusa-temple	principal editorial	1	565	22	21	21.0	55	2	25.238095238095237	0.5898452410000158	3.893805309734513	0
+estatico	abion-tower-100	abion-tower	principal editorial	1	491	13	12	31.5	87	4	34.833333333333336	0.6289455029537672	2.6476578411405294	0
+estatico	torua-100	torua	principal editorial	1	75	0	0						0.0	0
+estatico	torua-direct	torua	alternativa	1	47	0	0						0.0	0
+estatico	torua-recovery	torua	alternativa	1	11	0	0						0.0	0
+estatico	baya-cave-100	baya-cave	principal editorial	1	17	1	0						5.882352941176471	0
+estatico	baya-cave-direct	baya-cave	alternativa	1	11	0	0						0.0	0
+estatico	baya-cave-explore	baya-cave	alternativa	1	39	1	0						2.5641025641025643	0
+estatico	baya-100-v103	baya-tower	principal editorial	1	833	26	25	20.0	95	6	29.12	0.7677158355499043	3.12124849939976	0
+estatico	air-castle-100	air-castle	principal editorial	1	338	16	15	3.0	84	2	21.666666666666668	1.107136612749276	4.733727810650888	0
+estatico	air-castle-direct	air-castle	alternativa	1	206	0	0						0.0	0
+estatico	tajim-100	tajim	principal editorial	1	386	13	12	22.0	44	7	21.5	0.4114373491384682	3.3678756476683938	0
+estatico	paseo-dungeon-100	paseo-dungeon	principal editorial	1	140	0	0						0.0	0
+estatico	caucus-100	caucus	principal editorial	1	55	2	1	19.0	19	19	19.0		3.6363636363636362	0
+estatico	tino-100	tino	principal editorial	1	48	2	1	20.0	20	20	20.0		4.166666666666667	0
+estatico	troia-100	troia	principal editorial	1	38	1	0						2.6315789473684212	0
+estatico	raquel-100	raquel	principal editorial	1	94	4	3	20.0	30	11	20.333333333333332	0.38165399104337105	4.25531914893617	0
+estatico	corona-pass-100	corona-pass	principal editorial	1	14	1	0						7.142857142857143	0
+estatico	skure-100	skure	principal editorial	1	28	1	0						3.5714285714285716	0
+estatico	aukbar-100	aukbar	principal editorial	1	41	1	0						2.4390243902439024	0
+estatico	corona-tower-100	corona-tower	principal editorial	1	273	9	8	14.0	35	8	17.375	0.5250812955707258	3.2967032967032965	0
+estatico	guaran-100	guaran	principal editorial	1	108	6	5	22.0	31	6	18.4	0.4964429237682278	5.555555555555555	0
+estatico	dezorian-live-v93	dezorian	parcial	1	0	0	0							0
+estatico	dezorian-validated-v93	dezorian	parcial	1	10	0	0						0.0	0
+estatico	iceberg-100	iceberg	principal editorial	1	84	2	1	46.0	46	46	46.0		2.380952380952381	0
+sem_protecao	camineet-100	camineet	principal editorial	2	56	2	0						3.5714285714285716	1
+sem_protecao	medusa-cave-100	medusa-cave	principal editorial	1	84	3	2	24.5	38	11	24.5	0.5510204081632653	3.5714285714285716	0
+sem_protecao	paseo-pass-100	paseo-pass	principal editorial	2	22	0	0						0.0	2
+sem_protecao	gothic-pass-100	gothic-pass	principal editorial	2	25	0	0						0.0	2
+sem_protecao	triada-100	triada	principal editorial	1	64	3	2	14.0	20	8	14.0	0.42857142857142855	4.6875	0
+sem_protecao	naula-100	naula	principal editorial	1	160	3	2	33.5	37	30	33.5	0.1044776119402985	1.875	0
+sem_protecao	mahal-100	mahal	principal editorial	1	368	9	8	26.5	62	6	28.0	0.6203911702157218	2.4456521739130435	0
+sem_protecao	bartevo-100	bartevo	principal editorial	1	151	4	3	31.0	35	24	30.0	0.15153535218873174	2.6490066225165565	0
+sem_protecao	abion-pass-100	abion-pass	principal editorial	1	95	3	2	20.5	28	13	20.5	0.36585365853658536	3.1578947368421053	0
+sem_protecao	casba-100	casba	principal editorial	2	350	5	4	33.0	53	23	35.5	0.3127268071996411	1.4285714285714286	2
+sem_protecao	iala-100	iala	principal editorial	2	434	15	13	21.0	37	10	21.384615384615383	0.39147533411259827	3.456221198156682	2
+sem_protecao	drasgow-100	drasgow	principal editorial	1	66	2	1	18.0	18	18	18.0		3.0303030303030303	0
+sem_protecao	medusa-100	medusa-temple	principal editorial	1	565	22	21	21.0	55	2	25.238095238095237	0.5898452410000158	3.893805309734513	0
+sem_protecao	abion-tower-100	abion-tower	principal editorial	1	491	13	12	31.5	87	4	34.833333333333336	0.6289455029537672	2.6476578411405294	0
+sem_protecao	torua-100	torua	principal editorial	1	75	0	0						0.0	0
+sem_protecao	torua-direct	torua	alternativa	1	47	0	0						0.0	0
+sem_protecao	torua-recovery	torua	alternativa	1	11	0	0						0.0	0
+sem_protecao	baya-cave-100	baya-cave	principal editorial	1	17	1	0						5.882352941176471	0
+sem_protecao	baya-cave-direct	baya-cave	alternativa	1	11	0	0						0.0	0
+sem_protecao	baya-cave-explore	baya-cave	alternativa	1	39	1	0						2.5641025641025643	0
+sem_protecao	baya-100-v103	baya-tower	principal editorial	2	784	25	23	22.0	95	6	30.304347826086957	0.7565887998805938	3.188775510204082	3
+sem_protecao	air-castle-100	air-castle	principal editorial	1	338	16	15	3.0	84	2	21.666666666666668	1.107136612749276	4.733727810650888	0
+sem_protecao	air-castle-direct	air-castle	alternativa	1	206	0	0						0.0	0
+sem_protecao	tajim-100	tajim	principal editorial	1	386	13	12	22.0	44	7	21.5	0.4114373491384682	3.3678756476683938	0
+sem_protecao	paseo-dungeon-100	paseo-dungeon	principal editorial	1	140	0	0						0.0	0
+sem_protecao	caucus-100	caucus	principal editorial	1	55	2	1	19.0	19	19	19.0		3.6363636363636362	0
+sem_protecao	tino-100	tino	principal editorial	1	48	2	1	20.0	20	20	20.0		4.166666666666667	0
+sem_protecao	troia-100	troia	principal editorial	1	38	1	0						2.6315789473684212	0
+sem_protecao	raquel-100	raquel	principal editorial	1	94	4	3	20.0	30	11	20.333333333333332	0.38165399104337105	4.25531914893617	0
+sem_protecao	corona-pass-100	corona-pass	principal editorial	1	14	1	0						7.142857142857143	0
+sem_protecao	skure-100	skure	principal editorial	1	28	1	0						3.5714285714285716	0
+sem_protecao	aukbar-100	aukbar	principal editorial	1	41	1	0						2.4390243902439024	0
+sem_protecao	corona-tower-100	corona-tower	principal editorial	5	224	6	4	11.0	14	8	11.0	0.20327890704543544	2.6785714285714284	6
+sem_protecao	guaran-100	guaran	principal editorial	2	104	5	4	16.5	31	6	17.5	0.572142411271451	4.8076923076923075	1
+sem_protecao	dezorian-live-v93	dezorian	parcial	1	0	0	0							0
+sem_protecao	dezorian-validated-v93	dezorian	parcial	1	10	0	0						0.0	0
+sem_protecao	iceberg-100	iceberg	principal editorial	1	84	2	1	46.0	46	46	46.0		2.380952380952381	0
+marcadores_ref	camineet-100	camineet	principal editorial	2	56	2	0						3.5714285714285716	1
+marcadores_ref	medusa-cave-100	medusa-cave	principal editorial	1	84	3	2	24.5	38	11	24.5	0.5510204081632653	3.5714285714285716	0
+marcadores_ref	paseo-pass-100	paseo-pass	principal editorial	2	22	0	0						0.0	2
+marcadores_ref	gothic-pass-100	gothic-pass	principal editorial	2	25	0	0						0.0	2
+marcadores_ref	triada-100	triada	principal editorial	1	64	3	2	14.0	20	8	14.0	0.42857142857142855	4.6875	0
+marcadores_ref	naula-100	naula	principal editorial	1	160	3	2	33.5	37	30	33.5	0.1044776119402985	1.875	0
+marcadores_ref	mahal-100	mahal	principal editorial	1	368	9	8	26.5	62	6	28.0	0.6203911702157218	2.4456521739130435	0
+marcadores_ref	bartevo-100	bartevo	principal editorial	1	151	4	3	31.0	35	24	30.0	0.15153535218873174	2.6490066225165565	0
+marcadores_ref	abion-pass-100	abion-pass	principal editorial	1	95	3	2	20.5	28	13	20.5	0.36585365853658536	3.1578947368421053	0
+marcadores_ref	casba-100	casba	principal editorial	2	350	5	4	33.0	53	23	35.5	0.3127268071996411	1.4285714285714286	2
+marcadores_ref	iala-100	iala	principal editorial	1	438	16	15	21.0	37	10	21.066666666666666	0.3862056225475722	3.65296803652968	0
+marcadores_ref	drasgow-100	drasgow	principal editorial	1	66	2	1	18.0	18	18	18.0		3.0303030303030303	0
+marcadores_ref	medusa-100	medusa-temple	principal editorial	1	565	21	20	20.0	55	2	24.8	0.609738220214566	3.7168141592920354	0
+marcadores_ref	abion-tower-100	abion-tower	principal editorial	1	491	13	12	31.5	87	4	34.833333333333336	0.6289455029537672	2.6476578411405294	0
+marcadores_ref	torua-100	torua	principal editorial	1	75	0	0						0.0	0
+marcadores_ref	torua-direct	torua	alternativa	1	47	0	0						0.0	0
+marcadores_ref	torua-recovery	torua	alternativa	1	11	0	0						0.0	0
+marcadores_ref	baya-cave-100	baya-cave	principal editorial	1	17	1	0						5.882352941176471	0
+marcadores_ref	baya-cave-direct	baya-cave	alternativa	1	11	0	0						0.0	0
+marcadores_ref	baya-cave-explore	baya-cave	alternativa	1	39	1	0						2.5641025641025643	0
+marcadores_ref	baya-100-v103	baya-tower	principal editorial	1	833	26	25	20.0	95	6	29.12	0.7677158355499043	3.12124849939976	0
+marcadores_ref	air-castle-100	air-castle	principal editorial	1	338	16	15	3.0	84	2	21.666666666666668	1.107136612749276	4.733727810650888	0
+marcadores_ref	air-castle-direct	air-castle	alternativa	1	206	0	0						0.0	0
+marcadores_ref	tajim-100	tajim	principal editorial	1	386	13	12	22.0	44	7	21.5	0.4114373491384682	3.3678756476683938	0
+marcadores_ref	paseo-dungeon-100	paseo-dungeon	principal editorial	1	140	0	0						0.0	0
+marcadores_ref	caucus-100	caucus	principal editorial	1	55	2	1	19.0	19	19	19.0		3.6363636363636362	0
+marcadores_ref	tino-100	tino	principal editorial	1	48	2	1	20.0	20	20	20.0		4.166666666666667	0
+marcadores_ref	troia-100	troia	principal editorial	1	38	1	0						2.6315789473684212	0
+marcadores_ref	raquel-100	raquel	principal editorial	1	94	4	3	20.0	30	11	20.333333333333332	0.38165399104337105	4.25531914893617	0
+marcadores_ref	corona-pass-100	corona-pass	principal editorial	1	14	1	0						7.142857142857143	0
+marcadores_ref	skure-100	skure	principal editorial	1	28	1	0						3.5714285714285716	0
+marcadores_ref	aukbar-100	aukbar	principal editorial	1	41	1	0						2.4390243902439024	0
+marcadores_ref	corona-tower-100	corona-tower	principal editorial	1	273	9	8	14.0	35	8	17.375	0.5250812955707258	3.2967032967032965	0
+marcadores_ref	guaran-100	guaran	principal editorial	1	108	6	5	22.0	31	6	18.4	0.4964429237682278	5.555555555555555	0
+marcadores_ref	dezorian-live-v93	dezorian	parcial	1	0	0	0							0
+marcadores_ref	dezorian-validated-v93	dezorian	parcial	1	10	0	0						0.0	0
+marcadores_ref	iceberg-100	iceberg	principal editorial	1	84	2	1	46.0	46	46	46.0		2.380952380952381	0
+estatico_sem_retorno	camineet-100	camineet	principal editorial	2	56	2	0						3.5714285714285716	1
+estatico_sem_retorno	medusa-cave-100	medusa-cave	principal editorial	1	84	3	2	24.5	38	11	24.5	0.5510204081632653	3.5714285714285716	0
+estatico_sem_retorno	paseo-pass-100	paseo-pass	principal editorial	2	22	0	0						0.0	2
+estatico_sem_retorno	gothic-pass-100	gothic-pass	principal editorial	2	25	0	0						0.0	2
+estatico_sem_retorno	triada-100	triada	principal editorial	1	47	3	2	14.0	20	8	14.0	0.42857142857142855	6.382978723404255	1
+estatico_sem_retorno	naula-100	naula	principal editorial	1	160	3	2	33.5	37	30	33.5	0.1044776119402985	1.875	0
+estatico_sem_retorno	mahal-100	mahal	principal editorial	1	368	9	8	26.5	62	6	28.0	0.6203911702157218	2.4456521739130435	0
+estatico_sem_retorno	bartevo-100	bartevo	principal editorial	1	151	4	3	31.0	35	24	30.0	0.15153535218873174	2.6490066225165565	0
+estatico_sem_retorno	abion-pass-100	abion-pass	principal editorial	1	95	3	2	20.5	28	13	20.5	0.36585365853658536	3.1578947368421053	0
+estatico_sem_retorno	casba-100	casba	principal editorial	2	350	5	4	33.0	53	23	35.5	0.3127268071996411	1.4285714285714286	2
+estatico_sem_retorno	iala-100	iala	principal editorial	2	329	15	13	21.0	37	10	21.384615384615383	0.39147533411259827	4.5592705167173255	6
+estatico_sem_retorno	drasgow-100	drasgow	principal editorial	1	38	2	1	18.0	18	18	18.0		5.2631578947368425	1
+estatico_sem_retorno	medusa-100	medusa-temple	principal editorial	1	565	22	21	21.0	55	2	25.238095238095237	0.5898452410000158	3.893805309734513	0
+estatico_sem_retorno	abion-tower-100	abion-tower	principal editorial	1	491	13	12	31.5	87	4	34.833333333333336	0.6289455029537672	2.6476578411405294	0
+estatico_sem_retorno	torua-100	torua	principal editorial	1	75	0	0						0.0	0
+estatico_sem_retorno	torua-direct	torua	alternativa	1	47	0	0						0.0	0
+estatico_sem_retorno	torua-recovery	torua	alternativa	1	11	0	0						0.0	0
+estatico_sem_retorno	baya-cave-100	baya-cave	principal editorial	1	17	1	0						5.882352941176471	0
+estatico_sem_retorno	baya-cave-direct	baya-cave	alternativa	1	11	0	0						0.0	0
+estatico_sem_retorno	baya-cave-explore	baya-cave	alternativa	1	39	1	0						2.5641025641025643	0
+estatico_sem_retorno	baya-100-v103	baya-tower	principal editorial	1	833	26	25	20.0	95	6	29.12	0.7677158355499043	3.12124849939976	0
+estatico_sem_retorno	air-castle-100	air-castle	principal editorial	1	338	16	15	3.0	84	2	21.666666666666668	1.107136612749276	4.733727810650888	0
+estatico_sem_retorno	air-castle-direct	air-castle	alternativa	1	206	0	0						0.0	0
+estatico_sem_retorno	tajim-100	tajim	principal editorial	1	280	13	12	22.0	44	7	21.5	0.4114373491384682	4.642857142857143	3
+estatico_sem_retorno	paseo-dungeon-100	paseo-dungeon	principal editorial	1	140	0	0						0.0	0
+estatico_sem_retorno	caucus-100	caucus	principal editorial	1	55	2	1	19.0	19	19	19.0		3.6363636363636362	0
+estatico_sem_retorno	tino-100	tino	principal editorial	1	48	2	1	20.0	20	20	20.0		4.166666666666667	0
+estatico_sem_retorno	troia-100	troia	principal editorial	1	38	1	0						2.6315789473684212	0
+estatico_sem_retorno	raquel-100	raquel	principal editorial	1	94	4	3	20.0	30	11	20.333333333333332	0.38165399104337105	4.25531914893617	0
+estatico_sem_retorno	corona-pass-100	corona-pass	principal editorial	1	14	1	0						7.142857142857143	0
+estatico_sem_retorno	skure-100	skure	principal editorial	1	28	1	0						3.5714285714285716	0
+estatico_sem_retorno	aukbar-100	aukbar	principal editorial	1	41	1	0						2.4390243902439024	0
+estatico_sem_retorno	corona-tower-100	corona-tower	principal editorial	1	273	9	8	14.0	35	8	17.375	0.5250812955707258	3.2967032967032965	0
+estatico_sem_retorno	guaran-100	guaran	principal editorial	1	108	6	5	22.0	31	6	18.4	0.4964429237682278	5.555555555555555	0
+estatico_sem_retorno	dezorian-live-v93	dezorian	parcial	1	0	0	0							0
+estatico_sem_retorno	dezorian-validated-v93	dezorian	parcial	1	10	0	0						0.0	0
+estatico_sem_retorno	iceberg-100	iceberg	principal editorial	1	84	2	1	46.0	46	46	46.0		2.380952380952381	0

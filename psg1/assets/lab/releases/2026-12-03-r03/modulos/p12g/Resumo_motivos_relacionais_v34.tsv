@@ -1,0 +1,4 @@
+tipo	instancias	somente_N	multi_blocos	mediana_extensao	max_extensao
+convergencia	22	3	21	16.0	322
+divergencia	22	16	20	56.5	322
+serial	50	13	42	11.5	176

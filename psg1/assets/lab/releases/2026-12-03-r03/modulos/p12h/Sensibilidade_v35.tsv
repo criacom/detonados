@@ -1,0 +1,8 @@
+﻿cenario	relacoes	aresta_cortes	pico	mediana_cortes	cortes_sem_arestas	instrumentos_aresta_cortes	fracao_instrumentos
+integral	105	1786	11	2.0	54	1267	0.7094064949608063
+somente_N	55	1217	8	2.0	189	1114	0.9153656532456861
+sem_AUTO	103	1579	11	2.0	139	1145	0.7251424952501583
+sem_pote_164	104	1464	10	2.0	96	945	0.6454918032786885
+sem_fonte_flauta	100	1298	7	2.0	54	779	0.6001540832049307
+sem_pote_e_flauta	99	976	6	1.0	129	457	0.4682377049180328
+sem_delta_maior_40	95	597	6	1.0	277	265	0.4438860971524288

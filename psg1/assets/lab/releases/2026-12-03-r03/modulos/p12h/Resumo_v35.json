@@ -1,0 +1,309 @@
+{
+  "n_relacoes": 105,
+  "classes": {
+    "N": 55,
+    "F": 48,
+    "AUTO": 2
+  },
+  "portadores": [
+    {
+      "portador": "acesso_estado_local",
+      "relacoes": 8,
+      "fontes": 7,
+      "mediana_delta": 1.0,
+      "max_delta": 2,
+      "entre_blocos": 1
+    },
+    {
+      "portador": "estado_equipado",
+      "relacoes": 1,
+      "fontes": 1,
+      "mediana_delta": 102.0,
+      "max_delta": 102,
+      "entre_blocos": 1
+    },
+    {
+      "portador": "estado_progresso",
+      "relacoes": 2,
+      "fontes": 2,
+      "mediana_delta": 3.0,
+      "max_delta": 4,
+      "entre_blocos": 0
+    },
+    {
+      "portador": "iluminacao",
+      "relacoes": 4,
+      "fontes": 3,
+      "mediana_delta": 1.0,
+      "max_delta": 3,
+      "entre_blocos": 0
+    },
+    {
+      "portador": "informacao",
+      "relacoes": 17,
+      "fontes": 17,
+      "mediana_delta": 2.0,
+      "max_delta": 4,
+      "entre_blocos": 7
+    },
+    {
+      "portador": "instrumento_ou_recurso_disponivel",
+      "relacoes": 38,
+      "fontes": 29,
+      "mediana_delta": 6.5,
+      "max_delta": 322,
+      "entre_blocos": 28
+    },
+    {
+      "portador": "moeda_fungivel",
+      "relacoes": 12,
+      "fontes": 10,
+      "mediana_delta": 10.5,
+      "max_delta": 34,
+      "entre_blocos": 9
+    },
+    {
+      "portador": "objeto_entregue_consumo_ou_uso",
+      "relacoes": 7,
+      "fontes": 7,
+      "mediana_delta": 11.0,
+      "max_delta": 85,
+      "entre_blocos": 5
+    },
+    {
+      "portador": "oferta_permissao",
+      "relacoes": 6,
+      "fontes": 6,
+      "mediana_delta": 1.0,
+      "max_delta": 3,
+      "entre_blocos": 2
+    },
+    {
+      "portador": "protecao_local",
+      "relacoes": 8,
+      "fontes": 8,
+      "mediana_delta": 1.0,
+      "max_delta": 1,
+      "entre_blocos": 0
+    },
+    {
+      "portador": "recuperacao_grupo",
+      "relacoes": 2,
+      "fontes": 2,
+      "mediana_delta": 6.5,
+      "max_delta": 12,
+      "entre_blocos": 1
+    }
+  ],
+  "n_fonte_portador": 92,
+  "n_fontes": 90,
+  "n_alvos": 93,
+  "total_aresta_cortes": 1786,
+  "pico_arestas": 11,
+  "cortes_pico": [
+    251,
+    252,
+    253,
+    254
+  ],
+  "pico_fontes_portadores": 7,
+  "cortes_pico_fontes": [
+    156,
+    157,
+    251,
+    252,
+    253,
+    254
+  ],
+  "convergencias": [
+    {
+      "alvo_id": "C01-026",
+      "logica_alvo": "limiar_e_oferta",
+      "qualificacao": "saldo suficiente + oferta; fonte monetária fungível",
+      "pares": 1
+    },
+    {
+      "alvo_id": "C01-031",
+      "logica_alvo": "limiar_e_oferta",
+      "qualificacao": "saldo suficiente + elegibilidade; fonte monetária fungível",
+      "pares": 1
+    },
+    {
+      "alvo_id": "C01-035",
+      "logica_alvo": "conjuncao_candidata",
+      "qualificacao": "pote disponível e oferta; troca específica não necessariamente única",
+      "pares": 1
+    },
+    {
+      "alvo_id": "C03-016",
+      "logica_alvo": "requisito_e_facilitacao",
+      "qualificacao": "chave candidata e iluminação facilitadora; não AND de duas necessidades",
+      "pares": 1
+    },
+    {
+      "alvo_id": "C03-028",
+      "logica_alvo": "conjuncao_candidata",
+      "qualificacao": "bolo e acesso ao guardião pela via descrita",
+      "pares": 1
+    },
+    {
+      "alvo_id": "C06-039",
+      "logica_alvo": "limiar_e_comercio",
+      "qualificacao": "saldo suficiente e comércio disponível; baús não são requisitos separados",
+      "pares": 15
+    },
+    {
+      "alvo_id": "C08-021",
+      "logica_alvo": "limiar_fungivel",
+      "qualificacao": "dois créditos possíveis de uma mesma moeda; não AND",
+      "pares": 1
+    },
+    {
+      "alvo_id": "C10-105",
+      "logica_alvo": "conjuncao_candidata",
+      "qualificacao": "pote e tocha; acesso à árvore é outra condição candidata",
+      "pares": 1
+    }
+  ],
+  "tipos_pares": {
+    "dois_creditos_fungiveis": 11,
+    "credito_e_estado": 7,
+    "portadores_distintos": 4
+  },
+  "exemplares": 34,
+  "exemplares_sem_ord": 3,
+  "massa_ordinal": [
+    {
+      "portador": "acesso_estado_local",
+      "aresta_cortes": 11,
+      "fracao": 0.006159014557670772
+    },
+    {
+      "portador": "estado_equipado",
+      "aresta_cortes": 102,
+      "fracao": 0.05711086226203808
+    },
+    {
+      "portador": "estado_progresso",
+      "aresta_cortes": 6,
+      "fracao": 0.0033594624860022394
+    },
+    {
+      "portador": "iluminacao",
+      "aresta_cortes": 6,
+      "fracao": 0.0033594624860022394
+    },
+    {
+      "portador": "informacao",
+      "aresta_cortes": 37,
+      "fracao": 0.020716685330347144
+    },
+    {
+      "portador": "instrumento_ou_recurso_disponivel",
+      "aresta_cortes": 1267,
+      "fracao": 0.7094064949608063
+    },
+    {
+      "portador": "moeda_fungivel",
+      "aresta_cortes": 165,
+      "fracao": 0.09238521836506158
+    },
+    {
+      "portador": "objeto_entregue_consumo_ou_uso",
+      "aresta_cortes": 162,
+      "fracao": 0.09070548712206047
+    },
+    {
+      "portador": "oferta_permissao",
+      "aresta_cortes": 9,
+      "fracao": 0.005039193729003359
+    },
+    {
+      "portador": "protecao_local",
+      "aresta_cortes": 8,
+      "fracao": 0.004479283314669653
+    },
+    {
+      "portador": "recuperacao_grupo",
+      "aresta_cortes": 13,
+      "fracao": 0.007278835386338186
+    }
+  ],
+  "sensibilidade": [
+    {
+      "cenario": "integral",
+      "relacoes": 105,
+      "aresta_cortes": 1786,
+      "pico": 11,
+      "mediana_cortes": 2.0,
+      "cortes_sem_arestas": 54,
+      "instrumentos_aresta_cortes": 1267,
+      "fracao_instrumentos": 0.7094064949608063
+    },
+    {
+      "cenario": "somente_N",
+      "relacoes": 55,
+      "aresta_cortes": 1217,
+      "pico": 8,
+      "mediana_cortes": 2.0,
+      "cortes_sem_arestas": 189,
+      "instrumentos_aresta_cortes": 1114,
+      "fracao_instrumentos": 0.9153656532456861
+    },
+    {
+      "cenario": "sem_AUTO",
+      "relacoes": 103,
+      "aresta_cortes": 1579,
+      "pico": 11,
+      "mediana_cortes": 2.0,
+      "cortes_sem_arestas": 139,
+      "instrumentos_aresta_cortes": 1145,
+      "fracao_instrumentos": 0.7251424952501583
+    },
+    {
+      "cenario": "sem_pote_164",
+      "relacoes": 104,
+      "aresta_cortes": 1464,
+      "pico": 10,
+      "mediana_cortes": 2.0,
+      "cortes_sem_arestas": 96,
+      "instrumentos_aresta_cortes": 945,
+      "fracao_instrumentos": 0.6454918032786885
+    },
+    {
+      "cenario": "sem_fonte_flauta",
+      "relacoes": 100,
+      "aresta_cortes": 1298,
+      "pico": 7,
+      "mediana_cortes": 2.0,
+      "cortes_sem_arestas": 54,
+      "instrumentos_aresta_cortes": 779,
+      "fracao_instrumentos": 0.6001540832049307
+    },
+    {
+      "cenario": "sem_pote_e_flauta",
+      "relacoes": 99,
+      "aresta_cortes": 976,
+      "pico": 6,
+      "mediana_cortes": 1.0,
+      "cortes_sem_arestas": 129,
+      "instrumentos_aresta_cortes": 457,
+      "fracao_instrumentos": 0.4682377049180328
+    },
+    {
+      "cenario": "sem_delta_maior_40",
+      "relacoes": 95,
+      "aresta_cortes": 597,
+      "pico": 6,
+      "mediana_cortes": 1.0,
+      "cortes_sem_arestas": 277,
+      "instrumentos_aresta_cortes": 265,
+      "fracao_instrumentos": 0.4438860971524288
+    }
+  ],
+  "U_ref": 21,
+  "U_progressivas": 21,
+  "cortes_sem_arestas": 54,
+  "mediana_cortes": 2.0,
+  "massa_fonte_portador": 1381
+}

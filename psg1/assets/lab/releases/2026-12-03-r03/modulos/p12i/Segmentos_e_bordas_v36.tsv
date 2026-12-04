@@ -1,0 +1,215 @@
+﻿cenario	route	segmento	primeira_etapa	ultima_etapa	etapas	moves	baus	primeiro	cauda	intervalos_internos	sem_marcador
+declarado	camineet-100	camineet-100:1	camineet-100-01	camineet-100-02	2	24	1	12	12	0	False
+declarado	camineet-100	camineet-100:2	camineet-100-04	camineet-100-05	2	32	1	16	16	0	False
+declarado	medusa-cave-100	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-05	5	84	3	7	28	2	False
+declarado	paseo-pass-100	paseo-pass-100:1	paseo-pass-100-02	paseo-pass-100-02	1	11	0			0	True
+declarado	paseo-pass-100	paseo-pass-100:2	paseo-pass-100-04	paseo-pass-100-04	1	11	0			0	True
+declarado	gothic-pass-100	gothic-pass-100:1	gothic-pass-100-01	gothic-pass-100-01	1	13	0			0	True
+declarado	gothic-pass-100	gothic-pass-100:2	gothic-pass-100-03	gothic-pass-100-04	2	12	0			0	True
+declarado	triada-100	triada-100:1	triada-100-01	triada-100-06	6	64	3	14	22	2	False
+declarado	naula-100	naula-100:1	naula-100-01	naula-100-12	12	160	3	14	79	2	False
+declarado	mahal-100	mahal-100:1	mahal-100-01	mahal-100-16	16	368	9	24	120	8	False
+declarado	bartevo-100	bartevo-100:1	bartevo-100-01	bartevo-100-07	7	151	4	46	15	3	False
+declarado	abion-pass-100	abion-pass-100:1	abion-pass-100-01	abion-pass-100-05	5	95	3	12	42	2	False
+declarado	casba-100	casba-100:1	casba-100-01	casba-100-15	15	224	5	13	69	4	False
+declarado	casba-100	casba-100:2	casba-100-17	casba-100-23	7	126	0			0	True
+declarado	iala-100	iala-100:1	iala-100-01	iala-100-28	28	438	16	3	119	15	False
+declarado	drasgow-100	drasgow-100:1	drasgow-100-01	drasgow-100-06	6	66	2	11	37	1	False
+declarado	medusa-100	medusa-100:1	medusa-100-01	medusa-100-40	40	565	22	14	21	21	False
+declarado	abion-tower-100	abion-tower-100:1	abion-100-01	abion-100-25	25	491	13	17	56	12	False
+declarado	torua-100	torua-100:1	torua-100-01	torua-100-11	11	75	0			0	True
+declarado	torua-direct	torua-direct:1	torua-direct-01	torua-direct-04	4	47	0			0	True
+declarado	torua-recovery	torua-recovery:1	torua-recovery-01	torua-recovery-02	2	11	0			0	True
+declarado	baya-cave-100	baya-cave-100:1	baya-cave-100-01	baya-cave-100-02	2	17	1	5	12	0	False
+declarado	baya-cave-direct	baya-cave-direct:1	baya-cave-direct-01	baya-cave-direct-01	1	11	0			0	True
+declarado	baya-cave-explore	baya-cave-explore:1	baya-cave-explore-01	baya-cave-explore-07	7	39	1	5	34	0	False
+declarado	baya-100-v103	baya-100-v103:1	baya-v103-001	baya-v103-070	70	833	26	18	87	25	False
+declarado	air-castle-100	air-castle-100:1	air-castle-100-01	air-castle-100-28	29	338	16	2	11	15	False
+declarado	air-castle-direct	air-castle-direct:1	air-castle-direct-01	air-castle-direct-12	13	206	0			0	True
+declarado	tajim-100	tajim-100:1	tajim-100-01	tajim-100-22	22	386	13	9	119	12	False
+declarado	paseo-dungeon-100	paseo-dungeon-100:1	paseo-dungeon-100-01	paseo-dungeon-100-07	7	140	0			0	True
+declarado	caucus-100	caucus-100:1	caucus-100-01	caucus-100-05	5	55	2	31	5	1	False
+declarado	tino-100	tino-100:1	tino-100-01	tino-100-05	5	48	2	12	16	1	False
+declarado	troia-100	troia-100:1	troia-100-01	troia-100-03	3	38	1	15	23	0	False
+declarado	raquel-100	raquel-100:1	raquel-100-01	raquel-100-05	5	94	4	23	10	3	False
+declarado	corona-pass-100	corona-pass-100:1	corona-pass-100-01	corona-pass-100-04	4	14	1	8	6	0	False
+declarado	skure-100	skure-100:1	skure-100-01	skure-100-04	4	28	1	14	14	0	False
+declarado	aukbar-100	aukbar-100:1	aukbar-100-01	aukbar-100-02	2	41	1	27	14	0	False
+declarado	corona-tower-100	corona-tower-100:1	corona-tower-100-01	corona-tower-100-20	20	273	9	29	105	8	False
+declarado	guaran-100	guaran-100:1	guaran-100-01	guaran-100-12	12	108	6	16	0	5	False
+declarado	dezorian-live-v93	dezorian-live-v93:1	dezorian-live-01	dezorian-live-01	1	0	0			0	True
+declarado	dezorian-validated-v93	dezorian-validated-v93:1	dezorian-100-02	dezorian-validated-02	2	10	0			0	True
+declarado	iceberg-100	iceberg-100:1	iceberg-100-01	iceberg-100-04	4	84	2	16	22	1	False
+estatico	camineet-100	camineet-100:1	camineet-100-01	camineet-100-02	2	24	1	12	12	0	False
+estatico	camineet-100	camineet-100:2	camineet-100-04	camineet-100-05	2	32	1	16	16	0	False
+estatico	medusa-cave-100	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-05	5	84	3	7	28	2	False
+estatico	paseo-pass-100	paseo-pass-100:1	paseo-pass-100-02	paseo-pass-100-02	1	11	0			0	True
+estatico	paseo-pass-100	paseo-pass-100:2	paseo-pass-100-04	paseo-pass-100-04	1	11	0			0	True
+estatico	gothic-pass-100	gothic-pass-100:1	gothic-pass-100-01	gothic-pass-100-01	1	13	0			0	True
+estatico	gothic-pass-100	gothic-pass-100:2	gothic-pass-100-03	gothic-pass-100-04	2	12	0			0	True
+estatico	triada-100	triada-100:1	triada-100-01	triada-100-06	6	64	3	14	22	2	False
+estatico	naula-100	naula-100:1	naula-100-01	naula-100-12	12	160	3	14	79	2	False
+estatico	mahal-100	mahal-100:1	mahal-100-01	mahal-100-16	16	368	9	24	120	8	False
+estatico	bartevo-100	bartevo-100:1	bartevo-100-01	bartevo-100-07	7	151	4	46	15	3	False
+estatico	abion-pass-100	abion-pass-100:1	abion-pass-100-01	abion-pass-100-05	5	95	3	12	42	2	False
+estatico	casba-100	casba-100:1	casba-100-01	casba-100-15	15	224	5	13	69	4	False
+estatico	casba-100	casba-100:2	casba-100-17	casba-100-23	7	126	0			0	True
+estatico	iala-100	iala-100:1	iala-100-01	iala-100-10	10	154	7	3	23	6	False
+estatico	iala-100	iala-100:2	iala-100-13	iala-100-28	16	280	8	11	119	7	False
+estatico	drasgow-100	drasgow-100:1	drasgow-100-01	drasgow-100-06	6	66	2	11	37	1	False
+estatico	medusa-100	medusa-100:1	medusa-100-01	medusa-100-40	40	565	22	14	21	21	False
+estatico	abion-tower-100	abion-tower-100:1	abion-100-01	abion-100-25	25	491	13	17	56	12	False
+estatico	torua-100	torua-100:1	torua-100-01	torua-100-11	11	75	0			0	True
+estatico	torua-direct	torua-direct:1	torua-direct-01	torua-direct-04	4	47	0			0	True
+estatico	torua-recovery	torua-recovery:1	torua-recovery-01	torua-recovery-02	2	11	0			0	True
+estatico	baya-cave-100	baya-cave-100:1	baya-cave-100-01	baya-cave-100-02	2	17	1	5	12	0	False
+estatico	baya-cave-direct	baya-cave-direct:1	baya-cave-direct-01	baya-cave-direct-01	1	11	0			0	True
+estatico	baya-cave-explore	baya-cave-explore:1	baya-cave-explore-01	baya-cave-explore-07	7	39	1	5	34	0	False
+estatico	baya-100-v103	baya-100-v103:1	baya-v103-001	baya-v103-070	70	833	26	18	87	25	False
+estatico	air-castle-100	air-castle-100:1	air-castle-100-01	air-castle-100-28	29	338	16	2	11	15	False
+estatico	air-castle-direct	air-castle-direct:1	air-castle-direct-01	air-castle-direct-12	13	206	0			0	True
+estatico	tajim-100	tajim-100:1	tajim-100-01	tajim-100-22	22	386	13	9	119	12	False
+estatico	paseo-dungeon-100	paseo-dungeon-100:1	paseo-dungeon-100-01	paseo-dungeon-100-07	7	140	0			0	True
+estatico	caucus-100	caucus-100:1	caucus-100-01	caucus-100-05	5	55	2	31	5	1	False
+estatico	tino-100	tino-100:1	tino-100-01	tino-100-05	5	48	2	12	16	1	False
+estatico	troia-100	troia-100:1	troia-100-01	troia-100-03	3	38	1	15	23	0	False
+estatico	raquel-100	raquel-100:1	raquel-100-01	raquel-100-05	5	94	4	23	10	3	False
+estatico	corona-pass-100	corona-pass-100:1	corona-pass-100-01	corona-pass-100-04	4	14	1	8	6	0	False
+estatico	skure-100	skure-100:1	skure-100-01	skure-100-04	4	28	1	14	14	0	False
+estatico	aukbar-100	aukbar-100:1	aukbar-100-01	aukbar-100-02	2	41	1	27	14	0	False
+estatico	corona-tower-100	corona-tower-100:1	corona-tower-100-01	corona-tower-100-20	20	273	9	29	105	8	False
+estatico	guaran-100	guaran-100:1	guaran-100-01	guaran-100-12	12	108	6	16	0	5	False
+estatico	dezorian-live-v93	dezorian-live-v93:1	dezorian-live-01	dezorian-live-01	1	0	0			0	True
+estatico	dezorian-validated-v93	dezorian-validated-v93:1	dezorian-100-02	dezorian-validated-02	2	10	0			0	True
+estatico	iceberg-100	iceberg-100:1	iceberg-100-01	iceberg-100-04	4	84	2	16	22	1	False
+sem_protecao	camineet-100	camineet-100:1	camineet-100-01	camineet-100-02	2	24	1	12	12	0	False
+sem_protecao	camineet-100	camineet-100:2	camineet-100-04	camineet-100-05	2	32	1	16	16	0	False
+sem_protecao	medusa-cave-100	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-05	5	84	3	7	28	2	False
+sem_protecao	paseo-pass-100	paseo-pass-100:1	paseo-pass-100-02	paseo-pass-100-02	1	11	0			0	True
+sem_protecao	paseo-pass-100	paseo-pass-100:2	paseo-pass-100-04	paseo-pass-100-04	1	11	0			0	True
+sem_protecao	gothic-pass-100	gothic-pass-100:1	gothic-pass-100-01	gothic-pass-100-01	1	13	0			0	True
+sem_protecao	gothic-pass-100	gothic-pass-100:2	gothic-pass-100-03	gothic-pass-100-04	2	12	0			0	True
+sem_protecao	triada-100	triada-100:1	triada-100-01	triada-100-06	6	64	3	14	22	2	False
+sem_protecao	naula-100	naula-100:1	naula-100-01	naula-100-12	12	160	3	14	79	2	False
+sem_protecao	mahal-100	mahal-100:1	mahal-100-01	mahal-100-16	16	368	9	24	120	8	False
+sem_protecao	bartevo-100	bartevo-100:1	bartevo-100-01	bartevo-100-07	7	151	4	46	15	3	False
+sem_protecao	abion-pass-100	abion-pass-100:1	abion-pass-100-01	abion-pass-100-05	5	95	3	12	42	2	False
+sem_protecao	casba-100	casba-100:1	casba-100-01	casba-100-15	15	224	5	13	69	4	False
+sem_protecao	casba-100	casba-100:2	casba-100-17	casba-100-23	7	126	0			0	True
+sem_protecao	iala-100	iala-100:1	iala-100-01	iala-100-10	10	154	7	3	23	6	False
+sem_protecao	iala-100	iala-100:2	iala-100-13	iala-100-28	16	280	8	11	119	7	False
+sem_protecao	drasgow-100	drasgow-100:1	drasgow-100-01	drasgow-100-06	6	66	2	11	37	1	False
+sem_protecao	medusa-100	medusa-100:1	medusa-100-01	medusa-100-40	40	565	22	14	21	21	False
+sem_protecao	abion-tower-100	abion-tower-100:1	abion-100-01	abion-100-25	25	491	13	17	56	12	False
+sem_protecao	torua-100	torua-100:1	torua-100-01	torua-100-11	11	75	0			0	True
+sem_protecao	torua-direct	torua-direct:1	torua-direct-01	torua-direct-04	4	47	0			0	True
+sem_protecao	torua-recovery	torua-recovery:1	torua-recovery-01	torua-recovery-02	2	11	0			0	True
+sem_protecao	baya-cave-100	baya-cave-100:1	baya-cave-100-01	baya-cave-100-02	2	17	1	5	12	0	False
+sem_protecao	baya-cave-direct	baya-cave-direct:1	baya-cave-direct-01	baya-cave-direct-01	1	11	0			0	True
+sem_protecao	baya-cave-explore	baya-cave-explore:1	baya-cave-explore-01	baya-cave-explore-07	7	39	1	5	34	0	False
+sem_protecao	baya-100-v103	baya-100-v103:1	baya-v103-001	baya-v103-017	17	176	3	18	14	2	False
+sem_protecao	baya-100-v103	baya-100-v103:2	baya-v103-020	baya-v103-069	50	608	22	10	45	21	False
+sem_protecao	air-castle-100	air-castle-100:1	air-castle-100-01	air-castle-100-28	29	338	16	2	11	15	False
+sem_protecao	air-castle-direct	air-castle-direct:1	air-castle-direct-01	air-castle-direct-12	13	206	0			0	True
+sem_protecao	tajim-100	tajim-100:1	tajim-100-01	tajim-100-22	22	386	13	9	119	12	False
+sem_protecao	paseo-dungeon-100	paseo-dungeon-100:1	paseo-dungeon-100-01	paseo-dungeon-100-07	7	140	0			0	True
+sem_protecao	caucus-100	caucus-100:1	caucus-100-01	caucus-100-05	5	55	2	31	5	1	False
+sem_protecao	tino-100	tino-100:1	tino-100-01	tino-100-05	5	48	2	12	16	1	False
+sem_protecao	troia-100	troia-100:1	troia-100-01	troia-100-03	3	38	1	15	23	0	False
+sem_protecao	raquel-100	raquel-100:1	raquel-100-01	raquel-100-05	5	94	4	23	10	3	False
+sem_protecao	corona-pass-100	corona-pass-100:1	corona-pass-100-01	corona-pass-100-04	4	14	1	8	6	0	False
+sem_protecao	skure-100	skure-100:1	skure-100-01	skure-100-04	4	28	1	14	14	0	False
+sem_protecao	aukbar-100	aukbar-100:1	aukbar-100-01	aukbar-100-02	2	41	1	27	14	0	False
+sem_protecao	corona-tower-100	corona-tower-100:1	corona-tower-100-01	corona-tower-100-03	3	54	1	29	25	0	False
+sem_protecao	corona-tower-100	corona-tower-100:2	corona-tower-100-05	corona-tower-100-05	1	3	0			0	True
+sem_protecao	corona-tower-100	corona-tower-100:3	corona-tower-100-08	corona-tower-100-08	1	3	0			0	True
+sem_protecao	corona-tower-100	corona-tower-100:4	corona-tower-100-11	corona-tower-100-11	1	2	0			0	True
+sem_protecao	corona-tower-100	corona-tower-100:5	corona-tower-100-13	corona-tower-100-20	8	162	5	13	105	4	False
+sem_protecao	guaran-100	guaran-100:1	guaran-100-01	guaran-100-10	10	104	5	16	18	4	False
+sem_protecao	guaran-100	guaran-100:2	guaran-100-12	guaran-100-12	1	0	0			0	True
+sem_protecao	dezorian-live-v93	dezorian-live-v93:1	dezorian-live-01	dezorian-live-01	1	0	0			0	True
+sem_protecao	dezorian-validated-v93	dezorian-validated-v93:1	dezorian-100-02	dezorian-validated-02	2	10	0			0	True
+sem_protecao	iceberg-100	iceberg-100:1	iceberg-100-01	iceberg-100-04	4	84	2	16	22	1	False
+marcadores_ref	camineet-100	camineet-100:1	camineet-100-01	camineet-100-02	2	24	1	12	12	0	False
+marcadores_ref	camineet-100	camineet-100:2	camineet-100-04	camineet-100-05	2	32	1	16	16	0	False
+marcadores_ref	medusa-cave-100	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-05	5	84	3	7	28	2	False
+marcadores_ref	paseo-pass-100	paseo-pass-100:1	paseo-pass-100-02	paseo-pass-100-02	1	11	0			0	True
+marcadores_ref	paseo-pass-100	paseo-pass-100:2	paseo-pass-100-04	paseo-pass-100-04	1	11	0			0	True
+marcadores_ref	gothic-pass-100	gothic-pass-100:1	gothic-pass-100-01	gothic-pass-100-01	1	13	0			0	True
+marcadores_ref	gothic-pass-100	gothic-pass-100:2	gothic-pass-100-03	gothic-pass-100-04	2	12	0			0	True
+marcadores_ref	triada-100	triada-100:1	triada-100-01	triada-100-06	6	64	3	14	22	2	False
+marcadores_ref	naula-100	naula-100:1	naula-100-01	naula-100-12	12	160	3	14	79	2	False
+marcadores_ref	mahal-100	mahal-100:1	mahal-100-01	mahal-100-16	16	368	9	24	120	8	False
+marcadores_ref	bartevo-100	bartevo-100:1	bartevo-100-01	bartevo-100-07	7	151	4	46	15	3	False
+marcadores_ref	abion-pass-100	abion-pass-100:1	abion-pass-100-01	abion-pass-100-05	5	95	3	12	42	2	False
+marcadores_ref	casba-100	casba-100:1	casba-100-01	casba-100-15	15	224	5	13	69	4	False
+marcadores_ref	casba-100	casba-100:2	casba-100-17	casba-100-23	7	126	0			0	True
+marcadores_ref	iala-100	iala-100:1	iala-100-01	iala-100-28	28	438	16	3	119	15	False
+marcadores_ref	drasgow-100	drasgow-100:1	drasgow-100-01	drasgow-100-06	6	66	2	11	37	1	False
+marcadores_ref	medusa-100	medusa-100:1	medusa-100-01	medusa-100-40	40	565	21	48	21	20	False
+marcadores_ref	abion-tower-100	abion-tower-100:1	abion-100-01	abion-100-25	25	491	13	17	56	12	False
+marcadores_ref	torua-100	torua-100:1	torua-100-01	torua-100-11	11	75	0			0	True
+marcadores_ref	torua-direct	torua-direct:1	torua-direct-01	torua-direct-04	4	47	0			0	True
+marcadores_ref	torua-recovery	torua-recovery:1	torua-recovery-01	torua-recovery-02	2	11	0			0	True
+marcadores_ref	baya-cave-100	baya-cave-100:1	baya-cave-100-01	baya-cave-100-02	2	17	1	5	12	0	False
+marcadores_ref	baya-cave-direct	baya-cave-direct:1	baya-cave-direct-01	baya-cave-direct-01	1	11	0			0	True
+marcadores_ref	baya-cave-explore	baya-cave-explore:1	baya-cave-explore-01	baya-cave-explore-07	7	39	1	5	34	0	False
+marcadores_ref	baya-100-v103	baya-100-v103:1	baya-v103-001	baya-v103-070	70	833	26	18	87	25	False
+marcadores_ref	air-castle-100	air-castle-100:1	air-castle-100-01	air-castle-100-28	29	338	16	2	11	15	False
+marcadores_ref	air-castle-direct	air-castle-direct:1	air-castle-direct-01	air-castle-direct-12	13	206	0			0	True
+marcadores_ref	tajim-100	tajim-100:1	tajim-100-01	tajim-100-22	22	386	13	9	119	12	False
+marcadores_ref	paseo-dungeon-100	paseo-dungeon-100:1	paseo-dungeon-100-01	paseo-dungeon-100-07	7	140	0			0	True
+marcadores_ref	caucus-100	caucus-100:1	caucus-100-01	caucus-100-05	5	55	2	31	5	1	False
+marcadores_ref	tino-100	tino-100:1	tino-100-01	tino-100-05	5	48	2	12	16	1	False
+marcadores_ref	troia-100	troia-100:1	troia-100-01	troia-100-03	3	38	1	15	23	0	False
+marcadores_ref	raquel-100	raquel-100:1	raquel-100-01	raquel-100-05	5	94	4	23	10	3	False
+marcadores_ref	corona-pass-100	corona-pass-100:1	corona-pass-100-01	corona-pass-100-04	4	14	1	8	6	0	False
+marcadores_ref	skure-100	skure-100:1	skure-100-01	skure-100-04	4	28	1	14	14	0	False
+marcadores_ref	aukbar-100	aukbar-100:1	aukbar-100-01	aukbar-100-02	2	41	1	27	14	0	False
+marcadores_ref	corona-tower-100	corona-tower-100:1	corona-tower-100-01	corona-tower-100-20	20	273	9	29	105	8	False
+marcadores_ref	guaran-100	guaran-100:1	guaran-100-01	guaran-100-12	12	108	6	16	0	5	False
+marcadores_ref	dezorian-live-v93	dezorian-live-v93:1	dezorian-live-01	dezorian-live-01	1	0	0			0	True
+marcadores_ref	dezorian-validated-v93	dezorian-validated-v93:1	dezorian-100-02	dezorian-validated-02	2	10	0			0	True
+marcadores_ref	iceberg-100	iceberg-100:1	iceberg-100-01	iceberg-100-04	4	84	2	16	22	1	False
+estatico_sem_retorno	camineet-100	camineet-100:1	camineet-100-01	camineet-100-02	2	24	1	12	12	0	False
+estatico_sem_retorno	camineet-100	camineet-100:2	camineet-100-04	camineet-100-05	2	32	1	16	16	0	False
+estatico_sem_retorno	medusa-cave-100	medusa-cave-100:1	medusa-cave-100-01	medusa-cave-100-05	5	84	3	7	28	2	False
+estatico_sem_retorno	paseo-pass-100	paseo-pass-100:1	paseo-pass-100-02	paseo-pass-100-02	1	11	0			0	True
+estatico_sem_retorno	paseo-pass-100	paseo-pass-100:2	paseo-pass-100-04	paseo-pass-100-04	1	11	0			0	True
+estatico_sem_retorno	gothic-pass-100	gothic-pass-100:1	gothic-pass-100-01	gothic-pass-100-01	1	13	0			0	True
+estatico_sem_retorno	gothic-pass-100	gothic-pass-100:2	gothic-pass-100-03	gothic-pass-100-04	2	12	0			0	True
+estatico_sem_retorno	triada-100	triada-100:1	triada-100-01	triada-100-05	5	47	3	14	5	2	False
+estatico_sem_retorno	naula-100	naula-100:1	naula-100-01	naula-100-12	12	160	3	14	79	2	False
+estatico_sem_retorno	mahal-100	mahal-100:1	mahal-100-01	mahal-100-16	16	368	9	24	120	8	False
+estatico_sem_retorno	bartevo-100	bartevo-100:1	bartevo-100-01	bartevo-100-07	7	151	4	46	15	3	False
+estatico_sem_retorno	abion-pass-100	abion-pass-100:1	abion-pass-100-01	abion-pass-100-05	5	95	3	12	42	2	False
+estatico_sem_retorno	casba-100	casba-100:1	casba-100-01	casba-100-15	15	224	5	13	69	4	False
+estatico_sem_retorno	casba-100	casba-100:2	casba-100-17	casba-100-23	7	126	0			0	True
+estatico_sem_retorno	iala-100	iala-100:1	iala-100-01	iala-100-10	10	154	7	3	23	6	False
+estatico_sem_retorno	iala-100	iala-100:2	iala-100-13	iala-100-24	12	175	8	11	14	7	False
+estatico_sem_retorno	drasgow-100	drasgow-100:1	drasgow-100-01	drasgow-100-05	5	38	2	11	9	1	False
+estatico_sem_retorno	medusa-100	medusa-100:1	medusa-100-01	medusa-100-40	40	565	22	14	21	21	False
+estatico_sem_retorno	abion-tower-100	abion-tower-100:1	abion-100-01	abion-100-25	25	491	13	17	56	12	False
+estatico_sem_retorno	torua-100	torua-100:1	torua-100-01	torua-100-11	11	75	0			0	True
+estatico_sem_retorno	torua-direct	torua-direct:1	torua-direct-01	torua-direct-04	4	47	0			0	True
+estatico_sem_retorno	torua-recovery	torua-recovery:1	torua-recovery-01	torua-recovery-02	2	11	0			0	True
+estatico_sem_retorno	baya-cave-100	baya-cave-100:1	baya-cave-100-01	baya-cave-100-02	2	17	1	5	12	0	False
+estatico_sem_retorno	baya-cave-direct	baya-cave-direct:1	baya-cave-direct-01	baya-cave-direct-01	1	11	0			0	True
+estatico_sem_retorno	baya-cave-explore	baya-cave-explore:1	baya-cave-explore-01	baya-cave-explore-07	7	39	1	5	34	0	False
+estatico_sem_retorno	baya-100-v103	baya-100-v103:1	baya-v103-001	baya-v103-070	70	833	26	18	87	25	False
+estatico_sem_retorno	air-castle-100	air-castle-100:1	air-castle-100-01	air-castle-100-28	29	338	16	2	11	15	False
+estatico_sem_retorno	air-castle-direct	air-castle-direct:1	air-castle-direct-01	air-castle-direct-12	13	206	0			0	True
+estatico_sem_retorno	tajim-100	tajim-100:1	tajim-100-01	tajim-100-19	19	280	13	9	13	12	False
+estatico_sem_retorno	paseo-dungeon-100	paseo-dungeon-100:1	paseo-dungeon-100-01	paseo-dungeon-100-07	7	140	0			0	True
+estatico_sem_retorno	caucus-100	caucus-100:1	caucus-100-01	caucus-100-05	5	55	2	31	5	1	False
+estatico_sem_retorno	tino-100	tino-100:1	tino-100-01	tino-100-05	5	48	2	12	16	1	False
+estatico_sem_retorno	troia-100	troia-100:1	troia-100-01	troia-100-03	3	38	1	15	23	0	False
+estatico_sem_retorno	raquel-100	raquel-100:1	raquel-100-01	raquel-100-05	5	94	4	23	10	3	False
+estatico_sem_retorno	corona-pass-100	corona-pass-100:1	corona-pass-100-01	corona-pass-100-04	4	14	1	8	6	0	False
+estatico_sem_retorno	skure-100	skure-100:1	skure-100-01	skure-100-04	4	28	1	14	14	0	False
+estatico_sem_retorno	aukbar-100	aukbar-100:1	aukbar-100-01	aukbar-100-02	2	41	1	27	14	0	False
+estatico_sem_retorno	corona-tower-100	corona-tower-100:1	corona-tower-100-01	corona-tower-100-20	20	273	9	29	105	8	False
+estatico_sem_retorno	guaran-100	guaran-100:1	guaran-100-01	guaran-100-12	12	108	6	16	0	5	False
+estatico_sem_retorno	dezorian-live-v93	dezorian-live-v93:1	dezorian-live-01	dezorian-live-01	1	0	0			0	True
+estatico_sem_retorno	dezorian-validated-v93	dezorian-validated-v93:1	dezorian-100-02	dezorian-validated-02	2	10	0			0	True
+estatico_sem_retorno	iceberg-100	iceberg-100:1	iceberg-100-01	iceberg-100-04	4	84	2	16	22	1	False
