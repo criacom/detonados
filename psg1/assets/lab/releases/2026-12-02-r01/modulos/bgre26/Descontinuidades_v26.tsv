@@ -1,0 +1,2 @@
+﻿dungeon	route	step	previous_floor	previous_cell	origin_floor	origin_cell	note
+casba	casba-100	casba-100-16	casba-1	(9, 13)	casba-1	(2, 13)	revisar; pode incluir retorno externo, salto editorial ou erro

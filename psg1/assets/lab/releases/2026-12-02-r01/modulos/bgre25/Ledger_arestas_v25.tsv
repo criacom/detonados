@@ -1,0 +1,865 @@
+﻿old_index	source	target	type	justification	evidence	status	canonical_source	canonical_target	decision
+1	C01-001	C01-002	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-001	C01-002	ordem reconstruída pela lista de referência
+2	C01-002	C01-003	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-002	C01-003	ordem reconstruída pela lista de referência
+3	C01-003	C01-004	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-003	C01-004	ordem reconstruída pela lista de referência
+4	C01-004	C01-005	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-004	C01-005	ordem reconstruída pela lista de referência
+5	C01-005	C01-006	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-005	C01-006	ordem reconstruída pela lista de referência
+6	C01-006	C01-007	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-006	C01-007	ordem reconstruída pela lista de referência
+7	C01-007	C01-008	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-007	C01-008	ordem reconstruída pela lista de referência
+8	C01-008	C01-009	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-008	C01-009	ordem reconstruída pela lista de referência
+9	C01-009	C01-010	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-009	C01-010	ordem reconstruída pela lista de referência
+10	C01-010	C01-011	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-010	C01-011	ordem reconstruída pela lista de referência
+11	C01-011	C01-012	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-011	C01-012	ordem reconstruída pela lista de referência
+12	C01-012	C01-013	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-012	C01-013	ordem reconstruída pela lista de referência
+13	C01-013	C01-014	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-013	C01-014	ordem reconstruída pela lista de referência
+14	C01-014	C01-015	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-014	C01-015	ordem reconstruída pela lista de referência
+15	C01-015	C01-016	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-015	C01-016	ordem reconstruída pela lista de referência
+16	C01-016	C01-017	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-016	C01-017	ordem reconstruída pela lista de referência
+17	C01-017	C01-018	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-017	C01-018	ordem reconstruída pela lista de referência
+18	C01-018	C01-019	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-018	C01-019	ordem reconstruída pela lista de referência
+19	C01-019	C01-020	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-019	C01-020	ordem reconstruída pela lista de referência
+20	C01-020	C01-021	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-020	C01-021	ordem reconstruída pela lista de referência
+21	C01-021	C01-022	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-021	C01-022	ordem reconstruída pela lista de referência
+22	C01-022	C01-023	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-022	C01-023	ordem reconstruída pela lista de referência
+23	C01-023	C01-024	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-023	C01-024	ordem reconstruída pela lista de referência
+24	C01-024	C01-025	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-024	C01-025	ordem reconstruída pela lista de referência
+25	C01-025	C01-026	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-025	C01-026	ordem reconstruída pela lista de referência
+26	C01-026	C01-027	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-026	C01-027	ordem reconstruída pela lista de referência
+27	C01-027	C01-028	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-027	C01-028	ordem reconstruída pela lista de referência
+28	C01-028	C01-029	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-028	C01-029	ordem reconstruída pela lista de referência
+29	C01-029	C01-030	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-029	C01-030	ordem reconstruída pela lista de referência
+30	C01-030	C01-031	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-030	C01-031	ordem reconstruída pela lista de referência
+31	C01-031	C01-032	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-031	C01-032	ordem reconstruída pela lista de referência
+32	C01-032	C01-033	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-032	C01-033	ordem reconstruída pela lista de referência
+33	C01-033	C01-034	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-033	C01-034	ordem reconstruída pela lista de referência
+34	C01-034	C01-035	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C01-034	C01-035	ordem reconstruída pela lista de referência
+35	C02-001	C02-002	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-001	C02-002	ordem reconstruída pela lista de referência
+36	C02-002	C02-003	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-002	C02-003	ordem reconstruída pela lista de referência
+37	C02-003	C02-004	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-003	C02-004	ordem reconstruída pela lista de referência
+38	C02-004	C02-005	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-004	C02-005	ordem reconstruída pela lista de referência
+39	C02-005	C02-006	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-005	C02-006	ordem reconstruída pela lista de referência
+40	C02-006	C02-007	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-006	C02-008	ordem reconstruída pela lista de referência
+41	C02-007	C02-008	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-008	C02-008	ordem reconstruída pela lista de referência
+42	C02-008	C02-009	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-008	C02-009	ordem reconstruída pela lista de referência
+43	C02-009	C02-010	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-009	C02-010	ordem reconstruída pela lista de referência
+44	C02-010	C02-011	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-010	C02-011	ordem reconstruída pela lista de referência
+45	C02-011	C02-012	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-011	C02-013	ordem reconstruída pela lista de referência
+46	C02-012	C02-013	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-013	C02-013	ordem reconstruída pela lista de referência
+47	C02-013	C02-014	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-013	C02-014	ordem reconstruída pela lista de referência
+48	C02-014	C02-015	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C02-014	C02-015	ordem reconstruída pela lista de referência
+49	C03-001	C03-002	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-001	C03-002	ordem reconstruída pela lista de referência
+50	C03-002	C03-003	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-002	C03-003	ordem reconstruída pela lista de referência
+51	C03-003	C03-004	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-003	C03-004	ordem reconstruída pela lista de referência
+52	C03-004	C03-005	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-004	C03-005	ordem reconstruída pela lista de referência
+53	C03-005	C03-006	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-005	C03-006	ordem reconstruída pela lista de referência
+54	C03-006	C03-007	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-006	C03-007	ordem reconstruída pela lista de referência
+55	C03-007	C03-008	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-007	C03-008	ordem reconstruída pela lista de referência
+56	C03-008	C03-009	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-008	C03-009	ordem reconstruída pela lista de referência
+57	C03-009	C03-010	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-009	C03-010	ordem reconstruída pela lista de referência
+58	C03-010	C03-011	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-010	C03-011	ordem reconstruída pela lista de referência
+59	C03-011	C03-012	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-011	C03-012	ordem reconstruída pela lista de referência
+60	C03-012	C03-013	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-012	C03-013	ordem reconstruída pela lista de referência
+61	C03-013	C03-014	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-013	C03-015	ordem reconstruída pela lista de referência
+62	C03-014	C03-015	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-015	C03-015	ordem reconstruída pela lista de referência
+63	C03-015	C03-016	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-015	C03-016	ordem reconstruída pela lista de referência
+64	C03-016	C03-017	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-016	C03-017	ordem reconstruída pela lista de referência
+65	C03-017	C03-018	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-017	C03-018	ordem reconstruída pela lista de referência
+66	C03-018	C03-019	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-018	C03-019	ordem reconstruída pela lista de referência
+67	C03-019	C03-020	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-019	C03-020	ordem reconstruída pela lista de referência
+68	C03-020	C03-021	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-020	C03-021	ordem reconstruída pela lista de referência
+69	C03-021	C03-022	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-021	C03-022	ordem reconstruída pela lista de referência
+70	C03-022	C03-023	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-022	C03-023	ordem reconstruída pela lista de referência
+71	C03-023	C03-024	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-023	C03-024	ordem reconstruída pela lista de referência
+72	C03-024	C03-025	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-024	C03-025	ordem reconstruída pela lista de referência
+73	C03-025	C03-026	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-025	C03-026	ordem reconstruída pela lista de referência
+74	C03-026	C03-027	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-026	C03-027	ordem reconstruída pela lista de referência
+75	C03-027	C03-028	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-027	C03-028	ordem reconstruída pela lista de referência
+76	C03-028	C03-029	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-028	C03-029	ordem reconstruída pela lista de referência
+77	C03-029	C03-030	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-029	C03-030	ordem reconstruída pela lista de referência
+78	C03-030	C03-032	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C03.tsv	proposta documental	C03-030	C03-032	ordem reconstruída pela lista de referência
+79	C01-035	C02-001	orientação	Informação de Myau direciona retorno a Palma	D cap.02; P2 §Paseo, retorno	proposta documental	C01-035	C02-001	preservada
+80	C01-005	C02-004	recurso possível	Capital do baú anterior pode financiar compra, sem rastrear a moeda	P2 linha 101; P1 loja; L Flash	proposta documental	C01-005	C02-004	preservada
+81	C02-006	C02-007	contexto	Escuridão estabelece contexto da intervenção	P2 104–107; G5 158–159	proposta documental	C02-006	C02-008	redirecionada
+82	C02-004	C02-008	recurso	Lanterna adquirida	P2 104–107; G5 158–159; etapa 01	proposta documental	C02-004	C02-008	preservada
+83	C02-007	C02-008	habilitação	Seleção pelo menu	P2 104–107; G5 158–159; etapa 01	proposta documental	C02-008	C02-008	relação interna ao episódio agregado
+84	C02-008	C02-009	habilitação	Permite navegação	medusa-cave-100-01; legenda 2; revisão v49	proposta documental	C02-008	C02-009	preservada
+85	C02-008	C02-011	habilitação	Acesso espacial	medusa-cave-100-03; P2 113; G5 162	proposta documental	C02-008	C02-011	preservada
+86	C01-035	C02-012	habilitação	Myau torna-se personagem jogável	P2 113; G5 162; etapa 03	proposta documental	C01-035	C02-013	redirecionada
+87	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	C01-035	C02-013	preservada
+88	C02-012	C02-013	habilitação	Seleção do item	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	C02-013	C02-013	relação interna ao episódio agregado
+89	C02-013	C02-014	habilitação	Recrutamento condiciona aparecimento da Compass	medusa-cave-100-04, prerequisite=odin_recruited; P2 116; G5 166	proposta documental	C02-013	C02-014	preservada
+90	C02-018	C02-019	recurso possível	Aquisição pode suprir uso	cap.02	proposta documental	C02-018	C02-019	preservada
+91	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	C01-035	C02-020	preservada
+92	C02-010	C02-021	recurso possível	Somente se item compatível	G5 159–160; P2 108; divergência H13	proposta documental	C02-010	C02-021	preservada
+93	C02-021	C02-022	recurso	Item transferido se necessário	G5 160; P2 108	proposta documental	C02-021	C02-022	preservada
+94	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	C02-014	C03-001	preservada
+95	C01-003	C01-035	recurso	Pote usado na troca	Timeline_C01; PS Cave parte 2	proposta documental	C01-003	C01-035	preservada
+96	C01-010	C01-011	orientação	Recado a Joe	Timeline_C01; PS Cave parte 2	proposta documental	C01-010	C01-011	preservada
+97	C01-011	C01-012	habilitação candidata	Interação social antecede pista; flags incertas	Timeline_C01; PS Cave parte 2	proposta documental	C01-011	C01-012	preservada
+98	C01-012	C01-047	contexto	Pista sobre gato antecede Consult	Timeline_C01; PS Cave parte 2	proposta documental	C01-012	C01-047	preservada
+99	C01-047	C01-018	orientação	Consult indica Parolit	Timeline_C01; PS Cave parte 2	proposta documental	C01-047	C01-018	preservada
+100	C01-020	C01-021	contexto	Recusa antecede retorno a Keith	Timeline_C01; PS Cave parte 2	proposta documental	C01-020	C01-021	preservada
+101	C01-021	C01-024	orientação	Pista sobre comerciante	Timeline_C01; PS Cave parte 2	proposta documental	C01-021	C01-024	preservada
+102	C01-024	C01-025	contexto	Insistência após recusa	Timeline_C01; PS Cave parte 2	proposta documental	C01-024	C01-025	preservada
+103	C01-025	C01-026	habilitação	Oferta do passe	Timeline_C01; PS Cave parte 2	proposta documental	C01-025	C01-026	preservada
+104	C01-026	C01-029	recurso	Roadpass permite portão	Timeline_C01; PS Cave parte 2	proposta documental	C01-026	C01-029	preservada
+105	C01-030	C01-031	habilitação	Elegibilidade à compra	Timeline_C01; PS Cave parte 2	proposta documental	C01-030	C01-031	preservada
+106	C01-031	C01-032	recurso	Passport permite transporte	Timeline_C01; PS Cave parte 2	proposta documental	C01-031	C01-032	preservada
+107	C01-034	C01-035	habilitação	Recusa abre oferta de troca	Timeline_C01; PS Cave parte 2	proposta documental	C01-034	C01-035	preservada
+108	C01-005	C01-026	recurso possível	Baú pode financiar passe	Timeline_C01; PS Cave parte 2	proposta documental	C01-005	C01-026	preservada
+109	C01-005	C01-031	recurso possível	Baú pode financiar passaporte	Timeline_C01; PS Cave parte 2	proposta documental	C01-005	C01-031	preservada
+110	C01-035	C02-001	ordem de referência	Fronteira de capítulos	Diário v108 cap.01/02	proposta documental	C01-035	C02-001	ordem reconstruída pela lista de referência
+111	C02-015	C03-001	ordem de referência	Fronteira de capítulos	Diário v108 cap.02/03	proposta documental	C02-015	C03-001	ordem reconstruída pela lista de referência
+112	C03-003	C03-006	habilitação	Hashim condiciona aparecimento do baú	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-003	C03-006	preservada
+113	C03-006	C03-027	recurso	Hashim Key necessária ao acesso	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-006	C03-027	preservada
+114	C03-009	C03-011	orientação	Hashim indica Mary	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-009	C03-011	preservada
+115	C03-011	C03-016	recurso	Naula Key permite porta	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-011	C03-016	preservada
+116	C03-012	C03-015	recurso possível	Lanterna comprada se necessário	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-012	C03-015	preservada
+117	C03-014	C03-015	habilitação	Menu dá acesso ao uso	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-015	C03-015	relação interna ao episódio agregado
+118	C03-015	C03-016	habilitação	Iluminação habilita navegação	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-015	C03-016	preservada
+119	C03-017	C03-022	recurso possível	Tesouro pode financiar bolo	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-017	C03-022	preservada
+120	C03-022	C03-028	recurso	Bolo entregue ao guarda	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-022	C03-028	preservada
+121	C03-027	C03-028	habilitação	Passagem dá acesso ao guarda	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-027	C03-028	preservada
+122	C03-028	C03-029	habilitação	Entrega dá acesso ao governador	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-028	C03-029	preservada
+123	C03-003	C03-009	contexto	Diálogo posterior depende da etapa, flags incertas	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-003	C03-009	preservada
+124	C03-009	C03-038	contexto	Consulta mencionada no Diário; conteúdo não recuperado	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	C03-009	C03-038	extremo inativo; manter somente histórico
+125	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	C01-031	C03-025	preservada
+126	C03-032	C04-001	ordem de referência	Fronteira; Letter não recontada	Diário cap.03–04	proposta documental	C03-032	C04-001	ordem reconstruída pela lista de referência
+127	C04-001	C04-002	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-001	C04-002	ordem reconstruída pela lista de referência
+128	C04-002	C04-003	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-002	C04-003	ordem reconstruída pela lista de referência
+129	C04-003	C04-004	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-003	C04-005	ordem reconstruída pela lista de referência
+130	C04-004	C04-005	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-005	C04-005	ordem reconstruída pela lista de referência
+131	C04-005	C04-006	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-005	C04-006	ordem reconstruída pela lista de referência
+132	C04-006	C04-007	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-006	C04-007	ordem reconstruída pela lista de referência
+133	C04-007	C04-008	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-007	C04-008	ordem reconstruída pela lista de referência
+134	C04-008	C04-009	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-008	C04-009	ordem reconstruída pela lista de referência
+135	C04-009	C04-010	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-009	C04-010	ordem reconstruída pela lista de referência
+136	C04-010	C04-011	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-010	C04-011	ordem reconstruída pela lista de referência
+137	C04-011	C04-012	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-011	C04-012	ordem reconstruída pela lista de referência
+138	C04-012	C04-013	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-012	C04-013	ordem reconstruída pela lista de referência
+139	C04-013	C04-014	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-013	C04-014	ordem reconstruída pela lista de referência
+140	C04-014	C04-015	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-014	C04-015	ordem reconstruída pela lista de referência
+141	C04-015	C04-016	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-015	C04-016	ordem reconstruída pela lista de referência
+142	C04-016	C04-017	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-016	C04-017	ordem reconstruída pela lista de referência
+143	C04-017	C04-018	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-017	C04-018	ordem reconstruída pela lista de referência
+144	C04-018	C04-019	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-018	C04-019	ordem reconstruída pela lista de referência
+145	C04-019	C04-020	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-019	C04-020	ordem reconstruída pela lista de referência
+146	C04-020	C04-021	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C04.tsv	proposta documental	C04-020	C04-021	ordem reconstruída pela lista de referência
+147	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C03-029	C04-018	preservada
+148	C04-001	C04-005	recurso possível	Compra se faltar estoque	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-001	C04-005	preservada
+149	C04-004	C04-005	habilitação	Menu disponibiliza uso	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-005	C04-005	relação interna ao episódio agregado
+150	C04-005	C04-006	habilitação	Luz permite explorar	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-005	C04-006	preservada
+151	C04-008	C04-009	contexto	Acesso ao B2F	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-008	C04-009	preservada
+152	C04-009	C04-010	habilitação	Passagem secreta e escada dão acesso ao B3F	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-009	C04-010	preservada
+153	C04-009	C04-011	habilitação	Passagem secreta e escada dão acesso ao B3F	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-009	C04-011	preservada
+154	C03-035	C04-023	recurso possível	Atlas adquirido anteriormente, se ainda disponível	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C03-035	C04-023	preservada
+155	C04-023	C04-009	orientação	Minimapa pode auxiliar passagem	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-023	C04-009	preservada
+156	C04-018	C04-027	habilitação candidata	Lutz pode disponibilizar Exit; Myau alternativa anterior	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-018	C04-027	preservada
+157	C04-018	C04-024	contexto	Novo integrante pode demandar equipamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-018	C04-024	preservada
+158	C04-007	C04-024	recurso possível	Tesouro pode financiar proteção	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-007	C04-024	preservada
+159	C04-011	C04-024	recurso possível	Tesouro pode financiar proteção	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-011	C04-024	preservada
+160	C04-018	C04-026	contexto	Consulta possível; conteúdo não confirmado	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-018	C04-026	extremo inativo; manter somente histórico
+161	C04-027	C04-020	contexto	Alternativa ao retorno a pé	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-027	C04-020	preservada
+162	C04-003	C04-028	contexto	Alçapão em B1F	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-003	C04-028	preservada
+163	C04-002	C04-029	contexto	Encontro espacialmente sinalizado	Atlas v109; guia 148–170; Diário cap.04	proposta documental	C04-002	C04-029	preservada
+164	C04-021	C05-001	ordem de referência	Fronteira editorial	Atlas v109; Diário v108 C05; guias C05	proposta documental	C04-021	C05-001	ordem reconstruída pela lista de referência
+165	C05-001	C05-002	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-001	C05-002	ordem reconstruída pela lista de referência
+166	C05-002	C05-003	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-002	C05-003	ordem reconstruída pela lista de referência
+167	C05-003	C05-004	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-003	C05-004	ordem reconstruída pela lista de referência
+168	C05-004	C05-005	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-004	C05-005	ordem reconstruída pela lista de referência
+169	C05-005	C05-006	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-005	C05-006	ordem reconstruída pela lista de referência
+170	C05-006	C05-007	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-006	C05-007	ordem reconstruída pela lista de referência
+171	C05-007	C05-008	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-007	C05-008	ordem reconstruída pela lista de referência
+172	C05-008	C05-009	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-008	C05-009	ordem reconstruída pela lista de referência
+173	C05-009	C05-010	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-009	C05-010	ordem reconstruída pela lista de referência
+174	C05-010	C05-011	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-010	C05-011	ordem reconstruída pela lista de referência
+175	C05-011	C05-012	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-011	C05-012	ordem reconstruída pela lista de referência
+176	C05-012	C05-013	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-012	C05-013	ordem reconstruída pela lista de referência
+177	C05-013	C05-014	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-013	C05-014	ordem reconstruída pela lista de referência
+178	C05-014	C05-015	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-014	C05-015	ordem reconstruída pela lista de referência
+179	C05-015	C05-016	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-015	C05-016	ordem reconstruída pela lista de referência
+180	C05-016	C05-017	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-016	C05-017	ordem reconstruída pela lista de referência
+181	C05-017	C05-018	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-017	C05-018	ordem reconstruída pela lista de referência
+182	C05-018	C05-019	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-018	C05-019	ordem reconstruída pela lista de referência
+183	C05-019	C05-020	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-019	C05-020	ordem reconstruída pela lista de referência
+184	C05-020	C05-021	ordem de referência	Adjacência editorial, não requisito lógico	ECP_C01_C05.tsv	proposta documental	C05-020	C05-021	ordem reconstruída pela lista de referência
+185	C05-004	C05-005	contexto	Acesso a fontes de informação em Gothic	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-004	C05-005	preservada
+186	C05-005	C05-008	orientação	Pista indica prisão; não implica flag obrigatória	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-005	C05-008	preservada
+187	C05-006	C05-010	recurso	Chave permite alternativa sem combate	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-006	C05-010	preservada
+188	C05-009	C05-010	contexto	Guarda na entrada	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-009	C05-010	preservada
+189	C05-010	C05-011	habilitação	Acesso ao corredor pela via sem luta	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-010	C05-011	preservada
+190	C05-028	C05-011	habilitação	Via alternativa por vitória	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-028	C05-011	preservada
+191	C05-010	C05-028	contexto	Alternativas mutuamente exclusivas na primeira escolha; não sequência	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-010	C05-028	preservada
+192	C05-013	C05-014	habilitação	Vitória libera coleta local	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-013	C05-014	preservada
+193	C05-015	C05-017	habilitação	Primeiro diálogo na sequência de três	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-015	C05-017	preservada
+194	C05-016	C05-017	habilitação	Segundo diálogo na sequência de três	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-016	C05-017	preservada
+195	C05-017	C05-018	habilitação	Terceiro diálogo disponibiliza aceitação	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-017	C05-018	preservada
+196	C05-018	C05-019	contexto	Mudança dos encontros durante retorno	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-018	C05-019	preservada
+197	C05-018	C05-029	contexto	Exposição modificada pode favorecer Exit	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-018	C05-029	preservada
+198	C05-029	C05-020	contexto	Alternativa de saída; permite retorno	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-029	C05-020	preservada
+199	C05-029	C05-030	contexto	Exit antes de Teleport se necessário	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-029	C05-030	preservada
+200	C05-018	C05-031	contexto	Robotcops hostis podem ser procurados em grind posterior	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-018	C05-031	extremo inativo; manter somente histórico
+201	C05-024	C05-011	orientação	Atlas pode auxiliar coleta	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-024	C05-011	preservada
+202	C05-012	C05-023	contexto	Equipamento e HP são dimensões distintas de preparação	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-012	C05-023	preservada
+203	C05-018	C05-032	contexto	A ordem de resgate e coleta altera condições de exposição	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-018	C05-032	extremo inativo; manter somente histórico
+204	C05-006	C05-028	contexto	Chave disponível mesmo ao escolher luta	Atlas v109; Diário v108 C05; guias C05	proposta documental	C05-006	C05-028	preservada
+205	C04-018	C05-001	orientação	Lutz indica Gothic no recrutamento	Atlas v109; Diário v108 C05; guias C05	proposta documental	C04-018	C05-001	preservada
+206	C04-018	C05-029	habilitação candidata	Lutz pode disponibilizar Exit; Myau alternativa anterior	Atlas v109; Diário v108 C05; guias C05	proposta documental	C04-018	C05-029	preservada
+207	C05-021	C06-001	ordem de referência	Fronteira editorial	C06 localizadores E/I/A	proposta documental	C05-021	C06-001	ordem reconstruída pela lista de referência
+208	C06-001	C06-002	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-001	C06-002	ordem reconstruída pela lista de referência
+209	C06-002	C06-003	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-002	C06-003	ordem reconstruída pela lista de referência
+210	C06-003	C06-004	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-003	C06-004	ordem reconstruída pela lista de referência
+211	C06-004	C06-005	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-004	C06-005	ordem reconstruída pela lista de referência
+212	C06-005	C06-006	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-005	C06-006	ordem reconstruída pela lista de referência
+213	C06-006	C06-007	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-006	C06-007	ordem reconstruída pela lista de referência
+214	C06-007	C06-008	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-007	C06-008	ordem reconstruída pela lista de referência
+215	C06-008	C06-009	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-008	C06-009	ordem reconstruída pela lista de referência
+216	C06-009	C06-010	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-009	C06-010	ordem reconstruída pela lista de referência
+217	C06-010	C06-011	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-010	C06-011	ordem reconstruída pela lista de referência
+218	C06-011	C06-012	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-011	C06-012	ordem reconstruída pela lista de referência
+219	C06-012	C06-013	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-012	C06-013	ordem reconstruída pela lista de referência
+220	C06-013	C06-014	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-013	C06-014	ordem reconstruída pela lista de referência
+221	C06-014	C06-015	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-014	C06-015	ordem reconstruída pela lista de referência
+222	C06-015	C06-016	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-015	C06-016	ordem reconstruída pela lista de referência
+223	C06-016	C06-017	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-016	C06-017	ordem reconstruída pela lista de referência
+224	C06-017	C06-018	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-017	C06-018	ordem reconstruída pela lista de referência
+225	C06-018	C06-019	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-018	C06-019	ordem reconstruída pela lista de referência
+226	C06-019	C06-020	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-019	C06-020	ordem reconstruída pela lista de referência
+227	C06-020	C06-021	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-020	C06-021	ordem reconstruída pela lista de referência
+228	C06-021	C06-022	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-021	C06-022	ordem reconstruída pela lista de referência
+229	C06-022	C06-023	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-022	C06-023	ordem reconstruída pela lista de referência
+230	C06-023	C06-024	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-023	C06-024	ordem reconstruída pela lista de referência
+231	C06-024	C06-025	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-024	C06-025	ordem reconstruída pela lista de referência
+232	C06-025	C06-026	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-025	C06-026	ordem reconstruída pela lista de referência
+233	C06-026	C06-027	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-026	C06-027	ordem reconstruída pela lista de referência
+234	C06-027	C06-028	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-027	C06-028	ordem reconstruída pela lista de referência
+235	C06-028	C06-029	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-028	C06-029	ordem reconstruída pela lista de referência
+236	C06-029	C06-030	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-029	C06-030	ordem reconstruída pela lista de referência
+237	C06-030	C06-031	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-030	C06-031	ordem reconstruída pela lista de referência
+238	C06-031	C06-032	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-031	C06-032	ordem reconstruída pela lista de referência
+239	C06-032	C06-033	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-032	C06-033	ordem reconstruída pela lista de referência
+240	C06-033	C06-034	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-033	C06-034	ordem reconstruída pela lista de referência
+241	C06-034	C06-035	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-034	C06-035	ordem reconstruída pela lista de referência
+242	C06-035	C06-036	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-035	C06-036	ordem reconstruída pela lista de referência
+243	C06-036	C06-037	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-036	C06-037	ordem reconstruída pela lista de referência
+244	C06-037	C06-038	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-037	C06-038	ordem reconstruída pela lista de referência
+245	C06-038	C06-039	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-038	C06-039	ordem reconstruída pela lista de referência
+246	C06-039	C06-040	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-039	C06-040	ordem reconstruída pela lista de referência
+247	C06-040	C06-041	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-040	C06-041	ordem reconstruída pela lista de referência
+248	C06-041	C06-042	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-041	C06-042	ordem reconstruída pela lista de referência
+249	C06-042	C06-043	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-042	C06-043	ordem reconstruída pela lista de referência
+250	C06-043	C06-044	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-043	C06-044	ordem reconstruída pela lista de referência
+251	C06-044	C06-045	ordem de referência	Adjacência editorial, não requisito lógico	C06 localizadores E/I/A	proposta documental	C06-044	C06-045	ordem reconstruída pela lista de referência
+252	C06-001	C06-003	orientação	Pedido identifica Naz	C06 localizadores E/I/A	proposta documental	C06-001	C06-003	preservada
+253	C06-003	C06-005	habilitação candidata	Retorno do assistente	C06 localizadores E/I/A	proposta documental	C06-003	C06-005	preservada
+254	C06-006	C06-010	recurso	Financiamento	C06 localizadores E/I/A	proposta documental	C06-006	C06-010	preservada
+255	C06-009	C06-010	habilitação candidata	Diálogo intermediário	C06 localizadores E/I/A	proposta documental	C06-009	C06-010	preservada
+256	C06-010	C06-014	orientação	Busca de Hapsby	C06 localizadores E/I/A	proposta documental	C06-010	C06-014	preservada
+257	C06-014	C06-015	contexto	Sucata inacessível	C06 localizadores E/I/A	proposta documental	C06-014	C06-015	preservada
+258	C06-015	C06-016	orientação	Indicação de Garling	C06 localizadores E/I/A	proposta documental	C06-015	C06-016	preservada
+259	C06-016	C06-017	recurso	Loar Key	C06 localizadores E/I/A	proposta documental	C06-016	C06-017	preservada
+260	C06-019	C06-028	habilitação candidata	Dependência verbal relatada por Engleth	C06 localizadores E/I/A	proposta documental	C06-019	C06-028	preservada
+261	C06-028	C06-029	orientação	Entrada secreta	C06 localizadores E/I/A	proposta documental	C06-028	C06-029	preservada
+262	C06-030	C06-031	contexto	Prevenção de dano	C06 localizadores E/I/A	proposta documental	C06-030	C06-031	preservada
+263	C06-032	C06-033	contexto	Prevenção de dano	C06 localizadores E/I/A	proposta documental	C06-032	C06-033	preservada
+264	C06-037	C06-039	habilitação	Reabertura comercial	C06 localizadores E/I/A	proposta documental	C06-037	C06-039	preservada
+265	C06-039	C06-041	recurso	Polymetryl	C06 localizadores E/I/A	proposta documental	C06-039	C06-041	preservada
+266	C06-041	C06-043	habilitação	Hapsby	C06 localizadores E/I/A	proposta documental	C06-041	C06-043	preservada
+267	C06-043	C06-045	habilitação	Nave disponível	C06 localizadores E/I/A	proposta documental	C06-043	C06-045	preservada
+268	C06-048	C06-036	contexto	Cura antes da indisponibilidade	C06 localizadores E/I/A	proposta documental	C06-048	C06-036	preservada
+269	C06-049	C06-036	contexto	Transferência antes da indisponibilidade	C06 localizadores E/I/A	proposta documental	C06-049	C06-036	preservada
+270	C06-051	C06-014	contexto	Alternativa de transporte	C06 localizadores E/I/A	proposta documental	C06-051	C06-014	preservada
+271	C06-052	C06-039	contexto	Alternativa de retorno	C06 localizadores E/I/A	proposta documental	C06-052	C06-039	preservada
+272	C06-053	C06-010	contexto	Repetição sem progresso não garante conclusão	C06 localizadores E/I/A	proposta documental	C06-053	C06-010	preservada
+273	C05-014	C06-006	recurso possível	4000 mesetas: contribuição possível, não saldo observado	C06 localizadores E/I/A	proposta documental	C05-014	C06-006	preservada
+274	C06-021	C06-039	recurso possível	4000 mesetas: recurso possível	C06 localizadores E/I/A	proposta documental	C06-021	C06-039	preservada
+275	C06-023	C06-039	recurso possível	3000 mesetas: recurso possível	C06 localizadores E/I/A	proposta documental	C06-023	C06-039	preservada
+276	C06-031	C06-039	recurso possível	15000 mesetas: recurso possível	C06 localizadores E/I/A	proposta documental	C06-031	C06-039	preservada
+277	C06-033	C06-039	recurso possível	10000 mesetas: recurso possível	C06 localizadores E/I/A	proposta documental	C06-033	C06-039	preservada
+278	C06-034	C06-039	recurso possível	5000 mesetas: recurso possível	C06 localizadores E/I/A	proposta documental	C06-034	C06-039	preservada
+279	C07-011	C07-012	contexto	Prevenção de dano	C07 localizadores	proposta documental	C07-011	C07-012	preservada
+280	C07-034	C07-035	contexto	Combate precede vitória	C07 localizadores	proposta documental	C07-035	C07-035	relação interna ao episódio agregado
+281	C07-052	C07-053	contexto	Prevenção de dano	C07 localizadores	proposta documental	C07-052	C07-053	preservada
+282	C07-054	C07-055	contexto	Proteção temporária; duração não medida	C07 localizadores	proposta documental	C07-054	C07-055	preservada
+283	C07-056	C07-057	contexto	Prevenção de dano	C07 localizadores	proposta documental	C07-056	C07-057	preservada
+284	C07-058	C07-059	contexto	Proteção temporária; duração não medida	C07 localizadores	proposta documental	C07-058	C07-059	preservada
+285	C07-066	C07-067	contexto	Prevenção de dano	C07 localizadores	proposta documental	C07-066	C07-067	preservada
+286	C07-071	C07-072	contexto	Combate precede vitória	C07 localizadores	proposta documental	C07-072	C07-072	relação interna ao episódio agregado
+287	C06-045	C07-001	ordem de referência	Fronteira editorial	C07 localizadores	proposta documental	C06-045	C07-001	ordem reconstruída pela lista de referência
+288	C07-001	C07-002	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-001	C07-002	ordem reconstruída pela lista de referência
+289	C07-002	C07-003	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-002	C07-003	ordem reconstruída pela lista de referência
+290	C07-003	C07-004	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-003	C07-004	ordem reconstruída pela lista de referência
+291	C07-004	C07-005	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-004	C07-005	ordem reconstruída pela lista de referência
+292	C07-005	C07-006	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-005	C07-006	ordem reconstruída pela lista de referência
+293	C07-006	C07-007	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-006	C07-007	ordem reconstruída pela lista de referência
+294	C07-007	C07-008	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-007	C07-008	ordem reconstruída pela lista de referência
+295	C07-008	C07-009	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-008	C07-009	ordem reconstruída pela lista de referência
+296	C07-009	C07-010	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-009	C07-010	ordem reconstruída pela lista de referência
+297	C07-010	C07-011	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-010	C07-011	ordem reconstruída pela lista de referência
+298	C07-011	C07-012	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-011	C07-012	ordem reconstruída pela lista de referência
+299	C07-012	C07-013	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-012	C07-013	ordem reconstruída pela lista de referência
+300	C07-013	C07-014	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-013	C07-014	ordem reconstruída pela lista de referência
+301	C07-014	C07-015	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-014	C07-015	ordem reconstruída pela lista de referência
+302	C07-015	C07-016	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-015	C07-016	ordem reconstruída pela lista de referência
+303	C07-016	C07-017	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-016	C07-017	ordem reconstruída pela lista de referência
+304	C07-017	C07-018	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-017	C07-018	ordem reconstruída pela lista de referência
+305	C07-018	C07-019	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-018	C07-019	ordem reconstruída pela lista de referência
+306	C07-019	C07-020	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-019	C07-020	ordem reconstruída pela lista de referência
+307	C07-020	C07-021	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-020	C07-021	ordem reconstruída pela lista de referência
+308	C07-021	C07-022	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-021	C07-022	ordem reconstruída pela lista de referência
+309	C07-022	C07-023	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-022	C07-023	ordem reconstruída pela lista de referência
+310	C07-023	C07-024	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-023	C07-024	ordem reconstruída pela lista de referência
+311	C07-024	C07-025	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-024	C07-025	ordem reconstruída pela lista de referência
+312	C07-025	C07-026	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-025	C07-026	ordem reconstruída pela lista de referência
+313	C07-026	C07-027	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-026	C07-027	ordem reconstruída pela lista de referência
+314	C07-027	C07-028	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-027	C07-028	ordem reconstruída pela lista de referência
+315	C07-028	C07-029	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-028	C07-029	ordem reconstruída pela lista de referência
+316	C07-029	C07-030	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-029	C07-030	ordem reconstruída pela lista de referência
+317	C07-030	C07-031	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-030	C07-031	ordem reconstruída pela lista de referência
+318	C07-031	C07-032	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-031	C07-032	ordem reconstruída pela lista de referência
+319	C07-032	C07-033	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-032	C07-033	ordem reconstruída pela lista de referência
+320	C07-033	C07-034	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-033	C07-035	ordem reconstruída pela lista de referência
+321	C07-034	C07-035	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-035	C07-035	ordem reconstruída pela lista de referência
+322	C07-035	C07-036	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-035	C07-036	ordem reconstruída pela lista de referência
+323	C07-036	C07-037	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-036	C07-037	ordem reconstruída pela lista de referência
+324	C07-037	C07-038	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-037	C07-038	ordem reconstruída pela lista de referência
+325	C07-038	C07-039	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-038	C07-039	ordem reconstruída pela lista de referência
+326	C07-039	C07-040	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-039	C07-040	ordem reconstruída pela lista de referência
+327	C07-040	C07-041	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-040	C07-041	ordem reconstruída pela lista de referência
+328	C07-041	C07-042	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-041	C07-042	ordem reconstruída pela lista de referência
+329	C07-042	C07-043	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-042	C07-043	ordem reconstruída pela lista de referência
+330	C07-043	C07-044	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-043	C07-044	ordem reconstruída pela lista de referência
+331	C07-044	C07-045	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-044	C07-045	ordem reconstruída pela lista de referência
+332	C07-045	C07-046	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-045	C07-046	ordem reconstruída pela lista de referência
+333	C07-046	C07-047	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-046	C07-047	ordem reconstruída pela lista de referência
+334	C07-047	C07-048	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-047	C07-048	ordem reconstruída pela lista de referência
+335	C07-048	C07-049	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-048	C07-049	ordem reconstruída pela lista de referência
+336	C07-049	C07-050	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-049	C07-050	ordem reconstruída pela lista de referência
+337	C07-050	C07-051	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-050	C07-051	ordem reconstruída pela lista de referência
+338	C07-051	C07-052	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-051	C07-052	ordem reconstruída pela lista de referência
+339	C07-052	C07-053	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-052	C07-053	ordem reconstruída pela lista de referência
+340	C07-053	C07-054	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-053	C07-054	ordem reconstruída pela lista de referência
+341	C07-054	C07-055	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-054	C07-055	ordem reconstruída pela lista de referência
+342	C07-055	C07-056	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-055	C07-056	ordem reconstruída pela lista de referência
+343	C07-056	C07-057	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-056	C07-057	ordem reconstruída pela lista de referência
+344	C07-057	C07-058	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-057	C07-058	ordem reconstruída pela lista de referência
+345	C07-058	C07-059	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-058	C07-059	ordem reconstruída pela lista de referência
+346	C07-059	C07-060	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-059	C07-060	ordem reconstruída pela lista de referência
+347	C07-060	C07-061	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-060	C07-061	ordem reconstruída pela lista de referência
+348	C07-061	C07-062	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-061	C07-062	ordem reconstruída pela lista de referência
+349	C07-062	C07-063	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-062	C07-063	ordem reconstruída pela lista de referência
+350	C07-063	C07-064	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-063	C07-064	ordem reconstruída pela lista de referência
+351	C07-064	C07-065	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-064	C07-065	ordem reconstruída pela lista de referência
+352	C07-065	C07-066	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-065	C07-066	ordem reconstruída pela lista de referência
+353	C07-066	C07-067	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-066	C07-067	ordem reconstruída pela lista de referência
+354	C07-067	C07-068	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-067	C07-068	ordem reconstruída pela lista de referência
+355	C07-068	C07-069	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-068	C07-069	ordem reconstruída pela lista de referência
+356	C07-069	C07-070	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-069	C07-070	ordem reconstruída pela lista de referência
+357	C07-070	C07-071	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-070	C07-072	ordem reconstruída pela lista de referência
+358	C07-071	C07-072	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-072	C07-072	ordem reconstruída pela lista de referência
+359	C07-072	C07-073	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-072	C07-073	ordem reconstruída pela lista de referência
+360	C07-073	C07-074	ordem de referência	Adjacência editorial, não requisito lógico	C07 localizadores	proposta documental	C07-073	C07-074	ordem reconstruída pela lista de referência
+361	C07-001	C07-002	contexto	Destino selecionado	C07 localizadores	proposta documental	C07-001	C07-002	preservada
+362	C07-004	C07-006	orientação	Visita a Pascal	C07 localizadores	proposta documental	C07-004	C07-006	preservada
+363	C07-026	C07-028	orientação	Indicação de Vivian	C07 localizadores	proposta documental	C07-026	C07-028	preservada
+364	C07-028	C07-030	habilitação candidata	Diálogo antecedente	C07 localizadores	proposta documental	C07-028	C07-030	preservada
+365	C07-030	C07-035	habilitação candidata	Mudança de estado	C07 localizadores	proposta documental	C07-030	C07-035	preservada
+366	C07-035	C07-039	habilitação	Vitória antecede chave	C07 localizadores	proposta documental	C07-035	C07-039	preservada
+367	C07-039	C07-044	recurso	Chave	C07 localizadores	proposta documental	C07-039	C07-044	preservada
+368	C07-040	C07-042	orientação	Pista da árvore	C07 localizadores	proposta documental	C07-040	C07-042	preservada
+369	C07-042	C07-074	recurso	Saída rápida	C07 localizadores	proposta documental	C07-042	C07-074	preservada
+370	C07-072	C07-073	recurso	Iron Claw	C07 localizadores	proposta documental	C07-072	C07-073	preservada
+371	C07-075	C07-076	habilitação	Veículo	C07 localizadores	proposta documental	C07-075	C07-076	preservada
+372	C07-007	C07-075	recurso possível	Contribuição monetária potencial	C07 localizadores	proposta documental	C07-007	C07-075	preservada
+373	C07-010	C07-075	recurso possível	Contribuição monetária potencial	C07 localizadores	proposta documental	C07-010	C07-075	preservada
+374	C07-012	C07-075	recurso possível	Contribuição monetária potencial	C07 localizadores	proposta documental	C07-012	C07-075	preservada
+375	C07-013	C07-075	recurso possível	Contribuição monetária potencial	C07 localizadores	proposta documental	C07-013	C07-075	preservada
+376	C07-015	C07-075	recurso possível	Contribuição monetária potencial	C07 localizadores	proposta documental	C07-015	C07-075	preservada
+377	C07-074	C08-001	ordem de referência	Fronteira editorial	C08 localizadores	proposta documental	C07-074	C08-001	ordem reconstruída pela lista de referência
+378	C08-001	C08-002	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-001	C08-002	ordem reconstruída pela lista de referência
+379	C08-002	C08-003	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-002	C08-003	ordem reconstruída pela lista de referência
+380	C08-003	C08-004	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-003	C08-004	ordem reconstruída pela lista de referência
+381	C08-004	C08-005	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-004	C08-005	ordem reconstruída pela lista de referência
+382	C08-005	C08-006	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-005	C08-006	ordem reconstruída pela lista de referência
+383	C08-006	C08-007	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-006	C08-007	ordem reconstruída pela lista de referência
+384	C08-007	C08-008	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-007	C08-008	ordem reconstruída pela lista de referência
+385	C08-008	C08-009	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-008	C08-009	ordem reconstruída pela lista de referência
+386	C08-009	C08-010	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-009	C08-010	ordem reconstruída pela lista de referência
+387	C08-010	C08-011	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-010	C08-011	ordem reconstruída pela lista de referência
+388	C08-011	C08-012	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-011	C08-012	ordem reconstruída pela lista de referência
+389	C08-012	C08-013	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-012	C08-013	ordem reconstruída pela lista de referência
+390	C08-013	C08-014	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-013	C08-014	ordem reconstruída pela lista de referência
+391	C08-014	C08-015	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-014	C08-015	ordem reconstruída pela lista de referência
+392	C08-015	C08-016	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-015	C08-016	ordem reconstruída pela lista de referência
+393	C08-016	C08-017	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-016	C08-017	ordem reconstruída pela lista de referência
+394	C08-017	C08-018	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-017	C08-018	ordem reconstruída pela lista de referência
+395	C08-018	C08-019	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-018	C08-019	ordem reconstruída pela lista de referência
+396	C08-019	C08-020	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-019	C08-020	ordem reconstruída pela lista de referência
+397	C08-020	C08-021	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-020	C08-021	ordem reconstruída pela lista de referência
+398	C08-021	C08-022	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-021	C08-022	ordem reconstruída pela lista de referência
+399	C08-022	C08-023	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-022	C08-023	ordem reconstruída pela lista de referência
+400	C08-023	C08-024	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-023	C08-024	ordem reconstruída pela lista de referência
+401	C08-024	C08-025	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-024	C08-025	ordem reconstruída pela lista de referência
+402	C08-025	C08-026	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-025	C08-026	ordem reconstruída pela lista de referência
+403	C08-026	C08-027	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-026	C08-027	ordem reconstruída pela lista de referência
+404	C08-027	C08-028	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-027	C08-028	ordem reconstruída pela lista de referência
+405	C08-028	C08-029	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-028	C08-029	ordem reconstruída pela lista de referência
+406	C08-029	C08-030	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-029	C08-030	ordem reconstruída pela lista de referência
+407	C08-030	C08-031	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-030	C08-031	ordem reconstruída pela lista de referência
+408	C08-031	C08-032	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-031	C08-032	ordem reconstruída pela lista de referência
+409	C08-032	C08-033	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-032	C08-033	ordem reconstruída pela lista de referência
+410	C08-033	C08-034	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-033	C08-034	ordem reconstruída pela lista de referência
+411	C08-034	C08-035	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-034	C08-035	ordem reconstruída pela lista de referência
+412	C08-035	C08-036	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-035	C08-036	ordem reconstruída pela lista de referência
+413	C08-036	C08-037	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-036	C08-037	ordem reconstruída pela lista de referência
+414	C08-037	C08-038	ordem de referência	Adjacência editorial, não requisito lógico	C08 localizadores	proposta documental	C08-037	C08-038	ordem reconstruída pela lista de referência
+415	C08-004	C08-007	orientação	Localização da sucata	C08 localizadores	proposta documental	C08-004	C08-007	preservada
+416	C08-007	C08-009	recurso	Veículo	C08 localizadores	proposta documental	C08-007	C08-009	preservada
+417	C08-007	C08-026	recurso	Veículo	C08 localizadores	proposta documental	C08-007	C08-026	preservada
+418	C08-012	C08-019	recurso	Consumível	C08 localizadores	proposta documental	C08-012	C08-019	preservada
+419	C08-019	C08-020	habilitação candidata	Entrega antecede desconto	C08 localizadores	proposta documental	C08-019	C08-020	preservada
+420	C08-020	C08-021	contexto	Oferta modificada	C08 localizadores	proposta documental	C08-020	C08-021	preservada
+421	C08-021	C08-027	proteção	Máscaras	C08 localizadores	proposta documental	C08-021	C08-027	preservada
+422	C08-011	C08-029	recurso	Comunicação	C08 localizadores	proposta documental	C08-011	C08-029	preservada
+423	C08-011	C08-031	recurso candidato	Comunicação	C08 localizadores	proposta documental	C08-011	C08-031	preservada
+424	C08-035	C08-037	orientação candidata	Informação acumulada; requisito não testado	C08 localizadores	proposta documental	C08-035	C08-037	preservada
+425	C08-037	C08-038	recurso	Escudo	C08 localizadores	proposta documental	C08-037	C08-038	preservada
+426	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	C07-042	C08-022	preservada
+427	C08-014	C08-021	recurso possível	Mesetas; saldo não observado	C08 localizadores	proposta documental	C08-014	C08-021	preservada
+428	C08-015	C08-021	recurso possível	Mesetas; saldo não observado	C08 localizadores	proposta documental	C08-015	C08-021	preservada
+429	C08-041	C08-019	recurso alternativo	Estoque prévio	C08 localizadores	proposta documental	C08-041	C08-019	preservada
+430	C08-040	C08-004	alternativa documental	Guia antigo	C08 localizadores	proposta documental	C08-040	C08-004	preservada
+431	C08-016	C08-039	contexto alternativo	Retorno a pé	C08 localizadores	proposta documental	C08-016	C08-039	preservada
+432	C08-038	C09-001	ordem de referência	Fronteira editorial	C09 localizadores	proposta documental	C08-038	C09-004	ordem reconstruída pela lista de referência
+433	C09-001	C09-002	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-004	C09-004	ordem reconstruída pela lista de referência
+434	C09-002	C09-003	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-004	C09-004	ordem reconstruída pela lista de referência
+435	C09-003	C09-004	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-004	C09-004	ordem reconstruída pela lista de referência
+436	C09-004	C09-005	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-004	C09-005	ordem reconstruída pela lista de referência
+437	C09-005	C09-006	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-005	C09-006	ordem reconstruída pela lista de referência
+438	C09-006	C09-007	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-006	C09-007	ordem reconstruída pela lista de referência
+439	C09-007	C09-008	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-007	C09-008	ordem reconstruída pela lista de referência
+440	C09-008	C09-009	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-008	C09-009	ordem reconstruída pela lista de referência
+441	C09-009	C09-010	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-009	C09-010	ordem reconstruída pela lista de referência
+442	C09-010	C09-011	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-010	C09-011	ordem reconstruída pela lista de referência
+443	C09-011	C09-012	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-011	C09-012	ordem reconstruída pela lista de referência
+444	C09-012	C09-013	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-012	C09-013	ordem reconstruída pela lista de referência
+445	C09-013	C09-014	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-013	C09-014	ordem reconstruída pela lista de referência
+446	C09-014	C09-015	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-014	C09-015	ordem reconstruída pela lista de referência
+447	C09-015	C09-016	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-015	C09-016	ordem reconstruída pela lista de referência
+448	C09-016	C09-017	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-016	C09-017	ordem reconstruída pela lista de referência
+449	C09-017	C09-018	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-017	C09-018	ordem reconstruída pela lista de referência
+450	C09-018	C09-019	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-018	C09-019	ordem reconstruída pela lista de referência
+451	C09-019	C09-020	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-019	C09-020	ordem reconstruída pela lista de referência
+452	C09-020	C09-021	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-020	C09-021	ordem reconstruída pela lista de referência
+453	C09-021	C09-022	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-021	C09-022	ordem reconstruída pela lista de referência
+454	C09-022	C09-023	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-022	C09-023	ordem reconstruída pela lista de referência
+455	C09-023	C09-024	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-023	C09-024	ordem reconstruída pela lista de referência
+456	C09-024	C09-025	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-024	C09-025	ordem reconstruída pela lista de referência
+457	C09-025	C09-026	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-025	C09-026	ordem reconstruída pela lista de referência
+458	C09-026	C09-027	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-026	C09-027	ordem reconstruída pela lista de referência
+459	C09-027	C09-028	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-027	C09-028	ordem reconstruída pela lista de referência
+460	C09-028	C09-029	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-028	C09-029	ordem reconstruída pela lista de referência
+461	C09-029	C09-033	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-029	C09-033	ordem reconstruída pela lista de referência
+462	C09-033	C09-034	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-033	C09-034	ordem reconstruída pela lista de referência
+463	C09-034	C09-035	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-034	C09-035	ordem reconstruída pela lista de referência
+464	C09-035	C09-036	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-035	C09-036	ordem reconstruída pela lista de referência
+465	C09-036	C09-037	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-036	C09-037	ordem reconstruída pela lista de referência
+466	C09-037	C09-038	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-037	C09-038	ordem reconstruída pela lista de referência
+467	C09-038	C09-039	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-038	C09-039	ordem reconstruída pela lista de referência
+468	C09-039	C09-040	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-039	C09-040	ordem reconstruída pela lista de referência
+469	C09-040	C09-041	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-040	C09-041	ordem reconstruída pela lista de referência
+470	C09-041	C09-042	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-041	C09-042	ordem reconstruída pela lista de referência
+471	C09-042	C09-043	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-042	C09-043	ordem reconstruída pela lista de referência
+472	C09-043	C09-044	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-043	C09-044	ordem reconstruída pela lista de referência
+473	C09-044	C09-045	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-044	C09-045	ordem reconstruída pela lista de referência
+474	C09-045	C09-046	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-045	C09-046	ordem reconstruída pela lista de referência
+475	C09-046	C09-047	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-046	C09-047	ordem reconstruída pela lista de referência
+476	C09-047	C09-048	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-047	C09-048	ordem reconstruída pela lista de referência
+477	C09-048	C09-049	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-048	C09-049	ordem reconstruída pela lista de referência
+478	C09-049	C09-050	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-049	C09-050	ordem reconstruída pela lista de referência
+479	C09-050	C09-051	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-050	C09-051	ordem reconstruída pela lista de referência
+480	C09-051	C09-052	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-051	C09-052	ordem reconstruída pela lista de referência
+481	C09-052	C09-053	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-052	C09-053	ordem reconstruída pela lista de referência
+482	C09-053	C09-054	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-053	C09-054	ordem reconstruída pela lista de referência
+483	C09-054	C09-055	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-054	C09-055	ordem reconstruída pela lista de referência
+484	C09-055	C09-056	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-055	C09-056	ordem reconstruída pela lista de referência
+485	C09-056	C09-057	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-056	C09-057	ordem reconstruída pela lista de referência
+486	C09-057	C09-058	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-057	C09-058	ordem reconstruída pela lista de referência
+487	C09-058	C09-059	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-058	C09-059	ordem reconstruída pela lista de referência
+488	C09-059	C09-060	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-059	C09-060	ordem reconstruída pela lista de referência
+489	C09-060	C09-061	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-060	C09-061	ordem reconstruída pela lista de referência
+490	C09-061	C09-062	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-061	C09-062	ordem reconstruída pela lista de referência
+491	C09-062	C09-063	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-062	C09-063	ordem reconstruída pela lista de referência
+492	C09-063	C09-064	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-063	C09-064	ordem reconstruída pela lista de referência
+493	C09-064	C09-065	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-064	C09-065	ordem reconstruída pela lista de referência
+494	C09-065	C09-066	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-065	C09-067	ordem reconstruída pela lista de referência
+495	C09-066	C09-067	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-067	C09-067	ordem reconstruída pela lista de referência
+496	C09-067	C09-068	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-067	C09-068	ordem reconstruída pela lista de referência
+497	C09-068	C09-069	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-068	C09-069	ordem reconstruída pela lista de referência
+498	C09-069	C09-070	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-069	C09-070	ordem reconstruída pela lista de referência
+499	C09-070	C09-071	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-070	C09-071	ordem reconstruída pela lista de referência
+500	C09-071	C09-072	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-071	C09-072	ordem reconstruída pela lista de referência
+501	C09-072	C09-073	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-072		ordem reconstruída pela lista de referência
+502	C09-073	C09-074	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental		C09-074	ordem reconstruída pela lista de referência
+503	C09-074	C09-075	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-074	C09-075	ordem reconstruída pela lista de referência
+504	C09-075	C09-076	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-075	C09-076	ordem reconstruída pela lista de referência
+505	C09-076	C09-077	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-076	C09-077	ordem reconstruída pela lista de referência
+506	C09-077	C09-078	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-077	C09-078	ordem reconstruída pela lista de referência
+507	C09-078	C09-079	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-078	C09-079	ordem reconstruída pela lista de referência
+508	C09-079	C09-080	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-079	C09-080	ordem reconstruída pela lista de referência
+509	C09-080	C09-081	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-080	C09-081	ordem reconstruída pela lista de referência
+510	C09-081	C09-082	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-081	C09-082	ordem reconstruída pela lista de referência
+511	C09-082	C09-083	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-082	C09-083	ordem reconstruída pela lista de referência
+512	C09-083	C09-084	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-083	C09-084	ordem reconstruída pela lista de referência
+513	C09-084	C09-085	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-084	C09-085	ordem reconstruída pela lista de referência
+514	C09-085	C09-086	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-085	C09-086	ordem reconstruída pela lista de referência
+515	C09-086	C09-087	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-086	C09-087	ordem reconstruída pela lista de referência
+516	C09-087	C09-088	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-087	C09-088	ordem reconstruída pela lista de referência
+517	C09-088	C09-089	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-088	C09-089	ordem reconstruída pela lista de referência
+518	C09-089	C09-090	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-089	C09-090	ordem reconstruída pela lista de referência
+519	C09-090	C09-091	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-090	C09-091	ordem reconstruída pela lista de referência
+520	C09-091	C09-092	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-091	C09-092	ordem reconstruída pela lista de referência
+521	C09-092	C09-093	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-092	C09-093	ordem reconstruída pela lista de referência
+522	C09-093	C09-094	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-093	C09-094	ordem reconstruída pela lista de referência
+523	C09-094	C09-095	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-094	C09-095	ordem reconstruída pela lista de referência
+524	C09-095	C09-096	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-095	C09-096	ordem reconstruída pela lista de referência
+525	C09-096	C09-097	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-096	C09-097	ordem reconstruída pela lista de referência
+526	C09-097	C09-098	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-097	C09-098	ordem reconstruída pela lista de referência
+527	C09-098	C09-099	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-098	C09-099	ordem reconstruída pela lista de referência
+528	C09-099	C09-100	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-099	C09-100	ordem reconstruída pela lista de referência
+529	C09-100	C09-101	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-100	C09-101	ordem reconstruída pela lista de referência
+530	C09-101	C09-102	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-101	C09-102	ordem reconstruída pela lista de referência
+531	C09-102	C09-103	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-102	C09-103	ordem reconstruída pela lista de referência
+532	C09-103	C09-104	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-103	C09-104	ordem reconstruída pela lista de referência
+533	C09-104	C09-105	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-104	C09-105	ordem reconstruída pela lista de referência
+534	C09-105	C09-106	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-105	C09-106	ordem reconstruída pela lista de referência
+535	C09-106	C09-107	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-106	C09-107	ordem reconstruída pela lista de referência
+536	C09-107	C09-108	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-107	C09-108	ordem reconstruída pela lista de referência
+537	C09-108	C09-109	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-108	C09-109	ordem reconstruída pela lista de referência
+538	C09-109	C09-110	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-109	C09-110	ordem reconstruída pela lista de referência
+539	C09-110	C09-111	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-110	C09-111	ordem reconstruída pela lista de referência
+540	C09-111	C09-112	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-111	C09-112	ordem reconstruída pela lista de referência
+541	C09-112	C09-113	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-112	C09-113	ordem reconstruída pela lista de referência
+542	C09-113	C09-114	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-113	C09-114	ordem reconstruída pela lista de referência
+543	C09-114	C09-115	ordem de referência	Adjacência editorial, não requisito lógico	C09 localizadores	proposta documental	C09-114	C09-115	ordem reconstruída pela lista de referência
+544	C08-037	C09-001	contexto documentado	Após obter escudo	C09 localizadores	proposta documental	C08-037	C09-004	redirecionada
+545	C09-003	C09-004	habilitação candidata	Sequência de consultas	C09 localizadores	proposta documental	C09-004	C09-004	relação interna ao episódio agregado
+546	C09-004	C09-006	recurso	Chave	C09 localizadores	proposta documental	C09-004	C09-006	preservada
+547	C09-029	C09-033	recurso	Equipamento	C09 localizadores	proposta documental	C09-029	C09-033	preservada
+548	C09-029	C09-034	contexto	Diálogo após vitória	C09 localizadores	proposta documental	C09-029	C09-034	preservada
+549	C09-035	C09-038	orientação	Localização do interlocutor	C09 localizadores	proposta documental	C09-035	C09-038	preservada
+550	C09-039	C09-040	orientação	Árvore seca	C09 localizadores	proposta documental	C09-039	C09-040	preservada
+551	C09-040	C09-042	recurso	Chave	C09 localizadores	proposta documental	C09-040	C09-042	preservada
+552	C09-040	C09-072	recurso	Chave	C09 localizadores	proposta documental	C09-040	C09-072	preservada
+553	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	C08-038	C09-110	preservada
+554	C09-067	C09-068	recurso	Espada	C09 localizadores	proposta documental	C09-067	C09-068	preservada
+555	C09-111	C09-112	recurso	Machado	C09 localizadores	proposta documental	C09-111	C09-112	preservada
+556	C09-028	C09-116	alternativa	Derrota sem Game Over	C09 localizadores	proposta documental	C09-028	C09-116	preservada
+557	C09-116	C09-028	repetição possível	Nova expedição após recuperação	C09 localizadores	proposta documental	C09-116	C09-028	preservada
+558	C09-110	C09-118	contexto alternativo	Petrificação de aliado	C09 localizadores	proposta documental	C09-110	C09-118	preservada
+559	C09-027	C09-028	preparação	HP de Lutz	C09 localizadores	proposta documental	C09-027	C09-028	preservada
+560	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	C07-042	C09-036	preservada
+561	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	C07-042	C09-069	preservada
+562	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	C07-042	C09-113	preservada
+563	C09-030	C09-031	ordem alternativa	Retorno a pé	C09 localizadores	proposta documental	C09-030	C09-031	preservada
+564	C09-031	C09-032	ordem alternativa	Retorno a pé	C09 localizadores	proposta documental	C09-031	C09-032	preservada
+565	C09-035	C09-030	ordem alternativa	Retorno a pé	C09 localizadores	proposta documental	C09-035	C09-030	preservada
+566	C09-115	C10-001	ordem de referência	Fronteira editorial	C10 localizadores	proposta documental	C09-115	C10-001	ordem reconstruída pela lista de referência
+567	C10-001	C10-002	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-001	C10-002	ordem reconstruída pela lista de referência
+568	C10-002	C10-003	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-002	C10-003	ordem reconstruída pela lista de referência
+569	C10-003	C10-004	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-003	C10-004	ordem reconstruída pela lista de referência
+570	C10-004	C10-005	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-004	C10-005	ordem reconstruída pela lista de referência
+571	C10-005	C10-006	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-005	C10-006	ordem reconstruída pela lista de referência
+572	C10-006	C10-007	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-006	C10-007	ordem reconstruída pela lista de referência
+573	C10-007	C10-008	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-007	C10-008	ordem reconstruída pela lista de referência
+574	C10-008	C10-009	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-008	C10-009	ordem reconstruída pela lista de referência
+575	C10-009	C10-010	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-009	C10-010	ordem reconstruída pela lista de referência
+576	C10-010	C10-011	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-010	C10-011	ordem reconstruída pela lista de referência
+577	C10-011	C10-012	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-011	C10-012	ordem reconstruída pela lista de referência
+578	C10-012	C10-013	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-012	C10-013	ordem reconstruída pela lista de referência
+579	C10-013	C10-014	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-013	C10-014	ordem reconstruída pela lista de referência
+580	C10-014	C10-015	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-014	C10-015	ordem reconstruída pela lista de referência
+581	C10-015	C10-016	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-015	C10-016	ordem reconstruída pela lista de referência
+582	C10-016	C10-017	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-016	C10-017	ordem reconstruída pela lista de referência
+583	C10-017	C10-018	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-017	C10-018	ordem reconstruída pela lista de referência
+584	C10-018	C10-019	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-018	C10-019	ordem reconstruída pela lista de referência
+585	C10-019	C10-020	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-019	C10-020	ordem reconstruída pela lista de referência
+586	C10-020	C10-021	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-020	C10-021	ordem reconstruída pela lista de referência
+587	C10-021	C10-022	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-021	C10-022	ordem reconstruída pela lista de referência
+588	C10-022	C10-023	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-022	C10-023	ordem reconstruída pela lista de referência
+589	C10-023	C10-024	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-023	C10-024	ordem reconstruída pela lista de referência
+590	C10-024	C10-025	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-024	C10-025	ordem reconstruída pela lista de referência
+591	C10-025	C10-026	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-025	C10-026	ordem reconstruída pela lista de referência
+592	C10-026	C10-027	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-026	C10-027	ordem reconstruída pela lista de referência
+593	C10-027	C10-028	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-027	C10-028	ordem reconstruída pela lista de referência
+594	C10-028	C10-029	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-028	C10-029	ordem reconstruída pela lista de referência
+595	C10-029	C10-030	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-029	C10-030	ordem reconstruída pela lista de referência
+596	C10-030	C10-031	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-030	C10-031	ordem reconstruída pela lista de referência
+597	C10-031	C10-032	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-031	C10-032	ordem reconstruída pela lista de referência
+598	C10-032	C10-033	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-032	C10-033	ordem reconstruída pela lista de referência
+599	C10-033	C10-034	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-033	C10-034	ordem reconstruída pela lista de referência
+600	C10-034	C10-035	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-034	C10-035	ordem reconstruída pela lista de referência
+601	C10-035	C10-036	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-035	C10-036	ordem reconstruída pela lista de referência
+602	C10-036	C10-037	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-036	C10-037	ordem reconstruída pela lista de referência
+603	C10-037	C10-038	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-037	C10-038	ordem reconstruída pela lista de referência
+604	C10-038	C10-039	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-038	C10-039	ordem reconstruída pela lista de referência
+605	C10-039	C10-040	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-039	C10-040	ordem reconstruída pela lista de referência
+606	C10-040	C10-041	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-040	C10-041	ordem reconstruída pela lista de referência
+607	C10-041	C10-042	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-041	C10-042	ordem reconstruída pela lista de referência
+608	C10-042	C10-043	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-042	C10-043	ordem reconstruída pela lista de referência
+609	C10-043	C10-044	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-043	C10-044	ordem reconstruída pela lista de referência
+610	C10-044	C10-045	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-044	C10-045	ordem reconstruída pela lista de referência
+611	C10-045	C10-046	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-045	C10-046	ordem reconstruída pela lista de referência
+612	C10-046	C10-047	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-046	C10-047	ordem reconstruída pela lista de referência
+613	C10-047	C10-048	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-047	C10-048	ordem reconstruída pela lista de referência
+614	C10-048	C10-049	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-048	C10-049	ordem reconstruída pela lista de referência
+615	C10-049	C10-050	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-049	C10-050	ordem reconstruída pela lista de referência
+616	C10-050	C10-051	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-050		ordem reconstruída pela lista de referência
+617	C10-051	C10-052	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental		C10-052	ordem reconstruída pela lista de referência
+618	C10-052	C10-053	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-052	C10-053	ordem reconstruída pela lista de referência
+619	C10-053	C10-054	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-053	C10-054	ordem reconstruída pela lista de referência
+620	C10-054	C10-055	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-054	C10-055	ordem reconstruída pela lista de referência
+621	C10-055	C10-056	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-055	C10-056	ordem reconstruída pela lista de referência
+622	C10-056	C10-057	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-056	C10-057	ordem reconstruída pela lista de referência
+623	C10-057	C10-058	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-057	C10-058	ordem reconstruída pela lista de referência
+624	C10-058	C10-059	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-058	C10-059	ordem reconstruída pela lista de referência
+625	C10-059	C10-060	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-059	C10-061	ordem reconstruída pela lista de referência
+626	C10-060	C10-061	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-061	C10-061	ordem reconstruída pela lista de referência
+627	C10-061	C10-062	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-061	C10-062	ordem reconstruída pela lista de referência
+628	C10-062	C10-063	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-062	C10-063	ordem reconstruída pela lista de referência
+629	C10-063	C10-064	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-063	C10-064	ordem reconstruída pela lista de referência
+630	C10-064	C10-065	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-064	C10-065	ordem reconstruída pela lista de referência
+631	C10-065	C10-066	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-065	C10-066	ordem reconstruída pela lista de referência
+632	C10-066	C10-067	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-066	C10-067	ordem reconstruída pela lista de referência
+633	C10-067	C10-068	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-067	C10-068	ordem reconstruída pela lista de referência
+634	C10-068	C10-069	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-068	C10-069	ordem reconstruída pela lista de referência
+635	C10-069	C10-070	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-069	C10-070	ordem reconstruída pela lista de referência
+636	C10-070	C10-071	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-070	C10-071	ordem reconstruída pela lista de referência
+637	C10-071	C10-072	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-071	C10-072	ordem reconstruída pela lista de referência
+638	C10-072	C10-073	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-072		ordem reconstruída pela lista de referência
+639	C10-073	C10-074	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental		C10-074	ordem reconstruída pela lista de referência
+640	C10-074	C10-075	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-074		ordem reconstruída pela lista de referência
+641	C10-075	C10-076	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental			ordem reconstruída pela lista de referência
+642	C10-076	C10-077	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental		C10-077	ordem reconstruída pela lista de referência
+643	C10-077	C10-078	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-077		ordem reconstruída pela lista de referência
+644	C10-078	C10-079	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental			ordem reconstruída pela lista de referência
+645	C10-079	C10-080	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental		C10-080	ordem reconstruída pela lista de referência
+646	C10-080	C10-081	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-080	C10-081	ordem reconstruída pela lista de referência
+647	C10-081	C10-082	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-081		ordem reconstruída pela lista de referência
+648	C10-082	C10-083	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental		C10-083	ordem reconstruída pela lista de referência
+649	C10-083	C10-084	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-083	C10-084	ordem reconstruída pela lista de referência
+650	C10-084	C10-085	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-084	C10-085	ordem reconstruída pela lista de referência
+651	C10-085	C10-086	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-085	C10-086	ordem reconstruída pela lista de referência
+652	C10-086	C10-087	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-086	C10-087	ordem reconstruída pela lista de referência
+653	C10-087	C10-088	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-087	C10-088	ordem reconstruída pela lista de referência
+654	C10-088	C10-089	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-088	C10-089	ordem reconstruída pela lista de referência
+655	C10-089	C10-090	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-089	C10-090	ordem reconstruída pela lista de referência
+656	C10-090	C10-091	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-090	C10-091	ordem reconstruída pela lista de referência
+657	C10-091	C10-092	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-091	C10-092	ordem reconstruída pela lista de referência
+658	C10-092	C10-093	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-092	C10-093	ordem reconstruída pela lista de referência
+659	C10-093	C10-094	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-093	C10-094	ordem reconstruída pela lista de referência
+660	C10-094	C10-095	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-094	C10-095	ordem reconstruída pela lista de referência
+661	C10-095	C10-096	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-095	C10-096	ordem reconstruída pela lista de referência
+662	C10-096	C10-097	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-096	C10-097	ordem reconstruída pela lista de referência
+663	C10-097	C10-098	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-097	C10-098	ordem reconstruída pela lista de referência
+664	C10-098	C10-099	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-098	C10-099	ordem reconstruída pela lista de referência
+665	C10-099	C10-100	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-099	C10-100	ordem reconstruída pela lista de referência
+666	C10-100	C10-101	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-100	C10-101	ordem reconstruída pela lista de referência
+667	C10-101	C10-102	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-101	C10-102	ordem reconstruída pela lista de referência
+668	C10-102	C10-103	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-102	C10-103	ordem reconstruída pela lista de referência
+669	C10-103	C10-104	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-103	C10-104	ordem reconstruída pela lista de referência
+670	C10-104	C10-105	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-104	C10-105	ordem reconstruída pela lista de referência
+671	C10-105	C10-106	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-105	C10-106	ordem reconstruída pela lista de referência
+672	C10-106	C10-107	ordem de referência	Adjacência editorial, não requisito lógico	C10 localizadores	proposta documental	C10-106	C10-107	ordem reconstruída pela lista de referência
+673	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	C06-037	C10-105	preservada
+674	C07-035	C10-092	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	C07-035	C10-092	preservada
+675	C07-035	C10-033	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	C07-035	C10-033	preservada
+676	C10-007	C10-038	recurso	Comunicação	C10 localizadores	proposta documental	C10-007	C10-038	preservada
+677	C10-039	C10-041	habilitação	Permissão	C10 localizadores	proposta documental	C10-039	C10-041	preservada
+678	C10-036	C10-056	recurso	Veículo	C10 localizadores	proposta documental	C10-036	C10-056	preservada
+679	C10-036	C10-104	recurso	Veículo	C10 localizadores	proposta documental	C10-036	C10-104	preservada
+680	C10-049	C10-057	recurso	Chave	C10 localizadores	proposta documental	C10-049	C10-057	preservada
+681	C10-058	C10-070	recurso	Chave	C10 localizadores	proposta documental	C10-058	C10-070	preservada
+682	C10-094	C10-097	habilitação	Permissão	C10 localizadores	proposta documental	C10-094	C10-097	preservada
+683	C10-092	C10-105	recurso	Tocha	C10 localizadores	proposta documental	C10-092	C10-105	preservada
+684	C10-098	C10-111	orientação alternativa	Caminho com alçapões	C10 localizadores	proposta documental	C10-098	C10-111	preservada
+685	C10-109	C10-110	recurso	Cristais	C10 localizadores	proposta documental	C10-109	C10-110	preservada
+686	C10-107	C12-001	ordem de referência	C11 é intervalo opcional	C12 localizadores	proposta documental	C10-107	C12-001	ordem reconstruída pela lista de referência
+687	C12-001	C12-002	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-001	C12-002	ordem reconstruída pela lista de referência
+688	C12-002	C12-003	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-002	C12-003	ordem reconstruída pela lista de referência
+689	C12-003	C12-004	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-003	C12-004	ordem reconstruída pela lista de referência
+690	C12-004	C12-005	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-004	C12-005	ordem reconstruída pela lista de referência
+691	C12-005	C12-006	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-005	C12-006	ordem reconstruída pela lista de referência
+692	C12-006	C12-007	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-006	C12-007	ordem reconstruída pela lista de referência
+693	C12-007	C12-008	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-007	C12-008	ordem reconstruída pela lista de referência
+694	C12-008	C12-009	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-008	C12-009	ordem reconstruída pela lista de referência
+695	C12-009	C12-010	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-009	C12-010	ordem reconstruída pela lista de referência
+696	C12-010	C12-011	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-010	C12-011	ordem reconstruída pela lista de referência
+697	C12-011	C12-012	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-011	C12-012	ordem reconstruída pela lista de referência
+698	C12-012	C12-013	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-012	C12-013	ordem reconstruída pela lista de referência
+699	C12-013	C12-014	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-013	C12-014	ordem reconstruída pela lista de referência
+700	C12-014	C12-015	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-014	C12-015	ordem reconstruída pela lista de referência
+701	C12-015	C12-016	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-015	C12-016	ordem reconstruída pela lista de referência
+702	C12-016	C12-017	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-016	C12-017	ordem reconstruída pela lista de referência
+703	C12-017	C12-018	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-017	C12-018	ordem reconstruída pela lista de referência
+704	C12-018	C12-019	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-018	C12-019	ordem reconstruída pela lista de referência
+705	C12-019	C12-020	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-019	C12-020	ordem reconstruída pela lista de referência
+706	C12-020	C12-021	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-020	C12-021	ordem reconstruída pela lista de referência
+707	C12-021	C12-022	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-021	C12-022	ordem reconstruída pela lista de referência
+708	C12-022	C12-023	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-022	C12-023	ordem reconstruída pela lista de referência
+709	C12-023	C12-024	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-023	C12-024	ordem reconstruída pela lista de referência
+710	C12-024	C12-025	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-024		ordem reconstruída pela lista de referência
+711	C12-025	C12-026	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental		C12-026	ordem reconstruída pela lista de referência
+712	C12-026	C12-027	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-026	C12-027	ordem reconstruída pela lista de referência
+713	C12-027	C12-028	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-027	C12-028	ordem reconstruída pela lista de referência
+714	C12-028	C12-029	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-028	C12-029	ordem reconstruída pela lista de referência
+715	C12-029	C12-030	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-029	C12-030	ordem reconstruída pela lista de referência
+716	C12-030	C12-031	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-030	C12-031	ordem reconstruída pela lista de referência
+717	C12-031	C12-032	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-031	C12-032	ordem reconstruída pela lista de referência
+718	C12-032	C12-033	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-032	C12-033	ordem reconstruída pela lista de referência
+719	C12-033	C12-034	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-033	C12-034	ordem reconstruída pela lista de referência
+720	C12-034	C12-035	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-034	C12-035	ordem reconstruída pela lista de referência
+721	C12-035	C12-036	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-035	C12-036	ordem reconstruída pela lista de referência
+722	C12-036	C12-037	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-036	C12-037	ordem reconstruída pela lista de referência
+723	C12-037	C12-038	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-037	C12-038	ordem reconstruída pela lista de referência
+724	C12-038	C12-039	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-038	C12-039	ordem reconstruída pela lista de referência
+725	C12-039	C12-040	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-039	C12-040	ordem reconstruída pela lista de referência
+726	C12-040	C12-043	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-040	C12-043	ordem reconstruída pela lista de referência
+727	C12-043	C12-044	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-043	C12-044	ordem reconstruída pela lista de referência
+728	C12-044	C12-045	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-044	C12-045	ordem reconstruída pela lista de referência
+729	C12-045	C12-046	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-045	C12-046	ordem reconstruída pela lista de referência
+730	C12-046	C12-047	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-046	C12-047	ordem reconstruída pela lista de referência
+731	C12-047	C12-048	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-047	C12-048	ordem reconstruída pela lista de referência
+732	C12-048	C12-049	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-048	C12-049	ordem reconstruída pela lista de referência
+733	C12-049	C12-050	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-049	C12-050	ordem reconstruída pela lista de referência
+734	C12-050	C12-051	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-050	C12-051	ordem reconstruída pela lista de referência
+735	C12-051	C12-052	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-051	C12-052	ordem reconstruída pela lista de referência
+736	C12-052	C12-053	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-052	C12-053	ordem reconstruída pela lista de referência
+737	C12-053	C12-054	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-053	C12-054	ordem reconstruída pela lista de referência
+738	C12-054	C12-055	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-054	C12-055	ordem reconstruída pela lista de referência
+739	C12-055	C12-056	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-055	C12-056	ordem reconstruída pela lista de referência
+740	C12-056	C12-057	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-056	C12-057	ordem reconstruída pela lista de referência
+741	C12-057	C12-058	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-057	C12-058	ordem reconstruída pela lista de referência
+742	C12-058	C12-059	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-058	C12-059	ordem reconstruída pela lista de referência
+743	C12-059	C12-060	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-059	C12-060	ordem reconstruída pela lista de referência
+744	C12-060	C12-061	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-060	C12-061	ordem reconstruída pela lista de referência
+745	C12-061	C12-062	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-061	C12-062	ordem reconstruída pela lista de referência
+746	C12-062	C12-063	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-062	C12-063	ordem reconstruída pela lista de referência
+747	C12-063	C12-064	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-063	C12-064	ordem reconstruída pela lista de referência
+748	C12-064	C12-065	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-064	C12-065	ordem reconstruída pela lista de referência
+749	C12-065	C12-066	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-065	C12-066	ordem reconstruída pela lista de referência
+750	C12-066	C12-067	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-066	C12-067	ordem reconstruída pela lista de referência
+751	C12-067	C12-068	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-067	C12-068	ordem reconstruída pela lista de referência
+752	C12-068	C12-069	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-068	C12-069	ordem reconstruída pela lista de referência
+753	C12-069	C12-070	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-069	C12-070	ordem reconstruída pela lista de referência
+754	C12-070	C12-071	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-070	C12-071	ordem reconstruída pela lista de referência
+755	C12-071	C12-072	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-071	C12-072	ordem reconstruída pela lista de referência
+756	C12-072	C12-073	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-072	C12-073	ordem reconstruída pela lista de referência
+757	C12-073	C12-074	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-073	C12-074	ordem reconstruída pela lista de referência
+758	C12-074	C12-075	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-074	C12-075	ordem reconstruída pela lista de referência
+759	C12-075	C12-076	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-075	C12-076	ordem reconstruída pela lista de referência
+760	C12-076	C12-077	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-076	C12-077	ordem reconstruída pela lista de referência
+761	C12-077	C12-078	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-077	C12-078	ordem reconstruída pela lista de referência
+762	C12-078	C12-079	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-078	C12-079	ordem reconstruída pela lista de referência
+763	C12-079	C12-080	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-079	C12-080	ordem reconstruída pela lista de referência
+764	C12-080	C12-081	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-080	C12-081	ordem reconstruída pela lista de referência
+765	C12-081	C12-082	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-081	C12-082	ordem reconstruída pela lista de referência
+766	C12-082	C12-083	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-082	C12-083	ordem reconstruída pela lista de referência
+767	C12-083	C12-084	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-083	C12-084	ordem reconstruída pela lista de referência
+768	C12-084	C12-085	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-084	C12-085	ordem reconstruída pela lista de referência
+769	C12-085	C12-086	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-085	C12-086	ordem reconstruída pela lista de referência
+770	C12-086	C12-087	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-086	C12-088	ordem reconstruída pela lista de referência
+771	C12-087	C12-088	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-088	C12-088	ordem reconstruída pela lista de referência
+772	C12-088	C12-089	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-088	C12-089	ordem reconstruída pela lista de referência
+773	C12-089	C12-090	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-089	C12-090	ordem reconstruída pela lista de referência
+774	C12-090	C12-091	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-090	C12-091	ordem reconstruída pela lista de referência
+775	C12-091	C12-092	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-091	C12-092	ordem reconstruída pela lista de referência
+776	C12-092	C12-093	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-092	C12-093	ordem reconstruída pela lista de referência
+777	C12-093	C12-094	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-093	C12-094	ordem reconstruída pela lista de referência
+778	C12-094	C12-095	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-094	C12-095	ordem reconstruída pela lista de referência
+779	C12-095	C12-096	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-095	C12-096	ordem reconstruída pela lista de referência
+780	C12-096	C12-097	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-096	C12-097	ordem reconstruída pela lista de referência
+781	C12-097	C12-098	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-097	C12-098	ordem reconstruída pela lista de referência
+782	C12-098	C12-099	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-098	C12-099	ordem reconstruída pela lista de referência
+783	C12-099	C12-100	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-099	C12-100	ordem reconstruída pela lista de referência
+784	C12-100	C12-101	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-100	C12-101	ordem reconstruída pela lista de referência
+785	C12-101	C12-102	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-101	C12-102	ordem reconstruída pela lista de referência
+786	C12-102	C12-103	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-102	C12-103	ordem reconstruída pela lista de referência
+787	C12-103	C12-104	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-103	C12-104	ordem reconstruída pela lista de referência
+788	C12-104	C12-105	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-104	C12-105	ordem reconstruída pela lista de referência
+789	C12-105	C12-106	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-105	C12-106	ordem reconstruída pela lista de referência
+790	C12-106	C12-107	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-106	C12-107	ordem reconstruída pela lista de referência
+791	C12-107	C12-108	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-107	C12-108	ordem reconstruída pela lista de referência
+792	C12-108	C12-109	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-108	C12-109	ordem reconstruída pela lista de referência
+793	C12-109	C12-110	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-109	C12-110	ordem reconstruída pela lista de referência
+794	C12-110	C12-111	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-110	C12-111	ordem reconstruída pela lista de referência
+795	C12-111	C12-112	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-111	C12-112	ordem reconstruída pela lista de referência
+796	C12-112	C12-113	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-112	C12-113	ordem reconstruída pela lista de referência
+797	C12-113	C12-114	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-113	C12-114	ordem reconstruída pela lista de referência
+798	C12-114	C12-115	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-114	C12-115	ordem reconstruída pela lista de referência
+799	C12-115	C12-116	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-115	C12-116	ordem reconstruída pela lista de referência
+800	C12-116	C12-117	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-116	C12-117	ordem reconstruída pela lista de referência
+801	C12-117	C12-118	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-117	C12-118	ordem reconstruída pela lista de referência
+802	C12-118	C12-119	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-118	C12-120	ordem reconstruída pela lista de referência
+803	C12-119	C12-120	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-120	C12-120	ordem reconstruída pela lista de referência
+804	C12-120	C12-121	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-120	C12-121	ordem reconstruída pela lista de referência
+805	C12-121	C12-122	ordem de referência	Adjacência editorial, não requisito lógico	C12 localizadores	proposta documental	C12-121	C12-122	ordem reconstruída pela lista de referência
+806	C12-123	C12-005	habilitação candidata	Open	C12 localizadores	proposta documental	C12-123	C12-005	preservada
+807	C12-002	C12-023	orientação	Damoah	C12 localizadores	proposta documental	C12-002	C12-023	preservada
+808	C12-007	C12-008	habilitação	Combate	C12 localizadores	proposta documental	C12-007	C12-008	preservada
+809	C12-006	C12-124	alternativa	Recusa	C12 localizadores	proposta documental	C12-006	C12-124	preservada
+810	C12-124	C12-125	contexto	Prisão	C12 localizadores	proposta documental	C12-124	C12-125	preservada
+811	C12-125	C12-004	retomada	Nova travessia	C12 localizadores	proposta documental	C12-125	C12-004	preservada
+812	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	C07-075	C12-128	preservada
+813	C12-061	C12-129	recurso	Miracle Key	C12 localizadores	proposta documental	C12-061	C12-129	preservada
+814	C12-023	C12-085	recurso candidato	Crystal; necessidade não testada	C12 localizadores	proposta documental	C12-023	C12-085	preservada
+815	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	C10-061	C12-085	preservada
+816	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	C10-105	C12-086	preservada
+817	C12-085	C12-086	ordem narrativa	Localização do castelo	C12 localizadores	proposta documental	C12-085	C12-086	preservada
+818	C12-023	C12-130	alternativa	Interrupção	C12 localizadores	proposta documental	C12-023	C12-130	preservada
+819	C12-130	C12-131	ordem alternativa	Retorno	C12 localizadores	proposta documental	C12-130	C12-131	preservada
+820	C12-084	C12-132	alternativa	Evento não iniciado em relato	C12 localizadores	proposta documental	C12-084	C12-132	preservada
+821	C12-132	C12-133	retomada	Repetição	C12 localizadores	proposta documental	C12-132	C12-133	preservada
+822	C12-133	C12-085	habilitação candidata	Associação, não teste	C12 localizadores	proposta documental	C12-133	C12-085	preservada
+823	C12-089	C12-134	alternativa	Saída	C12 localizadores	proposta documental	C12-089	C12-134	preservada
+824	C12-134	C12-135	ordem alternativa	Recuperação	C12 localizadores	proposta documental	C12-134	C12-135	preservada
+825	C12-135	C12-136	ordem alternativa	Retorno	C12 localizadores	proposta documental	C12-135	C12-136	preservada
+826	C12-136	C12-137	habilitação	Guardiões reaparecem	C12 localizadores	proposta documental	C12-136	C12-137	preservada
+827	C12-137	C12-134	ciclo opcional	Nova recuperação	C12 localizadores	proposta documental	C12-137	C12-134	preservada
+828	C12-100	C12-138	alternativa	Recuperação intermediária	C12 localizadores	proposta documental	C12-100	C12-138	preservada
+829	C12-138	C12-139	ordem alternativa	Reentrada	C12 localizadores	proposta documental	C12-138	C12-139	preservada
+830	C12-139	C12-119	contexto	Continuação sem medir trajeto	C12 localizadores	proposta documental	C12-139	C12-120	redirecionada
+831	C12-122	C13-001	ordem de referência	Após orientação para Motavia	C13 localizadores	proposta documental	C12-122	C13-001	ordem reconstruída pela lista de referência
+832	C13-001	C13-002	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-001	C13-002	ordem reconstruída pela lista de referência
+833	C13-002	C13-003	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-002	C13-003	ordem reconstruída pela lista de referência
+834	C13-003	C13-004	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-003	C13-004	ordem reconstruída pela lista de referência
+835	C13-004	C13-005	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-004	C13-005	ordem reconstruída pela lista de referência
+836	C13-005	C13-006	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-005	C13-006	ordem reconstruída pela lista de referência
+837	C13-006	C13-007	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-006	C13-007	ordem reconstruída pela lista de referência
+838	C13-007	C13-008	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-007	C13-008	ordem reconstruída pela lista de referência
+839	C13-008	C13-009	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-008	C13-009	ordem reconstruída pela lista de referência
+840	C13-009	C13-010	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-009	C13-010	ordem reconstruída pela lista de referência
+841	C13-010	C13-011	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-010	C13-011	ordem reconstruída pela lista de referência
+842	C13-011	C13-012	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-011	C13-012	ordem reconstruída pela lista de referência
+843	C13-012	C13-013	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-012	C13-013	ordem reconstruída pela lista de referência
+844	C13-013	C13-014	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-013	C13-014	ordem reconstruída pela lista de referência
+845	C13-014	C13-015	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-014	C13-015	ordem reconstruída pela lista de referência
+846	C13-015	C13-016	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-015	C13-016	ordem reconstruída pela lista de referência
+847	C13-016	C13-017	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-016	C13-017	ordem reconstruída pela lista de referência
+848	C13-017	C13-018	ordem de referência	Adjacência editorial, não requisito lógico	C13 localizadores	proposta documental	C13-017	C13-018	ordem reconstruída pela lista de referência
+849	C13-019	C13-020	recurso	Configuração de cristais	C13 localizadores	proposta documental	C13-019	C13-020	preservada
+850	C13-020	C13-014	recurso possível	Collabos opcionais	C13 localizadores	proposta documental	C13-020	C13-014	preservada
+851	C13-022	C13-023	recurso	Item necessário à audição por esse mecanismo	C13 localizadores	proposta documental	C13-022	C13-023	preservada
+852	C13-005	C13-022	contexto	Comércio específico	C13 localizadores	proposta documental	C13-005	C13-022	preservada
+853	C13-005	C13-024	contexto	Venda em Paseo	C13 localizadores	proposta documental	C13-005	C13-024	preservada
+854	C13-002	C13-014	recurso possível	HP/MP disponíveis	C13 localizadores	proposta documental	C13-002	C13-014	preservada
+855	C13-021	C13-006	ordem alternativa	Preparação	C13 localizadores	proposta documental	C13-021	C13-006	preservada
+856	C13-025	C13-011	orientação	Passagem pode ser encontrada sem Atlas	C13 localizadores	proposta documental	C13-025	C13-011	preservada
+857	C13-006	C13-026	contexto	Mecanismos de saída indisponíveis	C13 localizadores	proposta documental	C13-006	C13-026	preservada
+858	C13-007	C13-027	alternativa	Proteção temporária	C13 localizadores	proposta documental	C13-007	C13-027	preservada
+859	C13-027	C13-028	retomada	Fim do efeito	C13 localizadores	proposta documental	C13-027	C13-028	preservada
+860	C13-028	C13-008	habilitação	Queda torna-se possível	C13 localizadores	proposta documental	C13-028	C13-008	preservada
+861	C13-016	C13-029	alternativa	Recusa da oferta	C13 localizadores	proposta documental	C13-016	C13-029	preservada
+862	C13-029	C13-030	retomada	Exploração antes dos créditos	C13 localizadores	proposta documental	C13-029	C13-030	preservada
+863	C13-030	C13-017	alternativa	Aceitação posterior	C13 localizadores	proposta documental	C13-030	C13-017	preservada
+864	C12-120	C13-031	contexto	Mudança de estado comercial; escopo exato desconhecido	C13 localizadores	proposta documental	C12-120	C13-031	preservada

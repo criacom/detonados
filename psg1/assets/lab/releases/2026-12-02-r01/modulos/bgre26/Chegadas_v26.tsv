@@ -1,0 +1,117 @@
+﻿step	dungeon	departure_floor	departure_coord	arrival_floor	arrival_coord	matching_catalog_rows	evidence	route_status	note
+naula-100-02	naula	naula-sheet1	C3	naula-sheet1	C7	1	inferred_unverified		catalog match is not independent verification
+naula-100-04	naula	naula-sheet1	D11	naula-sheet1	M11	1	inferred_unverified		catalog match is not independent verification
+naula-100-06	naula	naula-sheet1	N5	naula-final	F1	1	inferred_unverified		catalog match is not independent verification
+naula-100-09	naula	naula-final	F1	naula-sheet1	N5	1	inferred_unverified		catalog match is not independent verification
+naula-100-10	naula	naula-sheet1	M11	naula-sheet1	D11	1	inferred_unverified		catalog match is not independent verification
+naula-100-11	naula	naula-sheet1	C7	naula-sheet1	C3	1	inferred_unverified		catalog match is not independent verification
+mahal-100-04	mahal	mahal-1	L6	mahal-2	L7	1	inferred_from_existing_route_v90		catalog match is not independent verification
+mahal-100-05	mahal	mahal-2	J12	mahal-3	I12	1	inferred_from_existing_route_v90		catalog match is not independent verification
+mahal-100-08	mahal	mahal-3	I12	mahal-2	J12	1	inferred_from_existing_route_v90		catalog match is not independent verification
+mahal-100-15	mahal	mahal-2	L7	mahal-1	L6	1	inferred_from_existing_route_v90		catalog match is not independent verification
+casba-100-03	casba	casba-1	F9	casba-2	F9	1	inferred	inferred	catalog match is not independent verification
+casba-100-04	casba	casba-2	C10	casba-3	C10	1	inferred	inferred	catalog match is not independent verification
+casba-100-08	casba	casba-3	E3	casba-2	D3	1	inferred	inferred	catalog match is not independent verification
+casba-100-10	casba	casba-2	I5	casba-1	H4	1	inferred	inferred	catalog match is not independent verification
+casba-100-11	casba	casba-1	F13	casba-2	H14	1	field_confirmed	field_confirmed	catalog match is not independent verification
+casba-100-12	casba	casba-2	A12	casba-3	A12	1	inferred	inferred	catalog match is not independent verification
+casba-100-13	casba	casba-3	C1	casba-2	B1	1	inferred	inferred	catalog match is not independent verification
+casba-100-14	casba	casba-2	K3	casba-1	J2	1	inferred	inferred	catalog match is not independent verification
+casba-100-17	casba	casba-1	F9	casba-2	F9	1	inferred	inferred	catalog match is not independent verification
+casba-100-18	casba	casba-2	C10	casba-3	C10	1	inferred	inferred	catalog match is not independent verification
+casba-100-21	casba	casba-3	C10	casba-2	C10	1	inferred	inferred	catalog match is not independent verification
+casba-100-22	casba	casba-2	F9	casba-1	F9	1	inferred	inferred	catalog match is not independent verification
+iala-100-06	iala	iala-1	C12	iala-2	C11	1	inferred	inferred	catalog match is not independent verification
+iala-100-14	iala	iala-2	N11	iala-3	M11	1	inferred	inferred	catalog match is not independent verification
+iala-100-18	iala	iala-3	C14	iala-4	D14	1	inferred	inferred	catalog match is not independent verification
+iala-100-25	iala	iala-4	D14	iala-3	C14	1	inferred	inferred	catalog match is not independent verification
+iala-100-26	iala	iala-3	M11	iala-2	N11	1	inferred	inferred	catalog match is not independent verification
+iala-100-27	iala	iala-2	C11	iala-1	C12	1	inferred	inferred	catalog match is not independent verification
+medusa-100-03	medusa-temple	medusa-temple-1f	M13	medusa-temple-b1f	M11	1	inferred	inferred	catalog match is not independent verification
+medusa-100-10	medusa-temple	medusa-temple-b1f	M11	medusa-temple-1f	M13	1	inferred	inferred	catalog match is not independent verification
+medusa-100-12	medusa-temple	medusa-temple-1f	E2	medusa-temple-2f	E3	1	inferred	inferred	catalog match is not independent verification
+medusa-100-15	medusa-temple	medusa-temple-2f	A4	medusa-temple-3f	A5	1	inferred	inferred	catalog match is not independent verification
+medusa-100-17	medusa-temple	medusa-temple-3f	A5	medusa-temple-2f	A4	1	inferred	inferred	catalog match is not independent verification
+medusa-100-18	medusa-temple	medusa-temple-2f	E3	medusa-temple-1f	E2	1	inferred	inferred	catalog match is not independent verification
+medusa-100-20	medusa-temple	medusa-temple-1f	M5	medusa-temple-2f	L4	1	inferred	inferred	catalog match is not independent verification
+medusa-100-23	medusa-temple	medusa-temple-2f	C12	medusa-temple-3f	C12	1	inferred	inferred	catalog match is not independent verification
+medusa-100-26	medusa-temple	medusa-temple-3f	I6	medusa-temple-4f	I5	1	inferred	inferred	catalog match is not independent verification
+medusa-100-30	medusa-temple	medusa-temple-4f	C5	medusa-temple-5f	C4	1	inferred	inferred	catalog match is not independent verification
+medusa-100-32	medusa-temple	medusa-temple-5f	A3	medusa-temple-6f	A3	1	inferred	inferred	catalog match is not independent verification
+medusa-100-34	medusa-temple	medusa-temple-6f	D1	medusa-temple-7f	D1	1	inferred	inferred	catalog match is not independent verification
+medusa-100-36	medusa-temple	medusa-temple-7f	D1	medusa-temple-6f	D1	1	inferred	inferred	catalog match is not independent verification
+medusa-100-37	medusa-temple	medusa-temple-6f	E4	medusa-temple-7f	E4	1	inferred	inferred	catalog match is not independent verification
+abion-100-02	abion-tower	abion-tower-1	C3	abion-tower-2	C4	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-04	abion-tower	abion-tower-2	A5	abion-tower-3	A5	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-06	abion-tower	abion-tower-3	G3	abion-tower-4	G3	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-09	abion-tower	abion-tower-4	G3	abion-tower-3	G3	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-13	abion-tower	abion-tower-3	A5	abion-tower-2	A5	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-14	abion-tower	abion-tower-2	C4	abion-tower-1	C3	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-15	abion-tower	abion-tower-1	K6	abion-tower-2	J6	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-16	abion-tower	abion-tower-2	G6	abion-tower-3	H5	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-19	abion-tower	abion-tower-3	L3	abion-tower-4	L3	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+abion-100-22	abion-tower	abion-tower-4	E11	abion-tower-5	E11	1	Correspondência por proximidade nas plantas; não confirmada no jogo.		catalog match is not independent verification
+baya-v103-004	baya-tower	baya-tower-1f	G3	baya-tower-2f	I3	1	field_transition_reported_coordinate_alignment	field_confirmed	catalog match is not independent verification
+baya-v103-005	baya-tower	baya-tower-2f	J1	baya-tower-3f	H1	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-006	baya-tower	baya-tower-3f	L1	baya-tower-4f	L1	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-008	baya-tower	baya-tower-4f	C14	baya-tower-5f	D14	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-010	baya-tower	baya-tower-5f	D14	baya-tower-4f	C14	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-011	baya-tower	baya-tower-4f	L1	baya-tower-3f	L1	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-012	baya-tower	baya-tower-3f	H1	baya-tower-2f	J1	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-013	baya-tower	baya-tower-2f	I3	baya-tower-1f	G3	1	field_transition_reported_coordinate_alignment	field_confirmed	catalog match is not independent verification
+baya-v103-015	baya-tower	baya-tower-1f	N3	baya-tower-b1	N3	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-021	baya-tower	baya-tower-b1	N10	baya-tower-b2	M10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-022	baya-tower	baya-tower-b2	K12	baya-tower-b3	K12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-028	baya-tower	baya-tower-b3	K12	baya-tower-b2	K12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-029	baya-tower	baya-tower-b2	M10	baya-tower-b1	N10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-030	baya-tower	baya-tower-b1	N3	baya-tower-1f	N3	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-031	baya-tower	baya-tower-1f	N12	baya-tower-2f	N12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-033	baya-tower	baya-tower-2f	A12	baya-tower-3f	A12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-037	baya-tower	baya-tower-3f	C11	baya-tower-2f	C11	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-039	baya-tower	baya-tower-2f	G12	baya-tower-1f	G10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-041	baya-tower	baya-tower-1f	A10	baya-tower-b1	A10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-042	baya-tower	baya-tower-b1	C10	baya-tower-b2	C10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-044	baya-tower	baya-tower-b2	C10	baya-tower-b1	C10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-046	baya-tower	baya-tower-b1	I8	baya-tower-b2	H8	1	hypothetical_unverified	reference_checkpoint	catalog match is not independent verification
+baya-v103-047	baya-tower	baya-tower-b2	M3	baya-tower-b3	N3	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-049	baya-tower	baya-tower-b3	K10	baya-tower-b2	K10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-051	baya-tower	baya-tower-b2	E12	baya-tower-b1	E12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-054	baya-tower	baya-tower-b1	I14	baya-tower-1f	I14	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-056	baya-tower	baya-tower-1f	K11	baya-tower-2f	L10	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-058	baya-tower	baya-tower-2f	M4	baya-tower-3f	L5	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-060	baya-tower	baya-tower-3f	F1	baya-tower-4f	E1	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-064	baya-tower	baya-tower-4f	J12	baya-tower-5f	K12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-066	baya-tower	baya-tower-5f	K12	baya-tower-4f	J12	1	historical_guide	historical_guide	catalog match is not independent verification
+baya-v103-067	baya-tower	baya-tower-4f	K6	baya-tower-5f	J6	1	historical_guide	historical_guide	catalog match is not independent verification
+air-castle-100-09	air-castle	air-castle-1f	D4	air-castle-2f	D4	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-12	air-castle	air-castle-2f	D9	air-castle-3f	D8	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-14	air-castle	air-castle-3f	C10	air-castle-4f	B9	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-17	air-castle	air-castle-4f	D6	air-castle-5f	D6	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-18	air-castle	air-castle-5f	J5	air-castle-4f	K5	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-21	air-castle	air-castle-4f	I9	air-castle-3f	J10	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-23	air-castle	air-castle-3f	K8	air-castle-2f	K9	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-100-25	air-castle	air-castle-2f	K4	air-castle-1f	K4	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-02	air-castle	air-castle-1f	D4	air-castle-2f	D4	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-04	air-castle	air-castle-2f	D9	air-castle-3f	D8	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-05	air-castle	air-castle-3f	C10	air-castle-4f	B9	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-06	air-castle	air-castle-4f	D6	air-castle-5f	D6	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-07	air-castle	air-castle-5f	J5	air-castle-4f	K5	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-08	air-castle	air-castle-4f	I9	air-castle-3f	J10	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-09	air-castle	air-castle-3f	K8	air-castle-2f	K9	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+air-castle-direct-10	air-castle	air-castle-2f	K4	air-castle-1f	K4	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+tajim-100-06	tajim	tajim-1	F12	tajim-2	F12	1	inferred	inferred	catalog match is not independent verification
+tajim-100-10	tajim	tajim-2	L11	tajim-3	L11	1	inferred	inferred	catalog match is not independent verification
+tajim-100-20	tajim	tajim-3	L11	tajim-2	L11	1	inferred	inferred	catalog match is not independent verification
+tajim-100-21	tajim	tajim-2	F12	tajim-1	F12	1	inferred	inferred	catalog match is not independent verification
+paseo-dungeon-100-02	paseo-dungeon	paseo-dungeon-b1	E1	paseo-dungeon-b2	I1	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+paseo-dungeon-100-03	paseo-dungeon	paseo-dungeon-b2	H7	paseo-dungeon-b3	E4	1	inferred_historical_sequence	inferred_historical_sequence	catalog match is not independent verification
+corona-pass-100-01	corona-pass	corona-pass-1	D5	corona-pass-1	D7	2	inferred	inferred	catalog match is not independent verification
+corona-pass-100-03	corona-pass	corona-pass-1	F5	corona-pass-1	H5	2	inferred	inferred	catalog match is not independent verification
+corona-tower-100-02	corona-tower	corona-tower-1f	H6	corona-tower-2f	F6	1	inferred	inferred	catalog match is not independent verification
+corona-tower-100-12	corona-tower	corona-tower-2f	F4	corona-tower-3f	F4	1	inferred	inferred	catalog match is not independent verification
+corona-tower-100-18	corona-tower	corona-tower-3f	C14	corona-tower-4f	C14	1	inferred	inferred	catalog match is not independent verification
+guaran-100-04	guaran	guaran-1f	G6	guaran-b1f	G4	2	inferred	inferred	catalog match is not independent verification
+guaran-100-06	guaran	guaran-b1f	G4	guaran-1f	G6	2	inferred	inferred	catalog match is not independent verification
+guaran-100-07	guaran	guaran-1f	J10	guaran-b1f	J9	2	inferred	inferred	catalog match is not independent verification
+guaran-100-09	guaran	guaran-b1f	J9	guaran-1f	J10	2	inferred	inferred	catalog match is not independent verification
+dezorian-100-02	dezorian	dezorian-b1	E8	dezorian-b2	G8	1	field_confirmed	field_confirmed	catalog match is not independent verification

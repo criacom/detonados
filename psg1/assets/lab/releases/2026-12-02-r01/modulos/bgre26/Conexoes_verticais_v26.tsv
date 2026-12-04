@@ -1,0 +1,109 @@
+﻿dungeon	source_field	a_floor	a_coord	b_floor	b_coord	evidence	direction	kind	valid_endpoints	note
+naula	floorLinks	naula-sheet1	C3	naula-sheet1	C7	inferred_unverified	unspecified	unspecified	1	C3 → C7; confirmar no jogo
+naula	floorLinks	naula-sheet1	D11	naula-sheet1	M11	inferred_unverified	unspecified	unspecified	1	D11 → M11; confirmar no jogo
+naula	floorLinks	naula-sheet1	N5	naula-final	F1	inferred_unverified	unspecified	unspecified	1	N5 → F1; confirmar no jogo
+mahal	floorLinks	mahal-1	L6	mahal-2	L7	inferred_from_existing_route_v90	unspecified	unspecified	1	
+mahal	floorLinks	mahal-2	J12	mahal-3	I12	inferred_from_existing_route_v90	unspecified	unspecified	1	
+casba	floorConnections	casba-1	F13	casba-2	H14	field_confirmed	unspecified	unspecified	1	
+casba	floorConnections	casba-1	F9	casba-2	F9	inferred	unspecified	unspecified	1	
+casba	floorConnections	casba-2	C10	casba-3	C10	inferred	unspecified	unspecified	1	
+casba	floorConnections	casba-3	E3	casba-2	D3	inferred	unspecified	unspecified	1	
+casba	floorConnections	casba-2	I5	casba-1	H4	inferred	unspecified	unspecified	1	
+casba	floorConnections	casba-2	A12	casba-3	A12	inferred	unspecified	unspecified	1	
+casba	floorConnections	casba-3	C1	casba-2	B1	inferred	unspecified	unspecified	1	
+casba	floorConnections	casba-2	K3	casba-1	J2	inferred	unspecified	unspecified	1	
+iala	floorConnections	iala-1	C12	iala-2	C11	inferred	unspecified	unspecified	1	
+iala	floorConnections	iala-2	N11	iala-3	M11	inferred	unspecified	unspecified	1	
+iala	floorConnections	iala-2	K10	iala-3	J9	inferred	unspecified	unspecified	1	
+iala	floorConnections	iala-3	C14	iala-4	D14	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-1f	M13	medusa-temple-b1f	M11	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-1f	E2	medusa-temple-2f	E3	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-1f	M5	medusa-temple-2f	L4	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-2f	A4	medusa-temple-3f	A5	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-2f	C12	medusa-temple-3f	C12	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-3f	I6	medusa-temple-4f	I5	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-4f	C5	medusa-temple-5f	C4	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-5f	A3	medusa-temple-6f	A3	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-6f	D1	medusa-temple-7f	D1	inferred	unspecified	unspecified	1	
+medusa-temple	floorLinks	medusa-temple-6f	E4	medusa-temple-7f	E4	inferred	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-1	C3	abion-tower-2	C4	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-1	C10	abion-tower-2	C10	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-1	K6	abion-tower-2	J6	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-2	A5	abion-tower-3	A5	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-2	G6	abion-tower-3	H5	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-3	G3	abion-tower-4	G3	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-3	L3	abion-tower-4	L3	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+abion-tower	floorConnections	abion-tower-4	E11	abion-tower-5	E11	Correspondência por proximidade nas plantas; não confirmada no jogo.	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-1f	G3	baya-tower-2f	I3	field_transition_reported_coordinate_alignment	unspecified	unspecified	1	Subida do 1F ao 2F confirmada pelo jogador; I3 corresponde à escada no recorte do 2F, alinhamento cartográfico.
+baya-tower	floorLinks	baya-tower-2f	J1	baya-tower-3f	H1	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-3f	L1	baya-tower-4f	L1	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-4f	C14	baya-tower-5f	D14	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-1f	N12	baya-tower-2f	N12	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-2f	A12	baya-tower-3f	A12	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-2f	C11	baya-tower-3f	C11	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-1f	G10	baya-tower-2f	G12	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b1	A10	baya-tower-1f	A10	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b2	H8	baya-tower-b1	I8	hypothetical_unverified	unspecified	unspecified	1	Escada de chegada não desenhada. H8 é a primeira célula visível do corredor histórico, não uma escada. Confirmar chegada e atingir H8 antes de retomar.
+baya-tower	floorLinks	baya-tower-b3	N3	baya-tower-b2	M3	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b3	K10	baya-tower-b2	K10	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b2	E12	baya-tower-b1	E12	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b1	I14	baya-tower-1f	I14	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-1f	K11	baya-tower-2f	L10	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-2f	M4	baya-tower-3f	L5	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-3f	F1	baya-tower-4f	E1	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-4f	K6	baya-tower-5f	J6	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b1	N3	baya-tower-1f	N3	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b2	I4	baya-tower-b1	J4	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b2	M10	baya-tower-b1	N10	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b3	K12	baya-tower-b2	K12	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-b2	C10	baya-tower-b1	C10	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-4f	J8	baya-tower-5f	K8	historical_guide	unspecified	unspecified	1	
+baya-tower	floorLinks	baya-tower-4f	J12	baya-tower-5f	K12	historical_guide	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-1f	D4	air-castle-2f	D4	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-2f	D9	air-castle-3f	D8	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-3f	C10	air-castle-4f	B9	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-4f	D6	air-castle-5f	D6	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-5f	J5	air-castle-4f	K5	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-4f	I9	air-castle-3f	J10	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-3f	K8	air-castle-2f	K9	inferred_historical_sequence	unspecified	unspecified	1	
+air-castle	floorLinks	air-castle-2f	K4	air-castle-1f	K4	inferred_historical_sequence	unspecified	unspecified	1	
+tajim	floorLinks	tajim-1	F12	tajim-2	F12	inferred	unspecified	unspecified	1	
+tajim	floorLinks	tajim-2	L11	tajim-3	L11	inferred	unspecified	unspecified	1	
+paseo-dungeon	floorLinks	paseo-dungeon-b1	E1	paseo-dungeon-b2	I1	inferred_historical_sequence	one_way	pitfall	1	
+paseo-dungeon	floorLinks	paseo-dungeon-b2	H7	paseo-dungeon-b3	E4	inferred_historical_sequence	one_way	pitfall	1	
+corona-pass	floorLinks	corona-pass-1	D5	corona-pass-1	D7	inferred	unspecified	unspecified	1	
+corona-pass	floorLinks	corona-pass-1	F5	corona-pass-1	H5	inferred	unspecified	unspecified	1	
+corona-pass	floorConnections	corona-pass-1	D5	corona-pass-1	D7	inferred	unspecified	unspecified	1	
+corona-pass	floorConnections	corona-pass-1	F5	corona-pass-1	H5	inferred	unspecified	unspecified	1	
+corona-tower	floorLinks	corona-tower-1f	H6	corona-tower-2f	F6	inferred	unspecified	unspecified	1	
+corona-tower	floorLinks	corona-tower-2f	F4	corona-tower-3f	F4	inferred	unspecified	unspecified	1	
+corona-tower	floorLinks	corona-tower-3f	C14	corona-tower-4f	C14	inferred	unspecified	unspecified	1	
+guaran	floorLinks	guaran-1f	G6	guaran-b1f	G4	inferred	unspecified	unspecified	1	
+guaran	floorLinks	guaran-1f	J10	guaran-b1f	J9	inferred	unspecified	unspecified	1	
+guaran	floorLinks	guaran-1f	C11	guaran-b1f	B9	inferred	unspecified	unspecified	1	
+guaran	floorLinks	guaran-1f	H12	guaran-b1f	G12	inferred	unspecified	unspecified	1	
+guaran	floorConnections	guaran-1f	G6	guaran-b1f	G4	inferred	unspecified	unspecified	1	
+guaran	floorConnections	guaran-1f	J10	guaran-b1f	J9	inferred	unspecified	unspecified	1	
+guaran	floorConnections	guaran-1f	C11	guaran-b1f	B9	inferred	unspecified	unspecified	1	
+guaran	floorConnections	guaran-1f	H12	guaran-b1f	G12	inferred	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b1	E8	dezorian-b2	G8	field_confirmed	unspecified	unspecified	1	Relato do jogador e minimapa 29/11/2026: corredor vertical G4–G8, chegada G8 e posição G5, voltado ao norte.
+dezorian	floorLinks	dezorian-b2	E9	dezorian-b3	C8	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b3	C10	dezorian-b4	E6	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b4	E8	dezorian-b5	C10	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b5	E7	dezorian-b6	E8	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b6	E4	dezorian-b5	E5	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b5	C3	dezorian-b4	E4	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b4	E2	dezorian-b3	C3	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b3	E5	dezorian-b2	G4	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b1	N5	dezorian-b2	N4	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b2	N6	dezorian-b3	M7	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b3	G3	dezorian-b4	I2	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b4	I4	dezorian-b5	H5	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b5	G3	dezorian-b6	F1	field_confirmed	unspecified	unspecified	1	Retorno do escudo: minimapa B5 com posição H3 a leste de G3, relato de subida desde F1; correspondência de coordenadas.
+dezorian	floorLinks	dezorian-b1	A4	dezorian-b2	A1	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b2	A5	dezorian-b3	A1	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b3	A5	dezorian-b4	A1	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b4	A5	dezorian-b5	A1	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	floorLinks	dezorian-b5	A5	dezorian-b6	J8	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	rejectedFloorLinks	dezorian-b1	E8	dezorian-b2	F10	hypothetical_unverified	unspecified	unspecified	1	
+dezorian	rejectedFloorLinks	dezorian-b2	G8	dezorian-b1	C10	hypothetical_unverified	unspecified	unspecified	1	
