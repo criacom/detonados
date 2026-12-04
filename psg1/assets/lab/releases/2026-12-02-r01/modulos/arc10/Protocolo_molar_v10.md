@@ -1,0 +1,30 @@
+# BGRE A–R–C v0.10 — Relações entre contingências
+
+## Escopo
+Unidade primária = episódio documental (ECP), não frequência de resposta. Unidade relacional = aresta tipada entre dois ECPs. Preservar A–R–C v0.9 e rótulos P14 v0.28. Não empregar operações motivadoras. A análise é da programação ambiental; a função operante exige evidência do comportamento do organismo jogador. Evitar atribuir comportamento ao personagem ou ao software. A v0.10 acrescenta índice de entradas/saídas por classe, não reclassifica as funções. Os A/R/C recuperados da v0.9 têm estatutos variados, inclusive não individualizados.
+
+## P14 — Decisões operacionais
+1. Delimitar R1, C1, A2, R2, C2; indicar resolução das respostas, fonte, localizador, estado interno vs estímulo acessível. Isolar o produto relevante entre produtos concomitantes.
+2. Especificar modalidade terminal e contraste: o que acontece ao emitir R2 com e sem C1? Não confundir necessidade da posse de um item com necessidade de uma rota para obtê-lo ou de um comando para concluir a missão. Se R2 não estiver disponível, registrar essa diferença, não ausência de reforçamento. Necessidade local não prova efeito comportamental.
+3. N = candidato a requisito da modalidade terminal especificada; F = candidato a facilitação por orientação, proteção, custo ou recurso fungível; U = relação indeterminada; AUTO = alvo automático; FORA = não há evidência suficiente de relação precorrente. Categorias principais históricas exclusivas por aresta, não mutuamente exclusivas como conceitos. Não substituir a distinção N/F por força de efeito. N/F não são contagens de comportamentos precorrentes demonstrados.
+4. Diferenciar mudança na disponibilidade de R2, mudança no consequente de R2, modificação de estímulo que pode controlar R2, e custo de resposta. Condições múltiplas podem ser conjuntivas, disjuntivas ou indeterminadas. Não inferir AND pela convergência gráfica. Mesetas fungíveis: saldo pode ser necessário, baú individual não necessariamente.
+5. Para testar precorrentes: manipular disponibilidade de C1 e/ou oportunidade de R1, controlar demais condições, testar efeito sobre R2 e produção de C2. Para função de R1, manipular contingência relevante e medir responder de R1. Orientação verbal: separar efeito do texto de alterações de estado do software. Não atribuir resposta a evento automático. Repetição de uma tarefa não é necessariamente aprendizagem.
+6. Duas arestas tipadas entre C01-035 e C02-013 (U habilitação, N recurso) são mantidas; não são dois pares distintos. Não contar arestas como episódios. Zero de grau indica ausência de aresta catalogada, não ausência de relação.
+
+## P15 — Encadeamento
+Dez segmentos intencionalmente selecionados, 28 elos verificados. Cinco têm somente N, mas isso não demonstra cadeia funcional nem necessidade da rota. Para demonstrar funções intermediárias: testar se produto fortalece R1 e exerce controle discriminativo sobre R2; verificar a história pertinente. Especificar fronteiras e produto terminal relativo à escala, e não confundir cadeia operante com esquema encadeado. Registrar contingências adicionais e alternativas. P15-10 inclui episódios opcionais, não possui amplitude na referência. Ordem dos IDs não estabelece ordem temporal. Não usar a sequência editorial como teste causal.
+
+## P16 — Situações-problema
+Onze recortes herdados, com âncora, atividades, desfecho, IDs e condição documentada. Distinguir situação programada de problema para um indivíduo. Para afirmar resolução de problema, avaliar repertório inicial, oportunidade de solução, estímulos antecedentes pertinentes, respostas mediadoras e emissão da solução. Sequência bem estabelecida, seguimento de regra e recombinação inédita são hipóteses diferentes. Verificar novidade individual e história dos componentes para criatividade-p; o mapa não demonstra insight. A amplitude ordinal é diferença entre maior e menor posição de IDs citados na referência, não duração, latência ou dificuldade. Eventos fora da referência não recebem posição fictícia. As janelas não são intervalos exaustivos nem independentes; podem omitir requisitos anteriores (Laerma Berries, por exemplo).
+
+## Medidas e testes
+- Contagem por classe e camada: denominador 217 relações tipadas não sequenciais; 216 pares distintos. Subconjunto ambos na referência = 137, dos quais N/F = 103. As 614 arestas de ordem editorial não entram nessa análise.
+- Distância ordinal: ord(alvo) − ord(fonte) apenas com dois extremos na referência. Todos os 137 vínculos têm distância positiva. Não calcular duração nem magnitude funcional. Median N = 3, F = 2,5; máximo N = 322, F = 102.
+- Índice relacional por episódio: entradas e saídas por classe; somar somente dentro do recorte especificado. Trilha ordinal usa 615 posições; C11 não tem posição. Contagens cumulativas de origens e alvos são contagens de arestas, não respostas ou reforços.
+- Validar condições necessárias por contraste no software, usando estados comparáveis; para condições conjuntas, testar combinações; para vias alternativas, testar cada via; registrar condições não testadas como ND.
+- Validação independente: segmentação, identificação de produto, modalidade terminal, relação tipada, lógica condicional e fonte. Avaliar concordância da identificação de arestas (pares e tipos, positivos e negativos definidos por conjunto de oportunidades), além da concordância por categoria e fronteiras. O conjunto atual não fornece universo completo de pares elegíveis.
+
+## Fontes e limites
+Belo da Fonseca, T., Lewon, M., & Laurenti, C. (2025). Precurrent behavior in B. F. Skinner’s writings: A contextual analysis. The Psychological Record, 75, 183–196. https://doi.org/10.1007/s40732-025-00641-4
+Skinner, B. F. (1969). Contingencies of reinforcement: A theoretical analysis. Appleton-Century-Crofts.
+Bases congeladas em inputs/. Não houve coleta nova, teste de software, adjudicação humana independente nem demonstração de função. Os sete exemplares A–R–C são sínteses documentais propostas, não transcrições ou telemetria. A v0.10 não substitui os módulos v0.28 ou v0.29.

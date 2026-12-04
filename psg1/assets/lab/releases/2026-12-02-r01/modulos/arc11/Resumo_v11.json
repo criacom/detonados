@@ -1,0 +1,72 @@
+{
+  "registros_total": 781,
+  "campos_anteriores": 101,
+  "campos_novos": 15,
+  "C01": 53,
+  "camadas_C01": {
+    "0_branch": 1,
+    "0_ref": 1,
+    "1_branch": 3,
+    "1_opt": 13,
+    "1_ref": 35
+  },
+  "referencia_C01": 35,
+  "contagens_por_codigo_ref": {
+    "A": {
+      "LOC": 30,
+      "IF": 6,
+      "INV": 4,
+      "Q": 2,
+      "VER": 3,
+      "EST": 10,
+      "TEM": 0
+    },
+    "R": {
+      "MOV": 18,
+      "DIA": 13,
+      "OPC": 3,
+      "BAU": 1,
+      "TRO": 3,
+      "EQP": 0,
+      "VER": 0,
+      "MAG": 0,
+      "SAL": 0,
+      "CNS": 0,
+      "EXA": 0,
+      "VEI": 0,
+      "DES": 0,
+      "ENT": 0,
+      "ITE": 0,
+      "CON": 0,
+      "COM": 0,
+      "REP": 0
+    },
+    "C": {
+      "AP": 17,
+      "RE": 1,
+      "IN": 1,
+      "DE": 2,
+      "AL": 4,
+      "PR": 0,
+      "NP": 2,
+      "TX": 17
+    }
+  },
+  "resolucao_ref": {
+    "S": 19,
+    "D": 15,
+    "A": 1
+  },
+  "dependencia_ref": {
+    "D": 32,
+    "A": 1,
+    "U": 1,
+    "M": 1
+  },
+  "vinculos_ref": 137,
+  "relacoes_incidentes_C01": 21,
+  "relacoes_locais_C01": 15,
+  "fronteiras_propostas": 12,
+  "funcoes_demonstradas": "não avaliadas",
+  "capitulos_restantes": 12
+}
