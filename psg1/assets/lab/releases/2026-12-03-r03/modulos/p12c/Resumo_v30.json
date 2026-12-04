@@ -1,0 +1,179 @@
+{
+  "familias_repeticoes": 13,
+  "familias_pares": 59,
+  "familias_nulo_media": 12.655,
+  "familias_nulo_q025_q975": [
+    8.0,
+    18.0
+  ],
+  "seed": 20261203,
+  "permutacoes": 2000,
+  "janelas": 5334,
+  "alternancia": [
+    {
+      "escala": "ECP",
+      "camada": "A",
+      "recorte": "documental",
+      "pares": 614,
+      "pares_validos": 614,
+      "jaccard_densidade": 0.7549402823018457,
+      "jaccard_presenca": 0.7549402823018457,
+      "proporcao_assinatura_igual": 0.5553745928338762,
+      "n_assinatura_igual": 341
+    },
+    {
+      "escala": "subfase",
+      "camada": "A",
+      "recorte": "documental",
+      "pares": 133,
+      "pares_validos": 133,
+      "jaccard_densidade": 0.6370558253839764,
+      "jaccard_presenca": 0.5890977443609022,
+      "proporcao_assinatura_igual": 0.15789473684210525,
+      "n_assinatura_igual": 21
+    },
+    {
+      "escala": "bloco",
+      "camada": "A",
+      "recorte": "documental",
+      "pares": 59,
+      "pares_validos": 59,
+      "jaccard_densidade": 0.6938068373972177,
+      "jaccard_presenca": 0.67909604519774,
+      "proporcao_assinatura_igual": 0.1694915254237288,
+      "n_assinatura_igual": 10
+    },
+    {
+      "escala": "ECP",
+      "camada": "R",
+      "recorte": "documental",
+      "pares": 614,
+      "pares_validos": 614,
+      "jaccard_densidade": 0.4250814332247557,
+      "jaccard_presenca": 0.4250814332247557,
+      "proporcao_assinatura_igual": 0.2719869706840391,
+      "n_assinatura_igual": 167
+    },
+    {
+      "escala": "ECP",
+      "camada": "R",
+      "recorte": "sem_ND_NA",
+      "pares": 614,
+      "pares_validos": 613,
+      "jaccard_densidade": 0.42414355628058725,
+      "jaccard_presenca": 0.42414355628058725,
+      "proporcao_assinatura_igual": 0.2707993474714519,
+      "n_assinatura_igual": 166
+    },
+    {
+      "escala": "subfase",
+      "camada": "R",
+      "recorte": "documental",
+      "pares": 133,
+      "pares_validos": 133,
+      "jaccard_densidade": 0.24773631222050935,
+      "jaccard_presenca": 0.272484783387039,
+      "proporcao_assinatura_igual": 0.06015037593984962,
+      "n_assinatura_igual": 8
+    },
+    {
+      "escala": "subfase",
+      "camada": "R",
+      "recorte": "sem_ND_NA",
+      "pares": 133,
+      "pares_validos": 133,
+      "jaccard_densidade": 0.2509116492313469,
+      "jaccard_presenca": 0.2774973147153598,
+      "proporcao_assinatura_igual": 0.06015037593984962,
+      "n_assinatura_igual": 8
+    },
+    {
+      "escala": "bloco",
+      "camada": "R",
+      "recorte": "documental",
+      "pares": 59,
+      "pares_validos": 59,
+      "jaccard_densidade": 0.2545719543110334,
+      "jaccard_presenca": 0.3133795112608672,
+      "proporcao_assinatura_igual": 0.05084745762711865,
+      "n_assinatura_igual": 3
+    },
+    {
+      "escala": "bloco",
+      "camada": "R",
+      "recorte": "sem_ND_NA",
+      "pares": 59,
+      "pares_validos": 59,
+      "jaccard_densidade": 0.25870905139261086,
+      "jaccard_presenca": 0.32143035871849435,
+      "proporcao_assinatura_igual": 0.05084745762711865,
+      "n_assinatura_igual": 3
+    },
+    {
+      "escala": "ECP",
+      "camada": "C",
+      "recorte": "documental",
+      "pares": 614,
+      "pares_validos": 614,
+      "jaccard_densidade": 0.3089033659066232,
+      "jaccard_presenca": 0.3089033659066232,
+      "proporcao_assinatura_igual": 0.250814332247557,
+      "n_assinatura_igual": 154
+    },
+    {
+      "escala": "ECP",
+      "camada": "C",
+      "recorte": "sem_ND_NA",
+      "pares": 614,
+      "pares_validos": 611,
+      "jaccard_densidade": 0.30551009274413526,
+      "jaccard_presenca": 0.30551009274413526,
+      "proporcao_assinatura_igual": 0.24713584288052373,
+      "n_assinatura_igual": 151
+    },
+    {
+      "escala": "subfase",
+      "camada": "C",
+      "recorte": "documental",
+      "pares": 133,
+      "pares_validos": 133,
+      "jaccard_densidade": 0.3669946646068028,
+      "jaccard_presenca": 0.4822055137844612,
+      "proporcao_assinatura_igual": 0.11278195488721804,
+      "n_assinatura_igual": 15
+    },
+    {
+      "escala": "subfase",
+      "camada": "C",
+      "recorte": "sem_ND_NA",
+      "pares": 133,
+      "pares_validos": 133,
+      "jaccard_densidade": 0.36986950697412635,
+      "jaccard_presenca": 0.49323308270676686,
+      "proporcao_assinatura_igual": 0.12030075187969924,
+      "n_assinatura_igual": 16
+    },
+    {
+      "escala": "bloco",
+      "camada": "C",
+      "recorte": "documental",
+      "pares": 59,
+      "pares_validos": 59,
+      "jaccard_densidade": 0.4010488440466835,
+      "jaccard_presenca": 0.5185028248587571,
+      "proporcao_assinatura_igual": 0.06779661016949153,
+      "n_assinatura_igual": 4
+    },
+    {
+      "escala": "bloco",
+      "camada": "C",
+      "recorte": "sem_ND_NA",
+      "pares": 59,
+      "pares_validos": 59,
+      "jaccard_densidade": 0.4107762467704982,
+      "jaccard_presenca": 0.539588377723971,
+      "proporcao_assinatura_igual": 0.06779661016949153,
+      "n_assinatura_igual": 4
+    }
+  ]
+}

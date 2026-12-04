@@ -1,0 +1,2 @@
+# BGRE P12c v0.30
+Análise exploratória ordinal multiescalar. Leia Protocolo_P12c_v30.md. Resultados principais: Alternancia_multiescalar, Permutacoes_resumo, Transicoes_multirrotulo, Sequencias_contiguas, Janelas_ordinais, Comparacao_fronteiras e três figuras. Inputs são cópias congeladas. Todos os TSV UTF-8 com BOM. Valores ausentes em campos quantitativos são indefinidos, não zeros. Nenhum dado de tempo, frequência de resposta ou função demonstrada é inferido. Script reproduz os resultados; resultados_execucao.txt registra a execução. 

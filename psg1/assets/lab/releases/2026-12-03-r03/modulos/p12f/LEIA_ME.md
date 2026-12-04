@@ -1,0 +1,3 @@
+# P12f — Alcance ordinal da recorrência
+
+Leia Protocolo_P12f_v33.md. Arquivos de entrada congelados em inputs/. Perfis_lag_v33.tsv: 480 linhas, três condições, quatro estatísticas, 40 lags. Permutacoes_v33.npz: array [3,2000,4,40], rótulos de condições/camadas e lags. Matrizes_similaridade_v33.npz: matrizes 615×615 A,R,C e IDs. Perfis_lag_v33.png/svg: excesso de Jaccard e envelope simultâneo. Mapas_recorrencia_v33.png/svg: todos os pares, incluindo intercapítulo. Suporte_capitulos_v33.tsv: suporte por lag e capítulo. Lag_por_fronteira_v33.tsv: comparação descritiva de pares. Estratos_v33.tsv: grupos de permutação. Resumo_v33.json: resultados. Script construir_v33.py recria tabelas e figuras. A base histórica e a segmentação v29 não foram alteradas.

@@ -1,0 +1,16 @@
+{
+  "seed": 2026120312,
+  "B": 2000,
+  "n_ecps": 615,
+  "cenarios": 16,
+  "resultados_ecp": 48,
+  "particoes": 8,
+  "resultados_particoes": 48,
+  "resultados_fronteiras": 12,
+  "contrastes_rotas": 8,
+  "rotas_mesmos_extremos": 5,
+  "diagnostico_capitulos": 72,
+  "delta_R_omissao_min": 0.05592528,
+  "delta_R_omissao_max": 0.08472972,
+  "max_cauda_R_omissao": 0.00049975
+}

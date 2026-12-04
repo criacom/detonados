@@ -1,0 +1,4 @@
+﻿classe	n	origem_ultimo_ECP	destino_primeiro_ECP	ambos	com_bloco_intermediario	mediana_distancia_ordinal	mediana_distancia_blocos	maior_distancia_ordinal
+N	32	12	7	2	17	15.5	2.0	322.0
+F	20	5	3	1	7	7.0	1.0	102.0
+N+F	52	17	10	3	24	11.5	1.0	322.0

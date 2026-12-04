@@ -1,0 +1,43 @@
+{
+  "n_blocos": 60,
+  "n_ecps": 615,
+  "n_relacoes": 217,
+  "NF_interblocos": 52,
+  "origens_distintas": 40,
+  "destinos_distintos": 46,
+  "resumo": [
+    {
+      "classe": "N",
+      "n": 32,
+      "origem_ultimo_ECP": 12,
+      "destino_primeiro_ECP": 7,
+      "ambos": 2,
+      "com_bloco_intermediario": 17,
+      "mediana_distancia_ordinal": 15.5,
+      "mediana_distancia_blocos": 2.0,
+      "maior_distancia_ordinal": 322.0
+    },
+    {
+      "classe": "F",
+      "n": 20,
+      "origem_ultimo_ECP": 5,
+      "destino_primeiro_ECP": 3,
+      "ambos": 1,
+      "com_bloco_intermediario": 7,
+      "mediana_distancia_ordinal": 7.0,
+      "mediana_distancia_blocos": 1.0,
+      "maior_distancia_ordinal": 102.0
+    },
+    {
+      "classe": "N+F",
+      "n": 52,
+      "origem_ultimo_ECP": 17,
+      "destino_primeiro_ECP": 10,
+      "ambos": 3,
+      "com_bloco_intermediario": 24,
+      "mediana_distancia_ordinal": 11.5,
+      "mediana_distancia_blocos": 1.0,
+      "maior_distancia_ordinal": 322.0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ID	proposicao	estatuto	fonte	limite
+R01	Recorrência local R superior ao nulo intracapítulo	resultado documental	Robustez_ECP_v31 S00 R	603 pares; não taxa temporal
+R02	Contraste R permanece com capítulo resolução BAU	resultado documental	Robustez_ECP_v31 S11 R	permutação restrita; não causa
+R03	Contraste R enfraquece sem ECPs BAU	resultado documental	Robustez_ECP_v31 S02 R	recorte não rota alternativa
+R04	Sem MOV e BAU como colunas persiste contraste R	resultado documental	Robustez_ECP_v31 S05 R	313 pares válidos; universo diferente
+R05	Sem excesso positivo R dentro das subfases	resultado documental	Robustez_ECP_v31 S13 R	fronteiras adjudicadas
+R06	C sem excesso positivo pronunciado intracapítulo	resultado documental	Robustez_ECP_v31 S00 C	não teste direto R vs C
+R07	Densidade e presença R diferem na escala bloco	resultado documental	Robustez_particoes_v31 v29_blocos R	partição dependente
+R08	24 de 52 N/F atravessam bloco intermediário	resultado derivado	Dependencias_NF_entre_blocos_v32	classes candidatas; rede parcial
+R09	17 de 52 N/F partem do último ECP de origem	resultado derivado	Dependencias_NF_entre_blocos_v32	fronteiras analíticas
+R10	Pote e tocha convergem no fruto	interpretação instrumental	P14-164; P14-174	necessidade conjunta candidata
+R11	Fruto e Aeroprism condicionam eventos automáticos	interpretação instrumental	P14-186; P14-187	não novas respostas do jogador
+R12	Prevenção pode impedir progressão	interpretação instrumental	P14-213; C13-027/028	sem teste da eficácia ou duração
+R13	Recorrência relacional oferece aproximação com Dewey	interpretação conceitual	Art as Experience caps III VII VIII	sem identidade conceitual ou validação estética
+R14	Articulação instrumental pode alterar continuidade da atividade	hipótese experimental	H1	requer manipulação e medidas individuais
+R15	História contextual pode alterar desempenho em novos alçapões	hipótese experimental	H4	requer problemas novos e controle de instruções
