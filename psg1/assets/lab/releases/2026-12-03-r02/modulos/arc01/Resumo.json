@@ -1,0 +1,39 @@
+{
+  "registros": 781,
+  "referencia": 615,
+  "ativos": 736,
+  "reescritas_manuais": 56,
+  "reescritas_ref": 46,
+  "reescritas_ativas": 56,
+  "projecoes_pendentes": 725,
+  "v19_recuperados": 776,
+  "codigos": {
+    "R": 246,
+    "V": 36,
+    "P": 1,
+    "E": 0,
+    "B": 7,
+    "I": 76,
+    "G": 112,
+    "C": 40,
+    "X": 274
+  },
+  "atribuicoes": 792,
+  "marcadores": {
+    "resolucao_molecular_indeterminada": 773,
+    "contexto_inclui_transicao": 61,
+    "antecedente_especifico_e_fronteira_pendentes": 725,
+    "evento_automatico_sem_resposta_individualizada": 6,
+    "controle_por_estimulos_nao_demonstrado": 98,
+    "funcao_nao_demonstrada": 352,
+    "produto_antecedente_futuro_a_verificar": 142,
+    "especificar_alteracao_ambiental": 149,
+    "resposta_pode_incluir_produto_ou_meta": 35,
+    "qualificar_incerteza": 65,
+    "custo_nao_e_punicao_por_definicao": 74,
+    "inativo_na_projecao": 45,
+    "resposta_composta_explicita": 12,
+    "evento_misto": 1
+  },
+  "trilha_identica_v25": true
+}

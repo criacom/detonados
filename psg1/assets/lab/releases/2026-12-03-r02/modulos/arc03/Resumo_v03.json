@@ -1,0 +1,32 @@
+{
+  "N_registros": 781,
+  "N_piloto": 56,
+  "N_ref": 615,
+  "N_piloto_ref": 46,
+  "contrastes_legados_piloto": 26,
+  "contrastes_legados_ref": 19,
+  "tipos_piloto_ref": {
+    "IF": 9,
+    "EST": 16,
+    "LOC": 42,
+    "INV": 12,
+    "VER": 12,
+    "Q": 1
+  },
+  "relacoes": {
+    "estímulo verbal candidato": 23,
+    "produto instrumental possível": 43,
+    "contexto a conferir": 45,
+    "produto instrumental candidato": 81,
+    "outra relação; não inferir antecedente": 25
+  },
+  "relacoes_ambos_ref": {
+    "estímulo verbal candidato": 18,
+    "produto instrumental possível": 27,
+    "contexto a conferir": 21,
+    "produto instrumental candidato": 70,
+    "outra relação; não inferir antecedente": 1
+  },
+  "manifestos_v02": 14,
+  "contrastes": 12
+}

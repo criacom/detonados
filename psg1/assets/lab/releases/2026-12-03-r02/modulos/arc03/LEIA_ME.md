@@ -1,0 +1,5 @@
+# BGRE A–R–C v0.3
+
+Módulo candidato de antecedentes. Execute `python construir_v03.py` nesta pasta (Python 3 e matplotlib). A base ARC v0.2 está incluída; seu manifesto de 14 hashes foi conferido pelo script. O arquivo base_P14_v28.tsv é uma cópia da tabela de 217 relações da v0.28. O script preserva todas as colunas originais e adiciona campos de triagem. O pacote inclui protocolo, contraste, gráficos piloto, dados, script e manifesto. Nenhum novo teste em jogo ou concordância independente foi realizado.
+
+Arquivos: ARC_integral_v03.tsv (781); Piloto_antecedentes_v03.tsv (56); Contrastes_ARC_v03.tsv (12); Pontes_C_A_v03.tsv (217); Trilha_antecedentes_piloto_v03.tsv (13 capítulos); Resumo_v03.json; figura PNG/SVG. Os contrastes A1/A2 são condições comparadas, não rótulos automáticos SD/Sdelta. A tabela não pretende que a mesma R esteja individualizada nos dois registros em todos os casos; o estatuto declara essas lacunas. A triagem das pontes usa tipos de aresta, não prova que a condição antecedente realmente esteja acessível.
