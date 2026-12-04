@@ -1,0 +1,208 @@
+﻿proposta_id	versao	arquivo	linha_dados	chave_original	texto_original	escopo_normalizado	n_ecps_vinculados
+FR-11-01	11	v11_Fronteiras_C01.tsv	1	C01-002	proposta: Distinguir cenas automáticas de avanço manual | criterio_de_separacao: Uma seleção produz alteração própria | decisao_v11: Manter agregado; sem nova resposta documentada | verificacao: Vídeo integral do prólogo	IDs explícitos	1
+FR-11-02	11	v11_Fronteiras_C01.tsv	2	C01-005	proposta: Deslocamento até A1 e abertura | criterio_de_separacao: Mudança de posição e crédito monetário são produtos distintos | decisao_v11: Manter ECP; duas modalidades de resposta | verificacao: Localizar fim do trajeto e confirmação de abertura; 12 passos previstos	IDs explícitos	1
+FR-11-03	11	v11_Fronteiras_C01.tsv	3	C01-006	proposta: Percurso de retorno e saída | criterio_de_separacao: Movimento e transição de mapa | decisao_v11: Manter agregado | verificacao: Vídeo ou log de deslocamentos	IDs explícitos	1
+FR-11-04	11	v11_Fronteiras_C01.tsv	4	C01-010	proposta: Interações sucessivas com Faith | criterio_de_separacao: Uma fala por acionamento se produto próprio | decisao_v11: Manter agregado | verificacao: Contar acionamentos e transcrever texto	IDs explícitos	1
+FR-11-05	11	v11_Fronteiras_C01.tsv	5	C01-021	proposta: Retorno a Keith e diálogo | criterio_de_separacao: Deslocamento e apresentação verbal | decisao_v11: Manter ECP; duas modalidades | verificacao: Localizar mudança contextual	IDs explícitos	1
+FR-11-06	11	v11_Fronteiras_C01.tsv	6	C01-025	proposta: Recusas intermediárias e oferta | criterio_de_separacao: Cada interação com produto verbal próprio | decisao_v11: Manter agregado; contagem ND | verificacao: Testar versões da sequência; verificar divergência de guias	IDs explícitos	1
+FR-11-07	11	v11_Fronteiras_C01.tsv	7	C01-030	proposta: Solicitação e respostas ao questionário | criterio_de_separacao: Separar escolhas com produtos próprios | decisao_v11: Manter agregado; pagamento já separado em 031 | verificacao: Transcrever todas as opções e resultados	IDs explícitos	1
+FR-11-08	11	v11_Fronteiras_C01.tsv	8	C01-032	proposta: Solicitação, embarque, transição automática | criterio_de_separacao: Separar respostas de eventos automáticos sem nova seleção | decisao_v11: Manter agregado | verificacao: Vídeo; identificar controles e tempos	IDs explícitos	1
+FR-11-09	11	v11_Fronteiras_C01.tsv	9	C01-035;C01-036	proposta: Troca e diálogo pós-recrutamento | criterio_de_separacao: Reativar 036 apenas se nova seleção com produto próprio | decisao_v11: Manter 035 ativo, 036 inativo; sem duplicação | verificacao: Verificar se apresentação de Alsulin e informação é automática ou depende de nova interação	IDs explícitos	2
+FR-11-10	11	v11_Fronteiras_C01.tsv	10	C01-040	proposta: Equipar via diálogo ou menu | criterio_de_separacao: Duas modalidades alternativas com produto comum | decisao_v11: Manter alternativa não individualizada | verificacao: Testar ambas as vias	IDs explícitos	1
+FR-11-11	11	v11_Fronteiras_C01.tsv	11	C01-051	proposta: Tentativa de reabertura | criterio_de_separacao: Distinguir resposta disponível sem crédito de oportunidade indisponível | decisao_v11: Manter hipótese alternativa | verificacao: Testar reentrada e estado persistente	IDs explícitos	1
+FR-11-12	11	v11_Fronteiras_C01.tsv	12	C01-052	proposta: Respostas incompatíveis | criterio_de_separacao: Separar opções e efeitos programados | decisao_v11: Manter hipótese alternativa | verificacao: Testar cada opção em estado equivalente	IDs explícitos	1
+FR-12-01	12	v12_Fronteiras_C02.tsv	1	C02-002	proposta: Separar acionamento de embarque e transição automática se documentável | criterio_de_confirmacao: Registro de comando e início/fim da viagem	IDs explícitos	1
+FR-12-02	12	v12_Fronteiras_C02.tsv	2	C02-007;C02-008	proposta: Manter acesso ao menu incorporado; decomposição micro opcional sem duplicar ECP | criterio_de_confirmacao: Registro de comandos e produto de cada seleção	IDs explícitos	2
+FR-12-03	12	v12_Fronteiras_C02.tsv	3	C02-009	proposta: Separar aproximação e abertura L6 | criterio_de_confirmacao: Trajetória efetiva e confirmação de abertura	IDs explícitos	1
+FR-12-04	12	v12_Fronteiras_C02.tsv	4	C02-010	proposta: Separar aproximação e abertura H13 | criterio_de_confirmacao: Trajetória efetiva e identidade do produto na v3.02	IDs explícitos	1
+FR-12-05	12	v12_Fronteiras_C02.tsv	5	C02-011	proposta: Separar aproximação e acionamento do diálogo | criterio_de_confirmacao: Registro de comando e apresentação da cena	IDs explícitos	1
+FR-12-06	12	v12_Fronteiras_C02.tsv	6	C02-012;C02-013	proposta: Manter menu incorporado; separar eventual avanço manual do diálogo | criterio_de_confirmacao: Registro de seleção de Alsulin, cena, comandos e inventário antes/depois	IDs explícitos	2
+FR-12-07	12	v12_Fronteiras_C02.tsv	7	C02-014	proposta: Separar aproximação e abertura F1 | criterio_de_confirmacao: Trajetória efetiva; teste de disponibilidade antes/depois do recrutamento	IDs explícitos	1
+FR-12-08	12	v12_Fronteiras_C02.tsv	8	C02-015	proposta: Separar deslocamento e saída se houver operação distinta | criterio_de_confirmacao: Registro da travessia L13	IDs explícitos	1
+FR-12-09	12	v12_Fronteiras_C02.tsv	9	C02-020	proposta: Distinguir inspeção de desarme | criterio_de_confirmacao: Teste com baú armado e sem armadilha; registrar produto	IDs explícitos	1
+FR-12-10	12	v12_Fronteiras_C02.tsv	10	C02-024;C02-027	proposta: Distinguir resposta indisponível de resposta sem produto | criterio_de_confirmacao: Testes de estado inicial, interação e consequência	IDs explícitos	2
+FR-13-01	13	v13_Fronteiras_C03.tsv	1	C03-003	proposta: Separar apresentação de pista e possível flag | criterio_pendente: Contraste do baú e transcrição; não separar resposta única sem evidência.	IDs explícitos	1
+FR-13-02	13	v13_Fronteiras_C03.tsv	2	C03-006	proposta: Separar aproximação e abertura | criterio_pendente: Registro de comandos e produto intermediário.	IDs explícitos	1
+FR-13-03	13	v13_Fronteiras_C03.tsv	3	C03-012	proposta: Separar ramo condicional da referência analítica | criterio_pendente: Confirmar inventário e compra; preservar referência histórica.	IDs explícitos	1
+FR-13-04	13	v13_Fronteiras_C03.tsv	4	C03-013	proposta: Separar viagem e entrada | criterio_pendente: Registro da chegada e acionamento de entrada.	IDs explícitos	1
+FR-13-05	13	v13_Fronteiras_C03.tsv	5	C03-014/015	proposta: Manter menu incorporado; verificar consumo | criterio_pendente: Registro de interface e inventário pré/pós.	IDs explícitos	2
+FR-13-06	13	v13_Fronteiras_C03.tsv	6	C03-016	proposta: Separar abertura da porta e travessia/escada | criterio_pendente: Identificar comando, chave e conexões.	IDs explícitos	1
+FR-13-07	13	v13_Fronteiras_C03.tsv	7	C03-017/019/021	proposta: Separar aproximação e abertura | criterio_pendente: Registro dos deslocamentos efetivamente aceitos.	IDs explícitos	3
+FR-13-08	13	v13_Fronteiras_C03.tsv	8	C03-023	proposta: Separar escadas e saída | criterio_pendente: Conexões verificadas e registro de respostas.	IDs explícitos	1
+FR-13-09	13	v13_Fronteiras_C03.tsv	9	C03-024/025	proposta: Separar aproximação, embarque e transição automática | criterio_pendente: Registro de interface e checagens.	IDs explícitos	2
+FR-13-10	13	v13_Fronteiras_C03.tsv	10	C03-027	proposta: Identificar resposta de abertura e uso da chave | criterio_pendente: Verificar acionamento manual ou automático.	IDs explícitos	1
+FR-13-11	13	v13_Fronteiras_C03.tsv	11	C03-028	proposta: Separar entrega e travessia se houver nova resposta | criterio_pendente: Verificar momento do débito e transição.	IDs explícitos	1
+FR-13-12	13	v13_Fronteiras_C03.tsv	12	C03-030	proposta: Separar comandos, eventos automáticos e desfecho | criterio_pendente: Registrar batalha narrativa integral e possíveis alternativas.	IDs explícitos	1
+FR-14-01	14	v14_Fronteiras_C04.tsv	1	C04-001	proposta: Distinguir aquisição condicional de posse | criterio_pendente: Conferir inventário e operação de compra efetiva.	IDs explícitos	1
+FR-14-02	14	v14_Fronteiras_C04.tsv	2	C04-002	proposta: Separar saída da cidade e percurso externo | criterio_pendente: Registro de ações e encontros intervenientes.	IDs explícitos	1
+FR-14-03	14	v14_Fronteiras_C04.tsv	3	C04-005	proposta: Menu, seleção do item e iluminação | criterio_pendente: Preservar C04-004 como componente inativo; verificar consumo.	IDs explícitos	1
+FR-14-04	14	v14_Fronteiras_C04.tsv	4	C04-006/007/010/014/015/016/017	proposta: Separar aproximação de abertura | criterio_pendente: Captura de cada ação, identificação de baú e produto.	IDs explícitos	7
+FR-14-05	14	v14_Fronteiras_C04.tsv	5	C04-008/012	proposta: Separar percurso e transição vertical | criterio_pendente: Verificar chegada e comandos nas escadas.	IDs explícitos	2
+FR-14-06	14	v14_Fronteiras_C04.tsv	6	C04-009	proposta: Separar atravessamento secreto e descida | criterio_pendente: Distinguir acesso espacial, escada e produtos intermediários.	IDs explícitos	1
+FR-14-07	14	v14_Fronteiras_C04.tsv	7	C04-011	proposta: Separar deslocamento, portas e abertura | criterio_pendente: Contagem observada de comandos, estados de porta e baú.	IDs explícitos	1
+FR-14-08	14	v14_Fronteiras_C04.tsv	8	C04-013	proposta: Separar retorno pela parede, aproximação e coleta | criterio_pendente: Não inferir nova descoberta; confirmar estados espaciais.	IDs explícitos	1
+FR-14-09	14	v14_Fronteiras_C04.tsv	9	C04-018	proposta: Separar aproximação, interação e eventos automáticos | criterio_pendente: Identificar comando da Letter, inventário e fala de Lutz.	IDs explícitos	1
+FR-14-10	14	v14_Fronteiras_C04.tsv	10	C04-019	proposta: Separar percurso de retorno, escada e saída | criterio_pendente: Aferir alternativa efetiva; manter 96 como previsão.	IDs explícitos	1
+FR-14-11	14	v14_Fronteiras_C04.tsv	11	C04-020	proposta: Individualizar modalidade de retorno | criterio_pendente: Verificar Fly/Tolupa ou deslocamento a pé e custos.	IDs explícitos	1
+FR-14-12	14	v14_Fronteiras_C04.tsv	12	C04-027	proposta: Distinguir seleção de magia, conjurador e efeito | criterio_pendente: Verificar MP e disponibilidade; contraste com C04-019.	IDs explícitos	1
+FR-15-01	15	v15_Fronteiras_C05.tsv	1	C05-001/002	proposta: Separar deslocamento, seleção e viagem | evidencia_necessaria: Registro de comandos e transições	IDs explícitos	2
+FR-15-02	15	v15_Fronteiras_C05.tsv	2	C05-003/004	proposta: Evitar duplicação da etapa de 13 movimentos | evidencia_necessaria: Localizador da entrada e rota efetiva	IDs explícitos	2
+FR-15-03	15	v15_Fronteiras_C05.tsv	3	C05-005	proposta: Separar entrega, consumo e fala se houver respostas adicionais | evidencia_necessaria: Inventário e transcrição literal	IDs explícitos	1
+FR-15-04	15	v15_Fronteiras_C05.tsv	4	C05-010/028	proposta: Separar seleção de opção, confronto e produto terminal | evidencia_necessaria: Vídeo dos dois ramos em estados comparáveis	IDs explícitos	2
+FR-15-05	15	v15_Fronteiras_C05.tsv	5	C05-011/012	proposta: Separar aproximação e abertura | evidencia_necessaria: Registro do percurso e comando	IDs explícitos	2
+FR-15-06	15	v15_Fronteiras_C05.tsv	6	C05-013/014	proposta: Separar deslocamento, combate e abertura; etapa espacial única | evidencia_necessaria: Registro de posição e comandos do combate	IDs explícitos	2
+FR-15-07	15	v15_Fronteiras_C05.tsv	7	C05-015/016/017	proposta: Individualizar interação e avanço de texto | evidencia_necessaria: Transcrição, estados e número de comandos	IDs explícitos	3
+FR-15-08	15	v15_Fronteiras_C05.tsv	8	C05-018	proposta: Separar seleção e efeitos automáticos se documentados | evidencia_necessaria: Estados antes e depois; sequência de interação	IDs explícitos	1
+FR-15-09	15	v15_Fronteiras_C05.tsv	9	C05-019/029	proposta: Distinguir retorno a pé de uso de Exit | evidencia_necessaria: Registro de modalidade realmente usada	IDs explícitos	2
+FR-15-10	15	v15_Fronteiras_C05.tsv	10	C05-020/030	proposta: Distinguir retorno a pé de Teleport/Fly | evidencia_necessaria: Registro de modalidade realmente usada	IDs explícitos	2
+FR-15-11	15	v15_Fronteiras_C05.tsv	11	C05-024	proposta: Individualizar comando e duração do minimapa | evidencia_necessaria: Registro temporal e MP	IDs explícitos	1
+FR-15-12	15	v15_Fronteiras_C05.tsv	12	C05-032	proposta: Representar ordenação alternativa sem duplicar resgate | evidencia_necessaria: Registro dos dois percursos	IDs explícitos	1
+FR-16-01	16	v16_Fronteiras_C06.tsv	1	C06-002/003	proposta: Separar entrada, aproximação e diálogo sem duplicar movimentos | evidencia_necessaria: Vídeo da etapa de Gothic Pass	IDs explícitos	2
+FR-16-02	16	v16_Fronteiras_C06.tsv	2	C06-005/006	proposta: Separar oferta, opção, débito e confirmação | evidencia_necessaria: Captura de saldo e menu	IDs explícitos	2
+FR-16-03	16	v16_Fronteiras_C06.tsv	3	C06-007/009/010	proposta: Separar diálogos, espera e alteração do estado da nave | evidencia_necessaria: Teste de tempo e interações com/sem Naz	IDs explícitos	3
+FR-16-04	16	v16_Fronteiras_C06.tsv	4	C06-012	proposta: Individualizar cada movimento e perda de HP | evidencia_necessaria: HP antes/depois por deslocamento	IDs explícitos	1
+FR-16-05	16	v16_Fronteiras_C06.tsv	5	C06-014/041	proposta: Comparar exame da mesma pilha em estados equivalentes | evidencia_necessaria: Vídeo e inventário com/sem Polymetryl	IDs explícitos	2
+FR-16-06	16	v16_Fronteiras_C06.tsv	6	C06-016	proposta: Distinguir fala, disponibilização da chave e eventual ação adicional | evidencia_necessaria: Transcrição e inventário	IDs explícitos	1
+FR-16-07	16	v16_Fronteiras_C06.tsv	7	C06-018	proposta: Identificar modalidade de iluminação e operação de consumo | evidencia_necessaria: Menu e inventário/MP antes/depois	IDs explícitos	1
+FR-16-08	16	v16_Fronteiras_C06.tsv	8	C06-019/028	proposta: Separar orientação da habilitação do acesso | evidencia_necessaria: Teste fatorial dos diálogos e entrada	IDs explícitos	2
+FR-16-09	16	v16_Fronteiras_C06.tsv	9	C06-020/021/022/023/034	proposta: Separar aproximação e abertura | evidencia_necessaria: Registro de posições e comandos	IDs explícitos	5
+FR-16-10	16	v16_Fronteiras_C06.tsv	10	C06-027	proposta: Distinguir interface indisponível de transação recusada | evidencia_necessaria: Teste antes/depois de Dr. Mad	IDs explícitos	1
+FR-16-11	16	v16_Fronteiras_C06.tsv	11	C06-030/031/032/033	proposta: Separar aproximação, Trap, abertura e não ocorrência da armadilha | evidencia_necessaria: Comparação dos mesmos baús com/sem desarme	IDs explícitos	4
+FR-16-12	16	v16_Fronteiras_C06.tsv	12	C06-036/037	proposta: Individualizar início de combate, indisponibilidade automática, vitória e produtos posteriores | evidencia_necessaria: Vídeo da sequência e estados do grupo, loja e inventário	IDs explícitos	2
+FR-16-13	16	v16_Fronteiras_C06.tsv	13	C06-038/040/042	proposta: Separar seleção de magia, destino, débito e transição | evidencia_necessaria: Menu, MP e percurso real	IDs explícitos	3
+FR-16-14	16	v16_Fronteiras_C06.tsv	14	C06-043/045	proposta: Separar liberação da nave, acesso ao menu e viagem futura | evidencia_necessaria: Teste com/sem Hapsby e captura de menu	IDs explícitos	2
+FR-17-01	17	v17_Fronteiras_C07.tsv	1	001/002	problema: seleção e confirmação | proposta: Manter seleção distinta de viagem automática; decompor interface se houver registro.	IDs explícitos	2
+FR-17-02	17	v17_Fronteiras_C07.tsv	2	003/004	problema: diálogos Edgar | proposta: Individualizar conteúdo e estado antes/depois.	IDs explícitos	2
+FR-17-03	17	v17_Fronteiras_C07.tsv	3	007–015	problema: aproximação e coleta | proposta: Separar aproximações de aberturas se vídeo permitir; não multiplicar etapas.	faixa explícita	9
+FR-17-04	17	v17_Fronteiras_C07.tsv	4	011/012	problema: desarme e abertura | proposta: Manter dois ECPs; aproximação só uma vez.	IDs explícitos	2
+FR-17-05	17	v17_Fronteiras_C07.tsv	5	023–026	problema: Pascal | proposta: Confirmar contagem, conteúdo e condição de cada interação.	faixa explícita	4
+FR-17-06	17	v17_Fronteiras_C07.tsv	6	028–030	problema: Vivian e Edgar | proposta: Distinguir pista verbal de alteração de disponibilidade do encontro.	faixa explícita	3
+FR-17-07	17	v17_Fronteiras_C07.tsv	7	034/035	problema: Wise Dragon | proposta: Inativo 034 absorvido; individualizar combate por turno em coleta futura.	IDs explícitos	2
+FR-17-08	17	v17_Fronteiras_C07.tsv	8	039/044	problema: Iala Key | proposta: Testar produção da chave, entrada e eventual consumo.	IDs explícitos	2
+FR-17-09	17	v17_Fronteiras_C07.tsv	9	041	problema: viagem | proposta: Separar seleção/confirmar e execução automática.	IDs explícitos	1
+FR-17-10	17	v17_Fronteiras_C07.tsv	10	054/055/056	problema: Trap e aproximação | proposta: Ordem candidata: aproximação 055→ativação 054→travessia componente 056→desarme 056. Não alterar IDs ou contagens congeladas.	IDs explícitos	3
+FR-17-11	17	v17_Fronteiras_C07.tsv	11	056/057	problema: duas proteções | proposta: Separar travessia, desarme e abertura; PR de queda em 056, PR de armadilha em 057.	IDs explícitos	2
+FR-17-12	17	v17_Fronteiras_C07.tsv	12	058/059	problema: retorno protegido | proposta: Testar duração e posição antes da reativação.	IDs explícitos	2
+FR-17-13	17	v17_Fronteiras_C07.tsv	13	066/067	problema: baú A14 | proposta: Desarme e abertura distintos; sem duplicar percurso.	IDs explícitos	2
+FR-17-14	17	v17_Fronteiras_C07.tsv	14	071/072	problema: Iron Claw | proposta: Inativo 071 absorvido; separar aproximação/combate e aquisição quando documentados.	IDs explícitos	2
+FR-17-15	17	v17_Fronteiras_C07.tsv	15	073	problema: equipagem | proposta: Distinguir seleção e configuração confirmada.	IDs explícitos	1
+FR-17-16	17	v17_Fronteiras_C07.tsv	16	036/074/084–090	problema: saídas | proposta: Separar alternativa a pé e saída por instrumento; não somar ambas como trajetória.	faixa explícita	9
+FR-17-17	17	v17_Fronteiras_C07.tsv	17	081	problema: reencontro | proposta: Não tratar revisita como repetição produtiva confirmada.	IDs explícitos	1
+FR-18-01	18	v18_Fronteiras_C08.tsv	1	001/006	proposta: Separar transportes e deslocamentos | limite: Modalidades, comandos e MP ND	IDs explícitos	2
+FR-18-02	18	v18_Fronteiras_C08.tsv	2	003/040	proposta: Separar versões YES/NO | limite: Não fundir como alternativas do mesmo software	IDs explícitos	2
+FR-18-03	18	v18_Fronteiras_C08.tsv	3	005	proposta: Individualizar Consult | limite: Quantidade de ativações e conteúdo ND	IDs explícitos	1
+FR-18-04	18	v18_Fronteiras_C08.tsv	4	007	proposta: Separar examinar e reparo automático | limite: Não imputar comando de reparar	IDs explícitos	1
+FR-18-05	18	v18_Fronteiras_C08.tsv	5	009/010	proposta: Separar embarque e navegação | limite: Distância de superfície ND	IDs explícitos	2
+FR-18-06	18	v18_Fronteiras_C08.tsv	6	012/041	proposta: Separar compra condicional e estoque anterior | limite: Não duplicar entrega 019	IDs explícitos	2
+FR-18-07	18	v18_Fronteiras_C08.tsv	7	014/015	proposta: Separar aproximação e abertura | limite: Distâncias previstas não observadas	IDs explícitos	2
+FR-18-08	18	v18_Fronteiras_C08.tsv	8	017–021	proposta: Individualizar oferta, entrega e confirmação | limite: Testar oferta inicial realmente disponível	faixa explícita	5
+FR-18-09	18	v18_Fronteiras_C08.tsv	9	022/039	proposta: Distinguir saída rápida e retorno | limite: Não aferidos	IDs explícitos	2
+FR-18-10	18	v18_Fronteiras_C08.tsv	10	024/026	proposta: Separar seleção, confirmação e viagem | limite: Não imputar comandos	IDs explícitos	2
+FR-18-11	18	v18_Fronteiras_C08.tsv	11	027	proposta: Distinguir posse, equipagem e travessia | limite: Equipagem e evento prevenido ND	IDs explícitos	1
+FR-18-12	18	v18_Fronteiras_C08.tsv	12	029	proposta: Individualizar NPCs e falas | limite: Quantidade ND	IDs explícitos	1
+FR-18-13	18	v18_Fronteiras_C08.tsv	13	030–035	proposta: Separar oferta, pagamento, conteúdo | limite: Conteúdo ND	faixa explícita	6
+FR-18-14	18	v18_Fronteiras_C08.tsv	14	037/038	proposta: Distinguir aquisição e equipagem | limite: Equipagem não reconfirmada	IDs explícitos	2
+FR-19-01	19	v19_Fronteiras_Tajim_v19.tsv	1	C09-004	proposta: Desagregar quatro marcos de produto somente com log dos acionamentos; IDs 001–003 inativos.	IDs explícitos	1
+FR-19-02	19	v19_Fronteiras_Tajim_v19.tsv	2	C09-005	proposta: Separar embarque e navegação.	IDs explícitos	1
+FR-19-03	19	v19_Fronteiras_Tajim_v19.tsv	3	C09-007	proposta: Separar menu e aplicação se houver log.	IDs explícitos	1
+FR-19-04	19	v19_Fronteiras_Tajim_v19.tsv	4	C09-011	proposta: Individualizar travessia secreta, aproximação e abertura.	IDs explícitos	1
+FR-19-05	19	v19_Fronteiras_Tajim_v19.tsv	5	C09-015/016	proposta: Mover aproximação anterior ao desarme; manter abertura separada.	IDs explícitos	2
+FR-19-06	19	v19_Fronteiras_Tajim_v19.tsv	6	C09-018/019	proposta: Idem B3F N14.	IDs explícitos	2
+FR-19-07	19	v19_Fronteiras_Tajim_v19.tsv	7	C09-022/023	proposta: Idem C14; individualizar passagem secreta.	IDs explícitos	2
+FR-19-08	19	v19_Fronteiras_Tajim_v19.tsv	8	C09-025/026	proposta: Idem N6; individualizar passagem secreta.	IDs explícitos	2
+FR-19-09	19	v19_Fronteiras_Tajim_v19.tsv	9	C09-027	proposta: Preparação N6 no Atlas versus E2 no ECP; localizar cura e equipamento.	IDs explícitos	1
+FR-19-10	19	v19_Fronteiras_Tajim_v19.tsv	10	C09-028	proposta: Separar aproximação e início do duelo.	IDs explícitos	1
+FR-19-11	19	v19_Fronteiras_Tajim_v19.tsv	11	C09-029	proposta: Registrar seleção Luster Banish e resultado; uma ação de combate relatada, comandos ND.	IDs explícitos	1
+FR-19-12	19	v19_Fronteiras_Tajim_v19.tsv	12	C09-116	proposta: Separar respostas, derrota, retorno, recuperação, reexpedição.	IDs explícitos	1
+FR-19-13	19	v19_Fronteiras_Tajim_v19.tsv	13	C09-036	proposta: Registrar modalidade efetiva de saída.	IDs explícitos	1
+FR-20-01	20	v20_Fronteiras_Abion_v20.tsv	1	C09-037	proposta: Separar três deslocamentos e operações de interface, sem imputar comandos não relatados.	IDs explícitos	1
+FR-20-02	20	v20_Fronteiras_Abion_v20.tsv	2	C09-038/039/040	proposta: Separar exposição à pista de mudança de estado; testar árvore antes de cada diálogo.	IDs explícitos	3
+FR-20-03	20	v20_Fronteiras_Abion_v20.tsv	3	C09-041/042	proposta: Separar embarque, navegação, desembarque e entrada.	IDs explícitos	2
+FR-20-04	20	v20_Fronteiras_Abion_v20.tsv	4	C09-043–065 (13 baús)	proposta: Separar aproximação e abertura; três possíveis armadilhas sem desarme documentado, não imputar PR.	faixa filtrada: BAU na referência	13
+FR-20-05	20	v20_Fronteiras_Abion_v20.tsv	5	C09-045/047/060	proposta: Verificar armadilha e produto específico; códigos ND para efeitos não individualizados.	IDs explícitos	3
+FR-20-06	20	v20_Fronteiras_Abion_v20.tsv	6	C09-050/051	proposta: Reavaliar segmentos com excesso de 12 e 8 deslocamentos sobre mínimos locais.	IDs explícitos	2
+FR-20-07	20	v20_Fronteiras_Abion_v20.tsv	7	C09-066/067	proposta: 066 inativo; separar aproximação, início e atividade de combate se houver log; contabilizar percurso uma vez.	IDs explícitos	2
+FR-20-08	20	v20_Fronteiras_Abion_v20.tsv	8	C09-067	proposta: Configuração Collabo, comandos e produto terminal em unidades próprias apenas após evidência.	IDs explícitos	1
+FR-20-09	20	v20_Fronteiras_Abion_v20.tsv	9	C09-068	proposta: Separar menu e equipagem; testar consequência de troca sobre slots.	IDs explícitos	1
+FR-20-10	20	v20_Fronteiras_Abion_v20.tsv	10	C09-069/070	proposta: Verificar modalidade de saída e transporte efetivos.	IDs explícitos	2
+FR-20-11	20	v20_Fronteiras_Abion_v20.tsv	11	C09-071	proposta: Individualizar serviço, débito e quantidade de HP/MP recuperados.	IDs explícitos	1
+FR-20-12	20	v20_Fronteiras_Abion_v20.tsv	12	C09-117	proposta: Distinguir busca, encontros, comandos e produtos de combate em série observada.	IDs explícitos	1
+FR-20-13	20	v20_Fronteiras_Abion_v20.tsv	13	C09-119	proposta: Confirmar compra, preço e efeitos do Light Pendant no patch.	IDs explícitos	1
+FR-21-01	21	v21_Fronteiras_Medusa_v21.tsv	1	C09-072	proposta: Separar viagem, interação com entrada e eventual uso da chave; testar consumo.	IDs explícitos	1
+FR-21-02	21	v21_Fronteiras_Medusa_v21.tsv	2	C09-073	proposta: Manter inativo; descrever busca sem localização, não abertura ou crédito; rota investigativa separada.	IDs explícitos	1
+FR-21-03	21	v21_Fronteiras_Medusa_v21.tsv	3	C09-075/076/082/096/097/105	proposta: Preservar evidência de conteúdo versus posição; não duplicar Perolimate por revisita vazia.	IDs explícitos	6
+FR-21-04	21	v21_Fronteiras_Medusa_v21.tsv	4	C09-074–109 (14 escadas)	proposta: Separar aproximação e travessia vertical; pareamentos inferidos.	faixa filtrada: etapa stairs na referência	14
+FR-21-05	21	v21_Fronteiras_Medusa_v21.tsv	5	C09-075–107 (21 baús ativos)	proposta: Separar aproximação e abertura; não tomar marcador por coleta observada.	faixa filtrada: BAU na referência	21
+FR-21-06	21	v21_Fronteiras_Medusa_v21.tsv	6	C09-090/091	proposta: Reordenar: aproximação de 31 células, desarme, abertura; não duplicar PR nem movimentos.	IDs explícitos	2
+FR-21-07	21	v21_Fronteiras_Medusa_v21.tsv	7	C09-103	proposta: Individualizar abertura, início automático do encontro, comandos de combate, produto após encontro; ordem/10 M a testar.	IDs explícitos	1
+FR-21-08	21	v21_Fronteiras_Medusa_v21.tsv	8	C09-110/111	proposta: Separar aproximação, início e atividade de combate; 7 movimentos uma vez; dano/HP/MP ND.	IDs explícitos	2
+FR-21-09	21	v21_Fronteiras_Medusa_v21.tsv	9	C08-038 → C09-110	proposta: Propor alvo componente de exposição à petrificação em C09-111; não alterar aresta P14-151.	IDs explícitos	2
+FR-21-10	21	v21_Fronteiras_Medusa_v21.tsv	10	C09-118	proposta: Registrar antecedente de petrificação se ocorrer, seleção de Cure e produto; ramo hipotético.	IDs explícitos	1
+FR-21-11	21	v21_Fronteiras_Medusa_v21.tsv	11	C09-112	proposta: Verificar equipagem e efeito sobre slots; não inferir ganho de atributo.	IDs explícitos	1
+FR-21-12	21	v21_Fronteiras_Medusa_v21.tsv	12	C09-113/114	proposta: Verificar saídas e transportes utilizados, custos e comandos.	IDs explícitos	2
+FR-21-13	21	v21_Fronteiras_Medusa_v21.tsv	13	C09-115	proposta: Separar acionamentos de Consult apenas com log; não supor habilitação.	IDs explícitos	1
+FR-21-14	21	v21_Fronteiras_Medusa_v21.tsv	14	medusa-100-01/38/40	proposta: Checkpoints editoriais não equivalem a respostas; etapa 40 sem ECP cartográfico direto, saída 113 já existente.	etapas, não ECP	0
+FR-22-01	22	v22_Fronteiras_C10a_v22.tsv	1	C10-003/010/017/022	proposta: Aproximação não equivale a atravessar ou identificar parede; travessia na etapa posterior; decompor apenas após evidência.	IDs explícitos	4
+FR-22-02	22	v22_Fronteiras_C10a_v22.tsv	2	C10-004/011/018/023/029	proposta: Separar aproximação, travessia secreta e abertura; não contar novamente os deslocamentos.	IDs explícitos	5
+FR-22-03	22	v22_Fronteiras_C10a_v22.tsv	3	C10-012/019/024/030	proposta: Separar passagem secreta de retorno e produto do episódio; mesma aresta pode ser cruzada duas vezes.	IDs explícitos	4
+FR-22-04	22	v22_Fronteiras_C10a_v22.tsv	4	C10-005/006	proposta: Revisar possível duplicação do retorno e chegada; não atribuir nova resposta a 006.	IDs explícitos	2
+FR-22-05	22	v22_Fronteiras_C10a_v22.tsv	5	C10-001/002	proposta: Separar seleção do destino, evento de transporte e entrada; não inferir comandos.	IDs explícitos	2
+FR-22-06	22	v22_Fronteiras_C10a_v22.tsv	6	C10-014/020/025/032	proposta: Equipagem editorial não aferida; registrar mudança de atributo/slots somente com dados.	IDs explícitos	4
+FR-22-07	22	v22_Fronteiras_C10a_v22.tsv	7	C10-033	proposta: Separar diálogo, inspeção de recurso pelo software e autorização; testar anel/olho.	IDs explícitos	1
+FR-22-08	22	v22_Fronteiras_C10a_v22.tsv	8	C10-037/038	proposta: Individualizar consultas e interlocutores; testar correspondência de enunciados, não atribuir identidade de mentiroso.	IDs explícitos	2
+FR-22-09	22	v22_Fronteiras_C10a_v22.tsv	9	C10-039	proposta: Verificar visita prévia a Guaran e se permissão depende dessa interação; não inserir evento hipotético.	IDs explícitos	1
+FR-22-10	22	v22_Fronteiras_C10a_v22.tsv	10	Ocho (Diário v108, seção 6.2.1)	proposta: Crédito relatado de 3.000 M fora da referência C10a; não inserir ID ou saldo; manter camada suplementar.	suplemento sem ECP	0
+FR-22-11	22	v22_Fronteiras_C10a_v22.tsv	11	C10-036	proposta: Separar compra, aquisição, embarque e remoção de obstáculo; alvos 056/104 pendentes.	IDs explícitos	1
+FR-23-01	23	v23_Fronteiras_C10b_v23.tsv	1	C10-040/041	proposta: Separar deslocamento externo, interação com guardião e entrada; testar tentativa prévia e autorização.	IDs explícitos	2
+FR-23-02	23	v23_Fronteiras_C10b_v23.tsv	2	C10-042	proposta: Conservar cenários 10000/1000 M; não substituir valor sem evidência específica.	IDs explícitos	1
+FR-23-03	23	v23_Fronteiras_C10b_v23.tsv	3	C10-045/047/048/050/066/068	proposta: Individualizar aproximação e passagem por escada somente após confirmação dos desembarques; quatro travessias de Guaran e duas Corona.	IDs explícitos	6
+FR-23-04	23	v23_Fronteiras_C10b_v23.tsv	4	C10-051/052	proposta: Checkpoint inativo de 12 deslocamentos; segmento de 4 via G10 requer proteção; registrar uso de Trap somente após evidência; não reinserir ID.	IDs explícitos	2
+FR-23-05	23	v23_Fronteiras_C10b_v23.tsv	5	C10-054	proposta: Equipagem não aferida; separar aquisição e mudança de equipamento.	IDs explícitos	1
+FR-23-06	23	v23_Fronteiras_C10b_v23.tsv	6	C10-055	proposta: Separar transporte e recuperação; modalidade de recuperação ND.	IDs explícitos	1
+FR-23-07	23	v23_Fronteiras_C10b_v23.tsv	7	C10-056/057	proposta: Distinguir acionar veículo, remover parede e entrar com chave; testar requisitos conjuntivos.	IDs explícitos	2
+FR-23-08	23	v23_Fronteiras_C10b_v23.tsv	8	C10-060/061	proposta: Aproximação 22 deslocamentos incorporada a 061; início e combate não individualizados; Aeroprism como produto terminal, não baú.	IDs explícitos	2
+FR-23-09	23	v23_Fronteiras_C10b_v23.tsv	9	C10-109/110	proposta: Preparação e uso de Thunderstorm opcionais; verificar configuração e paralisia, não imputar consumo ou ocorrência.	IDs explícitos	2
+FR-23-10	23	v23_Fronteiras_C10b_v23.tsv	10	C10-053/062/064	proposta: Saídas rápidas e transporte não aferidos, não confundir ausência de percurso horizontal com ausência de respostas.	IDs explícitos	3
+FR-23-11	23	v23_Fronteiras_C10b_v23.tsv	11	C10-063	proposta: Consult pode orientar sem alterar estado; testar separadamente.	IDs explícitos	1
+FR-23-12	23	v23_Fronteiras_C10b_v23.tsv	12	C10-058/070	proposta: Chave de Corona como requisito candidato; alvo pendente.	IDs explícitos	2
+FR-23-13	23	v23_Fronteiras_C10b_v23.tsv	13	C10-061/C12-085	proposta: Dependência de produto para evento automático; não criar resposta de uso do Aeroprism.	IDs explícitos	2
+FR-24-01	24	v24_Fronteiras_C10c_v24.tsv	1	C10-073/075/076/078/079/082	proposta: Seis checkpoints inativos; conservar geometria, não inferir seis usos de Trap.	IDs explícitos	6
+FR-24-02	24	v24_Fronteiras_C10c_v24.tsv	2	C10-080/081;087/088	proposta: Separar aproximação, desarme e abertura; PR condicional; não duplicar distâncias.	IDs explícitos	4
+FR-24-03	24	v24_Fronteiras_C10c_v24.tsv	3	C10-092/093/094	proposta: Separar troca relatada e dois diálogos não confirmados; testar permissão.	IDs explícitos	3
+FR-24-04	24	v24_Fronteiras_C10c_v24.tsv	4	C10-098/111	proposta: Rever desvio: especificar objetivo escudo vs coleta final; queda instrumental candidata.	IDs explícitos	2
+FR-24-05	24	v24_Fronteiras_C10c_v24.tsv	5	C10-099/100	proposta: Rota v85 suspensa v93; preservar 3 etapas parciais v26 sem projetar distância completa.	IDs explícitos	2
+FR-24-06	24	v24_Fronteiras_C10c_v24.tsv	6	C10-COL-01–05	proposta: Coleta agregada v94; preservar inatividade e cinco vínculos sem referência; não imputar ordem.	faixa de registros de coleta	5
+FR-24-07	24	v24_Fronteiras_C10c_v24.tsv	7	C10-102	proposta: Saída rápida entre visitas relatada, ID não distingue a saída final.	IDs explícitos	1
+FR-24-08	24	v24_Fronteiras_C10c_v24.tsv	8	C10-104/105	proposta: Separar acesso, interação, disponibilidade de tocha e pote e produto fruto; testar uso e consumo.	IDs explícitos	2
+FR-24-09	24	v24_Fronteiras_C10c_v24.tsv	9	C10-105/C12-086	proposta: Dependência de fruto para evento automático; não imputar comando manual.	IDs explícitos	2
+FR-25-01	25	v25_Fronteiras_C11_C12a_v25.tsv	1	C11-001–005	proposta: Propostas de preparação; não inserir na série ordinal.	faixa explícita	5
+FR-25-02	25	v25_Fronteiras_C11_C12a_v25.tsv	2	C12-005/129	proposta: Separar aproximação, seleção de instrumento e travessia; não contar arestas de porta como usos.	IDs explícitos	2
+FR-25-03	25	v25_Fronteiras_C11_C12a_v25.tsv	3	C12-007/008/124/125	proposta: Separar escolha, atividade de combate, vitória ou prisão; saída alternativa não observada.	IDs explícitos	4
+FR-25-04	25	v25_Fronteiras_C11_C12a_v25.tsv	4	C12-019/020;030/031;049/050	proposta: Aproximação precede desarme; PR na configuração desarme–abertura.	IDs explícitos	6
+FR-25-05	25	v25_Fronteiras_C11_C12a_v25.tsv	5	C12-023/024/025	proposta: Separar perguntas, diálogos, Consult; não presumir número de consultas.	IDs explícitos	3
+FR-25-06	25	v25_Fronteiras_C11_C12a_v25.tsv	6	C12-033/034/035	proposta: Separar aproximação, Trap, travessia H1 ida/volta e abertura; retorno em checkpoint sem ECP próprio.	IDs explícitos	3
+FR-25-07	25	v25_Fronteiras_C11_C12a_v25.tsv	7	C12-041/042	proposta: A8 ponto de busca não localização de Cero; distinguir encontro de recompensa.	IDs explícitos	2
+FR-25-08	25	v25_Fronteiras_C11_C12a_v25.tsv	8	C12-062	proposta: H8 é checkpoint de retomada, não desembarque da escada 10.	IDs explícitos	1
+FR-25-09	25	v25_Fronteiras_C11_C12a_v25.tsv	9	C12-083/084	proposta: Separar aproximação, Trap, travessia L4 e chegada ao topo.	IDs explícitos	2
+FR-25-10	25	v25_Fronteiras_C11_C12a_v25.tsv	10	C12-085/086	proposta: Eventos automáticos; não inferir novas respostas nem consumo do prisma.	IDs explícitos	2
+FR-25-11	25	v25_Fronteiras_C11_C12a_v25.tsv	11	C12-130/131/132/133	proposta: Separar saída/save/reentrada de retorno ao NPC sem sair; testar requisitos em estados comparáveis.	IDs explícitos	4
+FR-26-01	26	v26_Fronteiras_C12b_v26.tsv	1	C12-087/088	proposta: Aproximação, início e combate; 087 inativo; não duplicar.	IDs explícitos	2
+FR-26-02	26	v26_Fronteiras_C12b_v26.tsv	2	C12-089/137	proposta: Guardiões: separar encontro, respostas de combate, vitória, créditos e reaparecimento; quantidade ND.	IDs explícitos	2
+FR-26-03	26	v26_Fronteiras_C12b_v26.tsv	3	C12-091–097/101/103/105–106/109–110/112/114/116	proposta: Separar aproximação, abertura, apresentação do item e eventual utilização; 16 oportunidades não são 16 consumos.	faixa explícita	16
+FR-26-04	26	v26_Fronteiras_C12b_v26.tsv	4	C12-098/102/104/107/108/111/113/115	proposta: Separar aproximação, abertura de porta quando exigida, passagem e transição vertical; 8 pareamentos inferidos.	IDs explícitos	8
+FR-26-05	26	v26_Fronteiras_C12b_v26.tsv	5	C12-099/100	proposta: Chegada a C7 e atividade de combate separadas; D4 é alerta.	IDs explícitos	2
+FR-26-06	26	v26_Fronteiras_C12b_v26.tsv	6	C12-117/118/119/120	proposta: Primeira aproximação, diálogo, recuo narrativo, novo avanço e combate; 119 inativo, segundo avanço ND.	IDs explícitos	4
+FR-26-07	26	v26_Fronteiras_C12b_v26.tsv	7	C12-121	proposta: Retorno automático; R NA, não inferir transporte manual.	IDs explícitos	1
+FR-26-08	26	v26_Fronteiras_C12b_v26.tsv	8	C12-122	proposta: Consult: número de consultas e requisito de progressão ND.	IDs explícitos	1
+FR-26-09	26	v26_Fronteiras_C12b_v26.tsv	9	C12-134–137	proposta: Separar saída, recuperação, retorno e reaparecimento; recursão opcional.	faixa explícita	4
+FR-26-10	26	v26_Fronteiras_C12b_v26.tsv	10	C12-138/139	proposta: Saída por flauta e reentrada alternativa após Black Dragon; não somar trajetos não medidos.	IDs explícitos	2
+FR-27-01	27	v27_Fronteiras_C13_v27.tsv	1	C13-002	proposta: Separar atendimento, comandos, recuperação e débito se documentado.	IDs explícitos	1
+FR-27-02	27	v27_Fronteiras_C13_v27.tsv	2	C13-006	proposta: Separar aproximação do setor e queda automática; ausência do governador é estado contextual.	IDs explícitos	1
+FR-27-03	27	v27_Fronteiras_C13_v27.tsv	3	C13-008/009	proposta: Separar aproximação, entrada na célula, queda automática e posição de chegada; pareamentos inferidos.	IDs explícitos	2
+FR-27-04	27	v27_Fronteiras_C13_v27.tsv	4	C13-010/011	proposta: Distinguir aproximação, identificação e travessia; não inferir identificação pela chegada.	IDs explícitos	2
+FR-27-05	27	v27_Fronteiras_C13_v27.tsv	5	C13-013	proposta: Separar abertura da porta final e avanço; uma travessia prevista de porta não é um comando aferido.	IDs explícitos	1
+FR-27-06	27	v27_Fronteiras_C13_v27.tsv	6	C13-014	proposta: Separar início, ações de combate e vitória; requisito RA não é resposta.	IDs explícitos	1
+FR-27-07	27	v27_Fronteiras_C13_v27.tsv	7	C13-015	proposta: Retorno automático, R NA.	IDs explícitos	1
+FR-27-08	27	v27_Fronteiras_C13_v27.tsv	8	C13-017/018	proposta: Distinguir opção YES, créditos automáticos e confirmação de Clear Data.	IDs explícitos	2
+FR-27-09	27	v27_Fronteiras_C13_v27.tsv	9	C13-026/031	proposta: Separar indisponibilidade de opção e tentativa sem produto; ocorrência não observada.	IDs explícitos	2
+FR-27-10	27	v27_Fronteiras_C13_v27.tsv	10	C13-027/028	proposta: Separar ativação, travessia protegida, expiração e nova entrada no alçapão; não duplicar prevenção.	IDs explícitos	2

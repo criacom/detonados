@@ -1,0 +1,4 @@
+﻿trilha	id	qualificacao
+T01_Pote_e_fruto	C01-035	Entrega anterior do pote; não há aresta de retenção contínua até C06-037
+T01_Pote_e_fruto	C06-037	Recuperação; não pressupõe que a coleta futura controlou a resposta
+T08_Miracle_Key	C12-129	Alvo fora da referência; não inferir utilização da chave por todas as portas

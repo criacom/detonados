@@ -1,0 +1,38 @@
+﻿id	camada	ativo	R_v11	C_v11	trilha	ord	bloco
+C01-003	ref	1	Acionar interação dialógica com Nick/Nekise.	Laconian Pot disponibilizado; apresentação de pista sobre Scion.	T01_Pote_e_fruto	3	M02
+C01-035	ref	1	Aceitar troca do pote (única ação individualizada); diálogo subsequente integra o produto composto.	Pote entregue; Myau integra grupo; apresentação de informação sobre Tyrone petrificado e disponibilização de Alsulin.	T01_Pote_e_fruto	35	M06
+C06-037	ref	1	Emitir respostas de combate até vitória.	Vitória; recuperação do Laconian Pot, retorno de Myau e reabertura comercial.	T01_Pote_e_fruto	156	M17
+C10-092	ref	1	Aceitar troca do olho pela tocha.	Eclipse Torch disponibilizada mediante entrega do Carbuncle Eye.	T01_Pote_e_fruto	465	M48
+C10-105	ref	1	Interagir com árvore; modalidade de seleção de itens ND.	Fruto obtido e armazenado segundo roteiro (Laerma Nut/Berries).	T01_Pote_e_fruto	478	M50
+C12-086	ref	1	NA — evento automático do software.	Consumo do fruto, transformação de Myau e chegada ao castelo.	T01_Pote_e_fruto	563	M55
+C07-035	ref	1	Aproximar-se e emitir respostas de combate até a vitória.	Vitória sobre Wise Dragon e olho catalogado (Amber/Carbuncle Eye).	T02_Olho_e_tocha	198	M22
+C10-033	ref	1	Interagir com guardião, modalidade exata de apresentação do olho não individualizada.	Autorização de passagem descrita na presença do olho.	T02_Olho_e_tocha	414	M42
+C10-092	ref	1	Aceitar troca do olho pela tocha.	Eclipse Torch disponibilizada mediante entrega do Carbuncle Eye.	T02_Olho_e_tocha	465	M48
+C10-105	ref	1	Interagir com árvore; modalidade de seleção de itens ND.	Fruto obtido e armazenado segundo roteiro (Laerma Nut/Berries).	T02_Olho_e_tocha	478	M50
+C07-042	ref	1	Examinar árvore.	Soothing Flute disponibilizada.	T03_Flauta	205	M23
+C07-074	ref	1	Selecionar Soothing Flute.	Saída da dungeon.	T03_Flauta	236	M24
+C08-022	ref	1	Selecionar Soothing Flute.	Saída da mina.	T03_Flauta	258	M27
+C09-036	ref	1	Selecionar Soothing Flute.	Saída da caverna.	T03_Flauta	304	M31
+C09-069	ref	1	Selecionar Soothing Flute.	Saída rápida da torre segundo modalidade documental.	T03_Flauta	336	M33
+C09-113	ref	1	Selecionar Soothing Flute.	Saída rápida segundo modalidade editorial.	T03_Flauta	379	M35
+C10-036	ref	1	Confirmar compra de Ice Digger.	Veículo disponibilizado; débito nominal de 56.200 M.	T04_Acesso_Dezoris	417	M43
+C10-039	ref	1	Acionar diálogo com chefe.	Permissão para Guaran Morgue descrita.	T04_Acesso_Dezoris	420	M43
+C10-041	ref	1	Acionar interação com guardião e entrar na dungeon.	Autorização e acesso à expedição.	T04_Acesso_Dezoris	422	M44
+C10-049	ref	1	Percorrer trecho até D9 e abrir baú.	Disponibilização de Pale Divinity Key.	T04_Acesso_Dezoris	430	M44
+C10-056	ref	1	Acionar Ice Digger diante da parede.	Obstáculo removido segundo trajetória.	T04_Acesso_Dezoris	436	M46
+C10-057	ref	1	Entrar pela via associada à chave.	Acesso à expedição.	T04_Acesso_Dezoris	437	M46
+C10-058	ref	1	Percorrer trecho até B7 e abrir baú.	Disponibilização de Corona Key.	T04_Acesso_Dezoris	438	M46
+C10-070	ref	1	Deslocar-se e entrar na torre na presença da chave.	Acesso à torre.	T04_Acesso_Dezoris	449	M48
+C10-104	ref	1	Acionar veículo e transpor/remover obstáculo conforme roteiro.	Acesso à região da árvore.	T04_Acesso_Dezoris	477	M50
+C10-061	ref	1	Aproximar-se, iniciar confronto e emitir ações de combate até produto terminal.	Vitória e Aeroprism disponibilizado.	T05_Castelo_aereo	440	M46
+C10-105	ref	1	Interagir com árvore; modalidade de seleção de itens ND.	Fruto obtido e armazenado segundo roteiro (Laerma Nut/Berries).	T05_Castelo_aereo	478	M50
+C12-023	ref	1	Responder bloco de perguntas.	Crystal disponibilizado.	T05_Castelo_aereo	503	M54
+C12-085	ref	1	NA — evento do software, sem resposta manual individualizada.	Aeroprism utilizado automaticamente; castelo aéreo revelado.	T05_Castelo_aereo	562	M55
+C12-086	ref	1	NA — evento automático do software.	Consumo do fruto, transformação de Myau e chegada ao castelo.	T05_Castelo_aereo	563	M55
+C09-040	ref	1	Examinar árvore seca.	Palma Key disponibilizada.	T06_Palma_Key	308	M32
+C09-042	ref	1	Acionar entrada na torre.	Acesso ao contexto interno de exploração.	T06_Palma_Key	310	M33
+C09-072	ref	1	Viajar até o templo e ingressar pela via documentada.	Acesso ao contexto do templo.	T06_Palma_Key	339	M35
+C08-038	ref	1	Equipar escudo em Odin.	Alteração da configuração de equipamento para confronto posterior.	T07_Protecao_Medusa	274	M30
+C09-110	ref	1	Aproximar-se e iniciar confronto.	Disponibilização do combate em grupo.	T07_Protecao_Medusa	376	M35
+C12-061	ref	1	Percorrer trecho até I10 e abrir baú.	Disponibilização de Miracle Key.	T08_Miracle_Key	538.0	M54
+C12-129	opt	1	Utilizar Miracle Key na modalidade documentada.	Porta aberta sem consumo de MP de Open.	T08_Miracle_Key		

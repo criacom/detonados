@@ -1,0 +1,147 @@
+{
+  "blocos": 60,
+  "subfases": 134,
+  "ecps": 615,
+  "auxiliares": 166,
+  "aux_com_vinculo_canonico": 13,
+  "tamanho_bloco": {
+    "min": 1,
+    "max": 69,
+    "mediana": 7.0
+  },
+  "tamanho_fase": {
+    "min": 1,
+    "max": 34,
+    "mediana": 3.0
+  },
+  "familias": {
+    "ACESS": {
+      "blocos": 12,
+      "ecps": 77
+    },
+    "AUTO": {
+      "blocos": 1,
+      "ecps": 2
+    },
+    "EXP": {
+      "blocos": 24,
+      "ecps": 378
+    },
+    "INFO": {
+      "blocos": 4,
+      "ecps": 28
+    },
+    "INSTR": {
+      "blocos": 7,
+      "ecps": 42
+    },
+    "NARR": {
+      "blocos": 2,
+      "ecps": 6
+    },
+    "NEG": {
+      "blocos": 3,
+      "ecps": 25
+    },
+    "PREP": {
+      "blocos": 3,
+      "ecps": 8
+    },
+    "RECR": {
+      "blocos": 4,
+      "ecps": 49
+    }
+  },
+  "rede": [
+    {
+      "escopo": "entre blocos",
+      "classe": "AUTO",
+      "n": 2
+    },
+    {
+      "escopo": "entre blocos",
+      "classe": "F",
+      "n": 20
+    },
+    {
+      "escopo": "entre blocos",
+      "classe": "N",
+      "n": 32
+    },
+    {
+      "escopo": "entre blocos",
+      "classe": "U",
+      "n": 9
+    },
+    {
+      "escopo": "fora da referência bilateral",
+      "classe": "F",
+      "n": 19
+    },
+    {
+      "escopo": "fora da referência bilateral",
+      "classe": "FORA",
+      "n": 35
+    },
+    {
+      "escopo": "fora da referência bilateral",
+      "classe": "N",
+      "n": 10
+    },
+    {
+      "escopo": "fora da referência bilateral",
+      "classe": "U",
+      "n": 16
+    },
+    {
+      "escopo": "intrabloco",
+      "classe": "F",
+      "n": 28
+    },
+    {
+      "escopo": "intrabloco",
+      "classe": "FORA",
+      "n": 11
+    },
+    {
+      "escopo": "intrabloco",
+      "classe": "N",
+      "n": 23
+    },
+    {
+      "escopo": "intrabloco",
+      "classe": "U",
+      "n": 12
+    }
+  ],
+  "pares_blocos_distintos": 54,
+  "etapas_compartilhadas_blocos": 1,
+  "etapas_compartilhadas_fases": 1,
+  "movimentos_compartilhados_blocos": 0,
+  "movimentos_compartilhados_fases": 0,
+  "blocos_multicapitulo": [
+    {
+      "bloco": "M36",
+      "atividade": "Transição interplanetária a Dezoris",
+      "inicio": 380,
+      "fim": 382,
+      "capitulos": "9;10"
+    },
+    {
+      "bloco": "M51",
+      "atividade": "Retorno a Palma e orientação de Hashim",
+      "inicio": 479,
+      "fim": 483,
+      "capitulos": "10;12"
+    },
+    {
+      "bloco": "M58",
+      "atividade": "Retorno a Palma e deslocamento a Paseo",
+      "inicio": 596,
+      "fim": 602,
+      "capitulos": "12;13"
+    }
+  ],
+  "trilhas": 8,
+  "arestas_trilhas_distintas": 23
+}

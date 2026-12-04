@@ -1,0 +1,167 @@
+﻿id	camada	ativo	id_canonico	contexto_documental	R_v11	C_v11	bloco_canonico	fase_canonica	estatuto
+C01-036	ref	0	C01-036	Paseo / diálogo	ND — nova resposta não demonstrada; registro histórico diz conversar.	Diálogo sobre Tyrone e Alsulin, já incorporado ao C01-035.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-037	opt	1	C01-037	Camineet / loja	Acionar consulta de compatibilidade e atributos.	Apresentação de informação comparativa.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-038	opt	1	C01-038	Camineet / loja	Confirmar compra de Leather Clothes.	Armadura disponibilizada; débito de 320 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-039	opt	1	C01-039	Camineet / loja	Confirmar compra de Leather Shield.	Escudo disponibilizado; débito de 150 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-040	opt	1	C01-040	Menu/equipar	Selecionar equipar Leather Clothes, modalidade exata não individualizada.	Configuração de equipamento e atributos defensivos modificados.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-041	opt	1	C01-041	Menu/equipar	Selecionar equipar Leather Shield.	Configuração e atributos defensivos modificados.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-042	opt	1	C01-042	Camineet / menu de magia	Selecionar Heal.	Aumento de HP e consumo de MP.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-043	opt	1	C01-043	Hospital	Solicitar serviço de recuperação.	Restauração de HP/MP mediante pagamento.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-044	opt	1	C01-044	Camineet / save	Acionar salvamento.	Estado do jogo persistido e potencialmente recuperável.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-045	opt	1	C01-045	Camineet / diálogo	Acionar diálogo com Uno.	Contato dialógico inicial documentado; alteração de estado específica desconhecida.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-046	opt	1	C01-046	Camineet / diálogo	Acionar diálogo com Dos.	Contato dialógico inicial documentado; alteração de estado específica desconhecida.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-047	opt	1	C01-047	Menu Consult/L1	Acionar Consult.	Estímulo verbal indica Parolit como próximo destino.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-048	opt	1	C01-048	Scion / loja	Confirmar compra de Iron Sword.	Arma disponibilizada; débito de 430 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-049	opt	1	C01-049	Menu/equipar	Selecionar equipar Iron Sword.	Configuração de equipamento alterada; potencial de dano modificado segundo fonte.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-050	branch	0	C01-050	Depósito / sala da chave	Investigar sala antes da interação especificada.	Chave ainda indisponível segundo registro.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-051	branch	1	C01-051	Depósito / baú A1	Tentar repetir abertura/coleta, se resposta disponível.	Não haveria segundo crédito se estado de coleta persistir.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-052	branch	1	C01-052	Spaceport / questionário	Selecionar resposta incompatível.	Possível não emissão de Passport.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-007	ref	0	C02-008	Dungeon → menu de itens	Abrir menu e acessar opções de itens.	Opções de uso apresentadas.	M07	F014	fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-012	ref	0	C02-013	Dungeon → menu de Myau	Abrir menu e acessar inventário de Myau.	Opção de seleção de Alsulin apresentada.	M07	F016	fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-016	opt	1	C02-016	Camineet / save	Acionar salvamento.	Registro persistente de estado recuperável.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-017	opt	1	C02-017	Hospital	Solicitar serviço de recuperação mediante pagamento.	Aumento de HP/MP e débito monetário.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-018	opt	1	C02-018	Loja	Acionar aquisição de Atlas.	Item de mapeamento disponibilizado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-019	opt	1	C02-019	Menu / dungeon	Selecionar utilização de Atlas.	Informação espacial adicional, conforme descrição.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-020	opt	1	C02-020	Interface de baú	Selecionar Trap antes da abertura.	Inspeção e/ou desarme quando aplicável; efeito específico não individualizado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-021	branch	1	C02-021	Menu / inventário	Selecionar transferência do item entre personagens.	Alteração de portador do item.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-022	branch	1	C02-022	Menu / inventário	Selecionar equipamento do item.	Configuração de equipamento alterada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-023	branch	1	C02-023	Dungeon escura	Tentar emitir respostas de deslocamento para prosseguir.	Avanço especificado não produzido, conforme condição descrita.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-024	branch	1	C02-024	Dungeon F1	Buscar Compass antes do resgate; resposta terminal não individualizada.	Baú ou item indisponível, conforme condição descrita.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-025	branch	0	C02-025	Baú armado genérico	Acionar abertura sem desarme.	Possível explosão ou dano; operação específica não individualizada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-026	branch	1	C02-026	Baú armado genérico	Selecionar desarme antes de abrir.	Possível prevenção do acionamento ou dano.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C02-027	branch	1	C02-027	Baú já coletado	Tentar nova abertura/coleta, se resposta disponível.	Possível ausência de novo crédito ou item.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C01-053	branch	1	C01-053	Scion / NPC	Acionar diálogo inicial com Joe.	Relato de algo incomum.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-014	ref	0	C03-015	Dungeon → menu	Abrir menu de itens.	Comando de utilização selecionável.	M09	F020	fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-031	branch	1	C03-031	Depósito	Buscar chave no depósito antes do diálogo; abertura não individualizada.	Hashim’s Key ainda indisponível, segundo hipótese documental.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-033	opt	1	C03-033	Eppi / loja	Confirmar compra da arma.	Se realizada, arma disponibilizada; débito de 1.800 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-034	opt	1	C03-034	Eppi / loja	Confirmar compra da arma.	Se realizada, arma disponibilizada; débito de 1.540 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-035	opt	1	C03-035	Eppi / loja	Confirmar compra de Atlas.	Se realizada, Atlas disponibilizado; débito de 150 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-036	opt	1	C03-036	Naula / menu	Selecionar Atlas.	Apresentação temporária de minimapa.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-037	opt	0	C03-037	Campo	Buscar encontros e emitir respostas de combate em atividade repetitiva não individualizada.	XP e mesetas como produtos candidatos de vitórias.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-038	opt	0	C03-038	Eppi / Consult	Acionar Consult, hipótese documental.	Possível orientação; conteúdo e efeitos ambientais indeterminados.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-039	branch	1	C03-039	Paseo Pass	Tentar atravessar em direção ao governador sem bolo.	Acesso ao governador não produzido.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C03-040	branch	1	C03-040	Naula	Tentar prosseguir pela caverna sem iluminação.	Restrição de navegação; extensão do impedimento indeterminada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-004	ref	0	C04-005	Mahal / menu	Abrir menu de itens.	Apresentação do menu de utilização.	M11	F026	fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-022	opt	0	C04-022	Preparação / estoque	Nenhuma nova aquisição individualizada.	Disponibilidade de recurso como condição antecedente, não novo produto.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-023	opt	1	C04-023	Mahal / menu	Selecionar Atlas, se utilizado.	Apresentação temporária do minimapa.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-024	opt	1	C04-024	Paseo / loja	Confirmar compra de White Mantle, se realizada.	Equipamento disponibilizado e débito de 450 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-025	opt	0	C04-025	Campo	Buscar encontros e emitir respostas de combate repetidamente.	XP e mesetas como possíveis produtos de vitórias.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-026	opt	0	C04-026	Paseo / Consult	Acionar Consult, hipótese documental.	Possível orientação, conteúdo e efeitos não individualizados.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-027	branch	1	C04-027	Mahal B2F / menu	Selecionar Exit em vez de retornar a pé.	Saída prevista com consumo de 4 MP segundo documentação.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-028	branch	1	C04-028	Mahal B1F	Emitir deslocamento sobre L9, hipótese alternativa.	Transição por alçapão candidata; destino e perdas não verificados.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-029	branch	1	C04-029	Motavia / campo	Deslocar-se para o redemoinho, hipótese alternativa.	Encontro com Ant Lion, segundo guia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-030	branch	1	C04-030	Mahal / entrada	Tentar prosseguir sem luz, hipótese documental.	Restrição de exploração; extensão da não produção indeterminada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C04-031	branch	0	C04-031	Mahal B2F	Prosseguir pela rota sem desvio, macroalternativa.	Acesso previsto a Lutz sem coleta dos dois baús secretos.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-022	opt	1	C05-022	Gothic / loja	Confirmar compra de Light Suit.	Equipamento disponibilizado; débito nominal de 2200 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-023	opt	1	C05-023	Gothic / hospital	Acionar recuperação de HP/MP, modalidade não individualizada.	Incremento de HP/MP previsto.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-024	opt	1	C05-024	Triada / menu	Selecionar Atlas.	Apresentação temporária de minimapa.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-025	opt	0	C05-025	Triada / NPCs	Acionar interações dialógicas não individualizadas.	Pistas sobre Bortevo, Hapsby e Polymetryl segundo fonte.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-026	opt	1	C05-026	Gothic Pass / NPC	Explorar ramal e interagir com Naz.	Diálogo anterior ao pedido de Luveno.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-027	opt	0	C05-027	Gothic / Consult	Acionar Consult, quantidade não especificada.	Pistas sobre Luveno e Triada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-028	branch	1	C05-028	Triada / Robotcop	Selecionar alternativa de combate e emitir respostas de combate até vitória.	Vitória e passagem; conquista externa em camada separada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-029	branch	1	C05-029	Triada / menu	Selecionar Exit.	Saída produzida; débito nominal de 4 MP.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-030	branch	1	C05-030	Campo / menu	Selecionar Teleport/Fly e destino Gothic.	Chegada a Gothic; débito nominal de 8 MP.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-031	branch	0	C05-031	Triada	Reentrar e buscar combates.	Oportunidades de combate e possíveis produtos de vitória.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-032	branch	0	C05-032	Triada	Libertar Luveno antes da coleta.	Mudança prevista das condições de exposição durante coleta posterior.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C05-033	branch	0	C05-033	Gothic / NPC	Não emitir entrega; alternativa de interação não individualizada.	Pista selecionada não obtida pela entrega.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-046	opt	1	C06-046	Bartevo	Comprar Atlas.	Atlas disponibilizado; minimapa potencialmente acessível.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-047	opt	1	C06-047	Bartevo Cave	Acionar Atlas.	Minimapa temporário apresentado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-048	opt	1	C06-048	Abion laboratório	Selecionar cura de grupo com Myau.	Reposição de HP e redução de MP.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-049	opt	1	C06-049	Abion laboratório	Transferir itens aos demais personagens.	Alteração da distribuição e acessibilidade dos itens.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-050	opt	1	C06-050	Loar	Confirmar compra.	Equipamento disponibilizado; débito nominal de 4100 mesetas.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-051	branch	1	C06-051	Gothic	Selecionar Fly para Bartevo.	Transição sem percurso terrestre; consumo de MP descrito.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-052	branch	1	C06-052	Abion	Retornar a pé pelo esgoto.	Retorno à área comercial.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-053	branch	1	C06-053	Gothic	Repetir diálogo com Luveno.	Progresso terminal ainda não disponibilizado segundo contraste histórico.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C06-054	branch	0	C06-054	Abion	Abrir baú sem selecionar Trap.	Dano possível, não individualizado nem observado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-034	ref	0	C07-035	casba B3F M1	Aproximar-se do encontro.	Encontro disponível segundo registro histórico.	M22	F053	fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-071	ref	0	C07-072	iala B4F H13	Aproximar-se do encontro.	Encontro disponível segundo registro histórico.	M24	F061	fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-075	opt	1	C07-075	Casba	Confirmar compra.	LandMaster disponibilizado; débito nominal de 21500 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-076	opt	1	C07-076	Motavia	Acionar veículo e deslocar-se.	Travessia de terrenos anteriormente restritos descrita.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-077	opt	1	C07-077	Uzo	Confirmar compra.	Silk Mantle disponibilizado; débito nominal de 3260 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-078	opt	1	C07-078	Uzo	Confirmar compra.	Ceramic Shield disponibilizado; débito nominal de 3620 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-079	opt	1	C07-079	Casba Pass	Acionar Consult.	Diálogo narrativo do grupo.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-080	opt	1	C07-080	Casba	Acionar Consult.	Informação sobre Perseus Shield.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-081	branch	1	C07-081	Iala	Revisitar local do chefe.	Possibilidade de novo encontro, não confirmada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-082	branch	1	C07-082	Nave	Recusar confirmação.	Viagem não produzida.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-083	branch	0	C07-083	Casba Pass	Procurar Wise Dragon.	Encontro hipoteticamente indisponível.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-084	branch	1	C07-084	casba B3F C10	Deslocar-se até a escada e utilizá-la.	Subir — B2F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-085	branch	1	C07-085	casba B2F F9	Deslocar-se até a escada e utilizá-la.	Subir — B1F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-086	branch	1	C07-086	casba B1F C14	Deslocar-se até a saída e atravessá-la.	Sair em Uzo.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-087	branch	1	C07-087	iala B4F D14	Deslocar-se até a escada e utilizá-la.	Subir — B3F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-088	branch	1	C07-088	iala B3F M11	Deslocar-se até a escada e utilizá-la.	Subir — B2F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-089	branch	1	C07-089	iala B2F C11	Deslocar-se até a escada e utilizá-la.	Subir — B1F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C07-090	branch	1	C07-090	iala B1F N13	Deslocar-se até a saída e atravessá-la.	Saída de Iala.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C08-039	branch	1	C08-039	Drasgow	Percorrer retorno a pé.	Saída da mina.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C08-040	branch	1	C08-040	Casba	Selecionar NO.	Interação intermediária de produto ND.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C08-041	branch	1	C08-041	Drasgow	Prosseguir sem compra local; entrega registrada em C08-019.	Compra local dispensável sob hipótese de estoque.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C08-042	opt	1	C08-042	Sopia	Confirmar compra opcional.	Equipamento disponibilizado; débito nominal de 6.530 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-001	ref	0	C09-004	Motavia	Acionar Consult até comentário de Myau.	Comentário sobre Lutz.	M31	F072	fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-002	ref	0	C09-004	Motavia	Prosseguir Consult.	Relutância de Lutz em compartilhar problema.	M31	F072	fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-003	ref	0	C09-004	Motavia	Prosseguir Consult.	Odin expressa apoio.	M31	F072	fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-030	branch	1	C09-030	tajim L11	Percorrer rota até L11 e usar escada.	Escada — B2F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-031	branch	1	C09-031	tajim F12	Percorrer rota até F12 e usar escada.	Escada — B1F.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-032	branch	1	C09-032	tajim I14	Percorrer rota até I14 e sair a pé.	Retorno opcional a pé.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-066	ref	0	C09-067	abion-tower I5	Aproximar-se do local e iniciar confronto.	Combate de grupo disponibilizado.	M33	F081	fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-073	ref	0		medusa-temple E14	Buscar o baú; abertura histórica projetada, não estabelecida.	Item não localizado na visita relatada; crédito de 2.000 M apenas hipotético.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-116	branch	1	C09-116	Tajim	Emitir respostas de combate; sequência não individualizada.	Derrota, retorno para recuperação e possibilidade de nova expedição, sem Game Over segundo guia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-117	opt	1	C09-117	Dezoris	Buscar encontros e emitir ações de combate quando disponíveis.	Oportunidades de produção de XP e mesetas; quantidades e resultados ND.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-118	branch	1	C09-118	Medusa	Selecionar Cure para aliado petrificado.	Remoção de petrificação na hipótese documental.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C09-119	opt	1	C09-119	Gothic	Confirmar compra caso a oferta esteja disponível e a opção seja selecionada.	Light Pendant e débito nominal de 46.800 M segundo guia citado no Diário.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-051	ref	0		guaran	Percorrer J10–H10 e parar antes do alçapão.	Chegada a H10, não travessia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-060	ref	0	C10-061	iceberg	Aproximar-se do encontro e iniciar confronto.	Contexto de combate disponibilizado.	M46	F101	fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-073	ref	0		corona-tower	Percorrer trecho até C8.	Chegada a C8.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-075	ref	0		corona-tower	Percorrer trecho até C6.	Chegada a C6.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-076	ref	0		corona-tower	Percorrer trecho até I8.	Chegada a I8.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-078	ref	0		corona-tower	Percorrer trecho até I6.	Chegada a I6.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-079	ref	0		corona-tower	Percorrer trecho até K11.	Chegada a K11.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-082	ref	0		corona-tower	Percorrer trecho até K13.	Chegada a K13.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-108	opt	1	C10-108	Dezoris	Buscar encontros para atividades de combate.	Oportunidades de XP e mesetas, produtos não individualizados.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-109	opt	1	C10-109	Palma	Comprar cristais e configurar equipamento para Thunderstorm.	Recursos disponíveis e configuração candidata do Collabo.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-110	opt	1	C10-110	Iceberg	Selecionar Thunderstorm no combate.	Paralisia candidata e eventual consumo de recurso.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-111	branch	1	C10-111	Dezorian dungeon	Deslocar-se pela esquerda conforme orientação.	Exposição a alçapões e deslocamento adicional candidato em relação ao percurso do escudo; acesso a setor inferior relatado em outra expedição.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-112	branch	1	C10-112	Dezorian dungeon	Tentar entrada sem permissão.	Acesso não produzido na hipótese histórica.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C11-001	opt	0	C11-001	Comércio	Adquirir itens, hipoteticamente.	Itens disponíveis; débito não individualizado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C11-002	opt	1	C11-002	Menu de equipamento	Equipar recursos, como preparação proposta.	Configuração modificada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C11-003	opt	1	C11-003	Sistema Collabo	Configurar arma e cristais.	Configuração compatível; possibilidade de Collabo.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C11-004	opt	1	C11-004	Sistema de salvamento	Salvar em outro slot.	Estado recuperável preservado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C11-005	opt	0	C11-005	Lady Traveler	Retomar missão, hipoteticamente.	Progressão candidata sem produto individualizado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-025	ref	0		baya-tower	Acionar Consult.	Consulta; conteúdo não individualizado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-041	opt	1	C12-041	baya-tower	Procurar e interagir com Cero.	Recompensa condicional; Trimates ou PelorieMates segundo instrução.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-042	opt	1	C12-042	baya-tower	Retornar ao corredor de referência.	Retomada do percurso.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-087	ref	0	C12-088	Air Castle exterior	Avançar até a área do encontro (componente incorporado ao C12-088).	Disponibilidade de encontro.	M56	F121	fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-119	ref	0	C12-120	air-castle	Avançar novamente (componente incorporado ao C12-120).	Combate iniciado.	M57	F125	fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-123	branch	1	C12-123	Scion	Conversar com Faith.	Habilitação candidata de Open.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-124	branch	1	C12-124	Torua	Selecionar recusa de confronto.	Prisão e interrupção da travessia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-125	branch	1	C12-125	Torua	Explorar e atravessar passagem secreta.	Saída candidata.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-126	opt	1	C12-126	Torua	Abrir portas e conversar.	Informações opcionais; consumo nominal de MP sem magnitude.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-127	opt	1	C12-127	Torua	Interagir com Diez.	Progressão candidata não individualizada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-128	branch	1	C12-128	Palma	Acionar veículo e atravessar região.	Travessia protegida candidata.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-129	opt	1	C12-129	Baya Malay	Utilizar Miracle Key na modalidade documentada.	Porta aberta sem consumo de MP de Open.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-130	branch	1	C12-130	Baya Malay	Sair e eventualmente salvar.	Interrupção da expedição.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-131	branch	1	C12-131	Baya Malay	Reentrar e retomar percurso.	Nova expedição.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-132	branch	1	C12-132	Baya Malay	Chegar ao topo.	Evento esperado não iniciado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-133	branch	1	C12-133	Baya Malay	Retornar, conversar e voltar ao topo.	Evento de progressão disponível na alternativa documental.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-134	opt	1	C12-134	Air Castle exterior	Selecionar transporte para Camineet.	Acesso a recuperação e comércio.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-135	opt	1	C12-135	Camineet	Selecionar modalidade de recuperação do grupo.	Restauração de HP/MP, segundo guia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-136	opt	1	C12-136	Air Castle exterior	Selecionar transporte de retorno.	Retorno à região; guardiões novamente disponíveis segundo guia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-137	opt	1	C12-137	Air Castle exterior	Emitir respostas de combate contra guardiões novamente.	Oportunidades recorrentes de produção de XP e mesetas; quantidades ND.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-138	branch	1	C12-138	Air Castle	Selecionar Soothing Flute.	Saída antes de LaShiec, segundo guia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C12-139	branch	1	C12-139	Air Castle	Retornar e emitir respostas de combate contra guardiões.	Reentrada após preparação, segundo guia.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-019	opt	1	C13-019	Camineet	Confirmar compra de cristais.	Cristais disponibilizados; débito de valor ND.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-020	opt	1	C13-020	Menu	Configurar cristais nas armas.	Alteração de configuração; Collabos candidatos.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-021	opt	1	C13-021	Camineet/Paseo	Acionar salvamento.	Persistência do estado.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-022	opt	1	C13-022	Paseo	Confirmar aquisição.	Item disponibilizado; débito nominal de 98.000 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-023	opt	1	C13-023	Menu	Acionar modalidade de audição por meio do item.	Acesso candidato à trilha sonora.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-024	opt	1	C13-024	Paseo	Confirmar compra.	Trifluid disponibilizado; débito nominal de 1.000 M.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-025	opt	1	C13-025	B3F	Selecionar item Atlas.	Informação espacial candidata sobre passagem secreta.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-026	branch	1	C13-026	Última dungeon	Tentar acionar saída por Soothing Flute ou Exit, se interface permitir.	Saída não produzida no ramo documental.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-027	branch	1	C13-027	Última dungeon	Selecionar magia Trap; entrar na célula sob proteção é componente condicional.	Estado protetivo; queda temporariamente prevenida se houver travessia elegível.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-028	branch	1	C13-028	Última dungeon	NA — transcurso do tempo; respostas no intervalo ND.	Término candidato do efeito; queda novamente possível.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-029	branch	1	C13-029	Palácio	Selecionar NO.	Exploração antes dos créditos permanece possível conforme guias.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-030	branch	1	C13-030	Palácio	Acionar novamente diálogo com governador.	Oferta do trono reapresentada.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C13-031	branch	1	C13-031	Loja genérica após LaShiec	Tentar acessar comércio ou iniciar compra, se possível.	Transação indisponível no ramo.			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-COL-01	branch	0	C10-COL-01	Dezorian Cave B1F F3	Abrir baú, como oportunidade documental.	Ruoginin (produto nominal candidato).			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-COL-02	branch	0	C10-COL-02	Dezorian Cave B1F N3	Abrir baú, como oportunidade documental.	Psychic Barrier (produto nominal candidato).			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-COL-03	branch	0	C10-COL-03	Dezorian Cave B1F N16	Abrir baú, como oportunidade documental.	1.000 mesetas (produto nominal candidato).			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-COL-04	branch	0	C10-COL-04	Dezorian Cave B2F I2	Abrir baú, como oportunidade documental.	2.000 mesetas (produto nominal candidato).			fora da partição; vínculo canônico somente quando explicitamente disponível
+C10-COL-05	branch	0	C10-COL-05	Dezorian Cave B6F C6	Abrir baú, como oportunidade documental.	Monofluid (produto nominal candidato).			fora da partição; vínculo canônico somente quando explicitamente disponível

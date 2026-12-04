@@ -1,0 +1,351 @@
+﻿step	ecp	canonical_id	active	layer	chapter	normalization	ecp_moves	locator	dungeon	route	kind	label	floor	origin	destination	point_id	moves	path_valid	invalid_edges	shortest	extra	shortest_without_doors_secrets	doors	secrets	requires_trap	external	optional_walking	arrival_floor	arrival_coord	connection_status	continuity	prior_step_cells_revisited	linked_ecps	active_ecps	reference_ecps	reference_chapters
+medusa-cave-100-01	C02-009	C02-009	1	ref	2	preservado	7	medusa-cave-100-01; legenda 2; revisão v49	medusa-cave	medusa-cave-100	chest	3.000 mesetas	medusa-cave-1	L13	L6	medusa-cave-1-L6	7	1	0	7	0	7	0	0	0	0	0				first	0	1	1	1	2
+medusa-cave-100-02	C02-010	C02-010	1	ref	2	preservado	11	medusa-cave-100-02; cap.02; legenda 3	medusa-cave	medusa-cave-100	chest	Leather Loincloth	medusa-cave-1	L6	H13	medusa-cave-1-H13	11	1	0	11	0	11	0	0	0	0	0				match	2	1	1	1	2
+medusa-cave-100-03	C02-011	C02-011	1	ref	2	preservado	19	medusa-cave-100-03; P2 113; G5 162	medusa-cave	medusa-cave-100	npc	Resgatar Odin / Tyrone	medusa-cave-1	H13	C13	medusa-cave-1-C13	19	1	0	19	0	19	0	0	0	0	0				match	4	1	1	1	2
+medusa-cave-100-04	C02-014	C02-014	1	ref	2	preservado	19	medusa-cave-100-04, prerequisite=odin_recruited; P2 116; G5 166	medusa-cave	medusa-cave-100	chest	Compass	medusa-cave-1	C13	F1	medusa-cave-1-F1	19	1	0	19	0	19	0	0	0	0	0				match	4	1	1	1	2
+medusa-cave-100-05	C02-015	C02-015	1	ref	2	preservado	28	medusa-cave-100-05; P2 116; cap.02	medusa-cave	medusa-cave-100	exit	Sair e seguir para Eppi	medusa-cave-1	F1	L13		28	1	0	28	0	28	0	0	0	0	0				match	20	1	1	1	2
+camineet-100-04	C03-006	C03-006	1	ref	3	preservado	16	139; camineet-100-04	camineet	camineet-100	chest	Hashim’s Key	camineet-1	H6	B6	camineet-1-B6	16	1	0	16	0		1	0	0	0	0				match	7	1	1	1	3
+camineet-100-05	C03-007	C03-007	1	ref	3	preservado	16	139–140; camineet-100-05	camineet	camineet-100	exit	Sair com a chave	camineet-1	B6	H6		16	1	0	16	0		1	0	0	0	0				match	16	1	1	1	3
+naula-100-02	C03-016	C03-016	1	ref	3	preservado	8	naula-100-02; 141–143	naula	naula-100	stairs	Descer ao setor 2	naula-sheet1	F4	C3	naula-sheet1-C3	8	1	0	8	0		2	0	0	0	0	naula-sheet1	C7		match	0	1	1	1	3
+naula-100-03	C03-017	C03-017	1	ref	3	preservado	6	naula-100-03	naula	naula-100	chest	4.000 mesetas	naula-sheet1	C7	A11	naula-sheet1-A11	6	1	0	6	0		1	0	0	0	0				match	0	1	1	1	3
+naula-100-04	C03-018	C03-018	1	ref	3	preservado	13	naula-100-04	naula	naula-100	stairs	Descer ao setor 3	naula-sheet1	A11	D11	naula-sheet1-D11	13	1	0	13	0		1	0	0	0	0	naula-sheet1	M11		match	4	1	1	1	3
+naula-100-05	C03-019	C03-019	1	ref	3	preservado	17	naula-100-05	naula	naula-100	chest	Ruoginin / Roginine	naula-sheet1	M11	O10	naula-sheet1-O10	17	1	0	17	0		1	0	0	0	0				match	0	1	1	1	3
+naula-100-06	C03-020	C03-020	1	ref	3	preservado	10	naula-100-06	naula	naula-100	stairs	Descer ao B4F	naula-sheet1	O10	N5	naula-sheet1-N5	10	1	0	10	0		1	0	0	0	0	naula-final	F1		match	6	1	1	1	3
+naula-100-07	C03-021	C03-021	1	ref	3	preservado	27	naula-100-07	naula	naula-100	chest	Wood Shield	naula-final	F1	C1	naula-final-C1	27	1	0	27	0		1	0	0	0	0				match	0	1	1	1	3
+naula-100-08	C03-022	C03-022	1	ref	3	preservado	30	143–144; naula-100-08	naula	naula-100	npc	Shortcake — comprar	naula-final	C1	C5	naula-final-C5	30	1	0	30	0	30	0	0	0	0	0				match	21	1	1	1	3
+naula-100-09	C03-023	C03-023	1	ref	3	preservado	49	145; naula-100-09 a 12	naula	naula-100	stairs	Subir ao setor 3	naula-final	C5	F1	naula-final-F1	15	1	0	15	0		1	0	0	0	0	naula-sheet1	N5		match	15	1	1	1	3
+paseo-pass-100-01	C03-027	C03-027	1	ref	3	preservado		146; paseo-pass-100-01/02	paseo-pass	paseo-pass-100	checkpoint	Pré-requisitos — Hashim’s Key e Shortcake	paseo-pass-1	A1	A1		0	1	0	0	0	0	0	0	0	1	0				first	0	1	1	1	3
+paseo-pass-100-02	C03-028	C03-028	1	ref	3	preservado		146; paseo-pass-100-02	paseo-pass	paseo-pass-100	exit	Atravessar até o palácio	paseo-pass-1	A1	D9	paseo-pass-1-D9	11	1	0	11	0		1	0	0	0	0				match	0	1	1	1	3
+paseo-pass-100-03	C03-029	C03-029	1	ref	3	preservado		147; paseo-pass-100-03	paseo-pass	paseo-pass-100	checkpoint	Governador — Letter e pesadelo	paseo-pass-1	D9	D9		0	1	0	0	0	0	0	0	0	1	0				match	0	1	1	1	3
+paseo-pass-100-04	C03-032	C03-032	1	ref	3	preservado	11	147; paseo-pass-100-04	paseo-pass	paseo-pass-100	exit	Retornar a Paseo	paseo-pass-1	D9	A1	paseo-pass-1-A1	11	1	0	11	0		1	0	0	0	0				match	11	1	1	1	3
+mahal-100-02	C04-006	C04-006	1	ref	4	preservado	24	mahal-100-02; mapa PS Cave	mahal	mahal-100	chest	Submachine Gun	mahal-1	F7	A14	mahal-1-A14	24	1	0	24	0	24	0	0	0	0	0				match	0	1	1	1	4
+mahal-100-03	C04-007	C04-007	1	ref	4	preservado	31	mahal-100-03	mahal	mahal-100	chest	1.000 mesetas	mahal-1	A14	A1	mahal-1-A1	31	1	0	31	0	31	0	0	0	0	0				match	15	1	1	1	4
+mahal-100-04	C04-008	C04-008	1	ref	4	preservado	16	mahal-100-04	mahal	mahal-100	stairs	Descer ao B2F	mahal-1	A1	L6	mahal-1-L6	16	1	0	16	0		1	0	0	0	0	mahal-2	L7		match	5	1	1	1	4
+mahal-100-05	C04-009	C04-009	1	ref	4	preservado	11	mahal-100-05; guia 151	mahal	mahal-100	stairs	Parede secreta e descida ao B3F	mahal-2	L7	J12	mahal-2-J12	11	1	0	11	0		1	1	0	0	0	mahal-3	I12		match	0	1	1	1	4
+mahal-100-06	C04-010	C04-010	1	ref	4	preservado	11	mahal-100-06	mahal	mahal-100	chest	2.000 mesetas	mahal-3	I12	B14	mahal-3-B14	11	1	0	11	0		1	0	0	0	0				match	0	1	1	1	4
+mahal-100-07	C04-011	C04-011	1	ref	4	preservado	40	mahal-100-07	mahal	mahal-100	chest	5.000 mesetas	mahal-3	B14	G7	mahal-3-G7	40	1	0	40	0		2	0	0	0	0				match	6	1	1	1	4
+mahal-100-08	C04-012	C04-012	1	ref	4	preservado	39	mahal-100-08	mahal	mahal-100	stairs	Subir ao B2F	mahal-3	G7	I12	mahal-3-I12	39	1	0	39	0		3	0	0	0	0	mahal-2	J12		match	39	1	1	1	4
+mahal-100-09	C04-013	C04-013	1	ref	4	preservado	23	mahal-100-09	mahal	mahal-100	chest	Searchlight	mahal-2	J12	H3	mahal-2-H3	23	1	0	23	0		0	1	0	0	0				match	6	1	1	1	4
+mahal-100-10	C04-014	C04-014	1	ref	4	preservado	6	mahal-100-10	mahal	mahal-100	chest	2.000 mesetas	mahal-2	H3	L5	mahal-2-L5	6	1	0	6	0	6	0	0	0	0	0				match	2	1	1	1	4
+mahal-100-11	C04-015	C04-015	1	ref	4	preservado	22	mahal-100-11	mahal	mahal-100	chest	Consumível	mahal-2	L5	A4	mahal-2-A4	22	1	0	22	0	22	0	0	0	0	0				match	6	1	1	1	4
+mahal-100-12	C04-016	C04-016	1	ref	4	preservado	11	mahal-100-12	mahal	mahal-100	chest	Consumível	mahal-2	A4	B14	mahal-2-B14	11	1	0	11	0	11	0	0	0	0	0				match	2	1	1	1	4
+mahal-100-13	C04-017	C04-017	1	ref	4	preservado	14	mahal-100-13	mahal	mahal-100	chest	Consumível	mahal-2	B14	D14	mahal-2-D14	14	1	0	14	0	14	0	0	0	0	0				match	5	1	1	1	4
+mahal-100-14	C04-018	C04-018	1	ref	4	preservado	24	mahal-100-14; guia 151,169	mahal	mahal-100	npc	Recrutar Lutz	mahal-2	D14	G7	mahal-2-G7	24	1	0	24	0		1	0	0	0	0				match	1	1	1	1	4
+mahal-100-15	C04-019	C04-019	1	ref	4	preservado	96	mahal-100-15/16	mahal	mahal-100	stairs	Retorno opcional a pé — B2F	mahal-2	G7	L7	mahal-2-L7	67	1	0	67	0		2	0	0	0	0	mahal-1	L6		match	67	1	1	1	4
+gothic-pass-100-01	C05-003	C05-003	1	ref	5	preservado		Atlas gothic-pass-100-01; Orakio Rob 2010	gothic-pass	gothic-pass-100	exit	Atravessar até Gothic	gothic-pass-1	N1	A1	gothic-pass-1-A1	13	1	0	13	0	13	0	0	0	0	0				first	0	2	2	2	5
+gothic-pass-100-01	C05-004	C05-004	1	ref	5	preservado	13	Atlas gothic-pass-100-01	gothic-pass	gothic-pass-100	exit	Atravessar até Gothic	gothic-pass-1	N1	A1	gothic-pass-1-A1	13	1	0	13	0	13	0	0	0	0	0				first	0	2	2	2	5
+triada-100-01	C05-009	C05-009	1	ref	5	preservado		Atlas triada-100-01; Engleth 53	triada	triada-100	checkpoint	Conferir Prison Key e passar pelo Robotcop	triada-1	A12	A12	triada-1-A12	0	1	0	0	0	0	0	0	0	0	0				first	0	1	1	1	5
+triada-100-02	C05-011	C05-011	1	ref	5	preservado	14	Atlas triada-100-02	triada	triada-100	chest	Silver Tusk	triada-1	A12	I8	triada-1-I8	14	1	0	14	0	14	0	0	0	0	0				match	0	1	1	1	5
+triada-100-03	C05-012	C05-012	1	ref	5	preservado	20	Atlas triada-100-03	triada	triada-100	chest	Light Cape	triada-1	I8	F1	triada-1-F1	20	1	0	20	0		2	0	0	0	0				match	9	1	1	1	5
+triada-100-04	C05-013	C05-013	1	ref	5	preservado	8	Atlas triada-100-04; Engleth 53–54	triada	triada-100	chest	4.000 mesetas — Skeletons	triada-1	F1	K4	triada-1-K4	8	1	0	8	0		2	0	0	0	0				match	3	2	2	2	5
+triada-100-04	C05-014	C05-014	1	ref	5	preservado	0	Atlas triada-100-04	triada	triada-100	chest	4.000 mesetas — Skeletons	triada-1	F1	K4	triada-1-K4	8	1	0	8	0		2	0	0	0	0				match	3	2	2	2	5
+triada-100-05	C05-017	C05-017	1	ref	5	preservado	0	Engleth 54; Atlas triada-100-05	triada	triada-100	npc	Resgatar Dr. Luveno	triada-1	K4	H6	triada-1-H6	5	1	0	5	0		2	0	0	0	0				match	3	1	1	1	5
+triada-100-06	C05-019	C05-019	1	ref	5	preservado	17	Atlas triada-100-06	triada	triada-100	exit	Saída — Exit ou retorno a pé	triada-1	H6	A12	triada-1-A12	17	1	0	17	0		2	0	0	0	1				match	17	2	2	1	5
+gothic-pass-100-03	C06-002	C06-002	1	ref	6	preservado		A gothic-pass-100-03	gothic-pass	gothic-pass-100	npc	Encontrar Naz	gothic-pass-1	A1	E3	gothic-pass-1-E3	6	1	0	6	0		1	0	0	0	0				match	4	2	2	2	6
+gothic-pass-100-03	C06-003	C06-003	1	ref	6	preservado	6	A gothic-pass-100-03; E56; I324	gothic-pass	gothic-pass-100	npc	Encontrar Naz	gothic-pass-1	A1	E3	gothic-pass-1-E3	6	1	0	6	0		1	0	0	0	0				match	4	2	2	2	6
+gothic-pass-100-04	C06-004	C06-004	1	ref	6	preservado	6	A gothic-pass-100-04	gothic-pass	gothic-pass-100	exit	Retornar a Gothic	gothic-pass-1	E3	A1	gothic-pass-1-A1	6	1	0	6	0		1	0	0	0	0				match	6	1	1	1	6
+bartevo-100-01	C06-016	C06-016	1	ref	6	preservado		I338-339; A bartevo-100-01	bartevo	bartevo-100	checkpoint	Preparação — Loar Key	bartevo-1	A2	A2	bartevo-1-A2	0	1	0	0	0	0	0	0	0	0	0				first	0	2	2	2	6
+bartevo-100-01	C06-017	C06-017	1	ref	6	preservado	0	A bartevo-100-01; E83	bartevo	bartevo-100	checkpoint	Preparação — Loar Key	bartevo-1	A2	A2	bartevo-1-A2	0	1	0	0	0	0	0	0	0	0	0				first	0	2	2	2	6
+bartevo-100-02	C06-019	C06-019	1	ref	6	preservado	21	A bartevo-100-02; E85-86; I346	bartevo	bartevo-100	npc	Conversar com o informante	bartevo-1	A2	M1	bartevo-1-M1	21	1	0	21	0		1	0	0	0	0				match	0	1	1	1	6
+bartevo-100-03	C06-020	C06-020	1	ref	6	preservado	25	A bartevo-100-03; E85	bartevo	bartevo-100	chest	Magnun	bartevo-1	M1	A8	bartevo-1-A8	25	1	0	25	0		1	0	0	0	0				match	14	1	1	1	6
+bartevo-100-04	C06-021	C06-021	1	ref	6	preservado	24	A bartevo-100-04; E85	bartevo	bartevo-100	chest	4.000 mesetas	bartevo-1	A8	N3	bartevo-1-N3	24	1	0	24	0	24	0	0	0	0	0				match	11	1	1	1	6
+bartevo-100-05	C06-022	C06-022	1	ref	6	preservado	31	A bartevo-100-05; I344	bartevo	bartevo-100	chest	Ceramic Sword	bartevo-1	N3	H12	bartevo-1-H12	31	1	0	31	0	31	0	0	0	0	0				match	8	1	1	1	6
+bartevo-100-06	C06-023	C06-023	1	ref	6	preservado	35	A bartevo-100-06	bartevo	bartevo-100	chest	3.000 mesetas — baú adicional	bartevo-1	H12	N5	bartevo-1-N5	35	1	0	35	0	35	0	0	0	0	0				match	19	1	1	1	6
+bartevo-100-07	C06-024	C06-024	1	ref	6	preservado	15	A bartevo-100-07; E86	bartevo	bartevo-100	exit	Sair em direção a Loar	bartevo-1	N5	N14	bartevo-1-N14	15	1	0	15	0	15	0	0	0	0	0				match	11	1	1	1	6
+abion-pass-100-01	C06-029	C06-029	1	ref	6	preservado	0	A abion-pass-100-01; I352	abion-pass	abion-pass-100	checkpoint	Preparação — acesso de Abion	abion-pass-1	A13	A13	abion-pass-1-A13	0	1	0	0	0	0	0	0	0	0	0				first	0	1	1	1	6
+abion-pass-100-02	C06-030	C06-030	1	ref	6	preservado	12	A abion-pass-100-02; E131	abion-pass	abion-pass-100	chest	15.000 mesetas — armadilha	abion-pass-1	A13	C5	abion-pass-1-C5	12	1	0	12	0		1	0	0	0	0				match	0	2	2	2	6
+abion-pass-100-02	C06-031	C06-031	1	ref	6	preservado	0	A abion-pass-100-02; I357	abion-pass	abion-pass-100	chest	15.000 mesetas — armadilha	abion-pass-1	A13	C5	abion-pass-1-C5	12	1	0	12	0		1	0	0	0	0				match	0	2	2	2	6
+abion-pass-100-03	C06-032	C06-032	1	ref	6	preservado	13	A abion-pass-100-03; E131	abion-pass	abion-pass-100	chest	10.000 mesetas — armadilha	abion-pass-1	C5	F11	abion-pass-1-F11	13	1	0	13	0		1	0	0	0	0				match	5	2	2	2	6
+abion-pass-100-03	C06-033	C06-033	1	ref	6	preservado	0	A abion-pass-100-03; I357	abion-pass	abion-pass-100	chest	10.000 mesetas — armadilha	abion-pass-1	C5	F11	abion-pass-1-F11	13	1	0	13	0		1	0	0	0	0				match	5	2	2	2	6
+abion-pass-100-04	C06-034	C06-034	1	ref	6	preservado	28	A abion-pass-100-04	abion-pass	abion-pass-100	chest	5.000 mesetas	abion-pass-1	F11	N9	abion-pass-1-N9	28	1	0	28	0		1	0	0	0	0				match	2	1	1	1	6
+abion-pass-100-05	C06-035	C06-035	1	ref	6	preservado	42	A abion-pass-100-05; E132	abion-pass	abion-pass-100	exit	Saída para o laboratório de Dr. Mad	abion-pass-1	N9	N1	abion-pass-1-N1	42	1	0	42	0		2	0	0	0	0				match	28	1	1	1	6
+casba-100-01	C07-006	C07-006	1	ref	7	preservado		casba-100-01	casba	casba-100	checkpoint	Preparação — Edgar em Uzo	casba-1	C14	C14	casba-1-C14	0	1	0	0	0	0	0	0	0	0	0				first	0	1	1	1	7
+casba-100-02	C07-007	C07-007	1	ref	7	preservado	13	casba-100-02	casba	casba-100	chest	1.000 mesetas	casba-1	C14	A7	casba-1-A7	13	1	0	13	0		0	1	0	0	0				match	0	1	1	1	7
+casba-100-03	C07-008	C07-008	1	ref	7	preservado	19	casba-100-03	casba	casba-100	stairs	Descer — B2F	casba-1	A7	F9	casba-1-F9	19	1	0	19	0		1	1	0	0	0	casba-2	F9	inferred	match	4	1	1	1	7
+casba-100-04	C07-009	C07-009	1	ref	7	preservado	8	casba-100-04	casba	casba-100	stairs	Descer — B3F	casba-2	F9	C10	casba-2-C10	8	1	0	8	0		2	0	0	0	0	casba-3	C10	inferred	match	0	1	1	1	7
+casba-100-05	C07-010	C07-010	1	ref	7	preservado	26	casba-100-05	casba	casba-100	chest	9.000 mesetas	casba-3	C10	N3	casba-3-N3	26	1	0	26	0		1	0	0	0	0				match	0	1	1	1	7
+casba-100-06	C07-011	C07-011	1	ref	7	preservado	23	casba-100-06	casba	casba-100	chest	5.000 mesetas — Trap	casba-3	N3	J8	casba-3-J8	23	1	0	23	0	23	0	0	0	0	0				match	9	2	2	2	7
+casba-100-06	C07-012	C07-012	1	ref	7	preservado	0	casba-100-06	casba	casba-100	chest	5.000 mesetas — Trap	casba-3	N3	J8	casba-3-J8	23	1	0	23	0	23	0	0	0	0	0				match	9	2	2	2	7
+casba-100-07	C07-013	C07-013	1	ref	7	preservado	30	casba-100-07	casba	casba-100	chest	10.000 mesetas	casba-3	J8	F8	casba-3-F8	30	1	0	30	0	30	0	0	0	0	0				match	18	1	1	1	7
+casba-100-08	C07-014	C07-014	1	ref	7	preservado	26	casba-100-08	casba	casba-100	stairs	Subir — B2F	casba-3	F8	E3	casba-3-E3	26	1	0	26	0		1	0	0	0	0	casba-2	D3	inferred	match	21	1	1	1	7
+casba-100-09	C07-015	C07-015	1	ref	7	preservado	10	casba-100-09	casba	casba-100	chest	5.000 mesetas	casba-2	D3	J7	casba-2-J7	10	1	0	10	0		1	1	0	0	0				match	0	1	1	1	7
+casba-100-10	C07-016	C07-016	1	ref	7	preservado	13	casba-100-10	casba	casba-100	stairs	Subir — B1F	casba-2	J7	I5	casba-2-I5	13	1	0	13	0		1	1	0	0	0	casba-1	H4	inferred	match	8	1	1	1	7
+casba-100-11	C07-017	C07-017	1	ref	7	preservado	11	casba-100-11	casba	casba-100	stairs	Descer — B2F	casba-1	H4	F13	casba-1-F13	11	1	0	11	0		2	0	0	0	0	casba-2	H14	field_confirmed	match	0	1	1	1	7
+casba-100-12	C07-018	C07-018	1	ref	7	preservado	9	casba-100-12	casba	casba-100	stairs	Descer — B3F	casba-2	H14	A12	casba-2-A12	9	1	0	9	0		2	0	0	0	0	casba-3	A12	inferred	match	0	1	1	1	7
+casba-100-13	C07-019	C07-019	1	ref	7	preservado	13	casba-100-13	casba	casba-100	stairs	Subir — B2F	casba-3	A12	C1	casba-3-C1	13	1	0	13	0		2	0	0	0	0	casba-2	B1	inferred	match	0	1	1	1	7
+casba-100-14	C07-020	C07-020	1	ref	7	preservado	11	casba-100-14	casba	casba-100	stairs	Subir — B1F	casba-2	B1	K3	casba-2-K3	11	1	0	11	0		2	0	0	0	0	casba-1	J2	inferred	match	0	1	1	1	7
+casba-100-15	C07-021	C07-021	1	ref	7	preservado	12	casba-100-15	casba	casba-100	exit	Sair em Casba	casba-1	J2	J14	casba-1-J14	12	1	0	12	0		1	0	0	0	0				match	0	1	1	1	7
+casba-100-16	C07-031	C07-031	1	ref	7	preservado		casba-100-16	casba	casba-100	checkpoint	Intervalo narrativo — ativar Wise Dragon	casba-1	C14	C14	casba-1-C14	0	1	0	0	0	0	0	0	0	1	0				discontinuity	0	1	1	1	7
+casba-100-17	C07-032	C07-032	1	ref	7	preservado	24	casba-100-17	casba	casba-100	stairs	Descer — B2F	casba-1	C14	F9	casba-1-F9	24	1	0	24	0		1	0	0	0	0	casba-2	F9	inferred	match	24	1	1	1	7
+casba-100-18	C07-033	C07-033	1	ref	7	preservado	8	casba-100-18	casba	casba-100	stairs	Descer — B3F	casba-2	F9	C10	casba-2-C10	8	1	0	8	0		2	0	0	0	0	casba-3	C10	inferred	match	8	1	1	1	7
+casba-100-19	C07-035	C07-035	1	ref	7	episodio agregado	31	casba-100-19; E78	casba	casba-100	boss	Wise Dragon — ALERTA MISSABLE	casba-3	C10	M1	casba-3-M1	31	1	0	31	0		1	0	0	0	0				match	26	2	1	1	7
+iala-100-01	C07-044	C07-044	1	ref	7	preservado		iala-100-01; E83	iala	iala-100	checkpoint	Preparação — Iala Key	iala-1	N13	N13	iala-1-N13	0	1	0	0	0	0	0	0	0	0	0				first	0	1	1	1	7
+iala-100-02	C07-045	C07-045	1	ref	7	preservado	3	iala-100-02	iala	iala-100	chest	1.000 mesetas	iala-1	N13	L14	iala-1-L14	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	7
+iala-100-03	C07-046	C07-046	1	ref	7	preservado	15	iala-100-03	iala	iala-100	chest	500 mesetas	iala-1	L14	N1	iala-1-N1	15	1	0	15	0		1	0	0	0	0				match	1	1	1	1	7
+iala-100-04	C07-047	C07-047	1	ref	7	preservado	27	iala-100-04	iala	iala-100	chest	Perolimate	iala-1	N1	C3	iala-1-C3	27	1	0	27	0		1	0	0	0	0				match	11	1	1	1	7
+iala-100-05	C07-048	C07-048	1	ref	7	preservado	37	iala-100-05	iala	iala-100	chest	500 mesetas	iala-1	C3	E10	iala-1-E10	37	1	0	37	0	37	0	0	0	0	0				match	11	1	1	1	7
+iala-100-06	C07-049	C07-049	1	ref	7	preservado	8	iala-100-06	iala	iala-100	stairs	Descer — B2F	iala-1	E10	C12	iala-1-C12	8	1	0	8	0		1	0	0	0	0	iala-2	C11	inferred	match	4	1	1	1	7
+iala-100-07	C07-050	C07-050	1	ref	7	preservado	10	iala-100-07	iala	iala-100	chest	2.500 mesetas	iala-2	C11	B10	iala-2-B10	10	1	0	10	0		2	0	0	0	0				match	0	1	1	1	7
+iala-100-08	C07-051	C07-051	1	ref	7	preservado	17	iala-100-08	iala	iala-100	chest	Perolimate	iala-2	B10	K12	iala-2-K12	17	1	0	17	0		2	0	0	0	0				match	7	1	1	1	7
+iala-100-09	C07-052	C07-052	1	ref	7	preservado	14	iala-100-09	iala	iala-100	chest	Long Mace — Trap	iala-2	K12	D9	iala-2-D9	14	1	0	14	0		1	0	0	0	0				match	8	2	2	2	7
+iala-100-09	C07-053	C07-053	1	ref	7	preservado	0	iala-100-09	iala	iala-100	chest	Long Mace — Trap	iala-2	K12	D9	iala-2-D9	14	1	0	14	0		1	0	0	0	0				match	8	2	2	2	7
+iala-100-10	C07-054	C07-054	1	ref	7	preservado	0	iala-100-10; E85	iala	iala-100	walk	Aproximar do alçapão J1	iala-2	D9	K1		23	1	0	23	0		1	0	0	0	0				match	4	2	2	2	7
+iala-100-10	C07-055	C07-055	1	ref	7	preservado	23	iala-100-10	iala	iala-100	walk	Aproximar do alçapão J1	iala-2	D9	K1		23	1	0	23	0		1	0	0	0	0				match	4	2	2	2	7
+iala-100-11	C07-056	C07-056	1	ref	7	preservado	2	iala-100-11	iala	iala-100	chest	10.000 mesetas — Trap	iala-2	K1	I1	iala-2-I1	2	0	2				0	0	1	0	0				match	0	2	2	2	7
+iala-100-11	C07-057	C07-057	1	ref	7	preservado	0	iala-100-11	iala	iala-100	chest	10.000 mesetas — Trap	iala-2	K1	I1	iala-2-I1	2	0	2				0	0	1	0	0				match	0	2	2	2	7
+iala-100-12	C07-058	C07-058	1	ref	7	preservado	0	iala-100-12; E85	iala	iala-100	walk	Retorno protegido — J1	iala-2	I1	K1		2	0	2				0	0	1	0	0				match	2	2	2	2	7
+iala-100-12	C07-059	C07-059	1	ref	7	preservado	2	iala-100-12	iala	iala-100	walk	Retorno protegido — J1	iala-2	I1	K1		2	0	2				0	0	1	0	0				match	2	2	2	2	7
+iala-100-13	C07-060	C07-060	1	ref	7	preservado	11	iala-100-13	iala	iala-100	chest	3.000 mesetas	iala-2	K1	N1	iala-2-N1	11	1	0	11	0	11	0	0	0	0	0				match	5	1	1	1	7
+iala-100-14	C07-061	C07-061	1	ref	7	preservado	10	iala-100-14	iala	iala-100	stairs	Descer — B3F	iala-2	N1	N11	iala-2-N11	10	1	0	10	0		1	0	0	0	0	iala-3	M11	inferred	match	4	1	1	1	7
+iala-100-15	C07-062	C07-062	1	ref	7	preservado	24	iala-100-15	iala	iala-100	chest	10.000 mesetas	iala-3	M11	K7	iala-3-K7	24	1	0	24	0		3	0	0	0	0				match	0	1	1	1	7
+iala-100-16	C07-063	C07-063	1	ref	7	preservado	10	iala-100-16	iala	iala-100	chest	5.000 mesetas	iala-3	K7	M5	iala-3-M5	10	1	0	10	0		1	0	0	0	0				match	3	1	1	1	7
+iala-100-17	C07-064	C07-064	1	ref	7	preservado	21	iala-100-17	iala	iala-100	chest	2.500 mesetas	iala-3	M5	A8	iala-3-A8	21	1	0	21	0		1	0	0	0	0				match	12	1	1	1	7
+iala-100-18	C07-065	C07-065	1	ref	7	preservado	8	iala-100-18	iala	iala-100	stairs	Descer — B4F	iala-3	A8	C14	iala-3-C14	8	1	0	8	0		2	0	0	0	0	iala-4	D14	inferred	match	3	1	1	1	7
+iala-100-19	C07-066	C07-066	1	ref	7	preservado	13	iala-100-19	iala	iala-100	chest	5.000 mesetas — baú com armadilha	iala-4	D14	A14	iala-4-A14	13	1	0	13	0		2	0	0	0	0				match	0	2	2	2	7
+iala-100-19	C07-067	C07-067	1	ref	7	preservado	0	iala-100-19	iala	iala-100	chest	5.000 mesetas — baú com armadilha	iala-4	D14	A14	iala-4-A14	13	1	0	13	0		2	0	0	0	0				match	0	2	2	2	7
+iala-100-20	C07-068	C07-068	1	ref	7	preservado	32	iala-100-20	iala	iala-100	chest	Search Light	iala-4	A14	L9	iala-4-L9	32	1	0	32	0		2	0	0	0	0				match	8	1	1	1	7
+iala-100-21	C07-069	C07-069	1	ref	7	preservado	11	iala-100-21	iala	iala-100	chest	Roginine	iala-4	L9	O1	iala-4-O1	11	1	0	11	0	11	0	0	0	0	0				match	4	1	1	1	7
+iala-100-22	C07-070	C07-070	1	ref	7	preservado	21	iala-100-22	iala	iala-100	chest	Perolimate	iala-4	O1	M10	iala-4-M10	21	1	0	21	0		1	0	0	0	0				match	19	1	1	1	7
+iala-100-23	C07-072	C07-072	1	ref	7	episodio agregado	14	iala-100-23; E87-88	iala	iala-100	boss	Bone Golem — Iron Claw	iala-4	M10	H13	iala-4-H13	14	1	0	14	0	14	0	0	0	0	0				match	5	2	1	1	7
+drasgow-100-02	C08-014	C08-014	1	ref	8	preservado	11	drasgow-100-02	drasgow	drasgow-100	chest	5.000 mesetas	drasgow-1	A14	C5	drasgow-1-C5	11	1	0	11	0	11	0	0	0	0	0				match	0	1	1	1	8
+drasgow-100-03	C08-015	C08-015	1	ref	8	preservado	18	drasgow-100-03	drasgow	drasgow-100	chest	20.000 mesetas	drasgow-1	C5	J4	drasgow-1-J4	18	1	0	18	0	18	0	0	0	0	0				match	2	1	1	1	8
+drasgow-100-04	C08-016	C08-016	1	ref	8	preservado	9	drasgow-100-04	drasgow	drasgow-100	npc	Gasman — Gas Masks	drasgow-1	J4	N3	drasgow-1-N3	9	1	0	9	0		1	0	0	0	0				match	1	1	1	1	8
+tajim-100-02	C09-008	C09-008	1	ref	9	preservado	9	tajim-100-02	tajim	tajim-100	chest	Roginine	tajim-1	I14	N14	tajim-1-N14	9	1	0	9	0	9	0	0	0	0	0				match	0	1	1	1	9
+tajim-100-03	C09-009	C09-009	1	ref	9	preservado	23	tajim-100-03	tajim	tajim-100	chest	Frozhe Crystal	tajim-1	N14	N1	tajim-1-N1	23	1	0	23	0		1	0	0	0	0				match	5	1	1	1	9
+tajim-100-04	C09-010	C09-010	1	ref	9	preservado	21	tajim-100-04	tajim	tajim-100	chest	Perolimate	tajim-1	N1	A1	tajim-1-A1	21	1	0	21	0	21	0	0	0	0	0				match	5	1	1	1	9
+tajim-100-05	C09-011	C09-011	1	ref	9	preservado	24	tajim-100-05	tajim	tajim-100	chest	Heal Crystal	tajim-1	A1	G5	tajim-1-G5	24	1	0	24	0		1	1	0	0	0				match	5	1	1	1	9
+tajim-100-06	C09-012	C09-012	1	ref	9	preservado	12	tajim-100-06	tajim	tajim-100	stairs	Escada — B2F	tajim-1	G5	F12	tajim-1-F12	12	1	0	12	0		2	1	0	0	0	tajim-2	F12	inferred	match	8	1	1	1	9
+tajim-100-07	C09-013	C09-013	1	ref	9	preservado	13	tajim-100-07	tajim	tajim-100	chest	Roginine	tajim-2	F12	A12	tajim-2-A12	13	1	0	13	0		1	0	0	0	0				match	0	1	1	1	9
+tajim-100-08	C09-014	C09-014	1	ref	9	preservado	17	tajim-100-08	tajim	tajim-100	chest	Searchlight	tajim-2	A12	I7	tajim-2-I7	17	1	0	17	0	17	0	0	0	0	0				match	5	1	1	1	9
+tajim-100-09	C09-015	C09-015	1	ref	9	preservado		tajim-100-09	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-2	I7	A9	tajim-2-A9	14	1	0	14	0	14	0	0	0	0	0				match	3	2	2	2	9
+tajim-100-09	C09-016	C09-016	1	ref	9	preservado	14	tajim-100-09	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-2	I7	A9	tajim-2-A9	14	1	0	14	0	14	0	0	0	0	0				match	3	2	2	2	9
+tajim-100-10	C09-017	C09-017	1	ref	9	preservado	35	tajim-100-10	tajim	tajim-100	stairs	Escada — B3F	tajim-2	A9	L11	tajim-2-L11	35	1	0	35	0		1	0	0	0	0	tajim-3	L11	inferred	match	6	1	1	1	9
+tajim-100-11	C09-018	C09-018	1	ref	9	preservado		tajim-100-11	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-3	L11	N14	tajim-3-N14	9	1	0	9	0		1	0	0	0	0				match	0	2	2	2	9
+tajim-100-11	C09-019	C09-019	1	ref	9	preservado	9	tajim-100-11	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-3	L11	N14	tajim-3-N14	9	1	0	9	0		1	0	0	0	0				match	0	2	2	2	9
+tajim-100-12	C09-020	C09-020	1	ref	9	preservado	26	tajim-100-12	tajim	tajim-100	chest	5.000 mesetas	tajim-3	N14	A1	tajim-3-A1	26	1	0	26	0	26	0	0	0	0	0				match	7	1	1	1	9
+tajim-100-13	C09-021	C09-021	1	ref	9	preservado	18	tajim-100-13	tajim	tajim-100	chest	1.000 mesetas	tajim-3	A1	A9	tajim-3-A9	18	1	0	18	0	18	0	0	0	0	0				match	13	1	1	1	9
+tajim-100-14	C09-022	C09-022	1	ref	9	preservado		tajim-100-14	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-3	A9	C14	tajim-3-C14	7	1	0	7	0		0	1	0	0	0				match	2	2	2	2	9
+tajim-100-14	C09-023	C09-023	1	ref	9	preservado	7	tajim-100-14	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-3	A9	C14	tajim-3-C14	7	1	0	7	0		0	1	0	0	0				match	2	2	2	2	9
+tajim-100-15	C09-024	C09-024	1	ref	9	preservado	13	tajim-100-15	tajim	tajim-100	chest	Crystal Rod	tajim-3	C14	J14	tajim-3-J14	13	1	0	13	0	13	0	0	0	0	0				match	3	1	1	1	9
+tajim-100-16	C09-025	C09-025	1	ref	9	preservado		tajim-100-16	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-3	J14	N6	tajim-3-N6	26	1	0	26	0		0	1	0	0	0				match	18	2	2	2	9
+tajim-100-16	C09-026	C09-026	1	ref	9	preservado	26	tajim-100-16	tajim	tajim-100	chest	1.000 mesetas — Trap	tajim-3	J14	N6	tajim-3-N6	26	1	0	26	0		0	1	0	0	0				match	18	2	2	2	9
+tajim-100-18	C09-028	C09-028	1	ref	9	inicio preservado	13	tajim-100-18; parte 6, 29–35	tajim	tajim-100	boss	Majim — The Sapling Outgrows the Tree	tajim-3	N6	E2	tajim-3-E2	13	1	0	13	0		2	0	0	0	0				match	3	1	1	1	9
+abion-100-01	C09-043	C09-043	1	ref	9	preservado	17	abion-100-01	abion-tower	abion-tower-100	chest	1.000 mesetas	abion-tower-1	F14	I10	abion-tower-1-I10	17	1	0	17	0		2	0	0	0	0				first	0	1	1	1	9
+abion-100-02	C09-044	C09-044	1	ref	9	preservado	41	abion-100-02	abion-tower	abion-tower-100	stairs	Escada A	abion-tower-1	I10	C3		41	1	0	41	0		3	0	0	0	0	abion-tower-2	C4		match	10	1	1	1	9
+abion-100-03	C09-045	C09-045	1	ref	9	preservado	5	abion-100-03	abion-tower	abion-tower-100	chest	500 mesetas (possível armadilha)	abion-tower-2	C4	E1	abion-tower-2-E1	5	1	0	5	0		1	0	0	0	0				match	0	1	1	1	9
+abion-100-04	C09-046	C09-046	1	ref	9	preservado	8	abion-100-04	abion-tower	abion-tower-100	stairs	Escada para 3F	abion-tower-2	E1	A5		8	1	0	8	0		1	0	0	0	0	abion-tower-3	A5		match	3	1	1	1	9
+abion-100-05	C09-047	C09-047	1	ref	9	preservado	36	abion-100-05	abion-tower	abion-tower-100	chest	1 meseta (possível armadilha)	abion-tower-3	A5	E3	abion-tower-3-E3	36	1	0	36	0		1	0	0	0	0				match	0	1	1	1	9
+abion-100-06	C09-048	C09-048	1	ref	9	preservado	10	abion-100-06	abion-tower	abion-tower-100	stairs	Escada para 4F	abion-tower-3	E3	G3		10	1	0	10	0		1	0	0	0	0	abion-tower-4	G3		match	2	1	1	1	9
+abion-100-07	C09-049	C09-049	1	ref	9	preservado	14	abion-100-07	abion-tower	abion-tower-100	chest	Roginine	abion-tower-4	G3	C3	abion-tower-4-C3	14	1	0	14	0		1	0	0	0	0				match	0	1	1	1	9
+abion-100-08	C09-050	C09-050	1	ref	9	preservado	22	abion-100-08	abion-tower	abion-tower-100	chest	Roginine	abion-tower-4	C3	A5	abion-tower-4-A5	22	1	0	10	12	10	0	0	0	0	0				match	7	1	1	1	9
+abion-100-09	C09-051	C09-051	1	ref	9	preservado	22	abion-100-09	abion-tower	abion-tower-100	stairs	Escada para 3F	abion-tower-4	A5	G3		22	1	0	14	8		1	0	0	0	0	abion-tower-3	G3		match	22	1	1	1	9
+abion-100-10	C09-052	C09-052	1	ref	9	preservado	19	abion-100-10	abion-tower	abion-tower-100	chest	1.000 mesetas	abion-tower-3	G3	D7	abion-tower-3-D7	19	1	0	19	0		1	0	0	0	0				match	18	1	1	1	9
+abion-100-11	C09-053	C09-053	1	ref	9	preservado	4	abion-100-11	abion-tower	abion-tower-100	chest	Roginine	abion-tower-3	D7	C10	abion-tower-3-C10	4	1	0	4	0	4	0	0	0	0	0				match	3	1	1	1	9
+abion-100-12	C09-054	C09-054	1	ref	9	preservado	14	abion-100-12	abion-tower	abion-tower-100	chest	1.000 mesetas	abion-tower-3	C10	C12	abion-tower-3-C12	14	1	0	14	0	14	0	0	0	0	0				match	12	1	1	1	9
+abion-100-13	C09-055	C09-055	1	ref	9	preservado	13	abion-100-13	abion-tower	abion-tower-100	stairs	Escada para 2F	abion-tower-3	C12	A5		13	1	0	13	0		1	0	0	0	0	abion-tower-2	A5		match	13	1	1	1	9
+abion-100-14	C09-056	C09-056	1	ref	9	preservado	7	abion-100-14	abion-tower	abion-tower-100	stairs	Escada para 1F (pareamento pendente)	abion-tower-2	A5	C4		7	1	0	7	0		2	0	0	0	0	abion-tower-1	C3		match	7	1	1	1	9
+abion-100-15	C09-057	C09-057	1	ref	9	preservado	31	abion-100-15	abion-tower	abion-tower-100	stairs	Escada C	abion-tower-1	C3	K6		31	1	0	31	0		4	0	0	0	0	abion-tower-2	J6		match	20	1	1	1	9
+abion-100-16	C09-058	C09-058	1	ref	9	preservado	19	abion-100-16	abion-tower	abion-tower-100	stairs	Escada para 3F	abion-tower-2	J6	G6		19	1	0	19	0		2	0	0	0	0	abion-tower-3	H5		match	0	1	1	1	9
+abion-100-17	C09-059	C09-059	1	ref	9	preservado	17	abion-100-17	abion-tower	abion-tower-100	chest	1.000 mesetas	abion-tower-3	H5	I11	abion-tower-3-I11	17	1	0	17	0		1	0	0	0	0				match	0	1	1	1	9
+abion-100-18	C09-060	C09-060	1	ref	9	preservado	25	abion-100-18	abion-tower	abion-tower-100	chest	500 mesetas (possível armadilha)	abion-tower-3	I11	J1	abion-tower-3-J1	25	1	0	25	0	25	0	0	0	0	0				match	7	1	1	1	9
+abion-100-19	C09-061	C09-061	1	ref	9	preservado	8	abion-100-19	abion-tower	abion-tower-100	stairs	Escada para 4F	abion-tower-3	J1	L3		8	1	0	8	0		1	0	0	0	0	abion-tower-4	L3		match	6	1	1	1	9
+abion-100-20	C09-062	C09-062	1	ref	9	preservado	30	abion-100-20	abion-tower	abion-tower-100	chest	1.000 mesetas	abion-tower-4	L3	N1	abion-tower-4-N1	30	1	0	30	0		1	0	0	0	0				match	0	1	1	1	9
+abion-100-21	C09-063	C09-063	1	ref	9	preservado	14	abion-100-21	abion-tower	abion-tower-100	chest	2.000 mesetas	abion-tower-4	N1	K12	abion-tower-4-K12	14	1	0	14	0	14	0	0	0	0	0				match	13	1	1	1	9
+abion-100-22	C09-064	C09-064	1	ref	9	preservado	7	abion-100-22	abion-tower	abion-tower-100	stairs	Escada para 5F	abion-tower-4	K12	E11		7	1	0	7	0	9	1	0	0	0	0	abion-tower-5	E11		match	3	1	1	1	9
+abion-100-23	C09-065	C09-065	1	ref	9	preservado	52	abion-100-23	abion-tower	abion-tower-100	chest	3.000 mesetas	abion-tower-5	E11	B14	abion-tower-5-B14	52	1	0	52	0		3	0	0	0	0				match	0	1	1	1	9
+medusa-100-03	C09-074	C09-074	1	ref	9	preservado	19	medusa-100-03	medusa-temple	medusa-100	stairs	Escada para B1F	medusa-temple-1f	E14	M13	medusa-temple-1f-M13	19	1	0	19	0		1	0	0	0	0	medusa-temple-b1f	M11	inferred	match	11	1	1	1	9
+medusa-100-04	C09-075	C09-075	1	ref	9	preservado	15	medusa-100-04	medusa-temple	medusa-100	chest	Searchlight	medusa-temple-b1f	M11	H13	medusa-temple-b1f-H13	15	1	0	15	0		3	0	0	0	0				match	0	1	1	1	9
+medusa-100-05	C09-076	C09-076	1	ref	9	preservado	21	medusa-100-05	medusa-temple	medusa-100	chest	500 mesetas	medusa-temple-b1f	H13	L8	medusa-temple-b1f-L8	21	1	0	21	0		2	0	0	0	0				match	4	1	1	1	9
+medusa-100-06	C09-077	C09-077	1	ref	9	preservado	3	medusa-100-06	medusa-temple	medusa-100	chest	1.000 mesetas	medusa-temple-b1f	L8	O8	medusa-temple-b1f-O8	3	1	0	3	0	3	0	0	0	0	0				match	1	1	1	1	9
+medusa-100-07	C09-078	C09-078	1	ref	9	preservado	16	medusa-100-07	medusa-temple	medusa-100	chest	1.000 mesetas	medusa-temple-b1f	O8	F5	medusa-temple-b1f-F5	16	1	0	16	0		1	0	0	0	0				match	10	1	1	1	9
+medusa-100-08	C09-079	C09-079	1	ref	9	preservado	2	medusa-100-08	medusa-temple	medusa-100	chest	Escaper	medusa-temple-b1f	F5	H5	medusa-temple-b1f-H5	2	1	0	2	0	2	0	0	0	0	0				match	1	1	1	1	9
+medusa-100-09	C09-080	C09-080	1	ref	9	preservado	19	medusa-100-09	medusa-temple	medusa-100	chest	Roginine	medusa-temple-b1f	H5	A13	medusa-temple-b1f-A13	19	1	0	19	0		1	0	0	0	0				match	3	1	1	1	9
+medusa-100-10	C09-081	C09-081	1	ref	9	preservado	26	medusa-100-10	medusa-temple	medusa-100	stairs	Escada para 1F	medusa-temple-b1f	A13	M11	medusa-temple-b1f-M11	26	1	0	26	0		3	0	0	0	0	medusa-temple-1f	M13	inferred	match	17	1	1	1	9
+medusa-100-11	C09-082	C09-082	1	ref	9	preservado	27	medusa-100-11	medusa-temple	medusa-100	chest	Perolimate	medusa-temple-1f	M13	B1	medusa-temple-1f-B1	27	1	0	27	0		1	0	0	0	0				match	14	1	1	1	9
+medusa-100-12	C09-083	C09-083	1	ref	9	preservado	14	medusa-100-12	medusa-temple	medusa-100	stairs	Escada para 2F	medusa-temple-1f	B1	E2	medusa-temple-1f-E2	14	1	0	14	0		1	0	0	0	0	medusa-temple-2f	E3	inferred	match	7	1	1	1	9
+medusa-100-13	C09-084	C09-084	1	ref	9	preservado	16	medusa-100-13	medusa-temple	medusa-100	chest	1.000 mesetas	medusa-temple-2f	E3	O5	medusa-temple-2f-O5	16	1	0	16	0		1	0	0	0	0				match	0	1	1	1	9
+medusa-100-14	C09-085	C09-085	1	ref	9	preservado	27	medusa-100-14	medusa-temple	medusa-100	chest	Roginine	medusa-temple-2f	O5	A10	medusa-temple-2f-A10	27	1	0	27	0		1	0	0	0	0				match	14	1	1	1	9
+medusa-100-15	C09-086	C09-086	1	ref	9	preservado	6	medusa-100-15	medusa-temple	medusa-100	stairs	Escada para 3F	medusa-temple-2f	A10	A4	medusa-temple-2f-A4	6	1	0	6	0		2	0	0	0	0	medusa-temple-3f	A5	inferred	match	4	1	1	1	9
+medusa-100-16	C09-087	C09-087	1	ref	9	preservado	10	medusa-100-16	medusa-temple	medusa-100	chest	3.000 mesetas	medusa-temple-3f	A5	E5	medusa-temple-3f-E5	10	1	0	10	0		1	0	0	0	0				match	0	1	1	1	9
+medusa-100-17	C09-088	C09-088	1	ref	9	preservado	10	medusa-100-17	medusa-temple	medusa-100	stairs	Escada para 2F	medusa-temple-3f	E5	A5	medusa-temple-3f-A5	10	1	0	10	0		1	0	0	0	0	medusa-temple-2f	A4	inferred	match	10	1	1	1	9
+medusa-100-18	C09-089	C09-089	1	ref	9	preservado	13	medusa-100-18	medusa-temple	medusa-100	stairs	Escada para 1F	medusa-temple-2f	A4	E3	medusa-temple-2f-E3	13	1	0	13	0		2	0	0	0	0	medusa-temple-1f	E2	inferred	match	13	1	1	1	9
+medusa-100-19	C09-090	C09-090	1	ref	9	preservado		medusa-100-19	medusa-temple	medusa-100	chest	10 mesetas — Trap	medusa-temple-1f	E2	M1	medusa-temple-1f-M1	31	1	0	31	0		1	0	0	0	0				match	11	2	2	2	9
+medusa-100-19	C09-091	C09-091	1	ref	9	preservado	31	medusa-100-19	medusa-temple	medusa-100	chest	10 mesetas — Trap	medusa-temple-1f	E2	M1	medusa-temple-1f-M1	31	1	0	31	0		1	0	0	0	0				match	11	2	2	2	9
+medusa-100-20	C09-092	C09-092	1	ref	9	preservado	4	medusa-100-20	medusa-temple	medusa-100	stairs	Escada para 2F	medusa-temple-1f	M1	M5	medusa-temple-1f-M5	4	1	0	4	0		1	0	0	0	0	medusa-temple-2f	L4	inferred	match	2	1	1	1	9
+medusa-100-21	C09-093	C09-093	1	ref	9	preservado	15	medusa-100-21	medusa-temple	medusa-100	chest	500 mesetas	medusa-temple-2f	L4	C10	medusa-temple-2f-C10	15	1	0	15	0		2	0	0	0	0				match	0	1	1	1	9
+medusa-100-22	C09-094	C09-094	1	ref	9	preservado	16	medusa-100-22	medusa-temple	medusa-100	chest	1.000 mesetas	medusa-temple-2f	C10	L13	medusa-temple-2f-L13	16	1	0	16	0		1	0	0	0	0				match	8	1	1	1	9
+medusa-100-23	C09-095	C09-095	1	ref	9	preservado	10	medusa-100-23	medusa-temple	medusa-100	stairs	Escada para 3F	medusa-temple-2f	L13	C12	medusa-temple-2f-C12	10	1	0	10	0		2	0	0	0	0	medusa-temple-3f	C12	inferred	match	3	1	1	1	9
+medusa-100-24	C09-096	C09-096	1	ref	9	preservado	45	medusa-100-24	medusa-temple	medusa-100	chest	3.000 mesetas	medusa-temple-3f	C12	C9	medusa-temple-3f-C9	45	1	0	45	0		2	0	0	0	0				match	0	1	1	1	9
+medusa-100-25	C09-097	C09-097	1	ref	9	preservado	25	medusa-100-25	medusa-temple	medusa-100	chest	2.000 mesetas (posição provável)	medusa-temple-3f	C9	I2	medusa-temple-3f-I2	25	1	0	25	0		1	0	0	0	0				match	24	1	1	1	9
+medusa-100-26	C09-098	C09-098	1	ref	9	preservado	28	medusa-100-26	medusa-temple	medusa-100	stairs	Escada para 4F	medusa-temple-3f	I2	I6	medusa-temple-3f-I6	28	1	0	28	0		3	0	0	0	0	medusa-temple-4f	I5	inferred	match	21	1	1	1	9
+medusa-100-27	C09-099	C09-099	1	ref	9	preservado	12	medusa-100-27	medusa-temple	medusa-100	chest	Roginine	medusa-temple-4f	I5	L10	medusa-temple-4f-L10	12	1	0	12	0		2	0	0	0	0				match	0	1	1	1	9
+medusa-100-28	C09-100	C09-100	1	ref	9	preservado	33	medusa-100-28	medusa-temple	medusa-100	chest	10.000 mesetas	medusa-temple-4f	L10	H7	medusa-temple-4f-H7	33	1	0	33	0		2	0	0	0	0				match	10	1	1	1	9
+medusa-100-29	C09-101	C09-101	1	ref	9	preservado	9	medusa-100-29	medusa-temple	medusa-100	chest	5.000 mesetas	medusa-temple-4f	H7	E5	medusa-temple-4f-E5	9	1	0	9	0		1	0	0	0	0				match	1	1	1	1	9
+medusa-100-30	C09-102	C09-102	1	ref	9	preservado	6	medusa-100-30	medusa-temple	medusa-100	stairs	Escada para 5F	medusa-temple-4f	E5	C5	medusa-temple-4f-C5	6	1	0	6	0		1	0	0	0	0	medusa-temple-5f	C4	inferred	match	2	1	1	1	9
+medusa-100-31	C09-103	C09-103	1	ref	9	preservado	18	medusa-100-31	medusa-temple	medusa-100	chest	10 mesetas (previstas) — Trap: combate	medusa-temple-5f	C4	E4	medusa-temple-5f-E4	18	1	0	18	0		2	0	0	0	0				match	0	1	1	1	9
+medusa-100-32	C09-104	C09-104	1	ref	9	preservado	9	medusa-100-32	medusa-temple	medusa-100	stairs	Escada para 6F	medusa-temple-5f	E4	A3	medusa-temple-5f-A3	9	1	0	9	0		3	0	0	0	0	medusa-temple-6f	A3	inferred	match	3	1	1	1	9
+medusa-100-33	C09-105	C09-105	1	ref	9	preservado	7	medusa-100-33	medusa-temple	medusa-100	chest	Perolimate	medusa-temple-6f	A3	D5	medusa-temple-6f-D5	7	1	0	7	0		1	0	0	0	0				match	0	1	1	1	9
+medusa-100-34	C09-106	C09-106	1	ref	9	preservado	12	medusa-100-34	medusa-temple	medusa-100	stairs	Escada para 7F	medusa-temple-6f	D5	D1	medusa-temple-6f-D1	12	1	0	12	0		1	0	0	0	0	medusa-temple-7f	D1	inferred	match	1	1	1	1	9
+medusa-100-35	C09-107	C09-107	1	ref	9	preservado	6	medusa-100-35	medusa-temple	medusa-100	chest	10 mesetas	medusa-temple-7f	D1	A4	medusa-temple-7f-A4	6	1	0	6	0		2	0	0	0	0				match	0	1	1	1	9
+medusa-100-36	C09-108	C09-108	1	ref	9	preservado	6	medusa-100-36	medusa-temple	medusa-100	stairs	Escada para 6F	medusa-temple-7f	A4	D1	medusa-temple-7f-D1	6	1	0	6	0		2	0	0	0	0	medusa-temple-6f	D1	inferred	match	6	1	1	1	9
+medusa-100-37	C09-109	C09-109	1	ref	9	preservado	8	medusa-100-37	medusa-temple	medusa-100	stairs	Escada para 7F	medusa-temple-6f	D1	E4	medusa-temple-6f-E4	8	1	0	8	0		2	0	0	0	0	medusa-temple-7f	E4	inferred	match	6	1	1	1	9
+medusa-100-39	C09-110	C09-110	1	ref	9	inicio preservado	7	medusa-100-39; parte 7, 36–42	medusa-temple	medusa-100	boss	Medusa / Laconian Axe	medusa-temple-7f	E4	F6	medusa-temple-7f-F6	7	1	0	7	0		2	0	0	0	0				match	0	1	1	1	9
+skure-100-02	C10-003	C10-003	1	ref	10	preservado	7	skure-100-02	skure	skure-100	checkpoint	Localizar parede falsa	skure-1	I13	I6		7	1	0	7	0	7	0	0	0	0	0				match	0	1	1	1	10
+skure-100-03	C10-004	C10-004	1	ref	10	preservado	7	skure-100-03	skure	skure-100	chest	20.000 mesetas — baú secreto	skure-1	I6	K1	skure-1-K1	7	1	0	7	0		0	1	0	0	0				match	0	1	1	1	10
+skure-100-04	C10-005	C10-005	1	ref	10	preservado	14	skure-100-04	skure	skure-100	exit	Retorno à cidade	skure-1	K1	I13	skure-1-I13	14	1	0	14	0		0	1	0	0	0				match	14	1	1	1	10
+caucus-100-02	C10-010	C10-010	1	ref	10	preservado	20	caucus-100-02	caucus	caucus-100	checkpoint	Parede falsa em C8	caucus-1	A14	C8		20	1	0	20	0	20	0	0	0	0	0				match	0	1	1	1	10
+caucus-100-03	C10-011	C10-011	1	ref	10	preservado	11	caucus-100-03	caucus	caucus-100	chest	Vulcan Ring — Odin	caucus-1	C8	L10	caucus-1-L10	11	1	0	11	0		0	1	0	0	0				match	0	1	1	1	10
+caucus-100-04	C10-012	C10-012	1	ref	10	preservado	19	caucus-100-04	caucus	caucus-100	chest	5.000 mesetas	caucus-1	L10	A6	caucus-1-A6	19	1	0	19	0		0	1	0	0	0				match	11	1	1	1	10
+caucus-100-05	C10-013	C10-013	1	ref	10	preservado	5	caucus-100-05	caucus	caucus-100	exit	Saída rumo a Tino Pass	caucus-1	A6	A1	caucus-1-A1	5	1	0	5	0	5	0	0	0	0	0				match	2	1	1	1	10
+tino-100-02	C10-016	C10-016	1	ref	10	preservado	12	tino-100-02	tino	tino-100	chest	5.000 mesetas	tino-1	A13	A1	tino-1-A1	12	1	0	12	0	12	0	0	0	0	0				match	0	1	1	1	10
+tino-100-03	C10-017	C10-017	1	ref	10	preservado	12	tino-100-03	tino	tino-100	checkpoint	Parede secreta em D10	tino-1	A1	D10		12	1	0	12	0	12	0	0	0	0	0				match	9	1	1	1	10
+tino-100-04	C10-018	C10-018	1	ref	10	preservado	8	tino-100-04	tino	tino-100	chest	Europa’s Earrings — Alis	tino-1	D10	I13	tino-1-I13	8	1	0	8	0		0	1	0	0	0				match	0	1	1	1	10
+tino-100-05	C10-019	C10-019	1	ref	10	preservado	16	tino-100-05	tino	tino-100	exit	Saída rumo a Troia Pass	tino-1	I13	H6	tino-1-H6	16	1	0	16	0		0	1	0	0	0				match	8	1	1	1	10
+troia-100-01	C10-022	C10-022	1	ref	10	preservado	2	troia-100-01	troia	troia-100	checkpoint	Bifurcação — parede secreta	troia-1	C12	C10		2	1	0	2	0	2	0	0	0	0	0				first	0	1	1	1	10
+troia-100-02	C10-023	C10-023	1	ref	10	preservado	13	troia-100-02	troia	troia-100	chest	Helen’s Necklace — Myau	troia-1	C10	C1	troia-1-C1	13	1	0	13	0		0	1	0	0	0				match	0	1	1	1	10
+troia-100-03	C10-024	C10-024	1	ref	10	preservado	23	troia-100-03	troia	troia-100	exit	Saída rumo a Raquel Pass	troia-1	C1	A2	troia-1-A2	23	1	0	23	0		0	1	0	0	0				match	13	1	1	1	10
+raquel-100-01	C10-027	C10-027	1	ref	10	preservado	23	raquel-100-01	raquel	raquel-100	chest	5.000 mesetas — baú nº 3	raquel-1	M14	I7	raquel-1-I7	23	1	0	23	0	23	0	0	0	0	0				first	0	1	1	1	10
+raquel-100-02	C10-028	C10-028	1	ref	10	preservado	30	raquel-100-02	raquel	raquel-100	chest	5.000 mesetas — baú nº 4	raquel-1	I7	E13	raquel-1-E13	30	1	0	30	0	30	0	0	0	0	0				match	18	1	1	1	10
+raquel-100-03	C10-029	C10-029	1	ref	10	preservado	20	raquel-100-03	raquel	raquel-100	chest	Lucia’s Mirror — Lutz (baú nº 2)	raquel-1	E13	G7	raquel-1-G7	20	1	0	20	0		0	1	0	0	0				match	4	1	1	1	10
+raquel-100-04	C10-030	C10-030	1	ref	10	preservado	11	raquel-100-04	raquel	raquel-100	chest	5.000 mesetas — baú nº 1	raquel-1	G7	B1	raquel-1-B1	11	1	0	11	0		0	1	0	0	0				match	8	1	1	1	10
+raquel-100-05	C10-031	C10-031	1	ref	10	preservado	10	raquel-100-05	raquel	raquel-100	exit	Saída rumo a Aukbar Pass	raquel-1	B1	A2	raquel-1-A2	10	1	0	10	0	10	0	0	0	0	0				match	5	1	1	1	10
+aukbar-100-01	C10-034	C10-034	1	ref	10	preservado	27	aukbar-100-01	aukbar	aukbar-100	chest	10.000 mesetas	aukbar-1	C7	F1	aukbar-1-F1	27	1	0	27	0	27	0	0	0	0	0				first	0	1	1	1	10
+aukbar-100-02	C10-035	C10-035	1	ref	10	preservado	14	aukbar-100-02	aukbar	aukbar-100	exit	Saída — vila de Aukbar	aukbar-1	F1	I12	aukbar-1-I12	14	1	0	14	0	14	0	0	0	0	0				match	0	1	1	1	10
+guaran-100-01	C10-042	C10-042	1	ref	10	preservado	16	guaran-100-01	guaran	guaran-100	chest	10.000 mesetas	guaran-1f	A15	C1	guaran-1f-C1	16	1	0	16	0		1	0	0	0	0				first	0	1	1	1	10
+guaran-100-02	C10-043	C10-043	1	ref	10	preservado	10	guaran-100-02	guaran	guaran-100	chest	Ripper	guaran-1f	C1	G3	guaran-1f-G3	10	1	0	10	0	10	0	0	0	0	0				match	2	1	1	1	10
+guaran-100-03	C10-044	C10-044	1	ref	10	preservado	6	guaran-100-03	guaran	guaran-100	chest	5.000 mesetas	guaran-1f	G3	I3	guaran-1f-I3	6	1	0	6	0	6	0	0	0	0	0				match	2	1	1	1	10
+guaran-100-04	C10-045	C10-045	1	ref	10	preservado	17	guaran-100-04	guaran	guaran-100	stairs	Escada para B1F	guaran-1f	I3	G6	guaran-1f-G6	17	1	0	17	0		1	0	0	0	0	guaran-b1f	G4	inferred	match	2	1	1	1	10
+guaran-100-05	C10-046	C10-046	1	ref	10	preservado	6	guaran-100-05	guaran	guaran-100	chest	10.000 mesetas	guaran-b1f	G4	D1	guaran-b1f-D1	6	1	0	6	0		1	0	0	0	0				match	0	1	1	1	10
+guaran-100-06	C10-047	C10-047	1	ref	10	preservado	6	guaran-100-06	guaran	guaran-100	stairs	Escada para 1F	guaran-b1f	D1	G4	guaran-b1f-G4	6	1	0	6	0		1	0	0	0	0	guaran-1f	G6	inferred	match	6	1	1	1	10
+guaran-100-07	C10-048	C10-048	1	ref	10	preservado	19	guaran-100-07	guaran	guaran-100	stairs	Escada para B1F	guaran-1f	G6	J10	guaran-1f-J10	19	1	0	19	0		2	0	0	0	0	guaran-b1f	J9	inferred	match	9	1	1	1	10
+guaran-100-08	C10-049	C10-049	1	ref	10	preservado	6	guaran-100-08	guaran	guaran-100	chest	Pale Divinity Key	guaran-b1f	J9	D9	guaran-b1f-D9	6	1	0	6	0		1	0	0	0	0				match	0	1	1	1	10
+guaran-100-09	C10-050	C10-050	1	ref	10	preservado	6	guaran-100-09	guaran	guaran-100	stairs	Escada para 1F	guaran-b1f	D9	J9	guaran-b1f-J9	6	1	0	6	0		1	0	0	0	0	guaran-1f	J10	inferred	match	6	1	1	1	10
+guaran-100-11	C10-052	C10-052	1	ref	10	preservado	4	guaran-100-11	guaran	guaran-100	chest	Laconian Armor — Odin	guaran-1f	H10	D10	guaran-1f-D10	4	1	0	4	0		1	0	1	0	0				match	0	1	1	1	10
+guaran-100-12	C10-053	C10-053	1	ref	10	preservado	0	guaran-100-12	guaran	guaran-100	exit	Sair com Soothing Flute	guaran-1f	D10	D10	guaran-1f-D10	0	1	0	0	0	0	0	0	0	0	0				match	0	1	1	1	10
+iceberg-100-01	C10-058	C10-058	1	ref	10	preservado	16	iceberg-100-01	iceberg	iceberg-100	chest	Corona Key	iceberg-1f	L13	B7	iceberg-1f-B7	16	1	0	16	0		1	0	0	0	0				first	0	1	1	1	10
+iceberg-100-02	C10-059	C10-059	1	ref	10	preservado	46	iceberg-100-02	iceberg	iceberg-100	chest	Sawcer	iceberg-1f	B7	G8	iceberg-1f-G8	46	1	0	46	0		3	0	0	0	0				match	13	1	1	1	10
+iceberg-100-04	C10-062	C10-062	1	ref	10	preservado	0	iceberg-100-04	iceberg	iceberg-100	exit	Sair com Soothing Flute	iceberg-1f	H7	H7	iceberg-1f-H7	0	1	0	0	0	0	0	0	0	0	0				match	0	1	1	1	10
+corona-pass-100-01	C10-066	C10-066	1	ref	10	preservado	6	corona-pass-100-01	corona-pass	corona-pass-100	stairs	Escada D5	corona-pass-1	A8	D5	corona-pass-1-D5	6	1	0	6	0		1	0	0	0	0	corona-pass-1	D7	inferred	first	0	1	1	1	10
+corona-pass-100-02	C10-067	C10-067	1	ref	10	preservado	2	corona-pass-100-02	corona-pass	corona-pass-100	chest	Monofluid	corona-pass-1	D7	F7	corona-pass-1-F7	2	1	0	2	0		1	0	0	0	0				match	0	1	1	1	10
+corona-pass-100-03	C10-068	C10-068	1	ref	10	preservado	2	corona-pass-100-03	corona-pass	corona-pass-100	stairs	Escada F5	corona-pass-1	F7	F5	corona-pass-1-F5	2	1	0	2	0		1	0	0	0	0	corona-pass-1	H5	inferred	match	0	1	1	1	10
+corona-pass-100-04	C10-069	C10-069	1	ref	10	preservado	4	corona-pass-100-04	corona-pass	corona-pass-100	exit	Saída H1	corona-pass-1	H5	H1	corona-pass-1-H1	4	1	0	4	0		1	0	0	0	0				match	0	1	1	1	10
+corona-tower-100-01	C10-071	C10-071	1	ref	10	preservado	29	corona-tower-100-01	corona-tower	corona-tower-100	chest	Escaper	corona-tower-1f	A14	I7	corona-tower-1f-I7	29	1	0	29	0		1	0	0	0	0				first	0	1	1	1	10
+corona-tower-100-02	C10-072	C10-072	1	ref	10	preservado	20	corona-tower-100-02	corona-tower	corona-tower-100	stairs	Escada para 2F	corona-tower-1f	I7	H6	corona-tower-1f-H6	20	1	0	20	0		1	0	0	0	0	corona-tower-2f	F6	inferred	match	4	1	1	1	10
+corona-tower-100-04	C10-074	C10-074	1	ref	10	preservado	5	corona-tower-100-04	corona-tower	corona-tower-100	chest	10 mesetas	corona-tower-2f	C8	D4	corona-tower-2f-D4	5	1	0	5	0	5	0	0	1	0	0				match	0	1	1	1	10
+corona-tower-100-07	C10-077	C10-077	1	ref	10	preservado	5	corona-tower-100-07	corona-tower	corona-tower-100	chest	Ruoginin	corona-tower-2f	I8	H4	corona-tower-2f-H4	5	1	0	5	0	5	0	0	1	0	0				match	0	1	1	1	10
+corona-tower-100-10	C10-080	C10-080	1	ref	10	preservado		corona-tower-100-10	corona-tower	corona-tower-100	chest	5.000 mesetas — Trap	corona-tower-2f	K11	J14	corona-tower-2f-J14	4	1	0	4	0		1	0	1	0	0				match	0	2	2	2	10
+corona-tower-100-10	C10-081	C10-081	1	ref	10	preservado	4	corona-tower-100-10	corona-tower	corona-tower-100	chest	5.000 mesetas — Trap	corona-tower-2f	K11	J14	corona-tower-2f-J14	4	1	0	4	0		1	0	1	0	0				match	0	2	2	2	10
+corona-tower-100-12	C10-083	C10-083	1	ref	10	preservado	20	corona-tower-100-12	corona-tower	corona-tower-100	stairs	Escada para 3F	corona-tower-2f	K13	F4	corona-tower-2f-F4	20	1	0	20	0		2	0	1	0	0	corona-tower-3f	F4	inferred	match	5	1	1	1	10
+corona-tower-100-13	C10-084	C10-084	1	ref	10	preservado	13	corona-tower-100-13	corona-tower	corona-tower-100	chest	Monofluid	corona-tower-3f	F4	F1	corona-tower-3f-F1	13	1	0	13	0		1	0	0	0	0				match	0	1	1	1	10
+corona-tower-100-14	C10-085	C10-085	1	ref	10	preservado	14	corona-tower-100-14	corona-tower	corona-tower-100	chest	Perolimate	corona-tower-3f	F1	A8	corona-tower-3f-A8	14	1	0	14	0	14	0	0	0	0	0				match	9	1	1	1	10
+corona-tower-100-15	C10-086	C10-086	1	ref	10	preservado	12	corona-tower-100-15	corona-tower	corona-tower-100	chest	Thick Fur / Toglis Claw (nome a conferir)	corona-tower-3f	A8	K10	corona-tower-3f-K10	12	1	0	12	0	12	0	0	0	0	0				match	3	1	1	1	10
+corona-tower-100-16	C10-087	C10-087	1	ref	10	preservado		corona-tower-100-16	corona-tower	corona-tower-100	chest	10 mesetas — Trap	corona-tower-3f	K10	A10	corona-tower-3f-A10	10	1	0	10	0	10	0	0	0	0	0				match	2	2	2	2	10
+corona-tower-100-16	C10-088	C10-088	1	ref	10	preservado	10	corona-tower-100-16	corona-tower	corona-tower-100	chest	10 mesetas — Trap	corona-tower-3f	K10	A10	corona-tower-3f-A10	10	1	0	10	0	10	0	0	0	0	0				match	2	2	2	2	10
+corona-tower-100-17	C10-089	C10-089	1	ref	10	preservado	8	corona-tower-100-17	corona-tower	corona-tower-100	chest	Golden Tusk	corona-tower-3f	A10	A14	corona-tower-3f-A14	8	1	0	8	0	8	0	0	0	0	0				match	2	1	1	1	10
+corona-tower-100-18	C10-090	C10-090	1	ref	10	preservado	18	corona-tower-100-18	corona-tower	corona-tower-100	stairs	Escada para 4F	corona-tower-3f	A14	C14	corona-tower-3f-C14	18	1	0	18	0		1	0	0	0	0	corona-tower-4f	C14	inferred	match	4	1	1	1	10
+corona-tower-100-19	C10-091	C10-091	1	ref	10	preservado	87	corona-tower-100-19	corona-tower	corona-tower-100	npc	Dezoriano — Eclipse Torch; três diálogos	corona-tower-4f	C14	K3	corona-tower-4f-K3	87	1	0	87	0		3	0	0	0	0				match	0	1	1	1	10
+corona-tower-100-20	C10-095	C10-095	1	ref	10	preservado	0	corona-tower-100-20	corona-tower	corona-tower-100	exit	Sair com Soothing Flute	corona-tower-4f	K3	K3	corona-tower-4f-K3	0	1	0	0	0	0	0	0	0	0	0				match	0	1	1	1	10
+torua-direct-02	C12-005	C12-005	1	ref	12	preservado	4	torua-direct-02	torua	torua-direct	checkpoint	Porta mágica de entrada	torua-1f	K12	K8		4	1	0	4	0		1	0	0	0	0				match	0	1	1	1	12
+torua-direct-03	C12-006	C12-006	1	ref	12	preservado	40	torua-direct-03	torua	torua-direct	boss	Robotcop	torua-1f	K8	A4	torua-1f-A4	40	1	0	40	0	40	0	0	0	0	0				match	0	1	1	1	12
+torua-direct-04	C12-009	C12-009	1	ref	12	preservado	3	torua-direct-04	torua	torua-direct	exit	Saída	torua-1f	A4	A1	torua-1f-A1	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+baya-cave-100-01	C12-011	C12-011	1	ref	12	preservado	5	baya-cave-100-01	baya-cave	baya-cave-100	chest	Difluid	baya-cave-1	H6	H1	baya-cave-1-H1	5	1	0	5	0	5	0	0	0	0	0				first	0	1	1	1	12
+baya-cave-100-02	C12-012	C12-012	1	ref	12	preservado	12	baya-cave-100-02	baya-cave	baya-cave-100	exit	Saída B1	baya-cave-1	H1	B1	baya-cave-1-B1	12	1	0	12	0	12	0	0	0	0	0				match	3	1	1	1	12
+baya-v103-002	C12-015	C12-015	1	ref	12	preservado	3	baya-v103-002	baya-tower	baya-100-v103	chest	Iron Gloves	baya-tower-1f	A4	A7	baya-tower-1f-A7	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+baya-v103-004	C12-016	C12-016	1	ref	12	preservado	17	baya-v103-004	baya-tower	baya-100-v103	stairs	Escada 01	baya-tower-1f	A4	G3	baya-tower-1f-G3	17	1	0	17	0		1	0	0	0	0	baya-tower-2f	I3	field_confirmed	match	0	1	1	1	12
+baya-v103-005	C12-017	C12-017	1	ref	12	preservado	7	baya-v103-005	baya-tower	baya-100-v103	stairs	Escada 02	baya-tower-2f	I3	J1	baya-tower-2f-J1	7	1	0	7	0		2	0	0	0	0	baya-tower-3f	H1	historical_guide	match	0	1	1	1	12
+baya-v103-006	C12-018	C12-018	1	ref	12	preservado	4	baya-v103-006	baya-tower	baya-100-v103	stairs	Escada 03	baya-tower-3f	H1	L1	baya-tower-3f-L1	4	1	0	4	0		2	0	0	0	0	baya-tower-4f	L1	historical_guide	match	0	1	1	1	12
+baya-v103-007	C12-019	C12-019	1	ref	12	preservado		baya-v103-007	baya-tower	baya-100-v103	chest	Atlas	baya-tower-4f	L1	I14	baya-tower-4f-I14	20	1	0	20	0		1	0	0	0	0				match	0	2	2	2	12
+baya-v103-007	C12-020	C12-020	1	ref	12	preservado	20	baya-v103-007	baya-tower	baya-100-v103	chest	Atlas	baya-tower-4f	L1	I14	baya-tower-4f-I14	20	1	0	20	0		1	0	0	0	0				match	0	2	2	2	12
+baya-v103-008	C12-021	C12-021	1	ref	12	preservado	6	baya-v103-008	baya-tower	baya-100-v103	stairs	Escada 04	baya-tower-4f	I14	C14	baya-tower-4f-C14	6	1	0	6	0		1	0	0	0	0	baya-tower-5f	D14	historical_guide	match	0	1	1	1	12
+baya-v103-009	C12-022	C12-022	1	ref	12	preservado	8	baya-v103-009	baya-tower	baya-100-v103	npc	Damoah — Crystal	baya-tower-5f	D14	F12	baya-tower-5f-F12	8	1	0	8	0		2	0	0	0	0				match	0	5	4	2	12
+baya-v103-009	C12-023	C12-023	1	ref	12	preservado		baya-v103-009; parte 9, 46	baya-tower	baya-100-v103	npc	Damoah — Crystal	baya-tower-5f	D14	F12	baya-tower-5f-F12	8	1	0	8	0		2	0	0	0	0				match	0	5	4	2	12
+baya-v103-010	C12-026	C12-026	1	ref	12	preservado	8	baya-v103-010	baya-tower	baya-100-v103	stairs	Escada 04	baya-tower-5f	F12	D14	baya-tower-5f-D14	8	1	0	8	0		2	0	0	0	0	baya-tower-4f	C14	historical_guide	match	8	1	1	1	12
+baya-v103-011	C12-027	C12-027	1	ref	12	preservado	26	baya-v103-011	baya-tower	baya-100-v103	stairs	Escada 03	baya-tower-4f	C14	L1	baya-tower-4f-L1	26	1	0	26	0		2	0	0	0	0	baya-tower-3f	L1	historical_guide	match	26	1	1	1	12
+baya-v103-012	C12-028	C12-028	1	ref	12	preservado	4	baya-v103-012	baya-tower	baya-100-v103	stairs	Escada 02	baya-tower-3f	L1	H1	baya-tower-3f-H1	4	1	0	4	0		2	0	0	0	0	baya-tower-2f	J1	historical_guide	match	4	1	1	1	12
+baya-v103-013	C12-029	C12-029	1	ref	12	preservado	7	baya-v103-013	baya-tower	baya-100-v103	stairs	Escada 01	baya-tower-2f	J1	I3	baya-tower-2f-I3	7	1	0	7	0		2	0	0	0	0	baya-tower-1f	G3	field_confirmed	match	7	1	1	1	12
+baya-v103-014	C12-030	C12-030	1	ref	12	preservado		baya-v103-014	baya-tower	baya-100-v103	chest	1.000 mesetas — baú (Trap)	baya-tower-1f	G3	L2	baya-tower-1f-L2	34	1	0	34	0		2	0	0	0	0				match	23	2	2	2	12
+baya-v103-014	C12-031	C12-031	1	ref	12	preservado	34	baya-v103-014	baya-tower	baya-100-v103	chest	1.000 mesetas — baú (Trap)	baya-tower-1f	G3	L2	baya-tower-1f-L2	34	1	0	34	0		2	0	0	0	0				match	23	2	2	2	12
+baya-v103-015	C12-032	C12-032	1	ref	12	preservado	7	baya-v103-015	baya-tower	baya-100-v103	stairs	Escada 20	baya-tower-1f	L2	N3	baya-tower-1f-N3	7	1	0	7	0		2	0	0	0	0	baya-tower-b1	N3	historical_guide	match	3	1	1	1	12
+baya-v103-017	C12-033	C12-033	1	ref	12	preservado	3	baya-v103-017	baya-tower	baya-100-v103	checkpoint	Desarmar H1	baya-tower-b1	L1	I1		3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+baya-v103-018	C12-034	C12-034	1	ref	12	preservado	2	baya-v103-018	baya-tower	baya-100-v103	chest	Difluid	baya-tower-b1	I1	G1	baya-tower-b1-G1	2	1	0	2	0	2	0	0	1	0	0				match	0	1	1	1	12
+baya-v103-020	C12-035	C12-035	1	ref	12	preservado	10	baya-v103-020	baya-tower	baya-100-v103	chest	5000 mesetas	baya-tower-b1	L1	K10	baya-tower-b1-K10	10	1	0	10	0	10	0	0	0	0	0				match	0	1	1	1	12
+baya-v103-021	C12-036	C12-036	1	ref	12	preservado	9	baya-v103-021	baya-tower	baya-100-v103	stairs	Escada 22	baya-tower-b1	K10	N10	baya-tower-b1-N10	9	1	0	9	0		1	0	0	0	0	baya-tower-b2	M10	historical_guide	match	4	1	1	1	12
+baya-v103-022	C12-037	C12-037	1	ref	12	preservado	4	baya-v103-022	baya-tower	baya-100-v103	stairs	Escada 23	baya-tower-b2	M10	K12	baya-tower-b2-K12	4	1	0	4	0		2	0	0	0	0	baya-tower-b3	K12	historical_guide	match	0	1	1	1	12
+baya-v103-023	C12-038	C12-038	1	ref	12	preservado	12	baya-v103-023	baya-tower	baya-100-v103	chest	500 mesetas	baya-tower-b3	K12	C12	baya-tower-b3-C12	12	1	0	12	0		2	0	0	0	0				match	0	1	1	1	12
+baya-v103-024	C12-039	C12-039	1	ref	12	preservado	6	baya-v103-024	baya-tower	baya-100-v103	chest	Monofluid	baya-tower-b3	C12	E12	baya-tower-b3-E12	6	1	0	6	0	6	0	0	0	0	0				match	4	1	1	1	12
+baya-v103-025	C12-040	C12-040	1	ref	12	preservado	10	baya-v103-025	baya-tower	baya-100-v103	chest	Crystal Mail	baya-tower-b3	E12	M14	baya-tower-b3-M14	10	1	0	10	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-028	C12-043	C12-043	1	ref	12	preservado	10	baya-v103-028	baya-tower	baya-100-v103	stairs	Escada 23	baya-tower-b3	M14	K12	baya-tower-b3-K12	10	1	0	10	0		3	0	0	0	0	baya-tower-b2	K12	historical_guide	match	10	1	1	1	12
+baya-v103-029	C12-044	C12-044	1	ref	12	preservado	4	baya-v103-029	baya-tower	baya-100-v103	stairs	Escada 22	baya-tower-b2	K12	M10	baya-tower-b2-M10	4	1	0	4	0		2	0	0	0	0	baya-tower-b1	N10	historical_guide	match	4	1	1	1	12
+baya-v103-030	C12-045	C12-045	1	ref	12	preservado	15	baya-v103-030	baya-tower	baya-100-v103	stairs	Escada 20	baya-tower-b1	N10	N3	baya-tower-b1-N3	15	1	0	15	0		2	0	0	0	0	baya-tower-1f	N3	historical_guide	match	15	1	1	1	12
+baya-v103-031	C12-046	C12-046	1	ref	12	preservado	15	baya-v103-031	baya-tower	baya-100-v103	stairs	Escada 05	baya-tower-1f	N3	N12	baya-tower-1f-N12	15	1	0	15	0		2	0	0	0	0	baya-tower-2f	N12	historical_guide	match	5	1	1	1	12
+baya-v103-032	C12-047	C12-047	1	ref	12	preservado	15	baya-v103-032	baya-tower	baya-100-v103	chest	Ruoginin	baya-tower-2f	N12	E10	baya-tower-2f-E10	15	1	0	15	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-033	C12-048	C12-048	1	ref	12	preservado	10	baya-v103-033	baya-tower	baya-100-v103	stairs	Escada 06	baya-tower-2f	E10	A12	baya-tower-2f-A12	10	1	0	10	0		1	0	0	0	0	baya-tower-3f	A12	historical_guide	match	4	1	1	1	12
+baya-v103-034	C12-049	C12-049	1	ref	12	preservado		baya-v103-034	baya-tower	baya-100-v103	chest	1000 mesetas	baya-tower-3f	A12	H6	baya-tower-3f-H6	13	1	0	13	0		1	0	0	0	0				match	0	2	2	2	12
+baya-v103-034	C12-050	C12-050	1	ref	12	preservado	13	baya-v103-034	baya-tower	baya-100-v103	chest	1000 mesetas	baya-tower-3f	A12	H6	baya-tower-3f-H6	13	1	0	13	0		1	0	0	0	0				match	0	2	2	2	12
+baya-v103-035	C12-051	C12-051	1	ref	12	preservado	13	baya-v103-035	baya-tower	baya-100-v103	chest	Ruoginin	baya-tower-3f	H6	K14	baya-tower-3f-K14	13	1	0	13	0	13	0	0	0	0	0				match	1	1	1	1	12
+baya-v103-036	C12-052	C12-052	1	ref	12	preservado	13	baya-v103-036	baya-tower	baya-100-v103	chest	Crystal Claw	baya-tower-3f	K14	H14	baya-tower-3f-H14	13	1	0	13	0	13	0	0	0	0	0				match	5	1	1	1	12
+baya-v103-037	C12-053	C12-053	1	ref	12	preservado	8	baya-v103-037	baya-tower	baya-100-v103	stairs	Escada 07	baya-tower-3f	H14	C11	baya-tower-3f-C11	8	1	0	8	0		1	0	0	0	0	baya-tower-2f	C11	historical_guide	match	2	1	1	1	12
+baya-v103-038	C12-054	C12-054	1	ref	12	preservado	12	baya-v103-038	baya-tower	baya-100-v103	chest	Ruoginin	baya-tower-2f	C11	A1	baya-tower-2f-A1	12	1	0	12	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-039	C12-055	C12-055	1	ref	12	preservado	25	baya-v103-039	baya-tower	baya-100-v103	stairs	Escada 08	baya-tower-2f	A1	G12	baya-tower-2f-G12	25	1	0	25	0		1	0	0	0	0	baya-tower-1f	G10	historical_guide	match	1	1	1	1	12
+baya-v103-040	C12-056	C12-056	1	ref	12	preservado	14	baya-v103-040	baya-tower	baya-100-v103	chest	Monofluid	baya-tower-1f	G10	C6	baya-tower-1f-C6	14	1	0	14	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-041	C12-057	C12-057	1	ref	12	preservado	10	baya-v103-041	baya-tower	baya-100-v103	stairs	Escada 09	baya-tower-1f	C6	A10	baya-tower-1f-A10	10	1	0	10	0		1	0	0	0	0	baya-tower-b1	A10	historical_guide	match	4	1	1	1	12
+baya-v103-042	C12-058	C12-058	1	ref	12	preservado	6	baya-v103-042	baya-tower	baya-100-v103	stairs	Escada 24	baya-tower-b1	A10	C10	baya-tower-b1-C10	6	1	0	6	0		2	0	0	0	0	baya-tower-b2	C10	historical_guide	match	0	1	1	1	12
+baya-v103-043	C12-059	C12-059	1	ref	12	preservado	12	baya-v103-043	baya-tower	baya-100-v103	chest	Monofluid	baya-tower-b2	C10	A10	baya-tower-b2-A10	12	1	0	12	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-044	C12-060	C12-060	1	ref	12	preservado	12	baya-v103-044	baya-tower	baya-100-v103	stairs	Escada 24	baya-tower-b2	A10	C10	baya-tower-b2-C10	12	1	0	12	0		1	0	0	0	0	baya-tower-b1	C10	historical_guide	match	12	1	1	1	12
+baya-v103-045	C12-061	C12-061	1	ref	12	preservado	10	baya-v103-045	baya-tower	baya-100-v103	chest	Miracle Key	baya-tower-b1	C10	I10	baya-tower-b1-I10	10	1	0	10	0		1	0	0	0	0				match	2	1	1	1	12
+baya-v103-046	C12-062	C12-062	1	ref	12	preservado	6	baya-v103-046	baya-tower	baya-100-v103	stairs	Escada 10	baya-tower-b1	I10	I8	baya-tower-b1-I8	6	1	0	6	0		1	0	0	0	0	baya-tower-b2	H8	reference_checkpoint	match	3	1	1	1	12
+baya-v103-047	C12-063	C12-063	1	ref	12	preservado	10	baya-v103-047	baya-tower	baya-100-v103	stairs	Escada 11	baya-tower-b2	H8	M3	baya-tower-b2-M3	10	1	0	10	0		2	0	0	0	0	baya-tower-b3	N3	historical_guide	match	0	1	1	1	12
+baya-v103-049	C12-064	C12-064	1	ref	12	preservado	24	baya-v103-049	baya-tower	baya-100-v103	stairs	Escada 12	baya-tower-b3	N3	K10	baya-tower-b3-K10	24	1	0	24	0		3	0	0	0	0	baya-tower-b2	K10	historical_guide	match	0	1	1	1	12
+baya-v103-050	C12-065	C12-065	1	ref	12	preservado	10	baya-v103-050	baya-tower	baya-100-v103	chest	Difluid	baya-tower-b2	K10	M14	baya-tower-b2-M14	10	1	0	10	0		2	0	0	0	0				match	0	1	1	1	12
+baya-v103-051	C12-066	C12-066	1	ref	12	preservado	16	baya-v103-051	baya-tower	baya-100-v103	stairs	Escada 13	baya-tower-b2	M14	E12	baya-tower-b2-E12	16	1	0	16	0		2	0	0	0	0	baya-tower-b1	E12	historical_guide	match	4	1	1	1	12
+baya-v103-052	C12-067	C12-067	1	ref	12	preservado	4	baya-v103-052	baya-tower	baya-100-v103	chest	Monofluid	baya-tower-b1	E12	C14	baya-tower-b1-C14	4	1	0	4	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-053	C12-068	C12-068	1	ref	12	preservado	15	baya-v103-053	baya-tower	baya-100-v103	chest	Monofluid	baya-tower-b1	C14	N14	baya-tower-b1-N14	15	1	0	15	0	15	0	0	0	0	0				match	2	1	1	1	12
+baya-v103-054	C12-069	C12-069	1	ref	12	preservado	13	baya-v103-054	baya-tower	baya-100-v103	stairs	Escada 14	baya-tower-b1	N14	I14	baya-tower-b1-I14	13	1	0	13	0		1	0	0	0	0	baya-tower-1f	I14	historical_guide	match	11	1	1	1	12
+baya-v103-055	C12-070	C12-070	1	ref	12	preservado	4	baya-v103-055	baya-tower	baya-100-v103	chest	Monofluid	baya-tower-1f	I14	M14	baya-tower-1f-M14	4	1	0	4	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-056	C12-071	C12-071	1	ref	12	preservado	5	baya-v103-056	baya-tower	baya-100-v103	stairs	Escada 15	baya-tower-1f	M14	K11	baya-tower-1f-K11	5	1	0	5	0		1	0	0	0	0	baya-tower-2f	L10	historical_guide	match	2	1	1	1	12
+baya-v103-057	C12-072	C12-072	1	ref	12	preservado	14	baya-v103-057	baya-tower	baya-100-v103	chest	Atlas	baya-tower-2f	L10	L2	baya-tower-2f-L2	14	1	0	14	0		2	0	0	0	0				match	0	1	1	1	12
+baya-v103-058	C12-073	C12-073	1	ref	12	preservado	15	baya-v103-058	baya-tower	baya-100-v103	stairs	Escada 16	baya-tower-2f	L2	M4	baya-tower-2f-M4	15	1	0	15	0		2	0	0	0	0	baya-tower-3f	L5	historical_guide	match	11	1	1	1	12
+baya-v103-059	C12-074	C12-074	1	ref	12	preservado	14	baya-v103-059	baya-tower	baya-100-v103	chest	Atlas	baya-tower-3f	L5	N13	baya-tower-3f-N13	14	1	0	14	0		2	0	0	0	0				match	0	1	1	1	12
+baya-v103-060	C12-075	C12-075	1	ref	12	preservado	30	baya-v103-060	baya-tower	baya-100-v103	stairs	Escada 17	baya-tower-3f	N13	F1	baya-tower-3f-F1	30	1	0	30	0		2	0	0	0	0	baya-tower-4f	E1	historical_guide	match	5	1	1	1	12
+baya-v103-061	C12-076	C12-076	1	ref	12	preservado	14	baya-v103-061	baya-tower	baya-100-v103	chest	Ruoginin	baya-tower-4f	E1	A1	baya-tower-4f-A1	14	1	0	14	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-062	C12-077	C12-077	1	ref	12	preservado	17	baya-v103-062	baya-tower	baya-100-v103	chest	2000 mesetas	baya-tower-4f	A1	A4	baya-tower-4f-A4	17	1	0	17	0	17	0	0	0	0	0				match	7	1	1	1	12
+baya-v103-063	C12-078	C12-078	1	ref	12	preservado	16	baya-v103-063	baya-tower	baya-100-v103	chest	Difluid	baya-tower-4f	A4	K10	baya-tower-4f-K10	16	1	0	16	0		1	0	0	0	0				match	5	1	1	1	12
+baya-v103-064	C12-079	C12-079	1	ref	12	preservado	27	baya-v103-064	baya-tower	baya-100-v103	stairs	Escada 26	baya-tower-4f	K10	J12	baya-tower-4f-J12	27	1	0	27	0		3	0	0	0	0	baya-tower-5f	K12	historical_guide	match	13	1	1	1	12
+baya-v103-065	C12-080	C12-080	1	ref	12	preservado	5	baya-v103-065	baya-tower	baya-100-v103	chest	Psycho Wand	baya-tower-5f	K12	N14	baya-tower-5f-N14	5	1	0	5	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-066	C12-081	C12-081	1	ref	12	preservado	5	baya-v103-066	baya-tower	baya-100-v103	stairs	Escada 26	baya-tower-5f	N14	K12	baya-tower-5f-K12	5	1	0	5	0		1	0	0	0	0	baya-tower-4f	J12	historical_guide	match	5	1	1	1	12
+baya-v103-067	C12-082	C12-082	1	ref	12	preservado	35	baya-v103-067	baya-tower	baya-100-v103	stairs	Escada 18	baya-tower-4f	J12	K6	baya-tower-4f-K6	35	1	0	35	0		3	0	0	0	0	baya-tower-5f	J6	historical_guide	match	26	1	1	1	12
+baya-v103-068	C12-083	C12-083	1	ref	12	preservado	5	baya-v103-068	baya-tower	baya-100-v103	checkpoint	Alçapão L4 — parada obrigatória	baya-tower-5f	J6	M4		5	1	0	5	0		1	0	0	0	0				match	0	1	1	1	12
+baya-v103-070	C12-084	C12-084	1	ref	12	preservado	42	baya-v103-070	baya-tower	baya-100-v103	exit	Topo da torre	baya-tower-5f	M4	N1	baya-tower-5f-N1	42	1	0	42	0		7	0	1	0	0				match	0	1	1	1	12
+air-castle-100-02	C12-091	C12-091	1	ref	12	preservado	2	air-castle-100-02	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	F14	F12	air-castle-1f-F12	2	1	0	2	0	2	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-03	C12-092	C12-092	1	ref	12	preservado	3	air-castle-100-03	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	F12	C12	air-castle-1f-C12	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-04	C12-093	C12-093	1	ref	12	preservado	3	air-castle-100-04	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	C12	A11	air-castle-1f-A11	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-05	C12-094	C12-094	1	ref	12	preservado	3	air-castle-100-05	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	A11	A8	air-castle-1f-A8	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-06	C12-095	C12-095	1	ref	12	preservado	3	air-castle-100-06	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	A8	A5	air-castle-1f-A5	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-07	C12-096	C12-096	1	ref	12	preservado	3	air-castle-100-07	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	A5	A2	air-castle-1f-A2	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-08	C12-097	C12-097	1	ref	12	preservado	3	air-castle-100-08	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	A2	C1	air-castle-1f-C1	3	1	0	3	0	3	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-09	C12-098	C12-098	1	ref	12	preservado	4	air-castle-100-09	air-castle	air-castle-100	stairs	Escada 1	air-castle-1f	C1	D4	air-castle-1f-D4	4	1	0	4	0		1	0	0	0	0	air-castle-2f	D4	inferred_historical_sequence	match	0	1	1	1	12
+air-castle-100-black-dragon-v108	C12-099	C12-099	1	ref	12	preservado	4	air-castle-100-black-dragon-v108	air-castle	air-castle-100	boss	Black Dragon — nenhuma morte	air-castle-2f	D4	C7	air-castle-2f-C7-black-dragon	4	1	0	4	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-11	C12-101	C12-101	1	ref	12	preservado	17	air-castle-100-11	air-castle	air-castle-100	chest	Trifluid	air-castle-2f	C7	F7	air-castle-2f-F7	17	1	0	17	0	17	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-12	C12-102	C12-102	1	ref	12	preservado	10	air-castle-100-12	air-castle	air-castle-100	stairs	Escada 2	air-castle-2f	F7	D9	air-castle-2f-D9	10	1	0	10	0		1	0	0	0	0	air-castle-3f	D8	inferred_historical_sequence	match	7	1	1	1	12
+air-castle-100-13	C12-103	C12-103	1	ref	12	preservado	19	air-castle-100-13	air-castle	air-castle-100	chest	Trifluid	air-castle-3f	D8	E10	air-castle-3f-E10	19	1	0	19	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-14	C12-104	C12-104	1	ref	12	preservado	26	air-castle-100-14	air-castle	air-castle-100	stairs	Escada 3	air-castle-3f	E10	C10	air-castle-3f-C10	26	1	0	26	0		1	0	0	0	0	air-castle-4f	B9	inferred_historical_sequence	match	12	1	1	1	12
+air-castle-100-15	C12-105	C12-105	1	ref	12	preservado	22	air-castle-100-15	air-castle	air-castle-100	chest	Trifluid	air-castle-4f	B9	A6	air-castle-4f-A6	22	1	0	22	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-16	C12-106	C12-106	1	ref	12	preservado	2	air-castle-100-16	air-castle	air-castle-100	chest	Trifluid	air-castle-4f	A6	A8	air-castle-4f-A8	2	1	0	2	0	2	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-17	C12-107	C12-107	1	ref	12	preservado	15	air-castle-100-17	air-castle	air-castle-100	stairs	Escada 4	air-castle-4f	A8	D6	air-castle-4f-D6	15	1	0	15	0		1	0	0	0	0	air-castle-5f	D6	inferred_historical_sequence	match	10	1	1	1	12
+air-castle-100-18	C12-108	C12-108	1	ref	12	preservado	57	air-castle-100-18	air-castle	air-castle-100	stairs	Escada 5	air-castle-5f	D6	J5	air-castle-5f-J5	57	1	0	57	0		3	0	0	0	0	air-castle-4f	K5	inferred_historical_sequence	match	0	1	1	1	12
+air-castle-100-19	C12-109	C12-109	1	ref	12	preservado	12	air-castle-100-19	air-castle	air-castle-100	chest	Trifluid	air-castle-4f	K5	H6	air-castle-4f-H6	12	1	0	12	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-20	C12-110	C12-110	1	ref	12	preservado	2	air-castle-100-20	air-castle	air-castle-100	chest	Trifluid	air-castle-4f	H6	H8	air-castle-4f-H8	2	1	0	2	0	2	0	0	0	0	0				match	0	1	1	1	12
+air-castle-100-21	C12-111	C12-111	1	ref	12	preservado	24	air-castle-100-21	air-castle	air-castle-100	stairs	Escada 6	air-castle-4f	H8	I9	air-castle-4f-I9	24	1	0	24	0		1	0	0	0	0	air-castle-3f	J10	inferred_historical_sequence	match	10	1	1	1	12
+air-castle-100-22	C12-112	C12-112	1	ref	12	preservado	26	air-castle-100-22	air-castle	air-castle-100	chest	Trifluid	air-castle-3f	J10	L10	air-castle-3f-L10	26	1	0	26	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-23	C12-113	C12-113	1	ref	12	preservado	19	air-castle-100-23	air-castle	air-castle-100	stairs	Escada 7	air-castle-3f	L10	K8	air-castle-3f-K8	19	1	0	19	0		1	0	0	0	0	air-castle-2f	K9	inferred_historical_sequence	match	12	1	1	1	12
+air-castle-100-24	C12-114	C12-114	1	ref	12	preservado	10	air-castle-100-24	air-castle	air-castle-100	chest	Trifluid	air-castle-2f	K9	M7	air-castle-2f-M7	10	1	0	10	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-25	C12-115	C12-115	1	ref	12	preservado	21	air-castle-100-25	air-castle	air-castle-100	stairs	Escada 8	air-castle-2f	M7	K4	air-castle-2f-K4	21	1	0	21	0		1	0	0	0	0	air-castle-1f	K4	inferred_historical_sequence	match	7	1	1	1	12
+air-castle-100-26	C12-116	C12-116	1	ref	12	preservado	17	air-castle-100-26	air-castle	air-castle-100	chest	Trifluid	air-castle-1f	K4	H12	air-castle-1f-H12	17	1	0	17	0		1	0	0	0	0				match	0	1	1	1	12
+air-castle-100-28	C12-117	C12-117	1	ref	12	preservado	11	air-castle-100-28	air-castle	air-castle-100	boss	Lassic	air-castle-1f	H12	K12	air-castle-1f-K12	11	1	0	11	0		1	0	0	0	0				match	2	1	1	1	12
+paseo-dungeon-100-01	C13-007	C13-007	1	ref	13	preservado	1	paseo-dungeon-100-01; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	checkpoint	Entrada	paseo-dungeon-b1	A14	A13	paseo-dungeon-b1-A13	1	1	0	1	0	1	0	0	0	0	0				first	0	1	1	1	13
+paseo-dungeon-100-02	C13-008	C13-008	1	ref	13	preservado	30	paseo-dungeon-100-02; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	pitfall	Queda obrigatória 1	paseo-dungeon-b1	A13	E1	paseo-dungeon-b1-E1	30	1	0	30	0		3	0	0	0	0	paseo-dungeon-b2	I1	inferred_historical_sequence	match	0	1	1	1	13
+paseo-dungeon-100-03	C13-009	C13-009	1	ref	13	preservado	85	paseo-dungeon-100-03; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	pitfall	Queda obrigatória 2	paseo-dungeon-b2	I1	H7	paseo-dungeon-b2-H7	85	1	0	85	0		5	0	0	0	0	paseo-dungeon-b3	E4	inferred_historical_sequence	match	0	1	1	1	13
+paseo-dungeon-100-04	C13-010	C13-010	1	ref	13	preservado	14	paseo-dungeon-100-04; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	checkpoint	Localizar passagem secreta	paseo-dungeon-b3	E4	D7		14	1	0	14	0	14	0	0	0	0	0				match	0	1	1	1	13
+paseo-dungeon-100-05	C13-011	C13-011	1	ref	13	preservado	1	paseo-dungeon-100-05; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	secret	Atravessar passagem secreta	paseo-dungeon-b3	D7	D8		1	1	0	1	0		0	1	0	0	0				match	0	1	1	1	13
+paseo-dungeon-100-06	C13-012	C13-012	1	ref	13	preservado	8	paseo-dungeon-100-06; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	checkpoint	Antes de Dark Falz	paseo-dungeon-b3	D8	I9		8	1	0	8	0	8	0	0	0	0	0				match	0	1	1	1	13
+paseo-dungeon-100-07	C13-013	C13-013	1	ref	13	preservado	1	paseo-dungeon-100-07; Engleth 11:29–33; Iudico 327–331	paseo-dungeon	paseo-dungeon-100	boss	Dark Walz (Dark Falz)	paseo-dungeon-b3	I9	I8	paseo-dungeon-b3-I8	1	1	0	1	0		1	0	0	0	0				match	0	1	1	1	13

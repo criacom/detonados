@@ -1,0 +1,8 @@
+ID	VI	Controle	VDs	Resultado_que_limita_hipotese
+E01	Produto instrumental posterior presente/ausente	Produtos locais e custo de aquisição equivalentes	Alocação, escolhas, preparação	Ausência de diferença ou efeito inverso
+E02	Relação sinal-evento informativa/não informativa	Distribuição marginal, aparência e tempo	Antecipações corretas, erros e reversão	Desempenho não acompanha informação
+E03	Seleção da variação contingente versus pareada	Sequência e distribuição de eventos pareadas; conferir custos e exposição	Escolhas, retomada, variação produzida, relato	Preferência não acompanha controlabilidade
+E04	Latência de reinício e perda de estado manipuladas separadamente	Tarefa e critério de sucesso	Retomada, tentativas, abandono livre	Não há efeito ou interação dependente da tarefa
+E05	Flexibilidade local x molar	Produtos e requisitos equivalentes dentro de cada contraste	Precisão temporal, ordem de atividades, escolhas	Dissociação não observada
+E06	Ordem de módulos admissíveis versus prescrita	Extensão e produtos; testar viabilidade	Seleção e diversidade de sequências	Ordem livre não altera organização ou escolha
+E07	Pontos de pausa e retorno disponíveis versus restritos	Sem coagir permanência; saída sempre permitida	Interrupção, retorno voluntário, perda de progresso	Persistência não é qualidade

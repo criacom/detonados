@@ -1,0 +1,782 @@
+﻿id	capitulo	ativo	camada	id_canonico	R_resolucao_v11	R_modalidades_v11	C_operacoes_v11	dependencia_v11	movimentos_previstos	n_respostas_v11	tempo_v11	funcao_demonstrada_v11	ordinal	n_modalidades_descritas	n_operacoes_descritas	propostas_fronteira	etapas_cartograficas	etapa_ref_compartilhada	escala_autorizada	contagem_molecular_autorizada	medida_temporal_autorizada
+C01-001	1	1	ref	C01-001	D	OPC	AP;TX	D		ND	ND	não avaliada	1	1	2				ação semântica; não comando	não	não
+C01-002	1	1	ref	C01-002	A	NA	AP;TX	A		ND	ND	não avaliada	2	0	2	FR-11-01			evento automático; não resposta	não	não
+C01-003	1	1	ref	C01-003	D	DIA	AP	D		ND	ND	não avaliada	3	1	1				ação semântica; não comando	não	não
+C01-004	1	1	ref	C01-004	S	MOV	TX	D		ND	ND	não avaliada	4	1	1				episódio composto; componentes sem contagem	não	não
+C01-005	1	1	ref	C01-005	S	MOV;BAU	IN	D		ND	ND	não avaliada	5	2	1	FR-11-02			episódio composto; componentes sem contagem	não	não
+C01-006	1	1	ref	C01-006	S	MOV	TX	D		ND	ND	não avaliada	6	1	1	FR-11-03			episódio composto; componentes sem contagem	não	não
+C01-007	1	1	ref	C01-007	S	MOV	TX	D		ND	ND	não avaliada	7	1	1				episódio composto; componentes sem contagem	não	não
+C01-008	1	1	ref	C01-008	S	MOV	TX	D		ND	ND	não avaliada	8	1	1				episódio composto; componentes sem contagem	não	não
+C01-009	1	1	ref	C01-009	D	DIA	AP	D		ND	ND	não avaliada	9	1	1				ação semântica; não comando	não	não
+C01-010	1	1	ref	C01-010	S	DIA	AP	D		ND	ND	não avaliada	10	1	1	FR-11-04			episódio composto; componentes sem contagem	não	não
+C01-011	1	1	ref	C01-011	D	DIA	ND	U		ND	ND	não avaliada	11	1	0				ação semântica; não comando	não	não
+C01-012	1	1	ref	C01-012	D	DIA	AP	D		ND	ND	não avaliada	12	1	1				ação semântica; não comando	não	não
+C01-013	1	1	ref	C01-013	S	MOV	TX	D		ND	ND	não avaliada	13	1	1				episódio composto; componentes sem contagem	não	não
+C01-014	1	1	ref	C01-014	S	MOV	TX	D		ND	ND	não avaliada	14	1	1				episódio composto; componentes sem contagem	não	não
+C01-015	1	1	ref	C01-015	D	DIA	AP	D		ND	ND	não avaliada	15	1	1				ação semântica; não comando	não	não
+C01-016	1	1	ref	C01-016	D	DIA	AP	D		ND	ND	não avaliada	16	1	1				ação semântica; não comando	não	não
+C01-017	1	1	ref	C01-017	S	MOV	TX	D		ND	ND	não avaliada	17	1	1				episódio composto; componentes sem contagem	não	não
+C01-018	1	1	ref	C01-018	S	MOV	TX	D		ND	ND	não avaliada	18	1	1				episódio composto; componentes sem contagem	não	não
+C01-019	1	1	ref	C01-019	D	DIA	AP	D		ND	ND	não avaliada	19	1	1				ação semântica; não comando	não	não
+C01-020	1	1	ref	C01-020	D	MOV	NP;AP	D		ND	ND	não avaliada	20	1	2				ação semântica; não comando	não	não
+C01-021	1	1	ref	C01-021	S	MOV;DIA	AP	D		ND	ND	não avaliada	21	2	1	FR-11-05			episódio composto; componentes sem contagem	não	não
+C01-022	1	1	ref	C01-022	S	MOV	TX	D		ND	ND	não avaliada	22	1	1				episódio composto; componentes sem contagem	não	não
+C01-023	1	1	ref	C01-023	S	MOV	TX	D		ND	ND	não avaliada	23	1	1				episódio composto; componentes sem contagem	não	não
+C01-024	1	1	ref	C01-024	D	DIA	AP;NP	D		ND	ND	não avaliada	24	1	2				ação semântica; não comando	não	não
+C01-025	1	1	ref	C01-025	S	DIA	AP;AL	D		ND	ND	não avaliada	25	1	2	FR-11-06			episódio composto; componentes sem contagem	não	não
+C01-026	1	1	ref	C01-026	D	TRO	AP;DE	D		ND	ND	não avaliada	26	1	2				ação semântica; não comando	não	não
+C01-027	1	1	ref	C01-027	S	MOV	TX	D		ND	ND	não avaliada	27	1	1				episódio composto; componentes sem contagem	não	não
+C01-028	1	1	ref	C01-028	S	MOV	TX	D		ND	ND	não avaliada	28	1	1				episódio composto; componentes sem contagem	não	não
+C01-029	1	1	ref	C01-029	D	MOV	TX	D		ND	ND	não avaliada	29	1	1				ação semântica; não comando	não	não
+C01-030	1	1	ref	C01-030	S	DIA;OPC	AL	D		ND	ND	não avaliada	30	2	1	FR-11-07			episódio composto; componentes sem contagem	não	não
+C01-031	1	1	ref	C01-031	D	TRO	AP;DE	D		ND	ND	não avaliada	31	1	2				ação semântica; não comando	não	não
+C01-032	1	1	ref	C01-032	S	DIA;MOV	TX	D		ND	ND	não avaliada	32	2	1	FR-11-08			episódio composto; componentes sem contagem	não	não
+C01-033	1	1	ref	C01-033	S	MOV	TX	D		ND	ND	não avaliada	33	1	1				episódio composto; componentes sem contagem	não	não
+C01-034	1	1	ref	C01-034	D	OPC	AP;AL	D		ND	ND	não avaliada	34	1	2				ação semântica; não comando	não	não
+C01-035	1	1	ref	C01-035	D	TRO	RE;AL;AP	M		ND	ND	não avaliada	35	1	3	FR-11-09			ação semântica; não comando	não	não
+C01-036	1	0	ref	C01-036	U	ND	AP	M		ND	ND	não avaliada		0	1	FR-11-09			atividade/resolução indeterminada	não	não
+C01-037	1	1	opt	C01-037	D	VER	AP	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C01-038	1	1	opt	C01-038	D	TRO	AP;DE	D		ND	ND	não avaliada		1	2				ação semântica; não comando	não	não
+C01-039	1	1	opt	C01-039	D	TRO	AP;DE	D		ND	ND	não avaliada		1	2				ação semântica; não comando	não	não
+C01-040	1	1	opt	C01-040	H	EQP	AL	D		ND	ND	não avaliada		1	1	FR-11-10			hipótese/condicional; não ocorrência	não	não
+C01-041	1	1	opt	C01-041	D	EQP	AL	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C01-042	1	1	opt	C01-042	D	MAG	IN;DE	D		ND	ND	não avaliada		1	2				ação semântica; não comando	não	não
+C01-043	1	1	opt	C01-043	D	TRO	IN;DE	D		ND	ND	não avaliada		1	2				ação semântica; não comando	não	não
+C01-044	1	1	opt	C01-044	D	SAL	AL	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C01-045	1	1	opt	C01-045	D	DIA	ND	U		ND	ND	não avaliada		1	0				ação semântica; não comando	não	não
+C01-046	1	1	opt	C01-046	D	DIA	ND	U		ND	ND	não avaliada		1	0				ação semântica; não comando	não	não
+C01-047	1	1	opt	C01-047	D	CNS	AP	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C01-048	1	1	opt	C01-048	D	TRO	AP;DE	D		ND	ND	não avaliada		1	2				ação semântica; não comando	não	não
+C01-049	1	1	opt	C01-049	D	EQP	AL	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C01-050	1	0	branch	C01-050	H	EXA	NP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C01-051	1	1	branch	C01-051	H	BAU	NP	H		ND	ND	não avaliada		1	1	FR-11-11			hipótese/condicional; não ocorrência	não	não
+C01-052	1	1	branch	C01-052	H	OPC	NP	H		ND	ND	não avaliada		1	1	FR-11-12			hipótese/condicional; não ocorrência	não	não
+C02-001	2	1	ref	C02-001	S	MOV	TX	D		ND	ND	não avaliada	36	1	1				episódio composto; componentes sem contagem	não	não
+C02-002	2	1	ref	C02-002	U	ND	TX	M		ND	ND	não avaliada	37	0	1	FR-12-01			atividade/resolução indeterminada	não	não
+C02-003	2	1	ref	C02-003	S	MOV	TX	D		ND	ND	não avaliada	38	1	1				episódio composto; componentes sem contagem	não	não
+C02-004	2	1	ref	C02-004	D	TRO	AP;DE	D		ND	ND	não avaliada	39	1	2				ação semântica; não comando	não	não
+C02-005	2	1	ref	C02-005	S	MOV	TX	D		ND	ND	não avaliada	40	1	1				episódio composto; componentes sem contagem	não	não
+C02-006	2	1	ref	C02-006	S	MOV	TX	D		ND	ND	não avaliada	41	1	1				episódio composto; componentes sem contagem	não	não
+C02-007	2	0	ref	C02-008	S	OPC	AP	D		ND	ND	não avaliada		1	1	FR-12-02			episódio composto; componentes sem contagem	não	não
+C02-008	2	1	ref	C02-008	S	OPC;ITE	AP;AL	M		ND	ND	não avaliada	42	2	2	FR-12-02			episódio composto; componentes sem contagem	não	não
+C02-009	2	1	ref	C02-009	S	MOV;BAU	IN	D	7	ND	ND	não avaliada	43	2	1	FR-12-03	medusa-cave-100-01		episódio composto; componentes sem contagem	não	não
+C02-010	2	1	ref	C02-010	S	MOV;BAU	AP	D	11	ND	ND	não avaliada	44	2	1	FR-12-04	medusa-cave-100-02		episódio composto; componentes sem contagem	não	não
+C02-011	2	1	ref	C02-011	S	MOV;DIA	AP	M	19	ND	ND	não avaliada	45	2	1	FR-12-05	medusa-cave-100-03		episódio composto; componentes sem contagem	não	não
+C02-012	2	0	ref	C02-013	S	OPC	AP	D		ND	ND	não avaliada		1	1	FR-12-06			episódio composto; componentes sem contagem	não	não
+C02-013	2	1	ref	C02-013	S	OPC;ITE	AP;AL	M		ND	ND	não avaliada	46	2	2	FR-12-06			episódio composto; componentes sem contagem	não	não
+C02-014	2	1	ref	C02-014	S	MOV;BAU	AP	D	19	ND	ND	não avaliada	47	2	1	FR-12-07	medusa-cave-100-04		episódio composto; componentes sem contagem	não	não
+C02-015	2	1	ref	C02-015	S	MOV	TX	D	28	ND	ND	não avaliada	48	1	1	FR-12-08	medusa-cave-100-05		episódio composto; componentes sem contagem	não	não
+C02-016	2	1	opt	C02-016	D	SAL	AL	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C02-017	2	1	opt	C02-017	D	TRO	IN;DE	D		ND	ND	não avaliada		1	2				ação semântica; não comando	não	não
+C02-018	2	1	opt	C02-018	D	TRO	AP	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C02-019	2	1	opt	C02-019	D	ITE	AP	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C02-020	2	1	opt	C02-020	D	DES	ND	U		ND	ND	não avaliada		1	0	FR-12-09			ação semântica; não comando	não	não
+C02-021	2	1	branch	C02-021	D	OPC	AL	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C02-022	2	1	branch	C02-022	D	EQP	AL	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C02-023	2	1	branch	C02-023	H	MOV	NP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C02-024	2	1	branch	C02-024	H	MOV	NP	H		ND	ND	não avaliada		1	1	FR-12-10			hipótese/condicional; não ocorrência	não	não
+C02-025	2	0	branch	C02-025	H	BAU	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C02-026	2	1	branch	C02-026	H	DES	PR	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C02-027	2	1	branch	C02-027	H	BAU	NP	H		ND	ND	não avaliada		1	1	FR-12-10			hipótese/condicional; não ocorrência	não	não
+C01-053	1	1	branch	C01-053	D	DIA	AP	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C03-001	3	1	ref	C03-001	S	MOV	TX	D		ND	ND	não avaliada	49	1	1				episódio composto; componentes sem contagem	não	não
+C03-002	3	1	ref	C03-002	S	MOV	TX	D		ND	ND	não avaliada	50	1	1				episódio composto; componentes sem contagem	não	não
+C03-003	3	1	ref	C03-003	D	DIA	AP	D		ND	ND	não avaliada	51	1	1	FR-13-01			ação semântica; não comando	não	não
+C03-004	3	1	ref	C03-004	S	MOV	TX	D		ND	ND	não avaliada	52	1	1				episódio composto; componentes sem contagem	não	não
+C03-005	3	1	ref	C03-005	S	MOV	TX	D		ND	ND	não avaliada	53	1	1				episódio composto; componentes sem contagem	não	não
+C03-006	3	1	ref	C03-006	S	MOV;BAU	AP	D	16	ND	ND	não avaliada	54	2	1	FR-13-02	camineet-100-04		episódio composto; componentes sem contagem	não	não
+C03-007	3	1	ref	C03-007	S	MOV	TX	D	16	ND	ND	não avaliada	55	1	1		camineet-100-05		episódio composto; componentes sem contagem	não	não
+C03-008	3	1	ref	C03-008	S	MOV	TX	D		ND	ND	não avaliada	56	1	1				episódio composto; componentes sem contagem	não	não
+C03-009	3	1	ref	C03-009	D	DIA	AP	D		ND	ND	não avaliada	57	1	1				ação semântica; não comando	não	não
+C03-010	3	1	ref	C03-010	S	MOV	TX	D		ND	ND	não avaliada	58	1	1				episódio composto; componentes sem contagem	não	não
+C03-011	3	1	ref	C03-011	D	DIA	AP	D		ND	ND	não avaliada	59	1	1				ação semântica; não comando	não	não
+C03-012	3	1	ref	C03-012	H	TRO	AP;DE	H		ND	ND	não avaliada	60	1	2	FR-13-03			hipótese/condicional; não ocorrência	não	não
+C03-013	3	1	ref	C03-013	S	MOV	TX	D		ND	ND	não avaliada	61	1	1	FR-13-04			episódio composto; componentes sem contagem	não	não
+C03-014	3	0	ref	C03-015	D	OPC	AP	D		ND	ND	não avaliada		1	1	FR-13-05			ação semântica; não comando	não	não
+C03-015	3	1	ref	C03-015	S	OPC;ITE	AP;AL	D		ND	ND	não avaliada	62	2	2	FR-13-05			episódio composto; componentes sem contagem	não	não
+C03-016	3	1	ref	C03-016	S	EXA;MOV	AL;TX	D	8	ND	ND	não avaliada	63	2	2	FR-13-06	naula-100-02		episódio composto; componentes sem contagem	não	não
+C03-017	3	1	ref	C03-017	S	MOV;BAU	IN	D	6	ND	ND	não avaliada	64	2	1	FR-13-07	naula-100-03		episódio composto; componentes sem contagem	não	não
+C03-018	3	1	ref	C03-018	S	MOV	TX	D	13	ND	ND	não avaliada	65	1	1		naula-100-04		episódio composto; componentes sem contagem	não	não
+C03-019	3	1	ref	C03-019	S	MOV;BAU	AP	D	17	ND	ND	não avaliada	66	2	1	FR-13-07	naula-100-05		episódio composto; componentes sem contagem	não	não
+C03-020	3	1	ref	C03-020	S	MOV	TX	D	10	ND	ND	não avaliada	67	1	1		naula-100-06		episódio composto; componentes sem contagem	não	não
+C03-021	3	1	ref	C03-021	S	MOV;BAU	AP	D	27	ND	ND	não avaliada	68	2	1	FR-13-07	naula-100-07		episódio composto; componentes sem contagem	não	não
+C03-022	3	1	ref	C03-022	D	TRO	AP;DE	D	30	ND	ND	não avaliada	69	1	2		naula-100-08		ação semântica; não comando	não	não
+C03-023	3	1	ref	C03-023	S	MOV	TX	D	49	ND	ND	não avaliada	70	1	1	FR-13-08	naula-100-09		episódio composto; componentes sem contagem	não	não
+C03-024	3	1	ref	C03-024	S	MOV	TX	D		ND	ND	não avaliada	71	1	1	FR-13-09			episódio composto; componentes sem contagem	não	não
+C03-025	3	1	ref	C03-025	U	ND	TX	M		ND	ND	não avaliada	72	0	1	FR-13-09			atividade/resolução indeterminada	não	não
+C03-026	3	1	ref	C03-026	S	MOV	TX	D		ND	ND	não avaliada	73	1	1				episódio composto; componentes sem contagem	não	não
+C03-027	3	1	ref	C03-027	U	EXA	AL	D		ND	ND	não avaliada	74	1	1	FR-13-10	paseo-pass-100-01		atividade/resolução indeterminada	não	não
+C03-028	3	1	ref	C03-028	D	ENT	AL;RE	D		ND	ND	não avaliada	75	1	2	FR-13-11	paseo-pass-100-02		ação semântica; não comando	não	não
+C03-029	3	1	ref	C03-029	D	DIA	AP	D		ND	ND	não avaliada	76	1	1		paseo-pass-100-03		ação semântica; não comando	não	não
+C03-030	3	1	ref	C03-030	U	ND	AL	U		ND	ND	não avaliada	77	0	1	FR-13-12			atividade/resolução indeterminada	não	não
+C03-031	3	1	branch	C03-031	H	MOV;VER	NP	H		ND	ND	não avaliada		2	1				hipótese/condicional; não ocorrência	não	não
+C03-032	3	1	ref	C03-032	S	MOV	TX	D	11	ND	ND	não avaliada	78	1	1		paseo-pass-100-04		episódio composto; componentes sem contagem	não	não
+C03-033	3	1	opt	C03-033	H	TRO	AP;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C03-034	3	1	opt	C03-034	H	TRO	AP;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C03-035	3	1	opt	C03-035	H	TRO	AP;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C03-036	3	1	opt	C03-036	H	ITE	AP	H		ND	ND	não avaliada		1	1		naula-100-01		hipótese/condicional; não ocorrência	não	não
+C03-037	3	0	opt	C03-037	U	MOV;COM;REP	IN	U		ND	ND	não avaliada		3	1				atividade/resolução indeterminada	não	não
+C03-038	3	0	opt	C03-038	H	CNS	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C03-039	3	1	branch	C03-039	H	MOV	NP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C03-040	3	1	branch	C03-040	H	MOV	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C04-001	4	1	ref	C04-001	H	TRO	AP	H		ND	ND	não avaliada	79	1	1	FR-14-01			hipótese/condicional; não ocorrência	não	não
+C04-002	4	1	ref	C04-002	S	MOV	TX	D		ND	ND	não avaliada	80	1	1	FR-14-02			episódio composto; componentes sem contagem	não	não
+C04-003	4	1	ref	C04-003	S	MOV	TX;AL	D		ND	ND	não avaliada	81	1	2				episódio composto; componentes sem contagem	não	não
+C04-004	4	0	ref	C04-005	D	OPC	AP	D		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C04-005	4	1	ref	C04-005	S	ITE	AP;AL	D		ND	ND	não avaliada	82	1	2	FR-14-03			episódio composto; componentes sem contagem	não	não
+C04-006	4	1	ref	C04-006	S	MOV;BAU	AP	D	24	ND	ND	não avaliada	83	2	1	FR-14-04	mahal-100-02		episódio composto; componentes sem contagem	não	não
+C04-007	4	1	ref	C04-007	S	MOV;BAU	IN	D	31	ND	ND	não avaliada	84	2	1	FR-14-04	mahal-100-03		episódio composto; componentes sem contagem	não	não
+C04-008	4	1	ref	C04-008	S	MOV	TX	D	16	ND	ND	não avaliada	85	1	1	FR-14-05	mahal-100-04		episódio composto; componentes sem contagem	não	não
+C04-009	4	1	ref	C04-009	S	MOV	TX	D	11	ND	ND	não avaliada	86	1	1	FR-14-06	mahal-100-05		episódio composto; componentes sem contagem	não	não
+C04-010	4	1	ref	C04-010	S	MOV;BAU	IN	D	11	ND	ND	não avaliada	87	2	1	FR-14-04	mahal-100-06		episódio composto; componentes sem contagem	não	não
+C04-011	4	1	ref	C04-011	S	MOV;EXA;BAU	IN;TX	D	40	ND	ND	não avaliada	88	3	2	FR-14-07	mahal-100-07		episódio composto; componentes sem contagem	não	não
+C04-012	4	1	ref	C04-012	S	MOV	TX	D	39	ND	ND	não avaliada	89	1	1	FR-14-05	mahal-100-08		episódio composto; componentes sem contagem	não	não
+C04-013	4	1	ref	C04-013	S	MOV;BAU	AP	D	23	ND	ND	não avaliada	90	2	1	FR-14-08	mahal-100-09		episódio composto; componentes sem contagem	não	não
+C04-014	4	1	ref	C04-014	S	MOV;BAU	IN	D	6	ND	ND	não avaliada	91	2	1	FR-14-04	mahal-100-10		episódio composto; componentes sem contagem	não	não
+C04-015	4	1	ref	C04-015	S	MOV;BAU	AP	D	22	ND	ND	não avaliada	92	2	1	FR-14-04	mahal-100-11		episódio composto; componentes sem contagem	não	não
+C04-016	4	1	ref	C04-016	S	MOV;BAU	AP	D	11	ND	ND	não avaliada	93	2	1	FR-14-04	mahal-100-12		episódio composto; componentes sem contagem	não	não
+C04-017	4	1	ref	C04-017	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	94	2	1	FR-14-04	mahal-100-13		episódio composto; componentes sem contagem	não	não
+C04-018	4	1	ref	C04-018	S	MOV;DIA	AL;AP	D	24	ND	ND	não avaliada	95	2	2	FR-14-09	mahal-100-14		episódio composto; componentes sem contagem	não	não
+C04-019	4	1	ref	C04-019	S	MOV	TX	H	96	ND	ND	não avaliada	96	1	1	FR-14-10	mahal-100-15		episódio composto; componentes sem contagem	não	não
+C04-020	4	1	ref	C04-020	U	MOV	TX	D		ND	ND	não avaliada	97	1	1	FR-14-11			atividade/resolução indeterminada	não	não
+C04-021	4	1	ref	C04-021	D	SAL	AL	D		ND	ND	não avaliada	98	1	1				ação semântica; não comando	não	não
+C04-022	4	0	opt	C04-022	U	NA	NA	U		ND	ND	não avaliada		0	0				atividade/resolução indeterminada	não	não
+C04-023	4	1	opt	C04-023	H	ITE	AP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C04-024	4	1	opt	C04-024	H	TRO	AP;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C04-025	4	0	opt	C04-025	U	MOV;COM;REP	IN	U		ND	ND	não avaliada		3	1				atividade/resolução indeterminada	não	não
+C04-026	4	0	opt	C04-026	H	CNS	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C04-027	4	1	branch	C04-027	H	MAG	TX;DE	H	0	ND	ND	não avaliada		1	2	FR-14-12			hipótese/condicional; não ocorrência	não	não
+C04-028	4	1	branch	C04-028	H	MOV	TX	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C04-029	4	1	branch	C04-029	H	MOV	AP;TX	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C04-030	4	1	branch	C04-030	H	MOV	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C04-031	4	0	branch	C04-031	H	MOV	TX	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C05-001	5	1	ref	C05-001	S	MOV	TX	D		ND	ND	não avaliada	99	1	1	FR-15-01			episódio composto; componentes sem contagem	não	não
+C05-002	5	1	ref	C05-002	U	ND	TX	D		ND	ND	não avaliada	100	0	1	FR-15-01			atividade/resolução indeterminada	não	não
+C05-003	5	1	ref	C05-003	S	MOV	TX	D		ND	ND	não avaliada	101	1	1	FR-15-02	gothic-pass-100-01	C05-003;C05-004	episódio composto; componentes sem contagem	não	não
+C05-004	5	1	ref	C05-004	S	MOV	TX	D	13	ND	ND	não avaliada	102	1	1	FR-15-02	gothic-pass-100-01	C05-003;C05-004	episódio composto; componentes sem contagem	não	não
+C05-005	5	1	ref	C05-005	D	ENT	AP;RE	D		ND	ND	não avaliada	103	1	2	FR-15-03			ação semântica; não comando	não	não
+C05-006	5	1	ref	C05-006	D	EXA	AP	D		ND	ND	não avaliada	104	1	1				ação semântica; não comando	não	não
+C05-007	5	1	ref	C05-007	D	SAL	AL	D		ND	ND	não avaliada	105	1	1				ação semântica; não comando	não	não
+C05-008	5	1	ref	C05-008	S	MOV	TX	D		ND	ND	não avaliada	106	1	1				episódio composto; componentes sem contagem	não	não
+C05-009	5	1	ref	C05-009	S	MOV	TX;AP	D		ND	ND	não avaliada	107	1	2		triada-100-01		episódio composto; componentes sem contagem	não	não
+C05-010	5	1	ref	C05-010	H	OPC	AL;PR	H	0	ND	ND	não avaliada	108	1	2	FR-15-04			hipótese/condicional; não ocorrência	não	não
+C05-011	5	1	ref	C05-011	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	109	2	1	FR-15-05	triada-100-02		episódio composto; componentes sem contagem	não	não
+C05-012	5	1	ref	C05-012	S	MOV;BAU	AP	D	20	ND	ND	não avaliada	110	2	1	FR-15-05	triada-100-03		episódio composto; componentes sem contagem	não	não
+C05-013	5	1	ref	C05-013	U	COM	AL	D	8	ND	ND	não avaliada	111	1	1	FR-15-06	triada-100-04	C05-013;C05-014	atividade/resolução indeterminada	não	não
+C05-014	5	1	ref	C05-014	D	BAU	IN	D	0	ND	ND	não avaliada	112	1	1	FR-15-06	triada-100-04	C05-013;C05-014	ação semântica; não comando	não	não
+C05-015	5	1	ref	C05-015	D	DIA	AP;NP	D	5	ND	ND	não avaliada	113	1	2	FR-15-07			ação semântica; não comando	não	não
+C05-016	5	1	ref	C05-016	D	DIA	AP;NP	D	0	ND	ND	não avaliada	114	1	2	FR-15-07			ação semântica; não comando	não	não
+C05-017	5	1	ref	C05-017	D	DIA	AP;AL	D	0	ND	ND	não avaliada	115	1	2	FR-15-07	triada-100-05		ação semântica; não comando	não	não
+C05-018	5	1	ref	C05-018	D	OPC	AL	D	0	ND	ND	não avaliada	116	1	1	FR-15-08			ação semântica; não comando	não	não
+C05-019	5	1	ref	C05-019	S	MOV	TX	H	17	ND	ND	não avaliada	117	1	1	FR-15-09	triada-100-06		episódio composto; componentes sem contagem	não	não
+C05-020	5	1	ref	C05-020	S	MOV	TX	H		ND	ND	não avaliada	118	1	1	FR-15-10			episódio composto; componentes sem contagem	não	não
+C05-021	5	1	ref	C05-021	D	SAL	AL	D		ND	ND	não avaliada	119	1	1				ação semântica; não comando	não	não
+C05-022	5	1	opt	C05-022	H	TRO	AP;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C05-023	5	1	opt	C05-023	H	ND	IN	H		ND	ND	não avaliada		0	1				hipótese/condicional; não ocorrência	não	não
+C05-024	5	1	opt	C05-024	H	MAG	AP	H		ND	ND	não avaliada		1	1	FR-15-11			hipótese/condicional; não ocorrência	não	não
+C05-025	5	0	opt	C05-025	U	DIA	AP	U		ND	ND	não avaliada		1	1				atividade/resolução indeterminada	não	não
+C05-026	5	1	opt	C05-026	H	MOV;DIA	AP	H	6	ND	ND	não avaliada		2	1				hipótese/condicional; não ocorrência	não	não
+C05-027	5	0	opt	C05-027	U	CNS	AP	U		ND	ND	não avaliada		1	1				atividade/resolução indeterminada	não	não
+C05-028	5	1	branch	C05-028	S	OPC;CON;COM	AL	D	0	ND	ND	não avaliada		3	1	FR-15-04			episódio composto; componentes sem contagem	não	não
+C05-029	5	1	branch	C05-029	H	MAG	TX;DE	H	0	ND	ND	não avaliada		1	2	FR-15-09	triada-100-06		hipótese/condicional; não ocorrência	não	não
+C05-030	5	1	branch	C05-030	H	MAG;OPC	TX;DE	H		ND	ND	não avaliada		2	2	FR-15-10			hipótese/condicional; não ocorrência	não	não
+C05-031	5	0	branch	C05-031	U	MOV;COM	ND	H		ND	ND	não avaliada		2	0				atividade/resolução indeterminada	não	não
+C05-032	5	0	branch	C05-032	H	OPC	AL	H		ND	ND	não avaliada		1	1	FR-15-12			hipótese/condicional; não ocorrência	não	não
+C05-033	5	0	branch	C05-033	H	ND	NP	H		ND	ND	não avaliada		0	1				hipótese/condicional; não ocorrência	não	não
+C06-001	6	1	ref	C06-001	D	DIA	AP	D		ND	ND	não avaliada	120	1	1				ação semântica; não comando	não	não
+C06-002	6	1	ref	C06-002	S	MOV	TX	D		ND	ND	não avaliada	121	1	1	FR-16-01	gothic-pass-100-03	C06-002;C06-003	episódio composto; componentes sem contagem	não	não
+C06-003	6	1	ref	C06-003	S	MOV;DIA	AP;AL	D	6	ND	ND	não avaliada	122	2	2	FR-16-01	gothic-pass-100-03	C06-002;C06-003	episódio composto; componentes sem contagem	não	não
+C06-004	6	1	ref	C06-004	S	MOV	TX	D	6	ND	ND	não avaliada	123	1	1		gothic-pass-100-04		episódio composto; componentes sem contagem	não	não
+C06-005	6	1	ref	C06-005	D	DIA	AP	D		ND	ND	não avaliada	124	1	1	FR-16-02			ação semântica; não comando	não	não
+C06-006	6	1	ref	C06-006	D	TRO;OPC	AL;DE	D		ND	ND	não avaliada	125	2	2	FR-16-02			ação semântica; não comando	não	não
+C06-007	6	1	ref	C06-007	D	DIA	AP	D		ND	ND	não avaliada	126	1	1	FR-16-03			ação semântica; não comando	não	não
+C06-008	6	1	ref	C06-008	S	MOV	TX	D		ND	ND	não avaliada	127	1	1				episódio composto; componentes sem contagem	não	não
+C06-009	6	1	ref	C06-009	D	DIA	ND	D		ND	ND	não avaliada	128	1	0	FR-16-03			ação semântica; não comando	não	não
+C06-010	6	1	ref	C06-010	S	MOV;DIA	AL;AP	D		ND	ND	não avaliada	129	2	2	FR-16-03			episódio composto; componentes sem contagem	não	não
+C06-011	6	1	ref	C06-011	S	MOV	TX	D		ND	ND	não avaliada	130	1	1				episódio composto; componentes sem contagem	não	não
+C06-012	6	1	ref	C06-012	S	MOV	TX;DE	D		ND	ND	não avaliada	131	1	2	FR-16-04			episódio composto; componentes sem contagem	não	não
+C06-013	6	1	ref	C06-013	S	MOV	TX	D		ND	ND	não avaliada	132	1	1				episódio composto; componentes sem contagem	não	não
+C06-014	6	1	ref	C06-014	D	EXA	NP	D		ND	ND	não avaliada	133	1	1	FR-16-05			ação semântica; não comando	não	não
+C06-015	6	1	ref	C06-015	D	DIA	AP	D		ND	ND	não avaliada	134	1	1				ação semântica; não comando	não	não
+C06-016	6	1	ref	C06-016	D	DIA	AP	D		ND	ND	não avaliada	135	1	1	FR-16-06	bartevo-100-01	C06-016;C06-017	ação semântica; não comando	não	não
+C06-017	6	1	ref	C06-017	S	MOV	TX	D	0	ND	ND	não avaliada	136	1	1		bartevo-100-01	C06-016;C06-017	episódio composto; componentes sem contagem	não	não
+C06-018	6	1	ref	C06-018	U	ND	AP;AL	D		ND	ND	não avaliada	137	0	2	FR-16-07			atividade/resolução indeterminada	não	não
+C06-019	6	1	ref	C06-019	S	MOV;DIA	AP	D	21	ND	ND	não avaliada	138	2	1	FR-16-08	bartevo-100-02		episódio composto; componentes sem contagem	não	não
+C06-020	6	1	ref	C06-020	S	MOV;BAU	AP	D	25	ND	ND	não avaliada	139	2	1	FR-16-09	bartevo-100-03		episódio composto; componentes sem contagem	não	não
+C06-021	6	1	ref	C06-021	S	MOV;BAU	IN	D	24	ND	ND	não avaliada	140	2	1	FR-16-09	bartevo-100-04		episódio composto; componentes sem contagem	não	não
+C06-022	6	1	ref	C06-022	S	MOV;BAU	AP	D	31	ND	ND	não avaliada	141	2	1	FR-16-09	bartevo-100-05		episódio composto; componentes sem contagem	não	não
+C06-023	6	1	ref	C06-023	S	MOV;BAU	IN	D	35	ND	ND	não avaliada	142	2	1	FR-16-09	bartevo-100-06		episódio composto; componentes sem contagem	não	não
+C06-024	6	1	ref	C06-024	S	MOV	TX	D	15	ND	ND	não avaliada	143	1	1		bartevo-100-07		episódio composto; componentes sem contagem	não	não
+C06-025	6	1	ref	C06-025	S	MOV	TX	D		ND	ND	não avaliada	144	1	1				episódio composto; componentes sem contagem	não	não
+C06-026	6	1	ref	C06-026	S	MOV	TX	D		ND	ND	não avaliada	145	1	1				episódio composto; componentes sem contagem	não	não
+C06-027	6	1	ref	C06-027	U	ND	NP	D		ND	ND	não avaliada	146	0	1	FR-16-10			atividade/resolução indeterminada	não	não
+C06-028	6	1	ref	C06-028	D	DIA	AP	D		ND	ND	não avaliada	147	1	1	FR-16-08			ação semântica; não comando	não	não
+C06-029	6	1	ref	C06-029	S	MOV	TX	D	0	ND	ND	não avaliada	148	1	1		abion-pass-100-01		episódio composto; componentes sem contagem	não	não
+C06-030	6	1	ref	C06-030	D	DES	AL	D	12	ND	ND	não avaliada	149	1	1	FR-16-11	abion-pass-100-02	C06-030;C06-031	ação semântica; não comando	não	não
+C06-031	6	1	ref	C06-031	D	BAU	IN;PR	D	0	ND	ND	não avaliada	150	1	2	FR-16-11	abion-pass-100-02	C06-030;C06-031	ação semântica; não comando	não	não
+C06-032	6	1	ref	C06-032	D	DES	AL	D	13	ND	ND	não avaliada	151	1	1	FR-16-11	abion-pass-100-03	C06-032;C06-033	ação semântica; não comando	não	não
+C06-033	6	1	ref	C06-033	D	BAU	IN;PR	D	0	ND	ND	não avaliada	152	1	2	FR-16-11	abion-pass-100-03	C06-032;C06-033	ação semântica; não comando	não	não
+C06-034	6	1	ref	C06-034	S	MOV;BAU	IN	D	28	ND	ND	não avaliada	153	2	1	FR-16-09	abion-pass-100-04		episódio composto; componentes sem contagem	não	não
+C06-035	6	1	ref	C06-035	S	MOV	TX	D	42	ND	ND	não avaliada	154	1	1		abion-pass-100-05		episódio composto; componentes sem contagem	não	não
+C06-036	6	1	ref	C06-036	S	MOV;DIA;CON	AL;TX	M		ND	ND	não avaliada	155	3	2	FR-16-12			episódio composto; componentes sem contagem	não	não
+C06-037	6	1	ref	C06-037	U	COM	AP;AL	M		ND	ND	não avaliada	156	1	2	FR-16-12			atividade/resolução indeterminada	não	não
+C06-038	6	1	ref	C06-038	S	MAG;OPC	TX;DE	D		ND	ND	não avaliada	157	2	2	FR-16-13			episódio composto; componentes sem contagem	não	não
+C06-039	6	1	ref	C06-039	D	TRO	AP;DE	D		ND	ND	não avaliada	158	1	2				ação semântica; não comando	não	não
+C06-040	6	1	ref	C06-040	S	MAG;OPC	TX;DE	D		ND	ND	não avaliada	159	2	2	FR-16-13			episódio composto; componentes sem contagem	não	não
+C06-041	6	1	ref	C06-041	D	EXA	AL;AP	M		ND	ND	não avaliada	160	1	2	FR-16-05			ação semântica; não comando	não	não
+C06-042	6	1	ref	C06-042	S	MAG;OPC	TX;DE	D		ND	ND	não avaliada	161	2	2	FR-16-13			episódio composto; componentes sem contagem	não	não
+C06-043	6	1	ref	C06-043	D	DIA	AL	D		ND	ND	não avaliada	162	1	1	FR-16-14			ação semântica; não comando	não	não
+C06-044	6	1	ref	C06-044	D	DIA	AP	D		ND	ND	não avaliada	163	1	1				ação semântica; não comando	não	não
+C06-045	6	1	ref	C06-045	D	VEI	AP	D		ND	ND	não avaliada	164	1	1	FR-16-14			ação semântica; não comando	não	não
+C06-046	6	1	opt	C06-046	H	TRO	AP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C06-047	6	1	opt	C06-047	H	ND	AP;AL	H		ND	ND	não avaliada		0	2				hipótese/condicional; não ocorrência	não	não
+C06-048	6	1	opt	C06-048	H	MAG	IN;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C06-049	6	1	opt	C06-049	H	ITE	AL	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C06-050	6	1	opt	C06-050	H	TRO	AP;DE	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C06-051	6	1	branch	C06-051	H	MAG;OPC	TX;DE	H		ND	ND	não avaliada		2	2				hipótese/condicional; não ocorrência	não	não
+C06-052	6	1	branch	C06-052	H	MOV	TX	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C06-053	6	1	branch	C06-053	H	DIA;REP	NP	H		ND	ND	não avaliada		2	1				hipótese/condicional; não ocorrência	não	não
+C06-054	6	0	branch	C06-054	H	BAU	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C07-001	7	1	ref	C07-001	D	OPC	AL	D		ND	ND	não avaliada	165	1	1	FR-17-01			ação semântica; não comando	não	não
+C07-002	7	1	ref	C07-002	S	OPC;VEI	TX	M		ND	ND	não avaliada	166	2	1	FR-17-01			episódio composto; componentes sem contagem	não	não
+C07-003	7	1	ref	C07-003	D	DIA	ND	D		ND	ND	não avaliada	167	1	0	FR-17-02			ação semântica; não comando	não	não
+C07-004	7	1	ref	C07-004	D	DIA	AP	D		ND	ND	não avaliada	168	1	1	FR-17-02			ação semântica; não comando	não	não
+C07-005	7	1	ref	C07-005	S	MOV	TX	D		ND	ND	não avaliada	169	1	1				episódio composto; componentes sem contagem	não	não
+C07-006	7	1	ref	C07-006	S	MOV	TX	D		ND	ND	não avaliada	170	1	1		casba-100-01		episódio composto; componentes sem contagem	não	não
+C07-007	7	1	ref	C07-007	S	MOV;BAU	IN	D	13	ND	ND	não avaliada	171	2	1	FR-17-03	casba-100-02		episódio composto; componentes sem contagem	não	não
+C07-008	7	1	ref	C07-008	S	MOV	TX	D	19	ND	ND	não avaliada	172	1	1	FR-17-03	casba-100-03		episódio composto; componentes sem contagem	não	não
+C07-009	7	1	ref	C07-009	S	MOV	TX	D	8	ND	ND	não avaliada	173	1	1	FR-17-03	casba-100-04		episódio composto; componentes sem contagem	não	não
+C07-010	7	1	ref	C07-010	S	MOV;BAU	IN	D	26	ND	ND	não avaliada	174	2	1	FR-17-03	casba-100-05		episódio composto; componentes sem contagem	não	não
+C07-011	7	1	ref	C07-011	S	MOV;DES;OPC	AL	D	23	ND	ND	não avaliada	175	3	1	FR-17-03;FR-17-04	casba-100-06	C07-011;C07-012	episódio composto; componentes sem contagem	não	não
+C07-012	7	1	ref	C07-012	D	BAU	IN;PR	D	0	ND	ND	não avaliada	176	1	2	FR-17-03;FR-17-04	casba-100-06	C07-011;C07-012	ação semântica; não comando	não	não
+C07-013	7	1	ref	C07-013	S	MOV;BAU	IN	D	30	ND	ND	não avaliada	177	2	1	FR-17-03	casba-100-07		episódio composto; componentes sem contagem	não	não
+C07-014	7	1	ref	C07-014	S	MOV	TX	D	26	ND	ND	não avaliada	178	1	1	FR-17-03	casba-100-08		episódio composto; componentes sem contagem	não	não
+C07-015	7	1	ref	C07-015	S	MOV;BAU	IN	D	10	ND	ND	não avaliada	179	2	1	FR-17-03	casba-100-09		episódio composto; componentes sem contagem	não	não
+C07-016	7	1	ref	C07-016	S	MOV	TX	D	13	ND	ND	não avaliada	180	1	1		casba-100-10		episódio composto; componentes sem contagem	não	não
+C07-017	7	1	ref	C07-017	S	MOV	TX	D	11	ND	ND	não avaliada	181	1	1		casba-100-11		episódio composto; componentes sem contagem	não	não
+C07-018	7	1	ref	C07-018	S	MOV	TX	D	9	ND	ND	não avaliada	182	1	1		casba-100-12		episódio composto; componentes sem contagem	não	não
+C07-019	7	1	ref	C07-019	S	MOV	TX	D	13	ND	ND	não avaliada	183	1	1		casba-100-13		episódio composto; componentes sem contagem	não	não
+C07-020	7	1	ref	C07-020	S	MOV	TX	D	11	ND	ND	não avaliada	184	1	1		casba-100-14		episódio composto; componentes sem contagem	não	não
+C07-021	7	1	ref	C07-021	S	MOV	TX	D	12	ND	ND	não avaliada	185	1	1		casba-100-15		episódio composto; componentes sem contagem	não	não
+C07-022	7	1	ref	C07-022	S	MOV	TX	D		ND	ND	não avaliada	186	1	1				episódio composto; componentes sem contagem	não	não
+C07-023	7	1	ref	C07-023	D	DIA	ND	D		ND	ND	não avaliada	187	1	0	FR-17-05			ação semântica; não comando	não	não
+C07-024	7	1	ref	C07-024	D	DIA	ND	D		ND	ND	não avaliada	188	1	0	FR-17-05			ação semântica; não comando	não	não
+C07-025	7	1	ref	C07-025	D	DIA	ND	D		ND	ND	não avaliada	189	1	0	FR-17-05			ação semântica; não comando	não	não
+C07-026	7	1	ref	C07-026	D	DIA	AP	D		ND	ND	não avaliada	190	1	1	FR-17-05			ação semântica; não comando	não	não
+C07-027	7	1	ref	C07-027	S	MAG;OPC	TX;DE	D		ND	ND	não avaliada	191	2	2				episódio composto; componentes sem contagem	não	não
+C07-028	7	1	ref	C07-028	D	DIA	ND	D		ND	ND	não avaliada	192	1	0	FR-17-06			ação semântica; não comando	não	não
+C07-029	7	1	ref	C07-029	D	DIA	ND	D		ND	ND	não avaliada	193	1	0	FR-17-06			ação semântica; não comando	não	não
+C07-030	7	1	ref	C07-030	D	DIA	AP	D		ND	ND	não avaliada	194	1	1	FR-17-06			ação semântica; não comando	não	não
+C07-031	7	1	ref	C07-031	S	MOV	TX	D		ND	ND	não avaliada	195	1	1		casba-100-16		episódio composto; componentes sem contagem	não	não
+C07-032	7	1	ref	C07-032	S	MOV	TX	D	24	ND	ND	não avaliada	196	1	1		casba-100-17		episódio composto; componentes sem contagem	não	não
+C07-033	7	1	ref	C07-033	S	MOV	TX	D	8	ND	ND	não avaliada	197	1	1		casba-100-18		episódio composto; componentes sem contagem	não	não
+C07-034	7	0	ref	C07-035	S	MOV	AL	H	31	ND	ND	não avaliada		1	1	FR-17-07	casba-100-19		episódio composto; componentes sem contagem	não	não
+C07-035	7	1	ref	C07-035	U	MOV;COM	AP;AL	D	31	ND	ND	não avaliada	198	2	2	FR-17-07	casba-100-19		atividade/resolução indeterminada	não	não
+C07-036	7	1	ref	C07-036	S	MAG;OPC	TX;DE	D		ND	ND	não avaliada	199	2	2	FR-17-16			episódio composto; componentes sem contagem	não	não
+C07-037	7	1	ref	C07-037	S	MOV	TX	D		ND	ND	não avaliada	200	1	1				episódio composto; componentes sem contagem	não	não
+C07-038	7	1	ref	C07-038	D	DIA	AP	D		ND	ND	não avaliada	201	1	1				ação semântica; não comando	não	não
+C07-039	7	1	ref	C07-039	D	DIA	AP	D		ND	ND	não avaliada	202	1	1	FR-17-08			ação semântica; não comando	não	não
+C07-040	7	1	ref	C07-040	D	DIA	AP	D		ND	ND	não avaliada	203	1	1				ação semântica; não comando	não	não
+C07-041	7	1	ref	C07-041	S	OPC;VEI	TX	M		ND	ND	não avaliada	204	2	1	FR-17-09			episódio composto; componentes sem contagem	não	não
+C07-042	7	1	ref	C07-042	D	EXA	AP	D		ND	ND	não avaliada	205	1	1				ação semântica; não comando	não	não
+C07-043	7	1	ref	C07-043	S	MAG;OPC	TX;DE	D		ND	ND	não avaliada	206	2	2				episódio composto; componentes sem contagem	não	não
+C07-044	7	1	ref	C07-044	S	MOV	TX	D		ND	ND	não avaliada	207	1	1	FR-17-08	iala-100-01		episódio composto; componentes sem contagem	não	não
+C07-045	7	1	ref	C07-045	S	MOV;BAU	IN	D	3	ND	ND	não avaliada	208	2	1		iala-100-02		episódio composto; componentes sem contagem	não	não
+C07-046	7	1	ref	C07-046	S	MOV;BAU	IN	D	15	ND	ND	não avaliada	209	2	1		iala-100-03		episódio composto; componentes sem contagem	não	não
+C07-047	7	1	ref	C07-047	S	MOV;BAU	AP	D	27	ND	ND	não avaliada	210	2	1		iala-100-04		episódio composto; componentes sem contagem	não	não
+C07-048	7	1	ref	C07-048	S	MOV;BAU	IN	D	37	ND	ND	não avaliada	211	2	1		iala-100-05		episódio composto; componentes sem contagem	não	não
+C07-049	7	1	ref	C07-049	S	MOV	TX	D	8	ND	ND	não avaliada	212	1	1		iala-100-06		episódio composto; componentes sem contagem	não	não
+C07-050	7	1	ref	C07-050	S	MOV;BAU	IN	D	10	ND	ND	não avaliada	213	2	1		iala-100-07		episódio composto; componentes sem contagem	não	não
+C07-051	7	1	ref	C07-051	S	MOV;BAU	AP	D	17	ND	ND	não avaliada	214	2	1		iala-100-08		episódio composto; componentes sem contagem	não	não
+C07-052	7	1	ref	C07-052	S	MOV;DES;OPC	AL	D	14	ND	ND	não avaliada	215	3	1		iala-100-09	C07-052;C07-053	episódio composto; componentes sem contagem	não	não
+C07-053	7	1	ref	C07-053	D	BAU	AP;PR	D	0	ND	ND	não avaliada	216	1	2		iala-100-09	C07-052;C07-053	ação semântica; não comando	não	não
+C07-054	7	1	ref	C07-054	S	MAG;OPC	AL	D	0	ND	ND	não avaliada	217	2	1	FR-17-10	iala-100-10	C07-054;C07-055	episódio composto; componentes sem contagem	não	não
+C07-055	7	1	ref	C07-055	S	MOV	TX	D	23	ND	ND	não avaliada	218	1	1	FR-17-10	iala-100-10	C07-054;C07-055	episódio composto; componentes sem contagem	não	não
+C07-056	7	1	ref	C07-056	S	MOV;DES;OPC	TX;AL;PR	H	2	ND	ND	não avaliada	219	3	3	FR-17-10;FR-17-11	iala-100-11	C07-056;C07-057	episódio composto; componentes sem contagem	não	não
+C07-057	7	1	ref	C07-057	D	BAU	IN;PR	D	0	ND	ND	não avaliada	220	1	2	FR-17-11	iala-100-11	C07-056;C07-057	ação semântica; não comando	não	não
+C07-058	7	1	ref	C07-058	S	MAG;OPC	AL	D	0	ND	ND	não avaliada	221	2	1	FR-17-12	iala-100-12	C07-058;C07-059	episódio composto; componentes sem contagem	não	não
+C07-059	7	1	ref	C07-059	S	MOV	TX;PR	H	2	ND	ND	não avaliada	222	1	2	FR-17-12	iala-100-12	C07-058;C07-059	episódio composto; componentes sem contagem	não	não
+C07-060	7	1	ref	C07-060	S	MOV;BAU	IN	D	11	ND	ND	não avaliada	223	2	1		iala-100-13		episódio composto; componentes sem contagem	não	não
+C07-061	7	1	ref	C07-061	S	MOV	TX	D	10	ND	ND	não avaliada	224	1	1		iala-100-14		episódio composto; componentes sem contagem	não	não
+C07-062	7	1	ref	C07-062	S	MOV;BAU	IN	D	24	ND	ND	não avaliada	225	2	1		iala-100-15		episódio composto; componentes sem contagem	não	não
+C07-063	7	1	ref	C07-063	S	MOV;BAU	IN	D	10	ND	ND	não avaliada	226	2	1		iala-100-16		episódio composto; componentes sem contagem	não	não
+C07-064	7	1	ref	C07-064	S	MOV;BAU	IN	D	21	ND	ND	não avaliada	227	2	1		iala-100-17		episódio composto; componentes sem contagem	não	não
+C07-065	7	1	ref	C07-065	S	MOV	TX	D	8	ND	ND	não avaliada	228	1	1		iala-100-18		episódio composto; componentes sem contagem	não	não
+C07-066	7	1	ref	C07-066	S	MOV;DES;OPC	AL	D	13	ND	ND	não avaliada	229	3	1	FR-17-13	iala-100-19	C07-066;C07-067	episódio composto; componentes sem contagem	não	não
+C07-067	7	1	ref	C07-067	D	BAU	IN;PR	D	0	ND	ND	não avaliada	230	1	2	FR-17-13	iala-100-19	C07-066;C07-067	ação semântica; não comando	não	não
+C07-068	7	1	ref	C07-068	S	MOV;BAU	AP	D	32	ND	ND	não avaliada	231	2	1		iala-100-20		episódio composto; componentes sem contagem	não	não
+C07-069	7	1	ref	C07-069	S	MOV;BAU	AP	D	11	ND	ND	não avaliada	232	2	1		iala-100-21		episódio composto; componentes sem contagem	não	não
+C07-070	7	1	ref	C07-070	S	MOV;BAU	AP	D	21	ND	ND	não avaliada	233	2	1		iala-100-22		episódio composto; componentes sem contagem	não	não
+C07-071	7	0	ref	C07-072	S	MOV	AL	H	14	ND	ND	não avaliada		1	1	FR-17-14	iala-100-23		episódio composto; componentes sem contagem	não	não
+C07-072	7	1	ref	C07-072	U	MOV;COM	AP;AL	D	14	ND	ND	não avaliada	234	2	2	FR-17-14	iala-100-23		atividade/resolução indeterminada	não	não
+C07-073	7	1	ref	C07-073	S	EQP;OPC	AL	D		ND	ND	não avaliada	235	2	1	FR-17-15			episódio composto; componentes sem contagem	não	não
+C07-074	7	1	ref	C07-074	S	ITE;OPC	TX	D		ND	ND	não avaliada	236	2	1	FR-17-16			episódio composto; componentes sem contagem	não	não
+C07-075	7	1	opt	C07-075	D	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				ação semântica; não comando	não	não
+C07-076	7	1	opt	C07-076	S	VEI;MOV	TX;AL	H		ND	ND	não avaliada		2	2				episódio composto; componentes sem contagem	não	não
+C07-077	7	1	opt	C07-077	D	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				ação semântica; não comando	não	não
+C07-078	7	1	opt	C07-078	D	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				ação semântica; não comando	não	não
+C07-079	7	1	opt	C07-079	D	CNS	AP	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C07-080	7	1	opt	C07-080	D	CNS	AP	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C07-081	7	1	branch	C07-081	S	MOV;REP	ND	H		ND	ND	não avaliada		2	0	FR-17-17			episódio composto; componentes sem contagem	não	não
+C07-082	7	1	branch	C07-082	D	OPC	NP	H		ND	ND	não avaliada		1	1				ação semântica; não comando	não	não
+C07-083	7	0	branch	C07-083	S	MOV	NP	H		ND	ND	não avaliada		1	1				episódio composto; componentes sem contagem	não	não
+C07-084	7	1	branch	C07-084	S	MOV	TX	D	31	ND	ND	não avaliada		1	1	FR-17-16	casba-100-21		episódio composto; componentes sem contagem	não	não
+C07-085	7	1	branch	C07-085	S	MOV	TX	D	8	ND	ND	não avaliada		1	1	FR-17-16	casba-100-22		episódio composto; componentes sem contagem	não	não
+C07-086	7	1	branch	C07-086	S	MOV	TX	D	24	ND	ND	não avaliada		1	1	FR-17-16	casba-100-23		episódio composto; componentes sem contagem	não	não
+C07-087	7	1	branch	C07-087	S	MOV	TX	D	19	ND	ND	não avaliada		1	1	FR-17-16	iala-100-25		episódio composto; componentes sem contagem	não	não
+C07-088	7	1	branch	C07-088	S	MOV	TX	D	27	ND	ND	não avaliada		1	1	FR-17-16	iala-100-26		episódio composto; componentes sem contagem	não	não
+C07-089	7	1	branch	C07-089	S	MOV	TX	D	29	ND	ND	não avaliada		1	1	FR-17-16	iala-100-27		episódio composto; componentes sem contagem	não	não
+C07-090	7	1	branch	C07-090	S	MOV	TX	D	30	ND	ND	não avaliada		1	1	FR-17-16	iala-100-28		episódio composto; componentes sem contagem	não	não
+C08-001	8	1	ref	C08-001	S	MOV;VEI;MAG	TX	M		ND	ND	não avaliada	237	3	1	FR-18-01			episódio composto; componentes sem contagem	não	não
+C08-002	8	1	ref	C08-002	D	DIA	AP	D		ND	ND	não avaliada	238	1	1				ação semântica; não comando	não	não
+C08-003	8	1	ref	C08-003	D	OPC	ND	D		ND	ND	não avaliada	239	1	0	FR-18-02			ação semântica; não comando	não	não
+C08-004	8	1	ref	C08-004	D	DIA	AP	D		ND	ND	não avaliada	240	1	1				ação semântica; não comando	não	não
+C08-005	8	1	ref	C08-005	S	CNS	AP	D		ND	ND	não avaliada	241	1	1	FR-18-03			episódio composto; componentes sem contagem	não	não
+C08-006	8	1	ref	C08-006	S	MOV;VEI;MAG	TX	M		ND	ND	não avaliada	242	3	1	FR-18-01			episódio composto; componentes sem contagem	não	não
+C08-007	8	1	ref	C08-007	D	EXA	AP;AL	M		ND	ND	não avaliada	243	1	2	FR-18-04			ação semântica; não comando	não	não
+C08-008	8	1	ref	C08-008	S	MOV	TX	D		ND	ND	não avaliada	244	1	1				episódio composto; componentes sem contagem	não	não
+C08-009	8	1	ref	C08-009	D	VEI	AL	D		ND	ND	não avaliada	245	1	1	FR-18-05			ação semântica; não comando	não	não
+C08-010	8	1	ref	C08-010	S	MOV;VEI	TX	D		ND	ND	não avaliada	246	2	1	FR-18-05			episódio composto; componentes sem contagem	não	não
+C08-011	8	1	ref	C08-011	S	TRO;OPC	AP;DE	D		ND	ND	não avaliada	247	2	2				episódio composto; componentes sem contagem	não	não
+C08-012	8	1	ref	C08-012	H	TRO;OPC	AP;DE	H		ND	ND	não avaliada	248	2	2	FR-18-06			hipótese/condicional; não ocorrência	não	não
+C08-013	8	1	ref	C08-013	S	MOV	TX	D		ND	ND	não avaliada	249	1	1				episódio composto; componentes sem contagem	não	não
+C08-014	8	1	ref	C08-014	S	MOV;BAU	IN	D	11	ND	ND	não avaliada	250	2	1	FR-18-07	drasgow-100-02		episódio composto; componentes sem contagem	não	não
+C08-015	8	1	ref	C08-015	S	MOV;BAU	IN	D	18	ND	ND	não avaliada	251	2	1	FR-18-07	drasgow-100-03		episódio composto; componentes sem contagem	não	não
+C08-016	8	1	ref	C08-016	S	MOV	TX	D	9	ND	ND	não avaliada	252	1	1		drasgow-100-04		episódio composto; componentes sem contagem	não	não
+C08-017	8	1	ref	C08-017	D	DIA	AP	D		ND	ND	não avaliada	253	1	1	FR-18-08			ação semântica; não comando	não	não
+C08-018	8	1	ref	C08-018	D	DIA	AP	D		ND	ND	não avaliada	254	1	1	FR-18-08			ação semântica; não comando	não	não
+C08-019	8	1	ref	C08-019	D	ENT	RE	D		ND	ND	não avaliada	255	1	1	FR-18-08			ação semântica; não comando	não	não
+C08-020	8	1	ref	C08-020	D	DIA	AP	D		ND	ND	não avaliada	256	1	1	FR-18-08			ação semântica; não comando	não	não
+C08-021	8	1	ref	C08-021	D	OPC;TRO	AP;DE	D		ND	ND	não avaliada	257	2	2	FR-18-08			ação semântica; não comando	não	não
+C08-022	8	1	ref	C08-022	D	ITE	TX	D		ND	ND	não avaliada	258	1	1	FR-18-09			ação semântica; não comando	não	não
+C08-023	8	1	ref	C08-023	D	MAG	TX	D		ND	ND	não avaliada	259	1	1				ação semântica; não comando	não	não
+C08-024	8	1	ref	C08-024	S	OPC;VEI	TX	M		ND	ND	não avaliada	260	2	1	FR-18-10			episódio composto; componentes sem contagem	não	não
+C08-025	8	1	ref	C08-025	D	MAG	TX	D		ND	ND	não avaliada	261	1	1				ação semântica; não comando	não	não
+C08-026	8	1	ref	C08-026	S	VEI;MOV	TX	D		ND	ND	não avaliada	262	2	1	FR-18-10			episódio composto; componentes sem contagem	não	não
+C08-027	8	1	ref	C08-027	S	MOV	TX;PR	D		ND	ND	não avaliada	263	1	2	FR-18-11			episódio composto; componentes sem contagem	não	não
+C08-028	8	1	ref	C08-028	S	MOV	TX	D		ND	ND	não avaliada	264	1	1				episódio composto; componentes sem contagem	não	não
+C08-029	8	1	ref	C08-029	S	DIA	AP	D		ND	ND	não avaliada	265	1	1	FR-18-12			episódio composto; componentes sem contagem	não	não
+C08-030	8	1	ref	C08-030	D	DIA	AP	D		ND	ND	não avaliada	266	1	1	FR-18-13			ação semântica; não comando	não	não
+C08-031	8	1	ref	C08-031	D	OPC;TRO	AP;DE	D		ND	ND	não avaliada	267	2	2	FR-18-13			ação semântica; não comando	não	não
+C08-032	8	1	ref	C08-032	D	DIA	AP	D		ND	ND	não avaliada	268	1	1	FR-18-13			ação semântica; não comando	não	não
+C08-033	8	1	ref	C08-033	D	OPC;TRO	AP;DE	D		ND	ND	não avaliada	269	2	2	FR-18-13			ação semântica; não comando	não	não
+C08-034	8	1	ref	C08-034	D	DIA	AP	D		ND	ND	não avaliada	270	1	1	FR-18-13			ação semântica; não comando	não	não
+C08-035	8	1	ref	C08-035	D	OPC;TRO	AP;DE	D		ND	ND	não avaliada	271	2	2	FR-18-13			ação semântica; não comando	não	não
+C08-036	8	1	ref	C08-036	S	MOV;VEI	TX	D		ND	ND	não avaliada	272	2	1				episódio composto; componentes sem contagem	não	não
+C08-037	8	1	ref	C08-037	D	EXA	AP	D		ND	ND	não avaliada	273	1	1	FR-18-14			ação semântica; não comando	não	não
+C08-038	8	1	ref	C08-038	S	EQP	AL	D		ND	ND	não avaliada	274	1	1	FR-18-14;FR-21-09			episódio composto; componentes sem contagem	não	não
+C08-039	8	1	branch	C08-039	S	MOV	TX	H	28	ND	ND	não avaliada		1	1	FR-18-09	drasgow-100-06		episódio composto; componentes sem contagem	não	não
+C08-040	8	1	branch	C08-040	H	OPC	ND	H		ND	ND	não avaliada		1	0	FR-18-02			hipótese/condicional; não ocorrência	não	não
+C08-041	8	1	branch	C08-041	H	NA	NA	H		ND	ND	não avaliada		0	0	FR-18-06			hipótese/condicional; não ocorrência	não	não
+C08-042	8	1	opt	C08-042	S	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				episódio composto; componentes sem contagem	não	não
+C09-001	9	0	ref	C09-004	S	CNS	AP	D		ND	ND	não avaliada		1	1				episódio composto; componentes sem contagem	não	não
+C09-002	9	0	ref	C09-004	S	CNS	AP	D		ND	ND	não avaliada		1	1				episódio composto; componentes sem contagem	não	não
+C09-003	9	0	ref	C09-004	S	CNS	AP	D		ND	ND	não avaliada		1	1				episódio composto; componentes sem contagem	não	não
+C09-004	9	1	ref	C09-004	S	CNS	AP	M		ND	ND	não avaliada	275	1	1	FR-19-01			episódio composto; componentes sem contagem	não	não
+C09-005	9	1	ref	C09-005	S	MOV;VEI	TX	M		ND	ND	não avaliada	276	2	1	FR-19-02			episódio composto; componentes sem contagem	não	não
+C09-006	9	1	ref	C09-006	S	MOV	TX	D		ND	ND	não avaliada	277	1	1				episódio composto; componentes sem contagem	não	não
+C09-007	9	1	ref	C09-007	S	ITE;OPC	AL;AP	D		ND	ND	não avaliada	278	2	2	FR-19-03			episódio composto; componentes sem contagem	não	não
+C09-008	9	1	ref	C09-008	S	MOV;BAU	AP	D	9	ND	ND	não avaliada	279	2	1		tajim-100-02		episódio composto; componentes sem contagem	não	não
+C09-009	9	1	ref	C09-009	S	MOV;BAU	AP	D	23	ND	ND	não avaliada	280	2	1		tajim-100-03		episódio composto; componentes sem contagem	não	não
+C09-010	9	1	ref	C09-010	S	MOV;BAU	AP	D	21	ND	ND	não avaliada	281	2	1		tajim-100-04		episódio composto; componentes sem contagem	não	não
+C09-011	9	1	ref	C09-011	S	MOV;BAU	AP	D	24	ND	ND	não avaliada	282	2	1	FR-19-04	tajim-100-05		episódio composto; componentes sem contagem	não	não
+C09-012	9	1	ref	C09-012	S	MOV	TX	D	12	ND	ND	não avaliada	283	1	1		tajim-100-06		episódio composto; componentes sem contagem	não	não
+C09-013	9	1	ref	C09-013	S	MOV;BAU	AP	D	13	ND	ND	não avaliada	284	2	1		tajim-100-07		episódio composto; componentes sem contagem	não	não
+C09-014	9	1	ref	C09-014	S	MOV;BAU	AP	D	17	ND	ND	não avaliada	285	2	1		tajim-100-08		episódio composto; componentes sem contagem	não	não
+C09-015	9	1	ref	C09-015	D	DES;OPC	AL	D		ND	ND	não avaliada	286	2	1	FR-19-05	tajim-100-09	C09-015;C09-016	ação semântica; não comando	não	não
+C09-016	9	1	ref	C09-016	S	MOV;BAU	IN;PR	D	14	ND	ND	não avaliada	287	2	2	FR-19-05	tajim-100-09	C09-015;C09-016	episódio composto; componentes sem contagem	não	não
+C09-017	9	1	ref	C09-017	S	MOV	TX	D	35	ND	ND	não avaliada	288	1	1		tajim-100-10		episódio composto; componentes sem contagem	não	não
+C09-018	9	1	ref	C09-018	D	DES;OPC	AL	D		ND	ND	não avaliada	289	2	1	FR-19-06	tajim-100-11	C09-018;C09-019	ação semântica; não comando	não	não
+C09-019	9	1	ref	C09-019	S	MOV;BAU	IN;PR	D	9	ND	ND	não avaliada	290	2	2	FR-19-06	tajim-100-11	C09-018;C09-019	episódio composto; componentes sem contagem	não	não
+C09-020	9	1	ref	C09-020	S	MOV;BAU	IN	D	26	ND	ND	não avaliada	291	2	1		tajim-100-12		episódio composto; componentes sem contagem	não	não
+C09-021	9	1	ref	C09-021	S	MOV;BAU	IN	D	18	ND	ND	não avaliada	292	2	1		tajim-100-13		episódio composto; componentes sem contagem	não	não
+C09-022	9	1	ref	C09-022	D	DES;OPC	AL	D		ND	ND	não avaliada	293	2	1	FR-19-07	tajim-100-14	C09-022;C09-023	ação semântica; não comando	não	não
+C09-023	9	1	ref	C09-023	S	MOV;BAU	IN;PR	D	7	ND	ND	não avaliada	294	2	2	FR-19-07	tajim-100-14	C09-022;C09-023	episódio composto; componentes sem contagem	não	não
+C09-024	9	1	ref	C09-024	S	MOV;BAU	AP	D	13	ND	ND	não avaliada	295	2	1		tajim-100-15		episódio composto; componentes sem contagem	não	não
+C09-025	9	1	ref	C09-025	D	DES;OPC	AL	D		ND	ND	não avaliada	296	2	1	FR-19-08	tajim-100-16	C09-025;C09-026	ação semântica; não comando	não	não
+C09-026	9	1	ref	C09-026	S	MOV;BAU	IN;PR	D	26	ND	ND	não avaliada	297	2	2	FR-19-08	tajim-100-16	C09-025;C09-026	episódio composto; componentes sem contagem	não	não
+C09-027	9	1	ref	C09-027	U	REP	IN	D		ND	ND	não avaliada	298	1	1	FR-19-09			atividade/resolução indeterminada	não	não
+C09-028	9	1	ref	C09-028	S	MOV;CON	AL	D	13	ND	ND	não avaliada	299	2	1	FR-19-10	tajim-100-18		episódio composto; componentes sem contagem	não	não
+C09-029	9	1	ref	C09-029	U	COM	AP;AL	M		ND	ND	não avaliada	300	1	2	FR-19-11			atividade/resolução indeterminada	não	não
+C09-030	9	1	branch	C09-030	S	MOV	TX	D	20	ND	ND	não avaliada		1	1		tajim-100-20		episódio composto; componentes sem contagem	não	não
+C09-031	9	1	branch	C09-031	S	MOV	TX	D	43	ND	ND	não avaliada		1	1		tajim-100-21		episódio composto; componentes sem contagem	não	não
+C09-032	9	1	branch	C09-032	S	MOV	TX	D	43	ND	ND	não avaliada		1	1		tajim-100-22		episódio composto; componentes sem contagem	não	não
+C09-033	9	1	ref	C09-033	S	EQP	AL	D		ND	ND	não avaliada	301	1	1				episódio composto; componentes sem contagem	não	não
+C09-034	9	1	ref	C09-034	D	DIA	AP	D		ND	ND	não avaliada	302	1	1				ação semântica; não comando	não	não
+C09-035	9	1	ref	C09-035	D	DIA	AP	D		ND	ND	não avaliada	303	1	1				ação semântica; não comando	não	não
+C09-036	9	1	ref	C09-036	D	ITE	TX	D		ND	ND	não avaliada	304	1	1	FR-19-13			ação semântica; não comando	não	não
+C09-037	9	1	ref	C09-037	S	MAG;VEI;OPC;MOV	TX	D		ND	ND	não avaliada	305	4	1	FR-20-01			episódio composto; componentes sem contagem	não	não
+C09-038	9	1	ref	C09-038	D	DIA	AP	D		ND	ND	não avaliada	306	1	1	FR-20-02			ação semântica; não comando	não	não
+C09-039	9	1	ref	C09-039	D	DIA	AP	D		ND	ND	não avaliada	307	1	1	FR-20-02			ação semântica; não comando	não	não
+C09-040	9	1	ref	C09-040	D	EXA	AP;AL	D		ND	ND	não avaliada	308	1	2	FR-20-02			ação semântica; não comando	não	não
+C09-041	9	1	ref	C09-041	S	MOV;VEI	TX	D		ND	ND	não avaliada	309	2	1	FR-20-03			episódio composto; componentes sem contagem	não	não
+C09-042	9	1	ref	C09-042	S	MOV	TX	D		ND	ND	não avaliada	310	1	1	FR-20-03			episódio composto; componentes sem contagem	não	não
+C09-043	9	1	ref	C09-043	S	MOV;BAU	IN	D	17	ND	ND	não avaliada	311	2	1	FR-20-04	abion-100-01		episódio composto; componentes sem contagem	não	não
+C09-044	9	1	ref	C09-044	S	MOV	TX	D	41	ND	ND	não avaliada	312	1	1		abion-100-02		episódio composto; componentes sem contagem	não	não
+C09-045	9	1	ref	C09-045	S	MOV;BAU	IN	D	5	ND	ND	não avaliada	313	2	1	FR-20-04;FR-20-05	abion-100-03		episódio composto; componentes sem contagem	não	não
+C09-046	9	1	ref	C09-046	S	MOV	TX	D	8	ND	ND	não avaliada	314	1	1		abion-100-04		episódio composto; componentes sem contagem	não	não
+C09-047	9	1	ref	C09-047	S	MOV;BAU	IN	D	36	ND	ND	não avaliada	315	2	1	FR-20-04;FR-20-05	abion-100-05		episódio composto; componentes sem contagem	não	não
+C09-048	9	1	ref	C09-048	S	MOV	TX	D	10	ND	ND	não avaliada	316	1	1		abion-100-06		episódio composto; componentes sem contagem	não	não
+C09-049	9	1	ref	C09-049	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	317	2	1	FR-20-04	abion-100-07		episódio composto; componentes sem contagem	não	não
+C09-050	9	1	ref	C09-050	S	MOV;BAU	AP	D	22	ND	ND	não avaliada	318	2	1	FR-20-04;FR-20-06	abion-100-08		episódio composto; componentes sem contagem	não	não
+C09-051	9	1	ref	C09-051	S	MOV	TX	D	22	ND	ND	não avaliada	319	1	1	FR-20-06	abion-100-09		episódio composto; componentes sem contagem	não	não
+C09-052	9	1	ref	C09-052	S	MOV;BAU	IN	D	19	ND	ND	não avaliada	320	2	1	FR-20-04	abion-100-10		episódio composto; componentes sem contagem	não	não
+C09-053	9	1	ref	C09-053	S	MOV;BAU	AP	D	4	ND	ND	não avaliada	321	2	1	FR-20-04	abion-100-11		episódio composto; componentes sem contagem	não	não
+C09-054	9	1	ref	C09-054	S	MOV;BAU	IN	D	14	ND	ND	não avaliada	322	2	1	FR-20-04	abion-100-12		episódio composto; componentes sem contagem	não	não
+C09-055	9	1	ref	C09-055	S	MOV	TX	D	13	ND	ND	não avaliada	323	1	1		abion-100-13		episódio composto; componentes sem contagem	não	não
+C09-056	9	1	ref	C09-056	S	MOV	TX	D	7	ND	ND	não avaliada	324	1	1		abion-100-14		episódio composto; componentes sem contagem	não	não
+C09-057	9	1	ref	C09-057	S	MOV	TX	D	31	ND	ND	não avaliada	325	1	1		abion-100-15		episódio composto; componentes sem contagem	não	não
+C09-058	9	1	ref	C09-058	S	MOV	TX	D	19	ND	ND	não avaliada	326	1	1		abion-100-16		episódio composto; componentes sem contagem	não	não
+C09-059	9	1	ref	C09-059	S	MOV;BAU	IN	D	17	ND	ND	não avaliada	327	2	1	FR-20-04	abion-100-17		episódio composto; componentes sem contagem	não	não
+C09-060	9	1	ref	C09-060	S	MOV;BAU	IN	D	25	ND	ND	não avaliada	328	2	1	FR-20-04;FR-20-05	abion-100-18		episódio composto; componentes sem contagem	não	não
+C09-061	9	1	ref	C09-061	S	MOV	TX	D	8	ND	ND	não avaliada	329	1	1		abion-100-19		episódio composto; componentes sem contagem	não	não
+C09-062	9	1	ref	C09-062	S	MOV;BAU	IN	D	30	ND	ND	não avaliada	330	2	1	FR-20-04	abion-100-20		episódio composto; componentes sem contagem	não	não
+C09-063	9	1	ref	C09-063	S	MOV;BAU	IN	D	14	ND	ND	não avaliada	331	2	1	FR-20-04	abion-100-21		episódio composto; componentes sem contagem	não	não
+C09-064	9	1	ref	C09-064	S	MOV	TX	D	7	ND	ND	não avaliada	332	1	1		abion-100-22		episódio composto; componentes sem contagem	não	não
+C09-065	9	1	ref	C09-065	S	MOV;BAU	IN	D	52	ND	ND	não avaliada	333	2	1	FR-20-04	abion-100-23		episódio composto; componentes sem contagem	não	não
+C09-066	9	0	ref	C09-067	S	MOV;CON	AL;TX	D	56	ND	ND	não avaliada		2	2	FR-20-07	abion-100-24		episódio composto; componentes sem contagem	não	não
+C09-067	9	1	ref	C09-067	S	MOV;CON;COM	AP;AL	D	56	ND	ND	não avaliada	334	3	2	FR-20-07;FR-20-08			episódio composto; componentes sem contagem	não	não
+C09-068	9	1	ref	C09-068	S	EQP;OPC	AL	D		ND	ND	não avaliada	335	2	1	FR-20-09			episódio composto; componentes sem contagem	não	não
+C09-069	9	1	ref	C09-069	S	ITE;OPC	TX	D	0	ND	ND	não avaliada	336	2	1	FR-20-10			episódio composto; componentes sem contagem	não	não
+C09-070	9	1	ref	C09-070	S	MAG;OPC	TX	D		ND	ND	não avaliada	337	2	1	FR-20-10			episódio composto; componentes sem contagem	não	não
+C09-071	9	1	ref	C09-071	U	REP	IN	D		ND	ND	não avaliada	338	1	1	FR-20-11			atividade/resolução indeterminada	não	não
+C09-072	9	1	ref	C09-072	S	MOV	TX	D		ND	ND	não avaliada	339	1	1	FR-21-01			episódio composto; componentes sem contagem	não	não
+C09-073	9	0	ref		U	MOV;VER	NP	D	14	ND	ND	não avaliada		2	1	FR-21-02	medusa-100-02		atividade/resolução indeterminada	não	não
+C09-074	9	1	ref	C09-074	S	MOV	TX	D	19	ND	ND	não avaliada	340	1	1	FR-21-04	medusa-100-03		episódio composto; componentes sem contagem	não	não
+C09-075	9	1	ref	C09-075	S	MOV;BAU	AP	D	15	ND	ND	não avaliada	341	2	1	FR-21-03;FR-21-05	medusa-100-04		episódio composto; componentes sem contagem	não	não
+C09-076	9	1	ref	C09-076	S	MOV;BAU	IN	D	21	ND	ND	não avaliada	342	2	1	FR-21-03;FR-21-05	medusa-100-05		episódio composto; componentes sem contagem	não	não
+C09-077	9	1	ref	C09-077	S	MOV;BAU	IN	D	3	ND	ND	não avaliada	343	2	1	FR-21-05	medusa-100-06		episódio composto; componentes sem contagem	não	não
+C09-078	9	1	ref	C09-078	S	MOV;BAU	IN	D	16	ND	ND	não avaliada	344	2	1	FR-21-05	medusa-100-07		episódio composto; componentes sem contagem	não	não
+C09-079	9	1	ref	C09-079	S	MOV;BAU	AP	D	2	ND	ND	não avaliada	345	2	1	FR-21-05	medusa-100-08		episódio composto; componentes sem contagem	não	não
+C09-080	9	1	ref	C09-080	S	MOV;BAU	AP	D	19	ND	ND	não avaliada	346	2	1	FR-21-05	medusa-100-09		episódio composto; componentes sem contagem	não	não
+C09-081	9	1	ref	C09-081	S	MOV	TX	D	26	ND	ND	não avaliada	347	1	1	FR-21-04	medusa-100-10		episódio composto; componentes sem contagem	não	não
+C09-082	9	1	ref	C09-082	S	MOV;BAU	AP	D	27	ND	ND	não avaliada	348	2	1	FR-21-03;FR-21-05	medusa-100-11		episódio composto; componentes sem contagem	não	não
+C09-083	9	1	ref	C09-083	S	MOV	TX	D	14	ND	ND	não avaliada	349	1	1	FR-21-04	medusa-100-12		episódio composto; componentes sem contagem	não	não
+C09-084	9	1	ref	C09-084	S	MOV;BAU	IN	D	16	ND	ND	não avaliada	350	2	1	FR-21-05	medusa-100-13		episódio composto; componentes sem contagem	não	não
+C09-085	9	1	ref	C09-085	S	MOV;BAU	AP	D	27	ND	ND	não avaliada	351	2	1	FR-21-05	medusa-100-14		episódio composto; componentes sem contagem	não	não
+C09-086	9	1	ref	C09-086	S	MOV	TX	D	6	ND	ND	não avaliada	352	1	1	FR-21-04	medusa-100-15		episódio composto; componentes sem contagem	não	não
+C09-087	9	1	ref	C09-087	S	MOV;BAU	IN	D	10	ND	ND	não avaliada	353	2	1	FR-21-05	medusa-100-16		episódio composto; componentes sem contagem	não	não
+C09-088	9	1	ref	C09-088	S	MOV	TX	D	10	ND	ND	não avaliada	354	1	1	FR-21-04	medusa-100-17		episódio composto; componentes sem contagem	não	não
+C09-089	9	1	ref	C09-089	S	MOV	TX	D	13	ND	ND	não avaliada	355	1	1	FR-21-04	medusa-100-18		episódio composto; componentes sem contagem	não	não
+C09-090	9	1	ref	C09-090	D	DES;OPC	AL	D		ND	ND	não avaliada	356	2	1	FR-21-06	medusa-100-19	C09-090;C09-091	ação semântica; não comando	não	não
+C09-091	9	1	ref	C09-091	S	MOV;BAU	IN;PR	D	31	ND	ND	não avaliada	357	2	2	FR-21-05;FR-21-06	medusa-100-19	C09-090;C09-091	episódio composto; componentes sem contagem	não	não
+C09-092	9	1	ref	C09-092	S	MOV	TX	D	4	ND	ND	não avaliada	358	1	1	FR-21-04	medusa-100-20		episódio composto; componentes sem contagem	não	não
+C09-093	9	1	ref	C09-093	S	MOV;BAU	IN	D	15	ND	ND	não avaliada	359	2	1	FR-21-05	medusa-100-21		episódio composto; componentes sem contagem	não	não
+C09-094	9	1	ref	C09-094	S	MOV;BAU	IN	D	16	ND	ND	não avaliada	360	2	1	FR-21-05	medusa-100-22		episódio composto; componentes sem contagem	não	não
+C09-095	9	1	ref	C09-095	S	MOV	TX	D	10	ND	ND	não avaliada	361	1	1	FR-21-04	medusa-100-23		episódio composto; componentes sem contagem	não	não
+C09-096	9	1	ref	C09-096	S	MOV;BAU	IN	D	45	ND	ND	não avaliada	362	2	1	FR-21-03;FR-21-05	medusa-100-24		episódio composto; componentes sem contagem	não	não
+C09-097	9	1	ref	C09-097	S	MOV;BAU	IN	D	25	ND	ND	não avaliada	363	2	1	FR-21-03;FR-21-05	medusa-100-25		episódio composto; componentes sem contagem	não	não
+C09-098	9	1	ref	C09-098	S	MOV	TX	D	28	ND	ND	não avaliada	364	1	1	FR-21-04	medusa-100-26		episódio composto; componentes sem contagem	não	não
+C09-099	9	1	ref	C09-099	S	MOV;BAU	AP	D	12	ND	ND	não avaliada	365	2	1	FR-21-05	medusa-100-27		episódio composto; componentes sem contagem	não	não
+C09-100	9	1	ref	C09-100	S	MOV;BAU	IN	D	33	ND	ND	não avaliada	366	2	1	FR-21-05	medusa-100-28		episódio composto; componentes sem contagem	não	não
+C09-101	9	1	ref	C09-101	S	MOV;BAU	IN	D	9	ND	ND	não avaliada	367	2	1	FR-21-05	medusa-100-29		episódio composto; componentes sem contagem	não	não
+C09-102	9	1	ref	C09-102	S	MOV	TX	D	6	ND	ND	não avaliada	368	1	1	FR-21-04	medusa-100-30		episódio composto; componentes sem contagem	não	não
+C09-103	9	1	ref	C09-103	S	MOV;BAU	AP;IN	M	18	ND	ND	não avaliada	369	2	2	FR-21-05;FR-21-07	medusa-100-31		episódio composto; componentes sem contagem	não	não
+C09-104	9	1	ref	C09-104	S	MOV	TX	D	9	ND	ND	não avaliada	370	1	1	FR-21-04	medusa-100-32		episódio composto; componentes sem contagem	não	não
+C09-105	9	1	ref	C09-105	S	MOV;BAU	AP	D	7	ND	ND	não avaliada	371	2	1	FR-21-03;FR-21-05	medusa-100-33		episódio composto; componentes sem contagem	não	não
+C09-106	9	1	ref	C09-106	S	MOV	TX	D	12	ND	ND	não avaliada	372	1	1	FR-21-04	medusa-100-34		episódio composto; componentes sem contagem	não	não
+C09-107	9	1	ref	C09-107	S	MOV;BAU	IN	D	6	ND	ND	não avaliada	373	2	1	FR-21-05	medusa-100-35		episódio composto; componentes sem contagem	não	não
+C09-108	9	1	ref	C09-108	S	MOV	TX	D	6	ND	ND	não avaliada	374	1	1	FR-21-04	medusa-100-36		episódio composto; componentes sem contagem	não	não
+C09-109	9	1	ref	C09-109	S	MOV	TX	D	8	ND	ND	não avaliada	375	1	1	FR-21-04	medusa-100-37		episódio composto; componentes sem contagem	não	não
+C09-110	9	1	ref	C09-110	S	MOV;CON	TX	D	7	ND	ND	não avaliada	376	2	1	FR-21-08;FR-21-09	medusa-100-39		episódio composto; componentes sem contagem	não	não
+C09-111	9	1	ref	C09-111	U	COM	AP;AL	D		ND	ND	não avaliada	377	1	2	FR-21-08			atividade/resolução indeterminada	não	não
+C09-112	9	1	ref	C09-112	D	EQP;OPC	AL	D		ND	ND	não avaliada	378	2	1	FR-21-11			ação semântica; não comando	não	não
+C09-113	9	1	ref	C09-113	D	ITE	TX	D	0	ND	ND	não avaliada	379	1	1	FR-21-12			ação semântica; não comando	não	não
+C09-114	9	1	ref	C09-114	S	MAG;OPC	TX	D		ND	ND	não avaliada	380	2	1	FR-21-12			episódio composto; componentes sem contagem	não	não
+C09-115	9	1	ref	C09-115	D	CNS	AP	D		ND	ND	não avaliada	381	1	1	FR-21-13			ação semântica; não comando	não	não
+C09-116	9	1	branch	C09-116	U	COM	AL;TX	M		ND	ND	não avaliada		1	2	FR-19-12			atividade/resolução indeterminada	não	não
+C09-117	9	1	opt	C09-117	U	MOV;COM;REP	ND	H		ND	ND	não avaliada		3	0	FR-20-12			atividade/resolução indeterminada	não	não
+C09-118	9	1	branch	C09-118	H	MAG;OPC	AL;RE	H		ND	ND	não avaliada		2	2	FR-21-10			hipótese/condicional; não ocorrência	não	não
+C09-119	9	1	opt	C09-119	H	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2	FR-20-13			hipótese/condicional; não ocorrência	não	não
+C10-001	10	1	ref	C10-001	D	OPC;VEI	TX	D		ND	ND	não avaliada	382	2	1	FR-22-05			ação semântica; não comando	não	não
+C10-002	10	1	ref	C10-002	S	MOV	TX	D		ND	ND	não avaliada	383	1	1	FR-22-05			episódio composto; componentes sem contagem	não	não
+C10-003	10	1	ref	C10-003	S	MOV	TX	D	7	ND	ND	não avaliada	384	1	1	FR-22-01	skure-100-02		episódio composto; componentes sem contagem	não	não
+C10-004	10	1	ref	C10-004	S	MOV;BAU	IN	D	7	ND	ND	não avaliada	385	2	1	FR-22-02	skure-100-03		episódio composto; componentes sem contagem	não	não
+C10-005	10	1	ref	C10-005	S	MOV	TX	D	14	ND	ND	não avaliada	386	1	1	FR-22-04	skure-100-04		episódio composto; componentes sem contagem	não	não
+C10-006	10	1	ref	C10-006	U	ND	ND	U		ND	ND	não avaliada	387	0	0	FR-22-04			atividade/resolução indeterminada	não	não
+C10-007	10	1	ref	C10-007	D	OPC;TRO	AP;DE	D		ND	ND	não avaliada	388	2	2				ação semântica; não comando	não	não
+C10-008	10	1	ref	C10-008	S	MOV	TX	D		ND	ND	não avaliada	389	1	1				episódio composto; componentes sem contagem	não	não
+C10-009	10	1	ref	C10-009	S	MOV	TX	D		ND	ND	não avaliada	390	1	1				episódio composto; componentes sem contagem	não	não
+C10-010	10	1	ref	C10-010	S	MOV	TX	D	20	ND	ND	não avaliada	391	1	1	FR-22-01	caucus-100-02		episódio composto; componentes sem contagem	não	não
+C10-011	10	1	ref	C10-011	S	MOV;BAU	AP	D	11	ND	ND	não avaliada	392	2	1	FR-22-02	caucus-100-03		episódio composto; componentes sem contagem	não	não
+C10-012	10	1	ref	C10-012	S	MOV;BAU	IN	D	19	ND	ND	não avaliada	393	2	1	FR-22-03	caucus-100-04		episódio composto; componentes sem contagem	não	não
+C10-013	10	1	ref	C10-013	S	MOV	TX	D	5	ND	ND	não avaliada	394	1	1		caucus-100-05		episódio composto; componentes sem contagem	não	não
+C10-014	10	1	ref	C10-014	D	EQP	AL	D		ND	ND	não avaliada	395	1	1	FR-22-06			ação semântica; não comando	não	não
+C10-015	10	1	ref	C10-015	S	MOV	TX	D		ND	ND	não avaliada	396	1	1				episódio composto; componentes sem contagem	não	não
+C10-016	10	1	ref	C10-016	S	MOV;BAU	IN	D	12	ND	ND	não avaliada	397	2	1		tino-100-02		episódio composto; componentes sem contagem	não	não
+C10-017	10	1	ref	C10-017	S	MOV	TX	D	12	ND	ND	não avaliada	398	1	1	FR-22-01	tino-100-03		episódio composto; componentes sem contagem	não	não
+C10-018	10	1	ref	C10-018	S	MOV;BAU	AP	D	8	ND	ND	não avaliada	399	2	1	FR-22-02	tino-100-04		episódio composto; componentes sem contagem	não	não
+C10-019	10	1	ref	C10-019	S	MOV	TX	D	16	ND	ND	não avaliada	400	1	1	FR-22-03	tino-100-05		episódio composto; componentes sem contagem	não	não
+C10-020	10	1	ref	C10-020	D	EQP	AL	D		ND	ND	não avaliada	401	1	1	FR-22-06			ação semântica; não comando	não	não
+C10-021	10	1	ref	C10-021	S	MOV	TX	D		ND	ND	não avaliada	402	1	1				episódio composto; componentes sem contagem	não	não
+C10-022	10	1	ref	C10-022	S	MOV	TX	D	2	ND	ND	não avaliada	403	1	1	FR-22-01	troia-100-01		episódio composto; componentes sem contagem	não	não
+C10-023	10	1	ref	C10-023	S	MOV;BAU	AP	D	13	ND	ND	não avaliada	404	2	1	FR-22-02	troia-100-02		episódio composto; componentes sem contagem	não	não
+C10-024	10	1	ref	C10-024	S	MOV	TX	D	23	ND	ND	não avaliada	405	1	1	FR-22-03	troia-100-03		episódio composto; componentes sem contagem	não	não
+C10-025	10	1	ref	C10-025	D	EQP	AL	D		ND	ND	não avaliada	406	1	1	FR-22-06			ação semântica; não comando	não	não
+C10-026	10	1	ref	C10-026	S	MOV	TX	D		ND	ND	não avaliada	407	1	1				episódio composto; componentes sem contagem	não	não
+C10-027	10	1	ref	C10-027	S	MOV;BAU	IN	D	23	ND	ND	não avaliada	408	2	1		raquel-100-01		episódio composto; componentes sem contagem	não	não
+C10-028	10	1	ref	C10-028	S	MOV;BAU	IN	D	30	ND	ND	não avaliada	409	2	1		raquel-100-02		episódio composto; componentes sem contagem	não	não
+C10-029	10	1	ref	C10-029	S	MOV;BAU	AP	D	20	ND	ND	não avaliada	410	2	1	FR-22-02	raquel-100-03		episódio composto; componentes sem contagem	não	não
+C10-030	10	1	ref	C10-030	S	MOV;BAU	IN	D	11	ND	ND	não avaliada	411	2	1	FR-22-03	raquel-100-04		episódio composto; componentes sem contagem	não	não
+C10-031	10	1	ref	C10-031	S	MOV	TX	D	10	ND	ND	não avaliada	412	1	1		raquel-100-05		episódio composto; componentes sem contagem	não	não
+C10-032	10	1	ref	C10-032	D	EQP	AL	D		ND	ND	não avaliada	413	1	1	FR-22-06			ação semântica; não comando	não	não
+C10-033	10	1	ref	C10-033	U	DIA	AL	D		ND	ND	não avaliada	414	1	1	FR-22-07			atividade/resolução indeterminada	não	não
+C10-034	10	1	ref	C10-034	S	MOV;BAU	IN	D	27	ND	ND	não avaliada	415	2	1		aukbar-100-01		episódio composto; componentes sem contagem	não	não
+C10-035	10	1	ref	C10-035	S	MOV	TX	D	14	ND	ND	não avaliada	416	1	1		aukbar-100-02		episódio composto; componentes sem contagem	não	não
+C10-036	10	1	ref	C10-036	D	OPC;TRO	AP;DE	D		ND	ND	não avaliada	417	2	2	FR-22-11			ação semântica; não comando	não	não
+C10-037	10	1	ref	C10-037	D	CNS	AP	D		ND	ND	não avaliada	418	1	1	FR-22-08			ação semântica; não comando	não	não
+C10-038	10	1	ref	C10-038	S	DIA	AP	D		ND	ND	não avaliada	419	1	1	FR-22-08			episódio composto; componentes sem contagem	não	não
+C10-039	10	1	ref	C10-039	D	DIA	AL;AP	D		ND	ND	não avaliada	420	1	2	FR-22-09			ação semântica; não comando	não	não
+C10-040	10	1	ref	C10-040	S	MOV	TX	D		ND	ND	não avaliada	421	1	1	FR-23-01			episódio composto; componentes sem contagem	não	não
+C10-041	10	1	ref	C10-041	S	DIA;MOV	AP;TX	D		ND	ND	não avaliada	422	2	2	FR-23-01			episódio composto; componentes sem contagem	não	não
+C10-042	10	1	ref	C10-042	S	MOV;BAU	IN	D	16	ND	ND	não avaliada	423	2	1	FR-23-02	guaran-100-01		episódio composto; componentes sem contagem	não	não
+C10-043	10	1	ref	C10-043	S	MOV;BAU	AP	D	10	ND	ND	não avaliada	424	2	1		guaran-100-02		episódio composto; componentes sem contagem	não	não
+C10-044	10	1	ref	C10-044	S	MOV;BAU	IN	D	6	ND	ND	não avaliada	425	2	1		guaran-100-03		episódio composto; componentes sem contagem	não	não
+C10-045	10	1	ref	C10-045	S	MOV	TX	D	17	ND	ND	não avaliada	426	1	1	FR-23-03	guaran-100-04		episódio composto; componentes sem contagem	não	não
+C10-046	10	1	ref	C10-046	S	MOV;BAU	IN	D	6	ND	ND	não avaliada	427	2	1		guaran-100-05		episódio composto; componentes sem contagem	não	não
+C10-047	10	1	ref	C10-047	S	MOV	TX	D	6	ND	ND	não avaliada	428	1	1	FR-23-03	guaran-100-06		episódio composto; componentes sem contagem	não	não
+C10-048	10	1	ref	C10-048	S	MOV	TX	D	19	ND	ND	não avaliada	429	1	1	FR-23-03	guaran-100-07		episódio composto; componentes sem contagem	não	não
+C10-049	10	1	ref	C10-049	S	MOV;BAU	AP	D	6	ND	ND	não avaliada	430	2	1		guaran-100-08		episódio composto; componentes sem contagem	não	não
+C10-050	10	1	ref	C10-050	S	MOV	TX	D	6	ND	ND	não avaliada	431	1	1	FR-23-03	guaran-100-09		episódio composto; componentes sem contagem	não	não
+C10-051	10	0	ref		S	MOV	TX	D	12	ND	ND	não avaliada		1	1	FR-23-04	guaran-100-10		episódio composto; componentes sem contagem	não	não
+C10-052	10	1	ref	C10-052	S	MOV;BAU	AP	D	4	ND	ND	não avaliada	432	2	1	FR-23-04	guaran-100-11		episódio composto; componentes sem contagem	não	não
+C10-053	10	1	ref	C10-053	D	ITE;OPC	TX	D	0	ND	ND	não avaliada	433	2	1	FR-23-10	guaran-100-12		ação semântica; não comando	não	não
+C10-054	10	1	ref	C10-054	D	EQP	AL	D		ND	ND	não avaliada	434	1	1	FR-23-05			ação semântica; não comando	não	não
+C10-055	10	1	ref	C10-055	S	MAG;OPC	TX;AL	D		ND	ND	não avaliada	435	2	2	FR-23-06			episódio composto; componentes sem contagem	não	não
+C10-056	10	1	ref	C10-056	D	VEI	AL	D		ND	ND	não avaliada	436	1	1	FR-23-07			ação semântica; não comando	não	não
+C10-057	10	1	ref	C10-057	S	MOV	TX	D		ND	ND	não avaliada	437	1	1	FR-23-07			episódio composto; componentes sem contagem	não	não
+C10-058	10	1	ref	C10-058	S	MOV;BAU	AP	D	16	ND	ND	não avaliada	438	2	1	FR-23-12	iceberg-100-01		episódio composto; componentes sem contagem	não	não
+C10-059	10	1	ref	C10-059	S	MOV;BAU	AP	D	46	ND	ND	não avaliada	439	2	1		iceberg-100-02		episódio composto; componentes sem contagem	não	não
+C10-060	10	0	ref	C10-061	S	MOV;CON	TX	D	22	ND	ND	não avaliada		2	1	FR-23-08	iceberg-100-03		episódio composto; componentes sem contagem	não	não
+C10-061	10	1	ref	C10-061	S	MOV;CON;COM	AP;AL	M	22	ND	ND	não avaliada	440	3	2	FR-23-08;FR-23-13			episódio composto; componentes sem contagem	não	não
+C10-062	10	1	ref	C10-062	D	ITE;OPC	TX	D	0	ND	ND	não avaliada	441	2	1	FR-23-10	iceberg-100-04		ação semântica; não comando	não	não
+C10-063	10	1	ref	C10-063	D	CNS	AP	D		ND	ND	não avaliada	442	1	1	FR-23-11			ação semântica; não comando	não	não
+C10-064	10	1	ref	C10-064	D	MAG;OPC	TX	D		ND	ND	não avaliada	443	2	1	FR-23-10			ação semântica; não comando	não	não
+C10-065	10	1	ref	C10-065	S	MOV	TX	D		ND	ND	não avaliada	444	1	1				episódio composto; componentes sem contagem	não	não
+C10-066	10	1	ref	C10-066	S	MOV	TX	D	6	ND	ND	não avaliada	445	1	1	FR-23-03	corona-pass-100-01		episódio composto; componentes sem contagem	não	não
+C10-067	10	1	ref	C10-067	S	MOV;BAU	AP	D	2	ND	ND	não avaliada	446	2	1		corona-pass-100-02		episódio composto; componentes sem contagem	não	não
+C10-068	10	1	ref	C10-068	S	MOV	TX	D	2	ND	ND	não avaliada	447	1	1	FR-23-03	corona-pass-100-03		episódio composto; componentes sem contagem	não	não
+C10-069	10	1	ref	C10-069	S	MOV	TX	D	4	ND	ND	não avaliada	448	1	1		corona-pass-100-04		episódio composto; componentes sem contagem	não	não
+C10-070	10	1	ref	C10-070	S	MOV	TX;AL	D		ND	ND	não avaliada	449	1	2	FR-23-12			episódio composto; componentes sem contagem	não	não
+C10-071	10	1	ref	C10-071	S	MOV;BAU	AP	D	29	ND	ND	não avaliada	450	2	1		corona-tower-100-01		episódio composto; componentes sem contagem	não	não
+C10-072	10	1	ref	C10-072	S	MOV	TX	D	20	ND	ND	não avaliada	451	1	1		corona-tower-100-02		episódio composto; componentes sem contagem	não	não
+C10-073	10	0	ref		S	MOV	TX	D	5	ND	ND	não avaliada		1	1	FR-24-01	corona-tower-100-03		episódio composto; componentes sem contagem	não	não
+C10-074	10	1	ref	C10-074	S	MOV;BAU	IN	D	5	ND	ND	não avaliada	452	2	1		corona-tower-100-04		episódio composto; componentes sem contagem	não	não
+C10-075	10	0	ref		S	MOV	TX	D	3	ND	ND	não avaliada		1	1	FR-24-01	corona-tower-100-05		episódio composto; componentes sem contagem	não	não
+C10-076	10	0	ref		S	MOV	TX	D	8	ND	ND	não avaliada		1	1	FR-24-01	corona-tower-100-06		episódio composto; componentes sem contagem	não	não
+C10-077	10	1	ref	C10-077	S	MOV;BAU	AP	D	5	ND	ND	não avaliada	453	2	1		corona-tower-100-07		episódio composto; componentes sem contagem	não	não
+C10-078	10	0	ref		S	MOV	TX	D	3	ND	ND	não avaliada		1	1	FR-24-01	corona-tower-100-08		episódio composto; componentes sem contagem	não	não
+C10-079	10	0	ref		S	MOV	TX	D	7	ND	ND	não avaliada		1	1	FR-24-01	corona-tower-100-09		episódio composto; componentes sem contagem	não	não
+C10-080	10	1	ref	C10-080	D	DES;OPC	AL	D		ND	ND	não avaliada	454	2	1	FR-24-02	corona-tower-100-10	C10-080;C10-081	ação semântica; não comando	não	não
+C10-081	10	1	ref	C10-081	S	MOV;BAU	IN;PR	D	4	ND	ND	não avaliada	455	2	2	FR-24-02	corona-tower-100-10	C10-080;C10-081	episódio composto; componentes sem contagem	não	não
+C10-082	10	0	ref		S	MOV	TX	D	2	ND	ND	não avaliada		1	1	FR-24-01	corona-tower-100-11		episódio composto; componentes sem contagem	não	não
+C10-083	10	1	ref	C10-083	S	MOV	TX	D	20	ND	ND	não avaliada	456	1	1		corona-tower-100-12		episódio composto; componentes sem contagem	não	não
+C10-084	10	1	ref	C10-084	S	MOV;BAU	AP	D	13	ND	ND	não avaliada	457	2	1		corona-tower-100-13		episódio composto; componentes sem contagem	não	não
+C10-085	10	1	ref	C10-085	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	458	2	1		corona-tower-100-14		episódio composto; componentes sem contagem	não	não
+C10-086	10	1	ref	C10-086	S	MOV;BAU	AP	D	12	ND	ND	não avaliada	459	2	1		corona-tower-100-15		episódio composto; componentes sem contagem	não	não
+C10-087	10	1	ref	C10-087	D	DES;OPC	AL	D		ND	ND	não avaliada	460	2	1	FR-24-02	corona-tower-100-16	C10-087;C10-088	ação semântica; não comando	não	não
+C10-088	10	1	ref	C10-088	S	MOV;BAU	IN;PR	D	10	ND	ND	não avaliada	461	2	2	FR-24-02	corona-tower-100-16	C10-087;C10-088	episódio composto; componentes sem contagem	não	não
+C10-089	10	1	ref	C10-089	S	MOV;BAU	AP	D	8	ND	ND	não avaliada	462	2	1		corona-tower-100-17		episódio composto; componentes sem contagem	não	não
+C10-090	10	1	ref	C10-090	S	MOV	TX	D	18	ND	ND	não avaliada	463	1	1		corona-tower-100-18		episódio composto; componentes sem contagem	não	não
+C10-091	10	1	ref	C10-091	S	MOV	TX	D	87	ND	ND	não avaliada	464	1	1		corona-tower-100-19		episódio composto; componentes sem contagem	não	não
+C10-092	10	1	ref	C10-092	D	TRO;OPC	AP;RE	D		ND	ND	não avaliada	465	2	2	FR-24-03			ação semântica; não comando	não	não
+C10-093	10	1	ref	C10-093	D	DIA	AP	D		ND	ND	não avaliada	466	1	1	FR-24-03			ação semântica; não comando	não	não
+C10-094	10	1	ref	C10-094	D	DIA	AL;AP	D		ND	ND	não avaliada	467	1	2	FR-24-03			ação semântica; não comando	não	não
+C10-095	10	1	ref	C10-095	D	ITE	TX	D	0	ND	ND	não avaliada	468	1	1		corona-tower-100-20		ação semântica; não comando	não	não
+C10-096	10	1	ref	C10-096	S	MOV	TX	D		ND	ND	não avaliada	469	1	1				episódio composto; componentes sem contagem	não	não
+C10-097	10	1	ref	C10-097	D	DIA	AL;AP	D		ND	ND	não avaliada	470	1	2				ação semântica; não comando	não	não
+C10-098	10	1	ref	C10-098	U	ND	AP	U		ND	ND	não avaliada	471	0	1	FR-24-04			atividade/resolução indeterminada	não	não
+C10-099	10	1	ref	C10-099	S	MOV	TX	D		ND	ND	não avaliada	472	1	1	FR-24-05			episódio composto; componentes sem contagem	não	não
+C10-100	10	1	ref	C10-100	D	BAU	AP	D		ND	ND	não avaliada	473	1	1	FR-24-05			ação semântica; não comando	não	não
+C10-101	10	1	ref	C10-101	D	EQP	AL	D		ND	ND	não avaliada	474	1	1				ação semântica; não comando	não	não
+C10-102	10	1	ref	C10-102	D	ITE	TX	D		ND	ND	não avaliada	475	1	1	FR-24-07			ação semântica; não comando	não	não
+C10-103	10	1	ref	C10-103	S	MOV	TX	D		ND	ND	não avaliada	476	1	1				episódio composto; componentes sem contagem	não	não
+C10-104	10	1	ref	C10-104	S	VEI;MOV	TX;AL	D		ND	ND	não avaliada	477	2	2	FR-24-08			episódio composto; componentes sem contagem	não	não
+C10-105	10	1	ref	C10-105	U	EXA	AP;AL	D		ND	ND	não avaliada	478	1	2	FR-24-08;FR-24-09			atividade/resolução indeterminada	não	não
+C10-106	10	1	ref	C10-106	D	CNS	AP	D		ND	ND	não avaliada	479	1	1				ação semântica; não comando	não	não
+C10-107	10	1	ref	C10-107	S	MAG;VEI;OPC	TX	D		ND	ND	não avaliada	480	3	1				episódio composto; componentes sem contagem	não	não
+C10-108	10	1	opt	C10-108	H	MOV	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C10-109	10	1	opt	C10-109	S	TRO;EQP;OPC	AP;AL	H		ND	ND	não avaliada		3	2	FR-23-09			episódio composto; componentes sem contagem	não	não
+C10-110	10	1	opt	C10-110	H	OPC;COM	AL	H		ND	ND	não avaliada		2	1	FR-23-09			hipótese/condicional; não ocorrência	não	não
+C10-111	10	1	branch	C10-111	S	MOV	TX	D		ND	ND	não avaliada		1	1	FR-24-04			episódio composto; componentes sem contagem	não	não
+C10-112	10	1	branch	C10-112	H	MOV;DIA	NP	H		ND	ND	não avaliada		2	1				hipótese/condicional; não ocorrência	não	não
+C11-001	11	0	opt	C11-001	H	TRO	AP	H		ND	ND	não avaliada		1	1	FR-25-01			hipótese/condicional; não ocorrência	não	não
+C11-002	11	1	opt	C11-002	H	EQP	AL	H		ND	ND	não avaliada		1	1	FR-25-01			hipótese/condicional; não ocorrência	não	não
+C11-003	11	1	opt	C11-003	H	EQP	AL	H		ND	ND	não avaliada		1	1	FR-25-01			hipótese/condicional; não ocorrência	não	não
+C11-004	11	1	opt	C11-004	H	SAL	AL	H		ND	ND	não avaliada		1	1	FR-25-01			hipótese/condicional; não ocorrência	não	não
+C11-005	11	0	opt	C11-005	H	ND	ND	H		ND	ND	não avaliada		0	0	FR-25-01			hipótese/condicional; não ocorrência	não	não
+C12-001	12	1	ref	C12-001	S	MAG;OPC	TX	D		ND	ND	não avaliada	481	2	1				episódio composto; componentes sem contagem	não	não
+C12-002	12	1	ref	C12-002	D	DIA	AP	D		ND	ND	não avaliada	482	1	1				ação semântica; não comando	não	não
+C12-003	12	1	ref	C12-003	D	VER	AP	D		ND	ND	não avaliada	483	1	1				ação semântica; não comando	não	não
+C12-004	12	1	ref	C12-004	S	MOV	TX	D		ND	ND	não avaliada	484	1	1				episódio composto; componentes sem contagem	não	não
+C12-005	12	1	ref	C12-005	S	MOV;MAG	AL;DE	D	4	ND	ND	não avaliada	485	2	2	FR-25-02	torua-direct-02		episódio composto; componentes sem contagem	não	não
+C12-006	12	1	ref	C12-006	S	MOV	TX;AP	D	40	ND	ND	não avaliada	486	1	2		torua-direct-03		episódio composto; componentes sem contagem	não	não
+C12-007	12	1	ref	C12-007	D	OPC;CON	AL	D		ND	ND	não avaliada	487	2	1	FR-25-03			ação semântica; não comando	não	não
+C12-008	12	1	ref	C12-008	U	COM	AL	D		ND	ND	não avaliada	488	1	1	FR-25-03			atividade/resolução indeterminada	não	não
+C12-009	12	1	ref	C12-009	S	MOV	TX	D	3	ND	ND	não avaliada	489	1	1		torua-direct-04		episódio composto; componentes sem contagem	não	não
+C12-010	12	1	ref	C12-010	S	MOV	TX	D		ND	ND	não avaliada	490	1	1				episódio composto; componentes sem contagem	não	não
+C12-011	12	1	ref	C12-011	S	MOV;BAU	AP	D	5	ND	ND	não avaliada	491	2	1		baya-cave-100-01		episódio composto; componentes sem contagem	não	não
+C12-012	12	1	ref	C12-012	S	MOV	TX	D	12	ND	ND	não avaliada	492	1	1		baya-cave-100-02		episódio composto; componentes sem contagem	não	não
+C12-013	12	1	ref	C12-013	S	MOV	TX	D		ND	ND	não avaliada	493	1	1				episódio composto; componentes sem contagem	não	não
+C12-014	12	1	ref	C12-014	D	MOV	TX	D		ND	ND	não avaliada	494	1	1				ação semântica; não comando	não	não
+C12-015	12	1	ref	C12-015	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	495	2	1		baya-v103-002		episódio composto; componentes sem contagem	não	não
+C12-016	12	1	ref	C12-016	S	MOV	TX	D	17	ND	ND	não avaliada	496	1	1		baya-v103-004		episódio composto; componentes sem contagem	não	não
+C12-017	12	1	ref	C12-017	S	MOV	TX	D	7	ND	ND	não avaliada	497	1	1		baya-v103-005		episódio composto; componentes sem contagem	não	não
+C12-018	12	1	ref	C12-018	S	MOV	TX	D	4	ND	ND	não avaliada	498	1	1		baya-v103-006		episódio composto; componentes sem contagem	não	não
+C12-019	12	1	ref	C12-019	D	DES	AL	D		ND	ND	não avaliada	499	1	1	FR-25-04	baya-v103-007	C12-019;C12-020	ação semântica; não comando	não	não
+C12-020	12	1	ref	C12-020	S	MOV;BAU	AP;PR	D	20	ND	ND	não avaliada	500	2	2	FR-25-04	baya-v103-007	C12-019;C12-020	episódio composto; componentes sem contagem	não	não
+C12-021	12	1	ref	C12-021	S	MOV	TX	D	6	ND	ND	não avaliada	501	1	1		baya-v103-008		episódio composto; componentes sem contagem	não	não
+C12-022	12	1	ref	C12-022	S	MOV	TX	D	8	ND	ND	não avaliada	502	1	1		baya-v103-009	C12-022;C12-023	episódio composto; componentes sem contagem	não	não
+C12-023	12	1	ref	C12-023	S	OPC	AP	D		ND	ND	não avaliada	503	1	1	FR-25-05	baya-v103-009	C12-022;C12-023	episódio composto; componentes sem contagem	não	não
+C12-024	12	1	ref	C12-024	S	DIA;REP	AP	D		ND	ND	não avaliada	504	2	1	FR-25-05			episódio composto; componentes sem contagem	não	não
+C12-025	12	0	ref		H	CNS	ND	H		ND	ND	não avaliada		1	0	FR-25-05	baya-v103-009		hipótese/condicional; não ocorrência	não	não
+C12-026	12	1	ref	C12-026	S	MOV	TX	D	8	ND	ND	não avaliada	505	1	1		baya-v103-010		episódio composto; componentes sem contagem	não	não
+C12-027	12	1	ref	C12-027	S	MOV	TX	D	26	ND	ND	não avaliada	506	1	1		baya-v103-011		episódio composto; componentes sem contagem	não	não
+C12-028	12	1	ref	C12-028	S	MOV	TX	D	4	ND	ND	não avaliada	507	1	1		baya-v103-012		episódio composto; componentes sem contagem	não	não
+C12-029	12	1	ref	C12-029	S	MOV	TX	D	7	ND	ND	não avaliada	508	1	1		baya-v103-013		episódio composto; componentes sem contagem	não	não
+C12-030	12	1	ref	C12-030	D	DES	AL	D		ND	ND	não avaliada	509	1	1	FR-25-04	baya-v103-014	C12-030;C12-031	ação semântica; não comando	não	não
+C12-031	12	1	ref	C12-031	S	MOV;BAU	IN;PR	D	34	ND	ND	não avaliada	510	2	2	FR-25-04	baya-v103-014	C12-030;C12-031	episódio composto; componentes sem contagem	não	não
+C12-032	12	1	ref	C12-032	S	MOV	TX	D	7	ND	ND	não avaliada	511	1	1		baya-v103-015		episódio composto; componentes sem contagem	não	não
+C12-033	12	1	ref	C12-033	S	MOV;MAG	AL	D	3	ND	ND	não avaliada	512	2	1	FR-25-06	baya-v103-017		episódio composto; componentes sem contagem	não	não
+C12-034	12	1	ref	C12-034	S	MOV;BAU	AP;PR	D	2	ND	ND	não avaliada	513	2	2	FR-25-06	baya-v103-018		episódio composto; componentes sem contagem	não	não
+C12-035	12	1	ref	C12-035	S	MOV;BAU	IN	D	10	ND	ND	não avaliada	514	2	1	FR-25-06	baya-v103-020		episódio composto; componentes sem contagem	não	não
+C12-036	12	1	ref	C12-036	S	MOV	TX	D	9	ND	ND	não avaliada	515	1	1		baya-v103-021		episódio composto; componentes sem contagem	não	não
+C12-037	12	1	ref	C12-037	S	MOV	TX	D	4	ND	ND	não avaliada	516	1	1		baya-v103-022		episódio composto; componentes sem contagem	não	não
+C12-038	12	1	ref	C12-038	S	MOV;BAU	IN	D	12	ND	ND	não avaliada	517	2	1		baya-v103-023		episódio composto; componentes sem contagem	não	não
+C12-039	12	1	ref	C12-039	S	MOV;BAU	AP	D	6	ND	ND	não avaliada	518	2	1		baya-v103-024		episódio composto; componentes sem contagem	não	não
+C12-040	12	1	ref	C12-040	S	MOV;BAU	AP	D	10	ND	ND	não avaliada	519	2	1		baya-v103-025		episódio composto; componentes sem contagem	não	não
+C12-041	12	1	opt	C12-041	S	MOV;DIA	AP	D	18	ND	ND	não avaliada		2	1	FR-25-07	baya-v103-026		episódio composto; componentes sem contagem	não	não
+C12-042	12	1	opt	C12-042	S	MOV	TX	D	18	ND	ND	não avaliada		1	1	FR-25-07	baya-v103-027		episódio composto; componentes sem contagem	não	não
+C12-043	12	1	ref	C12-043	S	MOV	TX	D	10	ND	ND	não avaliada	520	1	1		baya-v103-028		episódio composto; componentes sem contagem	não	não
+C12-044	12	1	ref	C12-044	S	MOV	TX	D	4	ND	ND	não avaliada	521	1	1		baya-v103-029		episódio composto; componentes sem contagem	não	não
+C12-045	12	1	ref	C12-045	S	MOV	TX	D	15	ND	ND	não avaliada	522	1	1		baya-v103-030		episódio composto; componentes sem contagem	não	não
+C12-046	12	1	ref	C12-046	S	MOV	TX	D	15	ND	ND	não avaliada	523	1	1		baya-v103-031		episódio composto; componentes sem contagem	não	não
+C12-047	12	1	ref	C12-047	S	MOV;BAU	AP	D	15	ND	ND	não avaliada	524	2	1		baya-v103-032		episódio composto; componentes sem contagem	não	não
+C12-048	12	1	ref	C12-048	S	MOV	TX	D	10	ND	ND	não avaliada	525	1	1		baya-v103-033		episódio composto; componentes sem contagem	não	não
+C12-049	12	1	ref	C12-049	D	DES	AL	D		ND	ND	não avaliada	526	1	1	FR-25-04	baya-v103-034	C12-049;C12-050	ação semântica; não comando	não	não
+C12-050	12	1	ref	C12-050	S	MOV;BAU	IN;PR	D	13	ND	ND	não avaliada	527	2	2	FR-25-04	baya-v103-034	C12-049;C12-050	episódio composto; componentes sem contagem	não	não
+C12-051	12	1	ref	C12-051	S	MOV;BAU	AP	D	13	ND	ND	não avaliada	528	2	1		baya-v103-035		episódio composto; componentes sem contagem	não	não
+C12-052	12	1	ref	C12-052	S	MOV;BAU	AP	D	13	ND	ND	não avaliada	529	2	1		baya-v103-036		episódio composto; componentes sem contagem	não	não
+C12-053	12	1	ref	C12-053	S	MOV	TX	D	8	ND	ND	não avaliada	530	1	1		baya-v103-037		episódio composto; componentes sem contagem	não	não
+C12-054	12	1	ref	C12-054	S	MOV;BAU	AP	D	12	ND	ND	não avaliada	531	2	1		baya-v103-038		episódio composto; componentes sem contagem	não	não
+C12-055	12	1	ref	C12-055	S	MOV	TX	D	25	ND	ND	não avaliada	532	1	1		baya-v103-039		episódio composto; componentes sem contagem	não	não
+C12-056	12	1	ref	C12-056	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	533	2	1		baya-v103-040		episódio composto; componentes sem contagem	não	não
+C12-057	12	1	ref	C12-057	S	MOV	TX	D	10	ND	ND	não avaliada	534	1	1		baya-v103-041		episódio composto; componentes sem contagem	não	não
+C12-058	12	1	ref	C12-058	S	MOV	TX	D	6	ND	ND	não avaliada	535	1	1		baya-v103-042		episódio composto; componentes sem contagem	não	não
+C12-059	12	1	ref	C12-059	S	MOV;BAU	AP	D	12	ND	ND	não avaliada	536	2	1		baya-v103-043		episódio composto; componentes sem contagem	não	não
+C12-060	12	1	ref	C12-060	S	MOV	TX	D	12	ND	ND	não avaliada	537	1	1		baya-v103-044		episódio composto; componentes sem contagem	não	não
+C12-061	12	1	ref	C12-061	S	MOV;BAU	AP	D	10	ND	ND	não avaliada	538	2	1		baya-v103-045		episódio composto; componentes sem contagem	não	não
+C12-062	12	1	ref	C12-062	S	MOV	TX	D	6	ND	ND	não avaliada	539	1	1	FR-25-08	baya-v103-046		episódio composto; componentes sem contagem	não	não
+C12-063	12	1	ref	C12-063	S	MOV	TX	D	10	ND	ND	não avaliada	540	1	1		baya-v103-047		episódio composto; componentes sem contagem	não	não
+C12-064	12	1	ref	C12-064	S	MOV	TX	D	24	ND	ND	não avaliada	541	1	1		baya-v103-049		episódio composto; componentes sem contagem	não	não
+C12-065	12	1	ref	C12-065	S	MOV;BAU	AP	D	10	ND	ND	não avaliada	542	2	1		baya-v103-050		episódio composto; componentes sem contagem	não	não
+C12-066	12	1	ref	C12-066	S	MOV	TX	D	16	ND	ND	não avaliada	543	1	1		baya-v103-051		episódio composto; componentes sem contagem	não	não
+C12-067	12	1	ref	C12-067	S	MOV;BAU	AP	D	4	ND	ND	não avaliada	544	2	1		baya-v103-052		episódio composto; componentes sem contagem	não	não
+C12-068	12	1	ref	C12-068	S	MOV;BAU	AP	D	15	ND	ND	não avaliada	545	2	1		baya-v103-053		episódio composto; componentes sem contagem	não	não
+C12-069	12	1	ref	C12-069	S	MOV	TX	D	13	ND	ND	não avaliada	546	1	1		baya-v103-054		episódio composto; componentes sem contagem	não	não
+C12-070	12	1	ref	C12-070	S	MOV;BAU	AP	D	4	ND	ND	não avaliada	547	2	1		baya-v103-055		episódio composto; componentes sem contagem	não	não
+C12-071	12	1	ref	C12-071	S	MOV	TX	D	5	ND	ND	não avaliada	548	1	1		baya-v103-056		episódio composto; componentes sem contagem	não	não
+C12-072	12	1	ref	C12-072	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	549	2	1		baya-v103-057		episódio composto; componentes sem contagem	não	não
+C12-073	12	1	ref	C12-073	S	MOV	TX	D	15	ND	ND	não avaliada	550	1	1		baya-v103-058		episódio composto; componentes sem contagem	não	não
+C12-074	12	1	ref	C12-074	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	551	2	1		baya-v103-059		episódio composto; componentes sem contagem	não	não
+C12-075	12	1	ref	C12-075	S	MOV	TX	D	30	ND	ND	não avaliada	552	1	1		baya-v103-060		episódio composto; componentes sem contagem	não	não
+C12-076	12	1	ref	C12-076	S	MOV;BAU	AP	D	14	ND	ND	não avaliada	553	2	1		baya-v103-061		episódio composto; componentes sem contagem	não	não
+C12-077	12	1	ref	C12-077	S	MOV;BAU	IN	D	17	ND	ND	não avaliada	554	2	1		baya-v103-062		episódio composto; componentes sem contagem	não	não
+C12-078	12	1	ref	C12-078	S	MOV;BAU	AP	D	16	ND	ND	não avaliada	555	2	1		baya-v103-063		episódio composto; componentes sem contagem	não	não
+C12-079	12	1	ref	C12-079	S	MOV	TX	D	27	ND	ND	não avaliada	556	1	1		baya-v103-064		episódio composto; componentes sem contagem	não	não
+C12-080	12	1	ref	C12-080	S	MOV;BAU	AP	D	5	ND	ND	não avaliada	557	2	1		baya-v103-065		episódio composto; componentes sem contagem	não	não
+C12-081	12	1	ref	C12-081	S	MOV	TX	D	5	ND	ND	não avaliada	558	1	1		baya-v103-066		episódio composto; componentes sem contagem	não	não
+C12-082	12	1	ref	C12-082	S	MOV	TX	D	35	ND	ND	não avaliada	559	1	1		baya-v103-067		episódio composto; componentes sem contagem	não	não
+C12-083	12	1	ref	C12-083	S	MOV;MAG	AL	D	5	ND	ND	não avaliada	560	2	1	FR-25-09	baya-v103-068		episódio composto; componentes sem contagem	não	não
+C12-084	12	1	ref	C12-084	S	MOV	TX;PR	D	42	ND	ND	não avaliada	561	1	2	FR-25-09	baya-v103-070		episódio composto; componentes sem contagem	não	não
+C12-085	12	1	ref	C12-085	A	NA	AP;AL	A		ND	ND	não avaliada	562	0	2	FR-23-13;FR-25-10			evento automático; não resposta	não	não
+C12-086	12	1	ref	C12-086	A	NA	RE;AL;TX	A		ND	ND	não avaliada	563	0	3	FR-24-09;FR-25-10			evento automático; não resposta	não	não
+C12-087	12	0	ref	C12-088	S	MOV	AP	D		ND	ND	não avaliada		1	1	FR-26-01			episódio composto; componentes sem contagem	não	não
+C12-088	12	1	ref	C12-088	S	MOV;CON;COM	AP;AL;TX	D		ND	ND	não avaliada	564	3	3	FR-26-01			episódio composto; componentes sem contagem	não	não
+C12-089	12	1	ref	C12-089	U	COM	AL	D		ND	ND	não avaliada	565	1	1	FR-26-02			atividade/resolução indeterminada	não	não
+C12-090	12	1	ref	C12-090	D	MOV	TX	D		ND	ND	não avaliada	566	1	1				ação semântica; não comando	não	não
+C12-091	12	1	ref	C12-091	S	MOV;BAU	AP	D	2	ND	ND	não avaliada	567	2	1	FR-26-03	air-castle-100-02		episódio composto; componentes sem contagem	não	não
+C12-092	12	1	ref	C12-092	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	568	2	1	FR-26-03	air-castle-100-03		episódio composto; componentes sem contagem	não	não
+C12-093	12	1	ref	C12-093	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	569	2	1	FR-26-03	air-castle-100-04		episódio composto; componentes sem contagem	não	não
+C12-094	12	1	ref	C12-094	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	570	2	1	FR-26-03	air-castle-100-05		episódio composto; componentes sem contagem	não	não
+C12-095	12	1	ref	C12-095	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	571	2	1	FR-26-03	air-castle-100-06		episódio composto; componentes sem contagem	não	não
+C12-096	12	1	ref	C12-096	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	572	2	1	FR-26-03	air-castle-100-07		episódio composto; componentes sem contagem	não	não
+C12-097	12	1	ref	C12-097	S	MOV;BAU	AP	D	3	ND	ND	não avaliada	573	2	1	FR-26-03	air-castle-100-08		episódio composto; componentes sem contagem	não	não
+C12-098	12	1	ref	C12-098	S	MOV	TX	D	4	ND	ND	não avaliada	574	1	1	FR-26-04	air-castle-100-09		episódio composto; componentes sem contagem	não	não
+C12-099	12	1	ref	C12-099	S	MOV	TX	D	4	ND	ND	não avaliada	575	1	1	FR-26-05	air-castle-100-black-dragon-v108		episódio composto; componentes sem contagem	não	não
+C12-100	12	1	ref	C12-100	U	COM	AL	D		ND	ND	não avaliada	576	1	1	FR-26-05			atividade/resolução indeterminada	não	não
+C12-101	12	1	ref	C12-101	S	MOV;BAU	AP	D	17	ND	ND	não avaliada	577	2	1	FR-26-03	air-castle-100-11		episódio composto; componentes sem contagem	não	não
+C12-102	12	1	ref	C12-102	S	MOV	TX	D	10	ND	ND	não avaliada	578	1	1	FR-26-04	air-castle-100-12		episódio composto; componentes sem contagem	não	não
+C12-103	12	1	ref	C12-103	S	MOV;BAU	AP	D	19	ND	ND	não avaliada	579	2	1	FR-26-03	air-castle-100-13		episódio composto; componentes sem contagem	não	não
+C12-104	12	1	ref	C12-104	S	MOV	TX	D	26	ND	ND	não avaliada	580	1	1	FR-26-04	air-castle-100-14		episódio composto; componentes sem contagem	não	não
+C12-105	12	1	ref	C12-105	S	MOV;BAU	AP	D	22	ND	ND	não avaliada	581	2	1	FR-26-03	air-castle-100-15		episódio composto; componentes sem contagem	não	não
+C12-106	12	1	ref	C12-106	S	MOV;BAU	AP	D	2	ND	ND	não avaliada	582	2	1	FR-26-03	air-castle-100-16		episódio composto; componentes sem contagem	não	não
+C12-107	12	1	ref	C12-107	S	MOV	TX	D	15	ND	ND	não avaliada	583	1	1	FR-26-04	air-castle-100-17		episódio composto; componentes sem contagem	não	não
+C12-108	12	1	ref	C12-108	S	MOV	TX	D	57	ND	ND	não avaliada	584	1	1	FR-26-04	air-castle-100-18		episódio composto; componentes sem contagem	não	não
+C12-109	12	1	ref	C12-109	S	MOV;BAU	AP	D	12	ND	ND	não avaliada	585	2	1	FR-26-03	air-castle-100-19		episódio composto; componentes sem contagem	não	não
+C12-110	12	1	ref	C12-110	S	MOV;BAU	AP	D	2	ND	ND	não avaliada	586	2	1	FR-26-03	air-castle-100-20		episódio composto; componentes sem contagem	não	não
+C12-111	12	1	ref	C12-111	S	MOV	TX	D	24	ND	ND	não avaliada	587	1	1	FR-26-04	air-castle-100-21		episódio composto; componentes sem contagem	não	não
+C12-112	12	1	ref	C12-112	S	MOV;BAU	AP	D	26	ND	ND	não avaliada	588	2	1	FR-26-03	air-castle-100-22		episódio composto; componentes sem contagem	não	não
+C12-113	12	1	ref	C12-113	S	MOV	TX	D	19	ND	ND	não avaliada	589	1	1	FR-26-04	air-castle-100-23		episódio composto; componentes sem contagem	não	não
+C12-114	12	1	ref	C12-114	S	MOV;BAU	AP	D	10	ND	ND	não avaliada	590	2	1	FR-26-03	air-castle-100-24		episódio composto; componentes sem contagem	não	não
+C12-115	12	1	ref	C12-115	S	MOV	TX	D	21	ND	ND	não avaliada	591	1	1	FR-26-04	air-castle-100-25		episódio composto; componentes sem contagem	não	não
+C12-116	12	1	ref	C12-116	S	MOV;BAU	AP	D	17	ND	ND	não avaliada	592	2	1	FR-26-03	air-castle-100-26		episódio composto; componentes sem contagem	não	não
+C12-117	12	1	ref	C12-117	S	MOV	TX	D	11	ND	ND	não avaliada	593	1	1	FR-26-06	air-castle-100-28		episódio composto; componentes sem contagem	não	não
+C12-118	12	1	ref	C12-118	D	DIA	AP;TX	D		ND	ND	não avaliada	594	1	2	FR-26-06			ação semântica; não comando	não	não
+C12-119	12	0	ref	C12-120	S	MOV;CON	AP	D		ND	ND	não avaliada		2	1	FR-26-06			episódio composto; componentes sem contagem	não	não
+C12-120	12	1	ref	C12-120	S	MOV;CON;COM	AP;AL	D		ND	ND	não avaliada	595	3	2	FR-26-06			episódio composto; componentes sem contagem	não	não
+C12-121	12	1	ref	C12-121	A	NA	TX	A		ND	ND	não avaliada	596	0	1	FR-26-07			evento automático; não resposta	não	não
+C12-122	12	1	ref	C12-122	D	CNS	AP	D		ND	ND	não avaliada	597	1	1	FR-26-08			ação semântica; não comando	não	não
+C12-123	12	1	branch	C12-123	H	DIA	AL	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C12-124	12	1	branch	C12-124	H	OPC	TX;AL	H		ND	ND	não avaliada		1	2	FR-25-03			hipótese/condicional; não ocorrência	não	não
+C12-125	12	1	branch	C12-125	H	MOV	TX	H	11	ND	ND	não avaliada		1	1	FR-25-03	torua-recovery-02		hipótese/condicional; não ocorrência	não	não
+C12-126	12	1	opt	C12-126	H	MAG;DIA;MOV	AP;DE	H		ND	ND	não avaliada		3	2				hipótese/condicional; não ocorrência	não	não
+C12-127	12	1	opt	C12-127	H	DIA	ND	H		ND	ND	não avaliada		1	0				hipótese/condicional; não ocorrência	não	não
+C12-128	12	1	branch	C12-128	H	VEI;MOV	TX;PR	H		ND	ND	não avaliada		2	2				hipótese/condicional; não ocorrência	não	não
+C12-129	12	1	opt	C12-129	H	ITE	AL;PR	H		ND	ND	não avaliada		1	2	FR-25-02			hipótese/condicional; não ocorrência	não	não
+C12-130	12	1	branch	C12-130	H	MOV	TX	H		ND	ND	não avaliada		1	1	FR-25-11	baya-v103-009		hipótese/condicional; não ocorrência	não	não
+C12-131	12	1	branch	C12-131	H	MOV	TX	H		ND	ND	não avaliada		1	1	FR-25-11	baya-v103-009		hipótese/condicional; não ocorrência	não	não
+C12-132	12	1	branch	C12-132	H	MOV	NP;TX	H		ND	ND	não avaliada		1	2	FR-25-11			hipótese/condicional; não ocorrência	não	não
+C12-133	12	1	branch	C12-133	H	MOV;DIA	AL	H		ND	ND	não avaliada		2	1	FR-25-11			hipótese/condicional; não ocorrência	não	não
+C12-134	12	1	opt	C12-134	H	MAG;OPC	TX	H		ND	ND	não avaliada		2	1	FR-26-09			hipótese/condicional; não ocorrência	não	não
+C12-135	12	1	opt	C12-135	H	ND	IN;AL	H		ND	ND	não avaliada		0	2	FR-26-09			hipótese/condicional; não ocorrência	não	não
+C12-136	12	1	opt	C12-136	H	MAG;OPC	TX;AP	H		ND	ND	não avaliada		2	2	FR-26-09			hipótese/condicional; não ocorrência	não	não
+C12-137	12	1	opt	C12-137	H	COM	AP	H		ND	ND	não avaliada		1	1	FR-26-02;FR-26-09			hipótese/condicional; não ocorrência	não	não
+C12-138	12	1	branch	C12-138	H	ITE	TX	H		ND	ND	não avaliada		1	1	FR-26-10			hipótese/condicional; não ocorrência	não	não
+C12-139	12	1	branch	C12-139	H	MOV;COM	TX	H		ND	ND	não avaliada		2	1	FR-26-10			hipótese/condicional; não ocorrência	não	não
+C13-001	13	1	ref	C13-001	S	MOV	TX	D		ND	ND	não avaliada	598	1	1				episódio composto; componentes sem contagem	não	não
+C13-002	13	1	ref	C13-002	U	REP	IN	D		ND	ND	não avaliada	599	1	1	FR-27-01			atividade/resolução indeterminada	não	não
+C13-003	13	1	ref	C13-003	S	MAG;OPC	TX	D		ND	ND	não avaliada	600	2	1				episódio composto; componentes sem contagem	não	não
+C13-004	13	1	ref	C13-004	D	OPC;VEI	TX	D		ND	ND	não avaliada	601	2	1				ação semântica; não comando	não	não
+C13-005	13	1	ref	C13-005	S	MAG;OPC	TX	D		ND	ND	não avaliada	602	2	1				episódio composto; componentes sem contagem	não	não
+C13-006	13	1	ref	C13-006	S	MOV	TX;AL	M		ND	ND	não avaliada	603	1	2	FR-27-02			episódio composto; componentes sem contagem	não	não
+C13-007	13	1	ref	C13-007	S	MOV	TX	D	1	ND	ND	não avaliada	604	1	1		paseo-dungeon-100-01		episódio composto; componentes sem contagem	não	não
+C13-008	13	1	ref	C13-008	S	MOV	TX	M	30	ND	ND	não avaliada	605	1	1	FR-27-03	paseo-dungeon-100-02		episódio composto; componentes sem contagem	não	não
+C13-009	13	1	ref	C13-009	S	MOV	TX	M	85	ND	ND	não avaliada	606	1	1	FR-27-03	paseo-dungeon-100-03		episódio composto; componentes sem contagem	não	não
+C13-010	13	1	ref	C13-010	S	MOV	TX	D	14	ND	ND	não avaliada	607	1	1	FR-27-04	paseo-dungeon-100-04		episódio composto; componentes sem contagem	não	não
+C13-011	13	1	ref	C13-011	D	MOV	TX	D	1	ND	ND	não avaliada	608	1	1	FR-27-04	paseo-dungeon-100-05		ação semântica; não comando	não	não
+C13-012	13	1	ref	C13-012	S	MOV	TX	D	8	ND	ND	não avaliada	609	1	1		paseo-dungeon-100-06		episódio composto; componentes sem contagem	não	não
+C13-013	13	1	ref	C13-013	S	MOV;EXA	AP;TX	D	1	ND	ND	não avaliada	610	2	2	FR-27-05	paseo-dungeon-100-07		episódio composto; componentes sem contagem	não	não
+C13-014	13	1	ref	C13-014	U	COM	AL	D		ND	ND	não avaliada	611	1	1	FR-27-06			atividade/resolução indeterminada	não	não
+C13-015	13	1	ref	C13-015	A	NA	TX;AL	A		ND	ND	não avaliada	612	0	2	FR-27-07			evento automático; não resposta	não	não
+C13-016	13	1	ref	C13-016	D	DIA	AP	D		ND	ND	não avaliada	613	1	1				ação semântica; não comando	não	não
+C13-017	13	1	ref	C13-017	D	OPC	TX;AP	D		ND	ND	não avaliada	614	1	2	FR-27-08			ação semântica; não comando	não	não
+C13-018	13	1	ref	C13-018	D	SAL;OPC	AL	D		ND	ND	não avaliada	615	2	1	FR-27-08			ação semântica; não comando	não	não
+C13-019	13	1	opt	C13-019	H	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				hipótese/condicional; não ocorrência	não	não
+C13-020	13	1	opt	C13-020	H	EQP	AL	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C13-021	13	1	opt	C13-021	H	SAL	AL	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C13-022	13	1	opt	C13-022	H	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				hipótese/condicional; não ocorrência	não	não
+C13-023	13	1	opt	C13-023	H	ITE	AP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C13-024	13	1	opt	C13-024	H	TRO;OPC	AP;DE	H		ND	ND	não avaliada		2	2				hipótese/condicional; não ocorrência	não	não
+C13-025	13	1	opt	C13-025	H	ITE;OPC	AP	H		ND	ND	não avaliada		2	1				hipótese/condicional; não ocorrência	não	não
+C13-026	13	1	branch	C13-026	H	ND	NP	H		ND	ND	não avaliada		0	1	FR-27-09			hipótese/condicional; não ocorrência	não	não
+C13-027	13	1	branch	C13-027	H	MAG;OPC;MOV	AL;PR	H		ND	ND	não avaliada		3	2	FR-27-10			hipótese/condicional; não ocorrência	não	não
+C13-028	13	1	branch	C13-028	T	NA	AL	H		ND	ND	não avaliada		0	1	FR-27-10			condição temporal; não resposta	não	não
+C13-029	13	1	branch	C13-029	H	OPC	NP;AL	H		ND	ND	não avaliada		1	2				hipótese/condicional; não ocorrência	não	não
+C13-030	13	1	branch	C13-030	H	DIA	AP	H		ND	ND	não avaliada		1	1				hipótese/condicional; não ocorrência	não	não
+C13-031	13	1	branch	C13-031	H	ND	NP	H		ND	ND	não avaliada		0	1	FR-27-09			hipótese/condicional; não ocorrência	não	não
+C10-COL-01	10	0	branch	C10-COL-01	H	BAU	AP	H		ND	ND	não avaliada		1	1	FR-24-06			hipótese/condicional; não ocorrência	não	não
+C10-COL-02	10	0	branch	C10-COL-02	H	BAU	AP	H		ND	ND	não avaliada		1	1	FR-24-06			hipótese/condicional; não ocorrência	não	não
+C10-COL-03	10	0	branch	C10-COL-03	H	BAU	IN	H		ND	ND	não avaliada		1	1	FR-24-06			hipótese/condicional; não ocorrência	não	não
+C10-COL-04	10	0	branch	C10-COL-04	H	BAU	IN	H		ND	ND	não avaliada		1	1	FR-24-06			hipótese/condicional; não ocorrência	não	não
+C10-COL-05	10	0	branch	C10-COL-05	H	BAU	AP	H		ND	ND	não avaliada		1	1	FR-24-06			hipótese/condicional; não ocorrência	não	não
