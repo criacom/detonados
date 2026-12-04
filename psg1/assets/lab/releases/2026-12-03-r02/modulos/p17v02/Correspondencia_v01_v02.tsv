@@ -1,0 +1,66 @@
+﻿no_v01	ecp	camada	classes_v02	situacao
+P17-01.1	C02-008	ref	01.1	na referência
+P17-01.2	C08-009	ref	01.2	na referência
+P17-01.2	C10-056	ref	01.2	na referência
+P17-01.3	C07-073	ref	01.3	na referência
+P17-01.3	C08-038	ref	01.3	na referência
+P17-02.1	C01-020	ref	02.1	na referência
+P17-02.1	C01-021	ref	02.1;07.1	na referência
+P17-02.1	C01-024	ref	02.1;04.3	na referência
+P17-02.1	C01-025	ref	02.1;04.3	na referência
+P17-02.2	C08-005	ref	02.2	na referência
+P17-02.2	C09-004	ref	02.2	na referência
+P17-02.2	C10-037	ref	02.2	na referência
+P17-02.3	C10-037	ref	02.2	na referência
+P17-02.3	C10-038	ref	02.1	na referência
+P17-02.3	C10-039	ref	02.1	na referência
+P17-02.3	C10-041	ref	03.2	na referência
+P17-03.1	C02-014	ref	03.5;03.4	na referência
+P17-03.1	C04-009	ref	03.1;03.4	na referência
+P17-03.1	C13-011	ref	03.1;03.4	na referência
+P17-03.2	C02-008	ref	01.1	na referência
+P17-03.2	C08-009	ref	01.2	na referência
+P17-03.2	C10-056	ref	01.2	na referência
+P17-03.3	C07-043	ref	03.3	na referência
+P17-03.3	C07-074	ref	03.3	na referência
+P17-03.3	C08-022	ref	03.3	na referência
+P17-04.1	C01-005	ref	04.1	na referência
+P17-04.1	C02-009	ref	04.1;03.4	na referência
+P17-04.2	C03-022	ref	04.2	na referência
+P17-04.2	C03-028	ref	04.2	na referência
+P17-04.2	C06-039	ref	04.2	na referência
+P17-04.3	C08-017	ref	02.1;04.3	na referência
+P17-04.3	C08-018	ref	02.1;04.3	na referência
+P17-04.3	C08-019	ref	04.2;04.3	na referência
+P17-04.3	C08-020	ref	02.1;04.3	na referência
+P17-04.3	C08-021	ref	04.2;04.3	na referência
+P17-05.1	C01-040	opt		fora da referência; preservado no histórico
+P17-05.1	C07-073	ref	01.3	na referência
+P17-05.1	C08-038	ref	01.3	na referência
+P17-05.2	C06-037	ref	05.2	na referência
+P17-05.2	C09-029	ref	05.2	na referência
+P17-05.2	C10-061	ref	05.2	na referência
+P17-05.2	C13-014	ref	05.2	na referência
+P17-05.3	C11-003	opt		fora da referência; preservado no histórico
+P17-05.3	C13-020	opt		fora da referência; preservado no histórico
+P17-06.1	C06-048	opt		fora da referência; preservado no histórico
+P17-06.1	C09-071	ref	06.1	na referência
+P17-06.1	C13-002	ref	06.1	na referência
+P17-06.2	C04-021	ref	06.2	na referência
+P17-06.2	C11-004	opt		fora da referência; preservado no histórico
+P17-06.2	C13-021	opt		fora da referência; preservado no histórico
+P17-06.3	C09-116	branch		fora da referência; preservado no histórico
+P17-06.3	C12-134	opt		fora da referência; preservado no histórico
+P17-06.3	C12-135	opt		fora da referência; preservado no histórico
+P17-06.3	C12-136	opt		fora da referência; preservado no histórico
+P17-06.3	C12-137	opt		fora da referência; preservado no histórico
+P17-07.1	C07-029	ref	02.1	na referência
+P17-07.1	C07-030	ref	02.1;07.1	na referência
+P17-07.1	C07-035	ref	05.2	na referência
+P17-07.1	C06-041	ref	03.6;07.1;03.2	na referência
+P17-07.2	C10-104	ref	01.2	na referência
+P17-07.2	C10-105	ref	03.6;07.2	na referência
+P17-07.3	C07-054	ref	06.5	na referência
+P17-07.3	C13-008	ref	03.4;07.3	na referência
+P17-07.3	C13-027	branch		fora da referência; preservado no histórico
+P17-07.3	C13-028	branch		fora da referência; preservado no histórico

@@ -1,0 +1,122 @@
+﻿ecp	camada	capitulo	resposta	produto	classes	regra	fonte	localizador
+C01-037	opt	1	Consultar compatibilidade e atributos	Informação comparativa de equipamento		não classificado pelas regras; revisão pendente	P1	Timeline_C01 original; ID C01-037
+C01-038	opt	1	Comprar Leather Clothes	Armadura por 320 mesetas	04.2	regras textuais v0.2; revisão pendente	P1; I	Timeline_C01 original; ID C01-038
+C01-039	opt	1	Comprar Leather Shield	Escudo por 150 mesetas	04.2	regras textuais v0.2; revisão pendente	P1; I	Timeline_C01 original; ID C01-039
+C01-040	opt	1	Equipar Leather Clothes	Atributos defensivos modificados	01.3	regras textuais v0.2; revisão pendente	P1; I	Timeline_C01 original; ID C01-040
+C01-041	opt	1	Equipar Leather Shield	Atributos defensivos modificados	01.3	regras textuais v0.2; revisão pendente	P1; I	Timeline_C01 original; ID C01-041
+C01-042	opt	1	Usar Heal se HP reduzido	Recupera HP, consome MP		não classificado pelas regras; revisão pendente	P1	Timeline_C01 original; ID C01-042
+C01-043	opt	1	Solicitar cura quando necessário	Restaura HP/MP mediante pagamento		não classificado pelas regras; revisão pendente	P1; I	Timeline_C01 original; ID C01-043
+C01-044	opt	1	Salvar em painel	Estado recuperável em caso de falha	06.2	regras textuais v0.2; revisão pendente	I	Timeline_C01 original; ID C01-044
+C01-045	opt	1	Conversar com Uno	Primeiro contato para cadeia Numeros	02.1	regras textuais v0.2; revisão pendente	D	Timeline_C01 original; ID C01-045
+C01-046	opt	1	Conversar com Dos	Primeiro contato para cadeia Numeros	02.1	regras textuais v0.2; revisão pendente	D	Timeline_C01 original; ID C01-046
+C01-047	opt	1	Consultar após pista sobre gato	Indicação de Parolit como próximo destino		não classificado pelas regras; revisão pendente	P2; I	Timeline_C01 original; ID C01-047
+C01-048	opt	1	Comprar Iron Sword	Arma por 430 mesetas	04.2	regras textuais v0.2; revisão pendente	P2; I	Timeline_C01 original; ID C01-048
+C01-049	opt	1	Equipar Iron Sword	Dano potencial modificado	01.3	regras textuais v0.2; revisão pendente	I	Timeline_C01 original; ID C01-049
+C01-051	branch	1	Tentar repetir coleta após abertura	Não há segundo pagamento se o baú não reaparece		tentativa sem conclusão; requer categoria própria	A	Timeline_C01 original; ID C01-051
+C01-052	branch	1	Dar resposta incompatível	Possível não emissão do passaporte		não classificado pelas regras; revisão pendente	P2; I	Timeline_C01 original; ID C01-052
+C02-016	opt	2	Salvar	Estado recuperável em caso de falha	06.2	regras textuais v0.2; revisão pendente	P2	linha 101
+C02-017	opt	2	Solicitar recuperação	HP/MP restaurados mediante pagamento		não classificado pelas regras; revisão pendente	P1; D	P1 hospital; D cap.02
+C02-018	opt	2	Adquirir Atlas se necessário	Item de mapeamento	04.2	regras textuais v0.2; revisão pendente	D	cap.02 (usar iluminação/Atlas se necessário)
+C02-019	opt	2	Usar Atlas se necessário	Informação espacial adicional		não classificado pelas regras; revisão pendente	D	cap.02
+C02-020	opt	2	Selecionar Trap antes de abrir um baú	Inspeção/desarme quando aplicável	03.5;06.4	regras textuais v0.2; revisão pendente	P2; G5	P2 109–112; G5 160–161
+C02-021	branch	2	Transferir item para portador compatível	Mudança de portador		não classificado pelas regras; revisão pendente	G5; P2; D	G5 159–160; P2 108; divergência H13
+C02-022	branch	2	Equipar item	Configuração de equipamento alterada	01.3	regras textuais v0.2; revisão pendente	G5; P2	G5 160; P2 108
+C02-023	branch	2	Tentar prosseguir sem iluminação	Avanço bloqueado		tentativa sem conclusão; requer categoria própria	P2; G5	P2 104; G5 158
+C02-024	branch	2	Buscar Compass antes do resgate	Baú/item ainda indisponível		não classificado pelas regras; revisão pendente	A; P2; G5	prerequisite; P2 116; G5 166
+C02-026	branch	2	Desarmar antes da abertura	Possível prevenção do dano	06.4	regras textuais v0.2; revisão pendente	P2; G5	P2 112; G5 161
+C02-027	branch	2	Tentar nova coleta	Possível ausência de pagamento		tentativa sem conclusão; requer categoria própria	A	pontos L6/H13/F1; ausência de teste de reentrada
+C01-053	branch	1	Conversar inicialmente com Joe	Relato de ter visto algo incomum; antes de Faith	02.1	regras textuais v0.2; revisão pendente	PS Cave parte 2	linha 48
+C03-031	branch	3	Buscar chave antes de Hashim	Chave ainda não disponível		não classificado pelas regras; revisão pendente	PS Cave parte 2; Atlas v109; Diário v108 cap.03	139; C01-050
+C03-033	opt	3	Comprar Titanium Sword	Arma por 1.800 mesetas	04.2	regras textuais v0.2; revisão pendente	PS Cave parte 2; Atlas v109; Diário v108 cap.03	124; 138
+C03-034	opt	3	Comprar Heat Gun	Arma por 1.540 mesetas	04.2	regras textuais v0.2; revisão pendente	PS Cave parte 2; Atlas v109; Diário v108 cap.03	125; 138
+C03-035	opt	3	Comprar Atlas	Informação espacial futura por 150 mesetas	04.2	regras textuais v0.2; revisão pendente	PS Cave parte 2; Atlas v109; Diário v108 cap.03	137
+C03-036	opt	3	Usar Atlas	Minimapa temporário		não classificado pelas regras; revisão pendente	PS Cave parte 2; Atlas v109; Diário v108 cap.03	Diário v108 cap.03; naula-100-01
+C03-039	branch	3	Tentar passar sem Shortcake	Acesso ao governador indisponível		tentativa sem conclusão; requer categoria própria	PS Cave parte 2; Atlas v109; Diário v108 cap.03	140; 146
+C03-040	branch	3	Tentar prosseguir sem iluminação	Restrição de navegação		tentativa sem conclusão; requer categoria própria	PS Cave parte 2; Atlas v109; Diário v108 cap.03	143; 104
+C04-023	opt	4	Utilizar Atlas	Minimapa temporário		não classificado pelas regras; revisão pendente	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	Atlas etapa 05; Diário cap.04
+C04-024	opt	4	Comprar White Mantle para Lutz	Equipamento por 450 mesetas	04.2	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 72,170
+C04-027	branch	4	Usar Exit em vez de retornar a pé	Saída da dungeon por 4 MP, se disponível	03.3;03.4	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 95,160,169; Atlas etapa 14
+C04-028	branch	4	Entrar em L9 (alçapão)	Transição indesejada potencial; destino e perdas não verificados	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	Atlas B1F hazards; etapa 01
+C04-029	branch	4	Entrar em redemoinho	Encontro com Ant Lion	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 148
+C04-030	branch	4	Tentar prosseguir sem luz	Bloqueio candidato		tentativa sem conclusão; requer categoria própria	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 149; analogia 104
+C05-022	opt	5	Comprar Light Suit	Equipamento; 2.200 mesetas	04.2	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Engleth 29–49
+C05-023	opt	5	Recuperar HP/MP	Reposição de recursos	06.1	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Diário C05; serviços Gothic
+C05-024	opt	5	Usar Atlas	Minimapa temporário		não classificado pelas regras; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Iudico 305; mecânica P13
+C05-026	opt	5	Investigar Naz na primeira visita	Diálogo antes do pedido de Luveno		não classificado pelas regras; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Orakio Rob 20–21
+C05-028	branch	5	Escolher alternativa que inicia combate e vencer	Passagem; vitória; consequência adicional RA se elegível	05.2	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Diário BGD-005 e caso 3; guia contraste
+C05-029	branch	5	Usar Exit	Saída; consumo de 4 MP	03.3	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Engleth 54–55; Atlas triada-100-06
+C05-030	branch	5	Usar Teleport/Fly para Gothic	Chegada à cidade anteriormente visitada; custo MP	03.3	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Engleth 55; Iudico 308
+C06-046	opt	6	Comprar Atlas	Minimapa disponível	04.2	regras textuais v0.2; revisão pendente	Engleth (E); Iudico (I)	E72; I303
+C06-047	opt	6	Usar Atlas	Minimapa temporário		não classificado pelas regras; revisão pendente	Engleth (E); Iudico (I)	I344
+C06-048	opt	6	Curar grupo com Myau antes de entrar	Reposição de HP; consumo MP	06.1	exceção curada: C06-048	Engleth (E); Iudico (I)	E132
+C06-049	opt	6	Transferir itens de cura de Myau	Itens acessíveis aos demais		não classificado pelas regras; revisão pendente	Engleth (E); Iudico (I)	I358
+C06-050	opt	6	Comprar Wild Clothes	Equipamento adquirido; 4100 mesetas	04.2	regras textuais v0.2; revisão pendente	Engleth (E); Iudico (I)	E108; I347
+C06-051	branch	6	Usar Fly para Bartevo já visitada	Evita travessia terrestre; consumo MP	03.3	regras textuais v0.2; revisão pendente	Engleth (E); Iudico (I)	I334
+C06-052	branch	6	Retornar pelo esgoto após chefe	Retorno a pé	03.4	regras textuais v0.2; revisão pendente	Engleth (E); Iudico (I)	I367
+C06-053	branch	6	Repetir conversa sem visitar Naz	Progresso ainda não obtido		não classificado pelas regras; revisão pendente	Engleth (E); Iudico (I)	E57
+C07-075	opt	7	Comprar LandMaster	Veículo adquirido; 21500 mesetas	04.2	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 72-73; D cap07
+C07-076	opt	7	Usar LandMaster	Travessia de terrenos antes restritos	01.2	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 73
+C07-077	opt	7	Comprar Silk Mantle	Equipamento; 3260 mesetas	04.2	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 36-47
+C07-078	opt	7	Comprar Ceramic Shield	Equipamento; 3620 mesetas	04.2	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 37-47
+C07-079	opt	7	Usar Consult após vitória	Diálogo narrativo do grupo	02.2	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 79
+C07-080	opt	7	Usar Consult sobre Perseus Shield	Informação sobre objetivo posterior	02.2	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 80-81
+C07-081	branch	7	Revisitar local do chefe	Novo encontro possível		não classificado pelas regras; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 88
+C07-082	branch	7	Recusar confirmação	Viagem não realizada		não classificado pelas regras; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	E part3 138
+C07-084	branch	7	Usar escada	Subir — B2F	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	casba-100-21
+C07-085	branch	7	Usar escada	Subir — B1F	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	casba-100-22
+C07-086	branch	7	Sair da dungeon	Sair em Uzo	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	casba-100-23
+C07-087	branch	7	Usar escada	Subir — B3F	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-25
+C07-088	branch	7	Usar escada	Subir — B2F	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-26
+C07-089	branch	7	Usar escada	Subir — B1F	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-27
+C07-090	branch	7	Sair da dungeon	Saída de Iala	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-28
+C08-039	branch	8	Retornar a pé	Saída alternativa	03.4	regras textuais v0.2; revisão pendente	Atlas v109	drasgow-100-06
+C08-040	branch	8	Responder NO conforme guia antigo	Interação intermediária descrita em outra versão	02.4	regras textuais v0.2; revisão pendente	Engleth	parte 4 linhas 73
+C08-041	branch	8	Usar Roginine previamente adquirido	Dispensa compra local		não classificado pelas regras; revisão pendente	Engleth	parte 5 linhas 45
+C08-042	opt	8	Comprar Elegant Fur	Equipamento; custo 6530	04.2	regras textuais v0.2; revisão pendente	Engleth	parte 5 linhas 59–70
+C09-030	branch	9	Percorrer rota e usar escada	Escada — B2F	03.4	regras textuais v0.2; revisão pendente	Atlas v109	tajim-100-20
+C09-031	branch	9	Percorrer rota e usar escada	Escada — B1F	03.4	regras textuais v0.2; revisão pendente	Atlas v109	tajim-100-21
+C09-032	branch	9	Retornar a pé	Saída alternativa	03.4	regras textuais v0.2; revisão pendente	Atlas v109	tajim-100-22
+C09-116	branch	9	Perder duelo	Retorno para recuperação e nova expedição; sem Game Over		não classificado pelas regras; revisão pendente	Engleth	parte 6, 31
+C09-117	opt	9	Buscar encontros antes das torres	Oportunidades de XP e mesetas		não classificado pelas regras; revisão pendente	Engleth	parte 6, 37–41
+C09-118	branch	9	Usar Cure em aliado petrificado	Remoção de petrificação		não classificado pelas regras; revisão pendente	Engleth	parte 7, 40
+C09-119	opt	9	Comprar Light Pendant	Alternativa à aquisição repetida de Searchlight	04.2	regras textuais v0.2; revisão pendente	Engleth	parte 7, 32–33
+C10-108	opt	10	Buscar encontros	Oportunidades de XP e mesetas		não classificado pelas regras; revisão pendente	Engleth	parte 8, 55–58; 121–123
+C10-109	opt	10	Comprar e equipar cristais para Thunderstorm	Preparação para Frost Dragon	01.3;04.2	regras textuais v0.2; revisão pendente	Engleth	parte 8, 108–109
+C10-110	opt	10	Usar Thunderstorm	Paralisia candidata e consumo de cristal		não classificado pelas regras; revisão pendente	Engleth	parte 8, 114–116
+C10-111	branch	10	Seguir orientação para esquerda	Exposição a alçapões e deslocamento adicional	03.4	regras textuais v0.2; revisão pendente	Engleth	parte 8, 135
+C10-112	branch	10	Tentar entrada sem permissão	Acesso negado		tentativa sem conclusão; requer categoria própria	Engleth	parte 8, 132
+C11-002	opt	11	Equipar recursos já adquiridos	Configuração de equipamento modificada	01.3	regras textuais v0.2; revisão pendente	Diário v108	Cap. 11 — Preparar a reta final
+C11-003	opt	11	Configurar cristais e armas compatíveis	Possibilidade de selecionar Collabo compatível	05.3	exceção curada: C11-003	Diário v108	Cap. 11 — Preparar a reta final
+C11-004	opt	11	Salvar em slot distinto	Estado recuperável preservado	06.2	regras textuais v0.2; revisão pendente	Diário v108	Cap. 11 — Preparar a reta final
+C12-041	opt	12	Procurar e interagir com Cero	Recompensa condicional; Trimates/PelorieMates segundo Diário	02.1	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108, cap.12	baya-v103-026
+C12-042	opt	12	Retornar ao corredor	Retomada da rota de coleta	03.4	regras textuais v0.2; revisão pendente	Atlas v109	baya-v103-027
+C12-123	branch	12	Conversar com Faith se Open estiver indisponível	Habilitação candidata de Open	02.1	regras textuais v0.2; revisão pendente	Engleth	parte 8, 144–145
+C12-124	branch	12	Recusar confronto	Prisão e interrupção da travessia		não classificado pelas regras; revisão pendente	Engleth	parte 9, 30
+C12-125	branch	12	Encontrar passagem secreta e sair	Retorno à região de acesso	03.1;03.4	regras textuais v0.2; revisão pendente	Engleth; Atlas v109	parte 9, 30; torua-recovery-02
+C12-126	opt	12	Abrir portas de celas e conversar	Informações opcionais; custo de MP	02.1	regras textuais v0.2; revisão pendente	Engleth	parte 9, 29
+C12-127	opt	12	Interagir com Diez	Progressão candidata da missão Numeros	02.1	regras textuais v0.2; revisão pendente	Diário v108	Cap.12
+C12-128	branch	12	Usar LandMaster para atravessar lava	Travessia protegida	01.2;03.4	regras textuais v0.2; revisão pendente	Engleth	parte 9, 36
+C12-129	opt	12	Usar Miracle Key em porta mágica	Abertura sem consumo de MP de Open		não classificado pelas regras; revisão pendente	Engleth	parte 9, 41
+C12-130	branch	12	Sair após receber Crystal	Interrupção da expedição; salvar/reentrar como alternativa editorial	03.4	regras textuais v0.2; revisão pendente	Atlas v109; Diário v108	Atlas baya-v103-009; Diário cap.12
+C12-131	branch	12	Reentrar e retornar ao percurso	Nova expedição	03.4	regras textuais v0.2; revisão pendente	Atlas v109	Atlas baya-v103-009
+C12-132	branch	12	Chegar ao topo sem evento de progressão	Evento não iniciado	03.4	regras textuais v0.2; revisão pendente	Engleth	parte 9, 42–43
+C12-133	branch	12	Retornar a Damoah sem sair e voltar ao topo	Evento de progressão disponível	03.4	regras textuais v0.2; revisão pendente	Engleth	parte 9, 43
+C12-134	opt	12	Teleport para Camineet	Acesso à recuperação e comércio	03.3	regras textuais v0.2; revisão pendente	Engleth	parte 9, 52, 58, 62
+C12-135	opt	12	Recuperar grupo no hospital	HP/MP restaurados	06.1	regras textuais v0.2; revisão pendente	Engleth	parte 9, 58–63
+C12-136	opt	12	Teleport de retorno	Guardiões reaparecem segundo guia	03.3	regras textuais v0.2; revisão pendente	Engleth	parte 9, 58–63
+C12-137	opt	12	Combater guardiões novamente	Oportunidades recorrentes de XP e mesetas	06.3	exceção curada: C12-137	Engleth	parte 9, 60–63
+C12-138	branch	12	Usar Soothing Flute após Black Dragon	Saída antes de LaShiec	03.3	regras textuais v0.2; revisão pendente	Engleth	parte 10, 32
+C12-139	branch	12	Retornar e combater guardiões novamente	Reentrada após preparação	03.4	regras textuais v0.2; revisão pendente	Engleth	parte 10, 32–33
+C13-019	opt	13	Comprar cristais	Recursos para Collabos	04.2	regras textuais v0.2; revisão pendente	Engleth	Engleth 10:40
+C13-020	opt	13	Equipar cristais	Combinações disponíveis	01.3;05.3	exceção curada: C13-020	Engleth; Iudico	Engleth 10:40; Iudico 323
+C13-021	opt	13	Salvar antes da dungeon	Estado persistido	06.2	regras textuais v0.2; revisão pendente	Engleth; Iudico	Engleth 10:40; Iudico 323
+C13-022	opt	13	Comprar Soundtrack Player	Item para acessar músicas; preço documental 98.000 M	04.2	regras textuais v0.2; revisão pendente	Engleth; Diário v108	Engleth 10:40–41; Diário v108 cap.13
+C13-023	opt	13	Usar Soundtrack Player	Acesso à audição da trilha		não classificado pelas regras; revisão pendente	Engleth; Diário v108	Engleth 10:40; Diário v108 cap.13
+C13-024	opt	13	Comprar Trifluid	Consumível; preço relatado 1.000 M	04.2	regras textuais v0.2; revisão pendente	Engleth; Orakio Rob	Engleth 10:40; Orakio Rob 38
+C13-025	opt	13	Usar item Atlas	Revelação da passagem secreta		não classificado pelas regras; revisão pendente	Engleth; Iudico	Engleth 11:30; Iudico 327
+C13-026	branch	13	Tentar saída com Soothing Flute ou Exit	Saída não produzida		tentativa sem conclusão; requer categoria própria	Engleth; Iudico	Engleth 11:29; Iudico 323
+C13-027	branch	13	Usar Trap no alçapão necessário	Queda temporariamente impedida	06.5	exceção curada: C13-027	Engleth; Atlas v109	Engleth 11:30; Atlas passo 02
+C13-028	branch	13	Aguardar fim do efeito de Trap	Queda novamente possível		não classificado pelas regras; revisão pendente	Engleth	Engleth 11:30
+C13-029	branch	13	Selecionar NO	Continuação da exploração sem novo objetivo principal	01.4	regras textuais v0.2; revisão pendente	Engleth; Iudico; Orakio Rob	Engleth 11:38; Iudico 333; Orakio Rob 43
+C13-030	branch	13	Conversar novamente com governador	Oferta do trono novamente disponível	02.1	regras textuais v0.2; revisão pendente	Engleth; Iudico	Engleth 11:38; Iudico 337
+C13-031	branch	13	Tentar comprar em loja fechada	Transação indisponível		tentativa sem conclusão; requer categoria própria	Engleth; Iudico; Orakio Rob	Engleth 11:31; Iudico 315; Orakio Rob 38

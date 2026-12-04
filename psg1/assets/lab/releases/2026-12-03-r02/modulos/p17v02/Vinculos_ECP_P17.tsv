@@ -1,0 +1,66 @@
+﻿no	ecp	camada	capitulo	resposta_documental	produto_documental	fonte	localizador
+P17-01.1	C02-008	ref	2	Abrir menu e acessar itens → Usar Searchlight	Opções de uso disponíveis; Iluminação e remoção da restrição à navegação	P2; G5; A	P2 104–107; G5 158–159; etapa 01
+P17-01.2	C08-009	ref	8	Acionar R1	Veículo disponível para navegar	Engleth	parte 4 linhas 88
+P17-01.2	C10-056	ref	10	Acionar Ice Digger diante da parede	Obstáculo removido	Engleth	parte 8, 110
+P17-01.3	C07-073	ref	7	Equipar Iron Claw em Myau	Arma disponível em combate	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 88
+P17-01.3	C08-038	ref	8	Equipar Perseus Shield em Odin	Equipamento disponível para confronto posterior	Engleth	parte 5 linhas 71
+P17-02.1	C01-020	ref	1	Tentar passagem controlada	Acesso negado sem passe; guarda informa requisito	P2; I	Timeline_C01 original; ID C01-020
+P17-02.1	C01-021	ref	1	Voltar a Keith e conversar novamente	Pista do mercado clandestino de Scion	P2; I	Timeline_C01 original; ID C01-021
+P17-02.1	C01-024	ref	1	Solicitar acesso ao passe	Comerciante inicialmente nega a venda	P2; I	Timeline_C01 original; ID C01-024
+P17-02.1	C01-025	ref	1	Insistir no diálogo	Roadpass/Secrets passa a ser ofertado	P2; I	Timeline_C01 original; ID C01-025
+P17-02.2	C08-005	ref	8	Usar Consult	Orientação sobre FlowMover; habilitação incerta	Diário v108	D cap07 PATCH-HINT
+P17-02.2	C09-004	ref	9	Acionar Consult até diálogo de preocupação → Prosseguir Consult → Prosseguir Consult → Prosseguir Consult até entrega	Myau comenta estado de Lutz; Lutz reluta em compartilhar o problema; Odin expressa apoio do grupo; Tajim Key	Engleth	parte 5, 71–72
+P17-02.2	C10-037	ref	10	Acionar Consult	Advertência sobre confiabilidade dos NPCs	Engleth	parte 8, 99
+P17-02.3	C10-037	ref	10	Acionar Consult	Advertência sobre confiabilidade dos NPCs	Engleth	parte 8, 99
+P17-02.3	C10-038	ref	10	Conversar com moradores	Orientações sobre recursos e regiões	Engleth	parte 8, 100
+P17-02.3	C10-039	ref	10	Conversar com chefe	Permissão para Guaran Morgue	Engleth	parte 8, 101
+P17-02.3	C10-041	ref	10	Apresentar-se ao guardião e entrar	Acesso à expedição	Engleth	parte 8, 105
+P17-03.1	C02-014	ref	2	Percorrer 19 quadrados previstos e abrir baú	Compass; condição para travessia da floresta de Eppi	A; P2; G5; D	medusa-cave-100-04, prerequisite=odin_recruited; P2 116; G5 166
+P17-03.1	C04-009	ref	4	Atravessar parede secreta N12–M12 e descer J12	Acesso ao setor opcional de tesouros	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	mahal-100-05; guia 151
+P17-03.1	C13-011	ref	13	Atravessar passagem secreta	Continuação do percurso habilitada	Atlas v109; Engleth; Iudico	paseo-dungeon-100-05; Engleth 11:29–33; Iudico 327–331
+P17-03.2	C02-008	ref	2	Abrir menu e acessar itens → Usar Searchlight	Opções de uso disponíveis; Iluminação e remoção da restrição à navegação	P2; G5; A	P2 104–107; G5 158–159; etapa 01
+P17-03.2	C08-009	ref	8	Acionar R1	Veículo disponível para navegar	Engleth	parte 4 linhas 88
+P17-03.2	C10-056	ref	10	Acionar Ice Digger diante da parede	Obstáculo removido	Engleth	parte 8, 110
+P17-03.3	C07-043	ref	7	Usar Teleport para Scion	Retorno; consumo MP	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 83
+P17-03.3	C07-074	ref	7	Usar Soothing Flute	Saída da dungeon	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 88
+P17-03.3	C08-022	ref	8	Usar Soothing Flute	Saída da mina	Engleth	parte 5 linhas 48
+P17-04.1	C01-005	ref	1	Buscar e abrir baú A1	2.000 mesetas	D; P1; A	Timeline_C01 original; ID C01-005
+P17-04.1	C02-009	ref	2	Percorrer 7 quadrados previstos e abrir baú	3.000 mesetas	A; MAP; D	medusa-cave-100-01; legenda 2; revisão v49
+P17-04.2	C03-022	ref	3	Comprar Shortcake	Bolo por 280 mesetas	PS Cave parte 2; Atlas v109; Diário v108 cap.03	143–144; naula-100-08
+P17-04.2	C03-028	ref	3	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	PS Cave parte 2; Atlas v109; Diário v108 cap.03	146; paseo-pass-100-02
+P17-04.2	C06-039	ref	6	Comprar Polymetryl	Item adquirido; 5800 mesetas consumidas	Atlas v109 (A); Engleth (E); Iudico (I)	E126-135; I367
+P17-04.3	C08-017	ref	8	Conversar com Gasman	Preço inicial 72000 por máscara; 288000 pelas quatro	Engleth	parte 5 linhas 47
+P17-04.3	C08-018	ref	8	Conversar novamente	Solicitação de Roginine	Engleth	parte 5 linhas 47
+P17-04.3	C08-019	ref	8	Entregar Roginine	Consumível entregue	Engleth	parte 5 linhas 47
+P17-04.3	C08-020	ref	8	Conversar novamente	Oferta de quatro máscaras por 7200	Engleth	parte 5 linhas 48
+P17-04.3	C08-021	ref	8	Aceitar oferta	Gas Masks; custo 7200	Engleth	parte 5 linhas 48
+P17-05.1	C01-040	opt	1	Equipar Leather Clothes	Atributos defensivos modificados	P1; I	Timeline_C01 original; ID C01-040
+P17-05.1	C07-073	ref	7	Equipar Iron Claw em Myau	Arma disponível em combate	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 88
+P17-05.1	C08-038	ref	8	Equipar Perseus Shield em Odin	Equipamento disponível para confronto posterior	Engleth	parte 5 linhas 71
+P17-05.2	C06-037	ref	6	Vencer Dr. Mad	Laconian Pot recuperado; Myau retorna; comércio reaberto	Atlas v109 (A); Engleth (E); Iudico (I)	E134-135; I367
+P17-05.2	C09-029	ref	9	Vencer confronto	Frad Mantle	Engleth	parte 6, 29–35
+P17-05.2	C10-061	ref	10	Iniciar confronto → Vencer Frost Dragon	Frost Dragon disponível; Aeroprism	Engleth	parte 8, 113–118
+P17-05.2	C13-014	ref	13	Vencer Dark Walz	Derrota do chefe final	Engleth; Iudico; Diário v108	Engleth 11:34; Iudico 331–333; Diário v108 cap.13
+P17-05.3	C11-003	opt	11	Configurar cristais e armas compatíveis	Possibilidade de selecionar Collabo compatível	Diário v108	Cap. 11 — Preparar a reta final
+P17-05.3	C13-020	opt	13	Equipar cristais	Combinações disponíveis	Engleth; Iudico	Engleth 10:40; Iudico 323
+P17-06.1	C06-048	opt	6	Curar grupo com Myau antes de entrar	Reposição de HP; consumo MP	Engleth (E); Iudico (I)	E132
+P17-06.1	C09-071	ref	9	Recuperar grupo no hospital	HP/MP recuperados; custo não especificado	Engleth	parte 7, 33
+P17-06.1	C13-002	ref	13	Usar hospital	Recuperação do grupo	Engleth; Iudico	Engleth 10:40; Iudico 319
+P17-06.2	C04-021	ref	4	Salvar	Estado preservado para recuperação futura	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	Diário cap.04
+P17-06.2	C11-004	opt	11	Salvar em slot distinto	Estado recuperável preservado	Diário v108	Cap. 11 — Preparar a reta final
+P17-06.2	C13-021	opt	13	Salvar antes da dungeon	Estado persistido	Engleth; Iudico	Engleth 10:40; Iudico 323
+P17-06.3	C09-116	branch	9	Perder duelo	Retorno para recuperação e nova expedição; sem Game Over	Engleth	parte 6, 31
+P17-06.3	C12-134	opt	12	Teleport para Camineet	Acesso à recuperação e comércio	Engleth	parte 9, 52, 58, 62
+P17-06.3	C12-135	opt	12	Recuperar grupo no hospital	HP/MP restaurados	Engleth	parte 9, 58–63
+P17-06.3	C12-136	opt	12	Teleport de retorno	Guardiões reaparecem segundo guia	Engleth	parte 9, 58–63
+P17-06.3	C12-137	opt	12	Combater guardiões novamente	Oportunidades recorrentes de XP e mesetas	Engleth	parte 9, 60–63
+P17-07.1	C07-029	ref	7	Conversar com Edgar	Interação intermediária	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 75
+P17-07.1	C07-030	ref	7	Conversar novamente com Edgar	Desafio de derrotar dragão; encontro habilitado segundo guia	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 75
+P17-07.1	C07-035	ref	7	Aproximar-se do encontro → Vencer chefe	Combate disponível; Amber Eye	Atlas v109; Engleth (E); Diário v43 (D)	casba-100-19; E78
+P17-07.1	C06-041	ref	6	Examinar pilha com Polymetryl	Uso automático do item; Hapsby recuperado	Atlas v109 (A); Engleth (E); Iudico (I)	E136; I372
+P17-07.2	C10-104	ref	10	Acionar Ice Digger	Acesso à região da árvore	Engleth	parte 8, 140
+P17-07.2	C10-105	ref	10	Interagir com árvore portando Eclipse Torch e Laconian Pot	Fruto obtido e armazenado	Engleth	parte 8, 140
+P17-07.3	C07-054	ref	7	Usar Trap antes do alçapão	Proteção temporária candidata	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-10; E85
+P17-07.3	C13-008	ref	13	Percorrer trecho e cair no alçapão	Queda obrigatória 1; acesso ao andar inferior	Atlas v109; Engleth; Iudico	paseo-dungeon-100-02; Engleth 11:29–33; Iudico 327–331
+P17-07.3	C13-027	branch	13	Usar Trap no alçapão necessário	Queda temporariamente impedida	Engleth; Atlas v109	Engleth 11:30; Atlas passo 02
+P17-07.3	C13-028	branch	13	Aguardar fim do efeito de Trap	Queda novamente possível	Engleth	Engleth 11:30

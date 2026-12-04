@@ -1,0 +1,270 @@
+{
+  "n_ecps": 615,
+  "classificados": 606,
+  "excluidos_ator": 6,
+  "pendentes": 3,
+  "vinculos": 657,
+  "classes_definidas": 31,
+  "classes_presentes": 28,
+  "pontes": 60,
+  "progressao": [
+    {
+      "capitulo": 1,
+      "ecps": 35,
+      "classificados": 34,
+      "classes_presentes": 9,
+      "novas_classes": 9,
+      "classes_acumuladas": 9,
+      "ids_novos": "01.4;02.1;02.4;03.2;03.4;04.1;04.2;04.3;07.1"
+    },
+    {
+      "capitulo": 2,
+      "ecps": 13,
+      "classificados": 13,
+      "classes_presentes": 7,
+      "novas_classes": 3,
+      "classes_acumuladas": 12,
+      "ids_novos": "01.1;01.5;03.5"
+    },
+    {
+      "capitulo": 3,
+      "ecps": 30,
+      "classificados": 29,
+      "classes_presentes": 7,
+      "novas_classes": 0,
+      "classes_acumuladas": 12,
+      "ids_novos": ""
+    },
+    {
+      "capitulo": 4,
+      "ecps": 20,
+      "classificados": 20,
+      "classes_presentes": 9,
+      "novas_classes": 2,
+      "classes_acumuladas": 14,
+      "ids_novos": "03.1;06.2"
+    },
+    {
+      "capitulo": 5,
+      "ecps": 21,
+      "classificados": 21,
+      "classes_presentes": 10,
+      "novas_classes": 2,
+      "classes_acumuladas": 16,
+      "ids_novos": "03.6;05.2"
+    },
+    {
+      "capitulo": 6,
+      "ecps": 45,
+      "classificados": 44,
+      "classes_presentes": 12,
+      "novas_classes": 2,
+      "classes_acumuladas": 18,
+      "ids_novos": "03.3;06.4"
+    },
+    {
+      "capitulo": 7,
+      "ecps": 72,
+      "classificados": 72,
+      "classes_presentes": 13,
+      "novas_classes": 2,
+      "classes_acumuladas": 20,
+      "ids_novos": "01.3;06.5"
+    },
+    {
+      "capitulo": 8,
+      "ecps": 38,
+      "classificados": 38,
+      "classes_presentes": 13,
+      "novas_classes": 2,
+      "classes_acumuladas": 22,
+      "ids_novos": "01.2;02.2"
+    },
+    {
+      "capitulo": 9,
+      "ecps": 107,
+      "classificados": 107,
+      "classes_presentes": 15,
+      "novas_classes": 2,
+      "classes_acumuladas": 24,
+      "ids_novos": "05.1;06.1"
+    },
+    {
+      "capitulo": 10,
+      "ecps": 99,
+      "classificados": 97,
+      "classes_presentes": 17,
+      "novas_classes": 1,
+      "classes_acumuladas": 25,
+      "ids_novos": "07.2"
+    },
+    {
+      "capitulo": 11,
+      "ecps": 0,
+      "classificados": 0,
+      "classes_presentes": 0,
+      "novas_classes": 0,
+      "classes_acumuladas": 25,
+      "ids_novos": ""
+    },
+    {
+      "capitulo": 12,
+      "ecps": 117,
+      "classificados": 114,
+      "classes_presentes": 13,
+      "novas_classes": 1,
+      "classes_acumuladas": 26,
+      "ids_novos": "02.3"
+    },
+    {
+      "capitulo": 13,
+      "ecps": 18,
+      "classificados": 17,
+      "classes_presentes": 9,
+      "novas_classes": 2,
+      "classes_acumuladas": 28,
+      "ids_novos": "06.6;07.3"
+    }
+  ],
+  "top": [
+    {
+      "classe": "03.4",
+      "ramo": "Exploração e espaço",
+      "rotulo": "Deslocar-se entre locais/setores",
+      "regra": "Movimento, viagem, acesso espacial ou escada explícita",
+      "exclusao_limite": "Não tratar como número de comandos ou tempo",
+      "n_ecp": 232,
+      "primeira_posicao": 4,
+      "primeiro_ecp": "C01-004",
+      "primeiro_capitulo": "1",
+      "ultimo_ecp": "C13-013",
+      "n_capitulos": 12,
+      "n_rotulos_contexto": 137,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "03.5",
+      "ramo": "Exploração e espaço",
+      "rotulo": "Abrir baú não monetário",
+      "regra": "Abertura explícita de baú com produto não monetário ou incerto",
+      "exclusao_limite": "Produto nominal, não aquisição observada",
+      "n_ecp": 92,
+      "primeira_posicao": 44,
+      "primeiro_ecp": "C02-010",
+      "primeiro_capitulo": "2",
+      "ultimo_ecp": "C12-116",
+      "n_capitulos": 9,
+      "n_rotulos_contexto": 45,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "04.1",
+      "ramo": "Economia e troca",
+      "rotulo": "Abrir baú monetário",
+      "regra": "Abertura explícita com produto em mesetas",
+      "exclusao_limite": "Não prova intenção de financiar compra",
+      "n_ecp": 78,
+      "primeira_posicao": 5,
+      "primeiro_ecp": "C01-005",
+      "primeiro_capitulo": "1",
+      "ultimo_ecp": "C12-077",
+      "n_capitulos": 11,
+      "n_rotulos_contexto": 65,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "02.1",
+      "ramo": "Informação e investigação",
+      "rotulo": "Interagir com NPC",
+      "regra": "Falar, conversar ou consultar interlocutor",
+      "exclusao_limite": "Não implica buscar informação de modo independente",
+      "n_ecp": 68,
+      "primeira_posicao": 3,
+      "primeiro_ecp": "C01-003",
+      "primeiro_capitulo": "1",
+      "ultimo_ecp": "C13-016",
+      "n_capitulos": 12,
+      "n_rotulos_contexto": 34,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "03.3",
+      "ramo": "Exploração e espaço",
+      "rotulo": "Empregar saída ou transporte rápido",
+      "regra": "Fly, Teleport, Exit, Soothing Flute",
+      "exclusao_limite": "Não imputar economia de movimentos",
+      "n_ecp": 28,
+      "primeira_posicao": 157,
+      "primeiro_ecp": "C06-038",
+      "primeiro_capitulo": "6",
+      "ultimo_ecp": "C13-005",
+      "n_capitulos": 7,
+      "n_rotulos_contexto": 19,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "04.2",
+      "ramo": "Economia e troca",
+      "rotulo": "Comprar, pagar ou trocar",
+      "regra": "Compra, pagamento, entrega, troca explícitos",
+      "exclusao_limite": "Preço anunciado não é gasto",
+      "n_ecp": 21,
+      "primeira_posicao": 26,
+      "primeiro_ecp": "C01-026",
+      "primeiro_capitulo": "1",
+      "ultimo_ecp": "C10-092",
+      "n_capitulos": 8,
+      "n_rotulos_contexto": 15,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "03.2",
+      "ramo": "Exploração e espaço",
+      "rotulo": "Transpor restrição mediante recurso",
+      "regra": "Passagem com chave, passe, Compass, máscaras, magia Open ou recurso explícito",
+      "exclusao_limite": "Não implica necessidade exclusiva",
+      "n_ecp": 16,
+      "primeira_posicao": 29,
+      "primeiro_ecp": "C01-029",
+      "primeiro_capitulo": "1",
+      "ultimo_ecp": "C12-005",
+      "n_capitulos": 10,
+      "n_rotulos_contexto": 16,
+      "estado": "oportunidade documental"
+    },
+    {
+      "classe": "06.4",
+      "ramo": "Preparação e recuperação",
+      "rotulo": "Desarmar armadilha de baú",
+      "regra": "Desarme do baú; comando Trap na interface do baú",
+      "exclusao_limite": "Não equivale à magia Trap contra alçapão",
+      "n_ecp": 16,
+      "primeira_posicao": 149,
+      "primeiro_ecp": "C06-030",
+      "primeiro_capitulo": "6",
+      "ultimo_ecp": "C12-049",
+      "n_capitulos": 5,
+      "n_rotulos_contexto": 13,
+      "estado": "oportunidade documental"
+    }
+  ],
+  "familias": {
+    "Interface e instrumentos": 5,
+    "Informação e investigação": 4,
+    "Exploração e espaço": 6,
+    "Economia e troca": 3,
+    "Combate e configuração": 2,
+    "Preparação e recuperação": 5,
+    "Flexibilidade e solução": 3
+  },
+  "auxiliares": 121,
+  "auxiliares_classificados": 82,
+  "classes_so_auxiliares": [
+    "05.3",
+    "06.3"
+  ],
+  "pontes_por_tipo": {
+    "F": 27,
+    "N": 33
+  }
+}
