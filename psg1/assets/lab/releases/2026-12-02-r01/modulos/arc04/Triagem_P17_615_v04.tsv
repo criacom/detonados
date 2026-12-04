@@ -1,0 +1,616 @@
+﻿id	capitulo	resposta_historica	produto_historico	classes_P17	familias_sugeridas	classes_sem_mapeamento	resolucao_piloto	familias_piloto	estatuto
+C01-001	1	Iniciar novo jogo	Começa apresentação narrativa	01.4	OPC				triagem herdada; não recodificação integral
+C01-002	1	Evento automático: fim do prólogo	Morte de Nero e missão de buscar Tyrone; controle verbal e possíveis funções motivacionais				A		triagem herdada; não recodificação integral
+C01-003	1	Falar com Nick/Nekise	Pote laconiano e pista sobre Scion	02.1	DIA		D	DIA	triagem herdada; não recodificação integral
+C01-004	1	Entrar no armazém	Acesso ao labirinto inicial	03.4	MOV				triagem herdada; não recodificação integral
+C01-005	1	Buscar e abrir baú A1	2.000 mesetas	04.1	BAU		S	MOV;BAU	triagem herdada; não recodificação integral
+C01-006	1	Retornar à entrada e sair	Retorno à cidade	03.4	MOV				triagem herdada; não recodificação integral
+C01-007	1	Sair de Camineet	Exposição à navegação e encontros	03.4	MOV				triagem herdada; não recodificação integral
+C01-008	1	Alcançar Scion	Contexto de comércio e diálogo	03.4	MOV				triagem herdada; não recodificação integral
+C01-009	1	Falar com Wiz	Pista sobre Tyrone e Medusa	02.1	DIA				triagem herdada; não recodificação integral
+C01-010	1	Falar com Faith até o recado	Informação sobre o gato e tarefa de avisar Joe	02.1	DIA				triagem herdada; não recodificação integral
+C01-011	1	Transmitir o recado a Joe	Condição social intermediária para prosseguir o diálogo	02.4	OPC				triagem herdada; não recodificação integral
+C01-012	1	Conversar novamente com Joe	Pista da venda do gato em Paseo	02.1	DIA				triagem herdada; não recodificação integral
+C01-013	1	Sair de Scion	Retoma deslocamento	03.4	MOV				triagem herdada; não recodificação integral
+C01-014	1	Retornar a Camineet	Acesso a informantes e guardas	03.4	MOV				triagem herdada; não recodificação integral
+C01-015	1	Falar com Alm	Informação sobre Roadpass e Passport	02.1	DIA				triagem herdada; não recodificação integral
+C01-016	1	Consultar guardas do oeste	Confirmação da exigência do Roadpass	02.1	DIA		D	DIA	triagem herdada; não recodificação integral
+C01-017	1	Sair de Camineet pelo acesso aberto	Deslocamento possível rumo a Parolit	03.4	MOV				triagem herdada; não recodificação integral
+C01-018	1	Entrar em Parolit	Acesso aos NPCs	03.4	MOV				triagem herdada; não recodificação integral
+C01-019	1	Falar com Keith inicialmente	Requisito do passe mencionado	02.1	DIA				triagem herdada; não recodificação integral
+C01-020	1	Tentar passagem controlada	Acesso negado sem passe; guarda informa requisito	02.1	DIA		D	MOV	triagem herdada; não recodificação integral
+C01-021	1	Voltar a Keith e conversar novamente	Pista do mercado clandestino de Scion	02.1;07.1	DIA;MOV				triagem herdada; não recodificação integral
+C01-022	1	Sair de Parolit	Retoma deslocamento	03.4	MOV				triagem herdada; não recodificação integral
+C01-023	1	Retornar a Scion	Acesso ao comércio	03.4	MOV				triagem herdada; não recodificação integral
+C01-024	1	Solicitar acesso ao passe	Comerciante inicialmente nega a venda	02.1;04.3	DIA		D	DIA	triagem herdada; não recodificação integral
+C01-025	1	Insistir no diálogo	Roadpass/Secrets passa a ser ofertado	02.1;04.3	DIA		D	DIA	triagem herdada; não recodificação integral
+C01-026	1	Confirmar compra do Roadpass	Recebe passe e paga 600 mesetas	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C01-027	1	Sair de Scion	Deslocamento	03.4	MOV				triagem herdada; não recodificação integral
+C01-028	1	Retornar a Camineet	Acesso ao portão oeste	03.4	MOV				triagem herdada; não recodificação integral
+C01-029	1	Atravessar o portão com Roadpass	Acesso ao espaçoporto	03.2		03.2	D	MOV	triagem herdada; não recodificação integral
+C01-030	1	Solicitar passaporte e responder questionário	Elegibilidade para compra (respostas compatíveis)	02.4	OPC				triagem herdada; não recodificação integral
+C01-031	1	Confirmar pagamento	Passport por 100 mesetas	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C01-032	1	Solicitar viagem e embarcar	Chegada a Motavia	03.4	MOV				triagem herdada; não recodificação integral
+C01-033	1	Entrar em Paseo	Acesso à cidade e lojas	03.4	MOV				triagem herdada; não recodificação integral
+C01-034	1	Recusar preço inicial do animal	Oferta de troca do pote	04.3	DIA				triagem herdada; não recodificação integral
+C01-035	1	Aceitar troca pelo pote	Myau passa a integrar o grupo; pote entregue; diálogo subsequente: Tyrone petrificado; Alsulin disponível; nova meta	04.2	TRO		S	TRO;DIA	triagem herdada; não recodificação integral
+C02-001	2	Retornar ao espaçoporto	Contexto de transporte	03.4	MOV				triagem herdada; não recodificação integral
+C02-002	2	Embarcar de volta a Palma	Retorno ao espaçoporto de Palma	03.4	MOV				triagem herdada; não recodificação integral
+C02-003	2	Retornar a Camineet	Acesso à cidade e serviços	03.4	MOV				triagem herdada; não recodificação integral
+C02-004	2	Comprar Searchlight	Lanterna obtida por 80 mesetas	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C02-005	2	Sair de Camineet	Exposição à navegação	03.4	MOV				triagem herdada; não recodificação integral
+C02-006	2	Entrar pela L13	Contexto subterrâneo inicialmente escuro	03.4	MOV				triagem herdada; não recodificação integral
+C02-008	2	Abrir menu e acessar itens → Usar Searchlight	Opções de uso disponíveis; Iluminação e remoção da restrição à navegação	01.1	ITE		S	ITE	triagem herdada; não recodificação integral
+C02-009	2	Percorrer 7 quadrados previstos e abrir baú	3.000 mesetas	03.4;04.1	BAU;MOV		S	MOV;BAU	triagem herdada; não recodificação integral
+C02-010	2	Percorrer 11 quadrados previstos e abrir baú	Leather Loincloth segundo relato; Fang nas fontes históricas	03.4;03.5	BAU;MOV				triagem herdada; não recodificação integral
+C02-011	2	Percorrer 19 quadrados previstos e interagir com Tyrone	Conversa de Alisa e Myau; confirmação da situação	02.1;03.4	DIA;MOV				triagem herdada; não recodificação integral
+C02-013	2	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo	Seleção de Alsulin disponível; Tyrone despetrificado e recrutado; pista sobre Hashim e Compass	01.5;02.1	DIA;ITE		S	ITE;DIA	triagem herdada; não recodificação integral
+C02-014	2	Percorrer 19 quadrados previstos e abrir baú	Compass; condição para travessia da floresta de Eppi	03.4;03.5	BAU;MOV				triagem herdada; não recodificação integral
+C02-015	2	Retornar por 28 quadrados previstos e sair por L13	Retorno ao campo com novo estado de acesso	03.4	MOV				triagem herdada; não recodificação integral
+C03-001	3	Atravessar floresta com Compass	Acesso à região de Eppi	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C03-002	3	Entrar em Eppi	Acesso aos serviços e NPCs	03.4	MOV				triagem herdada; não recodificação integral
+C03-003	3	Falar com Hashim	Pista sobre governador e disponibilidade da chave no depósito	02.1	DIA				triagem herdada; não recodificação integral
+C03-004	3	Retornar a Camineet	Acesso ao depósito novamente	03.4	MOV				triagem herdada; não recodificação integral
+C03-005	3	Entrar no depósito	Contexto subterrâneo revisitado	03.4	MOV				triagem herdada; não recodificação integral
+C03-006	3	Abrir baú B6	Hashim’s Key	03.5	BAU				triagem herdada; não recodificação integral
+C03-007	3	Sair do depósito	Retorno com chave	03.4	MOV				triagem herdada; não recodificação integral
+C03-008	3	Retornar a Eppi	Acesso a Hashim	03.4	MOV				triagem herdada; não recodificação integral
+C03-009	3	Conversar com Hashim novamente	Pista: presente ao governador e Mary em Parolit	02.1	DIA				triagem herdada; não recodificação integral
+C03-010	3	Viajar a Parolit	Acesso a Mary	03.4	MOV				triagem herdada; não recodificação integral
+C03-011	3	Conversar com Mary	Naula Key	02.1	DIA				triagem herdada; não recodificação integral
+C03-012	3	Comprar Searchlight se sem estoque	Lanterna por 80 mesetas	04.2	TRO				triagem herdada; não recodificação integral
+C03-013	3	Viajar e entrar em Naula	Expedição sob restrição	03.4	MOV				triagem herdada; não recodificação integral
+C03-015	3	Abrir menu de itens → Usar Searchlight	Comando de uso selecionável; Iluminação habilita exploração	01.1	ITE				triagem herdada; não recodificação integral
+C03-016	3	Abrir porta e descer ao setor 2	Acesso ao setor seguinte	03.4	MOV				triagem herdada; não recodificação integral
+C03-017	3	Abrir baú A11	4.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C03-018	3	Descer ao setor 3	Acesso espacial	03.4	MOV				triagem herdada; não recodificação integral
+C03-019	3	Abrir baú O10	Ruoginin/Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C03-020	3	Descer ao setor final	Acesso espacial	03.4	MOV				triagem herdada; não recodificação integral
+C03-021	3	Abrir baú C1	Wood Shield	03.5	BAU				triagem herdada; não recodificação integral
+C03-022	3	Comprar Shortcake	Bolo por 280 mesetas	04.2	TRO				triagem herdada; não recodificação integral
+C03-023	3	Retornar pelas escadas e sair	Expedição concluída; bolo preservado	03.4	MOV				triagem herdada; não recodificação integral
+C03-024	3	Retornar à cidade e terminal	Acesso ao transporte	03.4	MOV				triagem herdada; não recodificação integral
+C03-025	3	Embarcar	Chegada a Motavia	03.4	MOV				triagem herdada; não recodificação integral
+C03-026	3	Entrar na cidade	Acesso à passagem do palácio	03.4	MOV				triagem herdada; não recodificação integral
+C03-027	3	Abrir acesso com Hashim’s Key	Passagem disponível	03.2		03.2			triagem herdada; não recodificação integral
+C03-028	3	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	04.2	TRO				triagem herdada; não recodificação integral
+C03-029	3	Falar com governador	Letter para Lutz	02.1	DIA				triagem herdada; não recodificação integral
+C03-030	3	Evento do pesadelo (combate com derrota narrativa)	Derrota sem equivalência demonstrada ao Game Over ordinário; narrativa continua				U	COM	triagem herdada; não recodificação integral
+C03-032	3	Retornar a Paseo	Retorno à cidade; Letter disponível	03.4	MOV				triagem herdada; não recodificação integral
+C04-001	4	Adquirir Searchlight	Iluminação disponível para uso futuro	04.2	TRO				triagem herdada; não recodificação integral
+C04-002	4	Sair e deslocar-se até Mahal	Acesso à entrada	03.4	MOV				triagem herdada; não recodificação integral
+C04-003	4	Entrar em Mahal	Mudança de contexto e restrição de estimulação	03.4	MOV				triagem herdada; não recodificação integral
+C04-005	4	Abrir menu de itens → Utilizar Searchlight	Acesso ao comando de utilização; Iluminação; exploração habilitada	01.1	ITE				triagem herdada; não recodificação integral
+C04-006	4	Abrir baú A14	Arma (Laser Gun/Submachine Gun; nome incerto)	03.5	BAU				triagem herdada; não recodificação integral
+C04-007	4	Abrir baú A1	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C04-008	4	Descer escada L6	Chegada prevista L7 no B2F	03.4	MOV				triagem herdada; não recodificação integral
+C04-009	4	Atravessar parede secreta N12–M12 e descer J12	Acesso ao setor opcional de tesouros	03.1;03.4	MOV				triagem herdada; não recodificação integral
+C04-010	4	Abrir baú B14	2.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C04-011	4	Abrir baú G7	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C04-012	4	Retornar à escada I12 e subir	Retorno ao setor anterior	03.4	MOV				triagem herdada; não recodificação integral
+C04-013	4	Atravessar parede secreta e abrir baú H3	Searchlight	03.1;03.4;03.5	BAU;MOV				triagem herdada; não recodificação integral
+C04-014	4	Abrir baú L5	2.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C04-015	4	Abrir baú A4	Consumível (Perolimate no guia; tradução incerta)	03.5	BAU				triagem herdada; não recodificação integral
+C04-016	4	Abrir baú B14	Consumível (Perolimate no guia; tradução incerta)	03.5	BAU				triagem herdada; não recodificação integral
+C04-017	4	Abrir baú D14	Consumível (Perolimate no guia; tradução incerta)	03.5	BAU				triagem herdada; não recodificação integral
+C04-018	4	Apresentar Letter a Lutz	Recrutamento e orientação para Gothic/Luveno	02.1;03.2	DIA	03.2			triagem herdada; não recodificação integral
+C04-019	4	Retornar a pé pelas escadas e sair	Conclusão da expedição	03.4	MOV				triagem herdada; não recodificação integral
+C04-020	4	Retornar à cidade	Acesso aos serviços	03.4	MOV				triagem herdada; não recodificação integral
+C04-021	4	Salvar	Estado preservado para recuperação futura	06.2	SAL				triagem herdada; não recodificação integral
+C05-001	5	Deslocar-se ao espaçoporto	Acesso ao transporte	03.4	MOV				triagem herdada; não recodificação integral
+C05-002	5	Viajar para Palma	Chegada ao espaçoporto de Palma	03.4	MOV				triagem herdada; não recodificação integral
+C05-003	5	Entrar pelo bueiro	Acesso à passagem	03.4	MOV				triagem herdada; não recodificação integral
+C05-004	5	Atravessar corredor até a cidade	Gothic acessível	03.4	MOV				triagem herdada; não recodificação integral
+C05-005	5	Entregar Dimate ao informante	Informação sobre prisão de Luveno; consumo de Dimate	04.2	TRO				triagem herdada; não recodificação integral
+C05-006	5	Examinar chave no chão	Prison Key	03.6	EXA				triagem herdada; não recodificação integral
+C05-007	5	Salvar	Estado preservado	06.2	SAL				triagem herdada; não recodificação integral
+C05-008	5	Deslocar-se até Triada	Exposição exterior e chegada à prisão	03.4	MOV				triagem herdada; não recodificação integral
+C05-009	5	Entrar na prisão	Mudança de contexto; guarda	03.4	MOV				triagem herdada; não recodificação integral
+C05-010	5	Responder afirmativamente com Prison Key	Passagem sem combate	02.4;03.2	OPC	03.2	D	OPC	triagem herdada; não recodificação integral
+C05-011	5	Abrir baú Silver Tusk	Arma para Myau	03.5	BAU				triagem herdada; não recodificação integral
+C05-012	5	Abrir baú Light Cape	Equipamento para Lutz	03.5	BAU				triagem herdada; não recodificação integral
+C05-013	5	Vencer quatro Skeletons	Acesso ao tesouro guardado	05.2	COM				triagem herdada; não recodificação integral
+C05-014	5	Abrir baú	4.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C05-015	5	Conversar com Luveno pela primeira vez	Ainda não aceita ajudar	02.1	DIA				triagem herdada; não recodificação integral
+C05-016	5	Conversar com Luveno pela segunda vez	Ainda não aceita ajudar	02.1	DIA				triagem herdada; não recodificação integral
+C05-017	5	Conversar pela terceira vez	Proposta de acordo; escolha disponível	02.1	DIA				triagem herdada; não recodificação integral
+C05-018	5	Aceitar proposta de Luveno	Resgate; futura construção; mudança dos encontros para Robotcops hostis	02.4	OPC				triagem herdada; não recodificação integral
+C05-019	5	Sair a pé	Retorno ao exterior sob exposição modificada	03.4	MOV				triagem herdada; não recodificação integral
+C05-020	5	Retornar à cidade a pé	Acesso aos serviços e laboratório	03.4	MOV				triagem herdada; não recodificação integral
+C05-021	5	Salvar	Estado preservado	06.2	SAL				triagem herdada; não recodificação integral
+C06-001	6	Conversar com Luveno	Pedido de localizar Naz	02.1	DIA				triagem herdada; não recodificação integral
+C06-002	6	Entrar na passagem	Acesso ao corredor	03.4	MOV				triagem herdada; não recodificação integral
+C06-003	6	Localizar Naz e conversar	Naz aceita retornar	02.1	DIA				triagem herdada; não recodificação integral
+C06-004	6	Retornar a Gothic	Acesso ao laboratório	03.4	MOV				triagem herdada; não recodificação integral
+C06-005	6	Conversar com Luveno	Solicitação de 5000 mesetas	02.1	DIA				triagem herdada; não recodificação integral
+C06-006	6	Aceitar pagamento	Financiamento da construção; 5000 mesetas consumidas	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C06-007	6	Conversar novamente	Pedido de aguardar	02.1	DIA				triagem herdada; não recodificação integral
+C06-008	6	Sair do laboratório e procurar Naz	Acesso a outro interlocutor	03.4	MOV				triagem herdada; não recodificação integral
+C06-009	6	Conversar com Naz	Interação antecedente ao término da construção	02.1	DIA				triagem herdada; não recodificação integral
+C06-010	6	Retornar e conversar com Luveno	Nave pronta; solicitação de Hapsby	02.1;07.1	DIA;MOV				triagem herdada; não recodificação integral
+C06-011	6	Deslocar-se até região de lava	Acesso à travessia	03.4	MOV				triagem herdada; não recodificação integral
+C06-012	6	Atravessar a lava	Deslocamento com perda de HP	03.4	MOV		S	MOV	triagem herdada; não recodificação integral
+C06-013	6	Chegar à vila	Acesso a NPCs e sucata	03.4	MOV				triagem herdada; não recodificação integral
+C06-014	6	Examinar pilha pertinente	Hapsby inacessível na sucata	03.6	EXA				triagem herdada; não recodificação integral
+C06-015	6	Conversar com moradora	Indicação de Garling	02.1	DIA				triagem herdada; não recodificação integral
+C06-016	6	Conversar com Garling	Informação sobre Polymetryl e Loar Key	02.1	DIA				triagem herdada; não recodificação integral
+C06-017	6	Entrar com acesso habilitado	Início da expedição	03.4	MOV				triagem herdada; não recodificação integral
+C06-018	6	Usar iluminação	Visibilidade ampliada; consumo do item não confirmado	01.1	ITE				triagem herdada; não recodificação integral
+C06-019	6	Conversar com informante	Informação sobre Dr. Mad e Laconian Pot	02.1	DIA				triagem herdada; não recodificação integral
+C06-020	6	Abrir baú	Magnun; Rifle em Engleth	03.5	BAU				triagem herdada; não recodificação integral
+C06-021	6	Abrir baú	4000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C06-022	6	Abrir baú	Ceramic Sword	03.5	BAU				triagem herdada; não recodificação integral
+C06-023	6	Abrir baú	3000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C06-024	6	Sair pela passagem oposta	Acesso à região de Loar	03.4	MOV				triagem herdada; não recodificação integral
+C06-025	6	Chegar a Loar	Acesso a serviços e NPCs	03.4	MOV				triagem herdada; não recodificação integral
+C06-026	6	Chegar a Abion	Acesso à cidade	03.4	MOV				triagem herdada; não recodificação integral
+C06-027	6	Tentar acessar comércio	Compra indisponível						triagem herdada; não recodificação integral
+C06-028	6	Conversar com Clyde	Informação sobre passagem secreta	02.1	DIA				triagem herdada; não recodificação integral
+C06-029	6	Entrar pelo bueiro	Início da expedição	03.4	MOV				triagem herdada; não recodificação integral
+C06-030	6	Selecionar Trap	Armadilha desarmada	06.4	DES		D	DES	triagem herdada; não recodificação integral
+C06-031	6	Abrir baú desarmado	15000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C06-032	6	Selecionar Trap	Armadilha desarmada	06.4	DES				triagem herdada; não recodificação integral
+C06-033	6	Abrir baú desarmado	10000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C06-034	6	Abrir baú	5000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C06-035	6	Sair da passagem	Acesso à região do laboratório	03.4	MOV				triagem herdada; não recodificação integral
+C06-036	6	Entrar e conversar com Dr. Mad	Início de combate; Myau indisponível	02.1;03.4	DIA;MOV		S	MOV;DIA	triagem herdada; não recodificação integral
+C06-037	6	Vencer Dr. Mad	Laconian Pot recuperado; Myau retorna; comércio reaberto	05.2	COM				triagem herdada; não recodificação integral
+C06-038	6	Usar Fly	Retorno à área comercial; consumo de MP	03.3		03.3			triagem herdada; não recodificação integral
+C06-039	6	Comprar Polymetryl	Item adquirido; 5800 mesetas consumidas	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C06-040	6	Usar Fly	Retorno à vila; consumo de MP	03.3		03.3			triagem herdada; não recodificação integral
+C06-041	6	Examinar pilha com Polymetryl	Uso automático do item; Hapsby recuperado	03.2;03.6;07.1	EXA;MOV	03.2	D	EXA	triagem herdada; não recodificação integral
+C06-042	6	Usar Fly	Retorno a Gothic; consumo de MP	03.3		03.3			triagem herdada; não recodificação integral
+C06-043	6	Conversar com Luveno	Nave liberada	02.1;07.1	DIA;MOV				triagem herdada; não recodificação integral
+C06-044	6	Conversar novamente	Indicação de Edgar em Uzo	02.1	DIA				triagem herdada; não recodificação integral
+C06-045	6	Acessar nave	Menu de destinos Gothic Uzo Skure	03.4	MOV				triagem herdada; não recodificação integral
+C07-001	7	Selecionar Uzo	Destino selecionado	01.4	OPC				triagem herdada; não recodificação integral
+C07-002	7	Confirmar viagem	Viagem a Uzo	01.4	OPC				triagem herdada; não recodificação integral
+C07-003	7	Conversar com Edgar	Primeira interação; conteúdo não individualizado	02.1	DIA				triagem herdada; não recodificação integral
+C07-004	7	Conversar novamente com Edgar	Indicação de Pascal em Casba	02.1	DIA				triagem herdada; não recodificação integral
+C07-005	7	Ir à entrada de Casba Pass	Acesso à passagem	03.4	MOV				triagem herdada; não recodificação integral
+C07-006	7	Entrar	Expedição inicial	03.4	MOV				triagem herdada; não recodificação integral
+C07-007	7	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-008	7	Usar escada	Descer — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C07-009	7	Usar escada	Descer — B3F	03.4	MOV				triagem herdada; não recodificação integral
+C07-010	7	Abrir baú	9.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-011	7	Desarmar baú	Proteção candidata	06.4	DES				triagem herdada; não recodificação integral
+C07-012	7	Abrir baú	5.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C07-013	7	Abrir baú	10.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-014	7	Usar escada	Subir — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C07-015	7	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-016	7	Usar escada	Subir — B1F	03.4	MOV				triagem herdada; não recodificação integral
+C07-017	7	Usar escada	Descer — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C07-018	7	Usar escada	Descer — B3F	03.4	MOV				triagem herdada; não recodificação integral
+C07-019	7	Usar escada	Subir — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C07-020	7	Usar escada	Subir — B1F	03.4	MOV				triagem herdada; não recodificação integral
+C07-021	7	Sair da dungeon	Sair em Casba	03.4	MOV				triagem herdada; não recodificação integral
+C07-022	7	Chegar à vila	Acesso a NPCs e comércio	03.4	MOV				triagem herdada; não recodificação integral
+C07-023	7	Conversar com Pascal (1)	Interação intermediária; conteúdo não individualizado	02.1	DIA				triagem herdada; não recodificação integral
+C07-024	7	Conversar com Pascal (2)	Interação intermediária; conteúdo não individualizado	02.1	DIA				triagem herdada; não recodificação integral
+C07-025	7	Conversar com Pascal (3)	Interação intermediária; conteúdo não individualizado	02.1	DIA				triagem herdada; não recodificação integral
+C07-026	7	Conversar com Pascal (4)	Indicação de Vivian	02.1	DIA				triagem herdada; não recodificação integral
+C07-027	7	Usar Teleport para Uzo	Retorno; consumo MP	03.3		03.3			triagem herdada; não recodificação integral
+C07-028	7	Conversar com Vivian	Interação antecedente ao retorno a Edgar	02.1	DIA				triagem herdada; não recodificação integral
+C07-029	7	Conversar com Edgar	Interação intermediária	02.1	DIA				triagem herdada; não recodificação integral
+C07-030	7	Conversar novamente com Edgar	Desafio de derrotar dragão; encontro habilitado segundo guia	02.1;07.1	DIA;MOV				triagem herdada; não recodificação integral
+C07-031	7	Retornar à entrada	Nova expedição	03.4	MOV				triagem herdada; não recodificação integral
+C07-032	7	Usar escada	Descer — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C07-033	7	Usar escada	Descer — B3F	03.4	MOV				triagem herdada; não recodificação integral
+C07-035	7	Aproximar-se do encontro → Vencer chefe	Combate disponível; Amber Eye	05.2	COM				triagem herdada; não recodificação integral
+C07-036	7	Usar Exit	Saída; consumo MP	03.3		03.3			triagem herdada; não recodificação integral
+C07-037	7	Retornar a Uzo	Acesso a Edgar	03.4	MOV				triagem herdada; não recodificação integral
+C07-038	7	Conversar com Edgar	Encaminhamento a Vivian	02.1	DIA				triagem herdada; não recodificação integral
+C07-039	7	Conversar com Vivian	Iala Key	02.1	DIA				triagem herdada; não recodificação integral
+C07-040	7	Conversar com NPC vizinho	Pista sobre flauta; número de diálogos incerto	02.1	DIA				triagem herdada; não recodificação integral
+C07-041	7	Selecionar e confirmar Gothic	Retorno a Palma	01.4	OPC				triagem herdada; não recodificação integral
+C07-042	7	Examinar árvore seca	Soothing Flute	03.6	EXA		D	EXA	triagem herdada; não recodificação integral
+C07-043	7	Usar Teleport para Scion	Retorno; consumo MP	03.3		03.3			triagem herdada; não recodificação integral
+C07-044	7	Entrar com Iala Key	Expedição habilitada	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C07-045	7	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-046	7	Abrir baú	500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-047	7	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C07-048	7	Abrir baú	500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-049	7	Usar escada	Descer — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C07-050	7	Abrir baú	2.500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-051	7	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C07-052	7	Desarmar baú	Proteção candidata	06.4	DES				triagem herdada; não recodificação integral
+C07-053	7	Abrir baú	Long Mace — Trap	03.5	BAU				triagem herdada; não recodificação integral
+C07-054	7	Usar Trap antes do alçapão	Proteção temporária candidata	06.5	MAG		D	MAG	triagem herdada; não recodificação integral
+C07-055	7	Deslocar-se	Aproximar do alçapão J1	03.4	MOV				triagem herdada; não recodificação integral
+C07-056	7	Desarmar baú	Proteção candidata	06.4	DES				triagem herdada; não recodificação integral
+C07-057	7	Abrir baú	10.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C07-058	7	Usar Trap antes do alçapão	Proteção temporária candidata	06.5	MAG				triagem herdada; não recodificação integral
+C07-059	7	Deslocar-se	Retorno protegido — J1	03.4	MOV				triagem herdada; não recodificação integral
+C07-060	7	Abrir baú	3.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-061	7	Usar escada	Descer — B3F	03.4	MOV				triagem herdada; não recodificação integral
+C07-062	7	Abrir baú	10.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-063	7	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-064	7	Abrir baú	2.500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C07-065	7	Usar escada	Descer — B4F	03.4	MOV				triagem herdada; não recodificação integral
+C07-066	7	Desarmar baú	Proteção candidata	06.4	DES				triagem herdada; não recodificação integral
+C07-067	7	Abrir baú	5.000 mesetas — baú com armadilha	04.1	BAU				triagem herdada; não recodificação integral
+C07-068	7	Abrir baú	Search Light	03.5	BAU				triagem herdada; não recodificação integral
+C07-069	7	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C07-070	7	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C07-072	7	Aproximar-se do encontro → Vencer chefe	Combate disponível; Iron Claw	03.4;05.2	COM;MOV				triagem herdada; não recodificação integral
+C07-073	7	Equipar Iron Claw em Myau	Arma disponível em combate	01.3	EQP				triagem herdada; não recodificação integral
+C07-074	7	Usar Soothing Flute	Saída da dungeon	03.3		03.3	D	ITE	triagem herdada; não recodificação integral
+C08-001	8	Retornar a Gothic e viajar a Uzo; Teleport a Casba	Acesso ao NPC	03.3;03.4	MOV	03.3			triagem herdada; não recodificação integral
+C08-002	8	Conversar com Timothy	Pergunta sobre veículo	02.1	DIA				triagem herdada; não recodificação integral
+C08-003	8	Responder YES conforme nota do patch	Interação intermediária	02.4	OPC				triagem herdada; não recodificação integral
+C08-004	8	Conversar novamente	Pista sobre sucata em Bartevo	02.1	DIA				triagem herdada; não recodificação integral
+C08-005	8	Usar Consult	Orientação sobre FlowMover; habilitação incerta	02.2	CNS				triagem herdada; não recodificação integral
+C08-006	8	Retornar via nave e Teleport a Bartevo	Acesso à sucata	03.3;03.4	MOV	03.3			triagem herdada; não recodificação integral
+C08-007	8	Examinar sucata	FlowMover; Hapsby anuncia reparo	03.6	EXA				triagem herdada; não recodificação integral
+C08-008	8	Deslocar-se ao litoral	Contexto de uso do veículo	03.4	MOV				triagem herdada; não recodificação integral
+C08-009	8	Acionar R1	Veículo disponível para navegar	01.2	VEI				triagem herdada; não recodificação integral
+C08-010	8	Navegar até Drasgow	Acesso à cidade	01.2;03.4	MOV;VEI				triagem herdada; não recodificação integral
+C08-011	8	Comprar Mota Ring	Anel; custo 4000	04.2	TRO				triagem herdada; não recodificação integral
+C08-012	8	Comprar Roginine se não disponível	Consumível; custo 150	04.2	TRO				triagem herdada; não recodificação integral
+C08-013	8	Entrar na mina	Expedição	03.4	MOV				triagem herdada; não recodificação integral
+C08-014	8	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C08-015	8	Abrir baú	20.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C08-016	8	Chegar ao vendedor	Interação disponível	03.4	MOV				triagem herdada; não recodificação integral
+C08-017	8	Conversar com Gasman	Preço inicial 72000 por máscara; 288000 pelas quatro	02.1;04.3	DIA		D	DIA	triagem herdada; não recodificação integral
+C08-018	8	Conversar novamente	Solicitação de Roginine	02.1;04.3	DIA				triagem herdada; não recodificação integral
+C08-019	8	Entregar Roginine	Consumível entregue	04.2;04.3	DIA;TRO		D	ENT	triagem herdada; não recodificação integral
+C08-020	8	Conversar novamente	Oferta de quatro máscaras por 7200	02.1;04.3	DIA		D	DIA	triagem herdada; não recodificação integral
+C08-021	8	Aceitar oferta	Gas Masks; custo 7200	04.2;04.3	DIA;TRO		D	TRO	triagem herdada; não recodificação integral
+C08-022	8	Usar Soothing Flute	Saída da mina	03.3		03.3			triagem herdada; não recodificação integral
+C08-023	8	Teleport para Gothic	Retorno à nave	03.3		03.3			triagem herdada; não recodificação integral
+C08-024	8	Selecionar e confirmar Uzo	Viagem a Motavia	01.4	OPC				triagem herdada; não recodificação integral
+C08-025	8	Teleport a Paseo	Acesso ao litoral oeste	03.3		03.3			triagem herdada; não recodificação integral
+C08-026	8	Usar FlowMover e navegar a oeste	Acesso à zona de gás	01.2;03.4	MOV;VEI				triagem herdada; não recodificação integral
+C08-027	8	Atravessar gás com máscaras	Travessia protegida	03.2;03.4	MOV	03.2	S	MOV	triagem herdada; não recodificação integral
+C08-028	8	Entrar na vila	Acesso aos interlocutores	03.4	MOV				triagem herdada; não recodificação integral
+C08-029	8	Conversar com habitantes portando Mota Ring	Informação sobre Tajim; comunicação	02.1;03.2	DIA	03.2			triagem herdada; não recodificação integral
+C08-030	8	Conversar com o informante	Oferta de informação por 2000	02.1	DIA				triagem herdada; não recodificação integral
+C08-031	8	Aceitar pagamento 1 ao mesmo informante	Informação obtida; custo 2000; conteúdo não individualizado	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C08-032	8	Conversar novamente com o mesmo informante	Oferta de informação por 3000	02.1	DIA				triagem herdada; não recodificação integral
+C08-033	8	Aceitar pagamento 2 ao mesmo informante	Informação obtida; custo 3000; conteúdo não individualizado	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C08-034	8	Conversar novamente com o mesmo informante	Oferta de informação por 5000	02.1	DIA				triagem herdada; não recodificação integral
+C08-035	8	Aceitar pagamento 3 ao mesmo informante	Informação obtida; custo 5000; conteúdo não individualizado	04.2	TRO		D	TRO	triagem herdada; não recodificação integral
+C08-036	8	Navegar até ilha	Acesso ao cacto	01.2;03.4	MOV;VEI				triagem herdada; não recodificação integral
+C08-037	8	Examinar cacto	Perseus Shield	03.6	EXA				triagem herdada; não recodificação integral
+C08-038	8	Equipar Perseus Shield em Odin	Equipamento disponível para confronto posterior	01.3	EQP				triagem herdada; não recodificação integral
+C09-004	9	Acionar Consult até diálogo de preocupação → Prosseguir Consult → Prosseguir Consult → Prosseguir Consult até entrega	Myau comenta estado de Lutz; Lutz reluta em compartilhar o problema; Odin expressa apoio do grupo; Tajim Key	02.2	CNS		S	CNS	triagem herdada; não recodificação integral
+C09-005	9	Viajar via Sopia ao sul com FlowMover	Acesso à caverna	03.4	MOV				triagem herdada; não recodificação integral
+C09-006	9	Entrar portando Tajim Key	Acesso à expedição	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C09-007	9	Usar Searchlight	Iluminação; consumo do item não confirmado	01.1	ITE				triagem herdada; não recodificação integral
+C09-008	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-009	9	Abrir baú	Frozhe Crystal	03.5	BAU				triagem herdada; não recodificação integral
+C09-010	9	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C09-011	9	Abrir baú	Heal Crystal	03.5	BAU				triagem herdada; não recodificação integral
+C09-012	9	Percorrer rota e usar escada	Escada — B2F	03.4	MOV				triagem herdada; não recodificação integral
+C09-013	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-014	9	Abrir baú	Searchlight	03.5	BAU				triagem herdada; não recodificação integral
+C09-015	9	Selecionar desarme	Prevenção candidata da armadilha	06.4	DES				triagem herdada; não recodificação integral
+C09-016	9	Abrir baú	1.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C09-017	9	Percorrer rota e usar escada	Escada — B3F	03.4	MOV				triagem herdada; não recodificação integral
+C09-018	9	Selecionar desarme	Prevenção candidata da armadilha	06.4	DES				triagem herdada; não recodificação integral
+C09-019	9	Abrir baú	1.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C09-020	9	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-021	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-022	9	Selecionar desarme	Prevenção candidata da armadilha	06.4	DES				triagem herdada; não recodificação integral
+C09-023	9	Abrir baú	1.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C09-024	9	Abrir baú	Crystal Rod	03.5	BAU				triagem herdada; não recodificação integral
+C09-025	9	Selecionar desarme	Prevenção candidata da armadilha	06.4	DES				triagem herdada; não recodificação integral
+C09-026	9	Abrir baú	1.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C09-027	9	Recuperar HP de Lutz antes do duelo	Reserva de HP	06.1		06.1			triagem herdada; não recodificação integral
+C09-028	9	Aproximar-se e iniciar confronto	Duelo individual de Lutz	03.4;05.1	CON;MOV		S	MOV;CON	triagem herdada; não recodificação integral
+C09-029	9	Vencer confronto	Frad Mantle	05.2	COM				triagem herdada; não recodificação integral
+C09-033	9	Equipar Frad Mantle	Equipamento de Lutz	01.3	EQP				triagem herdada; não recodificação integral
+C09-034	9	Conversar após vitória	Informação sobre guardiões e Red Dragon	02.1	DIA				triagem herdada; não recodificação integral
+C09-035	9	Prosseguir diálogo	Garling indicado como fonte da Palma Key	02.1	DIA				triagem herdada; não recodificação integral
+C09-036	9	Usar Soothing Flute	Saída da caverna	03.3		03.3			triagem herdada; não recodificação integral
+C09-037	9	Teleport a Uzo, nave a Gothic, Teleport a Bartevo	Acesso a Garling	03.3		03.3			triagem herdada; não recodificação integral
+C09-038	9	Conversar com Garling	Informação sobre Palma Key e torres	02.1	DIA				triagem herdada; não recodificação integral
+C09-039	9	Conversar novamente	Localização na árvore	02.1	DIA				triagem herdada; não recodificação integral
+C09-040	9	Examinar árvore seca	Palma Key	03.6	EXA				triagem herdada; não recodificação integral
+C09-041	9	Navegar até ilha de Abion	Acesso à torre	01.2;03.4	MOV;VEI				triagem herdada; não recodificação integral
+C09-042	9	Entrar portando Palma Key	Expedição disponível	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C09-043	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-044	9	Percorrer rota e usar escada	Escada A	03.4	MOV				triagem herdada; não recodificação integral
+C09-045	9	Abrir baú	500 mesetas (possível armadilha)	04.1	BAU				triagem herdada; não recodificação integral
+C09-046	9	Percorrer rota e usar escada	Escada para 3F	03.4	MOV				triagem herdada; não recodificação integral
+C09-047	9	Abrir baú	1 meseta (possível armadilha)	04.1	BAU				triagem herdada; não recodificação integral
+C09-048	9	Percorrer rota e usar escada	Escada para 4F	03.4	MOV				triagem herdada; não recodificação integral
+C09-049	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-050	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-051	9	Percorrer rota e usar escada	Escada para 3F	03.4	MOV				triagem herdada; não recodificação integral
+C09-052	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-053	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-054	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-055	9	Percorrer rota e usar escada	Escada para 2F	03.4	MOV				triagem herdada; não recodificação integral
+C09-056	9	Percorrer rota e usar escada	Escada para 1F (pareamento pendente)	03.4	MOV				triagem herdada; não recodificação integral
+C09-057	9	Percorrer rota e usar escada	Escada C	03.4	MOV				triagem herdada; não recodificação integral
+C09-058	9	Percorrer rota e usar escada	Escada para 3F	03.4	MOV				triagem herdada; não recodificação integral
+C09-059	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-060	9	Abrir baú	500 mesetas (possível armadilha)	04.1	BAU				triagem herdada; não recodificação integral
+C09-061	9	Percorrer rota e usar escada	Escada para 4F	03.4	MOV				triagem herdada; não recodificação integral
+C09-062	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-063	9	Abrir baú	2.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-064	9	Percorrer rota e usar escada	Escada para 5F	03.4	MOV				triagem herdada; não recodificação integral
+C09-065	9	Abrir baú	3.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-067	9	Aproximar-se e iniciar confronto → Vencer confronto	Combate de grupo disponível; Laconian Sword	03.4;05.2	COM;MOV				triagem herdada; não recodificação integral
+C09-068	9	Equipar Laconian Sword	Equipamento de Alis	01.3	EQP				triagem herdada; não recodificação integral
+C09-069	9	Usar Soothing Flute	Saída rápida	03.3		03.3			triagem herdada; não recodificação integral
+C09-070	9	Teleport a Gothic	Acesso à cidade	03.3		03.3			triagem herdada; não recodificação integral
+C09-071	9	Recuperar grupo no hospital	HP/MP recuperados; custo não especificado	06.1		06.1			triagem herdada; não recodificação integral
+C09-072	9	Viajar e entrar na torre com Palma Key	Expedição disponível	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C09-074	9	Percorrer rota e usar escada	Escada para B1F	03.4	MOV				triagem herdada; não recodificação integral
+C09-075	9	Abrir baú	Searchlight	03.5	BAU				triagem herdada; não recodificação integral
+C09-076	9	Abrir baú	500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-077	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-078	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-079	9	Abrir baú	Escaper	03.5	BAU				triagem herdada; não recodificação integral
+C09-080	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-081	9	Percorrer rota e usar escada	Escada para 1F	03.4	MOV				triagem herdada; não recodificação integral
+C09-082	9	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C09-083	9	Percorrer rota e usar escada	Escada para 2F	03.4	MOV				triagem herdada; não recodificação integral
+C09-084	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-085	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-086	9	Percorrer rota e usar escada	Escada para 3F	03.4	MOV				triagem herdada; não recodificação integral
+C09-087	9	Abrir baú	3.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-088	9	Percorrer rota e usar escada	Escada para 2F	03.4	MOV				triagem herdada; não recodificação integral
+C09-089	9	Percorrer rota e usar escada	Escada para 1F	03.4	MOV				triagem herdada; não recodificação integral
+C09-090	9	Selecionar desarme	Prevenção candidata da armadilha	06.4	DES				triagem herdada; não recodificação integral
+C09-091	9	Abrir baú	10 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C09-092	9	Percorrer rota e usar escada	Escada para 2F	03.4	MOV				triagem herdada; não recodificação integral
+C09-093	9	Abrir baú	500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-094	9	Abrir baú	1.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-095	9	Percorrer rota e usar escada	Escada para 3F	03.4	MOV				triagem herdada; não recodificação integral
+C09-096	9	Abrir baú	3.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-097	9	Abrir baú	2.000 mesetas (posição provável)	04.1	BAU				triagem herdada; não recodificação integral
+C09-098	9	Percorrer rota e usar escada	Escada para 4F	03.4	MOV				triagem herdada; não recodificação integral
+C09-099	9	Abrir baú	Roginine	03.5	BAU				triagem herdada; não recodificação integral
+C09-100	9	Abrir baú	10.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-101	9	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-102	9	Percorrer rota e usar escada	Escada para 5F	03.4	MOV				triagem herdada; não recodificação integral
+C09-103	9	Abrir baú	10 mesetas (previstas) — Trap: combate	04.1	BAU				triagem herdada; não recodificação integral
+C09-104	9	Percorrer rota e usar escada	Escada para 6F	03.4	MOV				triagem herdada; não recodificação integral
+C09-105	9	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C09-106	9	Percorrer rota e usar escada	Escada para 7F	03.4	MOV				triagem herdada; não recodificação integral
+C09-107	9	Abrir baú	10 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C09-108	9	Percorrer rota e usar escada	Escada para 6F	03.4	MOV				triagem herdada; não recodificação integral
+C09-109	9	Percorrer rota e usar escada	Escada para 7F	03.4	MOV				triagem herdada; não recodificação integral
+C09-110	9	Aproximar-se e iniciar confronto	Combate de grupo disponível	03.4;05.1	CON;MOV				triagem herdada; não recodificação integral
+C09-111	9	Vencer confronto	Laconian Axe	05.2	COM				triagem herdada; não recodificação integral
+C09-112	9	Equipar Laconian Axe	Equipamento de Odin	01.3	EQP				triagem herdada; não recodificação integral
+C09-113	9	Usar Soothing Flute	Saída rápida	03.3		03.3			triagem herdada; não recodificação integral
+C09-114	9	Teleport a Gothic	Acesso à nave	03.3		03.3			triagem herdada; não recodificação integral
+C09-115	9	Usar Consult	Orientação para Dezoris	02.2	CNS				triagem herdada; não recodificação integral
+C10-001	10	Selecionar Skure na nave	Chegada a Dezoris	01.4	OPC				triagem herdada; não recodificação integral
+C10-002	10	Entrar no túnel	Acesso ao percurso	03.4	MOV				triagem herdada; não recodificação integral
+C10-003	10	Localizar e acessar parede oculta	Localizar parede falsa	03.1	MOV				triagem herdada; não recodificação integral
+C10-004	10	Abrir baú	20.000 mesetas — baú secreto	04.1	BAU				triagem herdada; não recodificação integral
+C10-005	10	Percorrer trecho e sair	Retorno à cidade	03.4	MOV				triagem herdada; não recodificação integral
+C10-006	10	Chegar à cidade	Comércio disponível	03.4	MOV				triagem herdada; não recodificação integral
+C10-007	10	Comprar Dezorian Ring	Recurso de comunicação; 6.000 M	04.2	TRO				triagem herdada; não recodificação integral
+C10-008	10	Sair da cidade	Acesso ao mapa de Dezoris	03.4	MOV				triagem herdada; não recodificação integral
+C10-009	10	Viajar até e entrar na passagem	Acesso à rota	03.4	MOV				triagem herdada; não recodificação integral
+C10-010	10	Localizar e acessar parede oculta	Parede falsa em C8	03.1	MOV				triagem herdada; não recodificação integral
+C10-011	10	Abrir baú	Vulcan Ring — Odin	03.5	BAU				triagem herdada; não recodificação integral
+C10-012	10	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-013	10	Percorrer trecho e sair	Saída rumo a Tino Pass	03.4	MOV				triagem herdada; não recodificação integral
+C10-014	10	Equipar Vulcan Ring	Equipamento de Odin	01.3	EQP				triagem herdada; não recodificação integral
+C10-015	10	Viajar até e entrar na passagem	Acesso à rota	03.4	MOV				triagem herdada; não recodificação integral
+C10-016	10	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-017	10	Localizar e acessar parede oculta	Parede secreta em D10	03.1	MOV				triagem herdada; não recodificação integral
+C10-018	10	Abrir baú	Europa’s Earrings — Alis	03.5	BAU				triagem herdada; não recodificação integral
+C10-019	10	Percorrer trecho e sair	Saída rumo a Troia Pass	03.4	MOV				triagem herdada; não recodificação integral
+C10-020	10	Equipar Europa’s Earrings	Equipamento de Alis	01.3	EQP				triagem herdada; não recodificação integral
+C10-021	10	Viajar até e entrar na passagem	Acesso à rota	03.4	MOV				triagem herdada; não recodificação integral
+C10-022	10	Localizar e acessar parede oculta	Bifurcação — parede secreta	03.1	MOV				triagem herdada; não recodificação integral
+C10-023	10	Abrir baú	Helen’s Necklace — Myau	03.5	BAU				triagem herdada; não recodificação integral
+C10-024	10	Percorrer trecho e sair	Saída rumo a Raquel Pass	03.4	MOV				triagem herdada; não recodificação integral
+C10-025	10	Equipar Helen’s Necklace	Equipamento de Myau	01.3	EQP				triagem herdada; não recodificação integral
+C10-026	10	Viajar até e entrar na passagem	Acesso à rota	03.4	MOV				triagem herdada; não recodificação integral
+C10-027	10	Abrir baú	5.000 mesetas — baú nº 3	04.1	BAU				triagem herdada; não recodificação integral
+C10-028	10	Abrir baú	5.000 mesetas — baú nº 4	04.1	BAU				triagem herdada; não recodificação integral
+C10-029	10	Abrir baú	Lucia’s Mirror — Lutz (baú nº 2)	03.5	BAU				triagem herdada; não recodificação integral
+C10-030	10	Abrir baú	5.000 mesetas — baú nº 1	04.1	BAU				triagem herdada; não recodificação integral
+C10-031	10	Percorrer trecho e sair	Saída rumo a Aukbar Pass	03.4	MOV				triagem herdada; não recodificação integral
+C10-032	10	Equipar Lucia’s Mirror	Equipamento de Lutz	01.3	EQP				triagem herdada; não recodificação integral
+C10-033	10	Apresentar-se ao guardião	Passagem autorizada na presença do olho						triagem herdada; não recodificação integral
+C10-034	10	Abrir baú	10.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-035	10	Percorrer trecho e sair	Saída — vila de Aukbar	03.4	MOV				triagem herdada; não recodificação integral
+C10-036	10	Comprar Ice Digger	Veículo; 56.200 M	04.2	TRO				triagem herdada; não recodificação integral
+C10-037	10	Acionar Consult	Advertência sobre confiabilidade dos NPCs	02.2	CNS		D	CNS	triagem herdada; não recodificação integral
+C10-038	10	Conversar com moradores	Orientações sobre recursos e regiões	02.1	DIA				triagem herdada; não recodificação integral
+C10-039	10	Conversar com chefe	Permissão para Guaran Morgue	02.1	DIA				triagem herdada; não recodificação integral
+C10-040	10	Retornar pela quarta passagem e viajar à morgue	Acesso à região	03.4	MOV				triagem herdada; não recodificação integral
+C10-041	10	Apresentar-se ao guardião e entrar	Acesso à expedição	03.2		03.2			triagem herdada; não recodificação integral
+C10-042	10	Abrir baú	10.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-043	10	Abrir baú	Ripper	03.5	BAU				triagem herdada; não recodificação integral
+C10-044	10	Abrir baú	5.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-045	10	Percorrer trecho e usar escada	Escada para B1F	03.4	MOV				triagem herdada; não recodificação integral
+C10-046	10	Abrir baú	10.000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-047	10	Percorrer trecho e usar escada	Escada para 1F	03.4	MOV				triagem herdada; não recodificação integral
+C10-048	10	Percorrer trecho e usar escada	Escada para B1F	03.4	MOV				triagem herdada; não recodificação integral
+C10-049	10	Abrir baú	Pale Divinity Key	03.5	BAU				triagem herdada; não recodificação integral
+C10-050	10	Percorrer trecho e usar escada	Escada para 1F	03.4	MOV				triagem herdada; não recodificação integral
+C10-052	10	Abrir baú	Laconian Armor — Odin	03.5	BAU				triagem herdada; não recodificação integral
+C10-053	10	Usar Soothing Flute	Sair com Soothing Flute	03.3		03.3			triagem herdada; não recodificação integral
+C10-054	10	Equipar Laconian Armor após a saída	Equipamento de Odin	01.3	EQP				triagem herdada; não recodificação integral
+C10-055	10	Teleport a Aukbar e recuperar grupo	Retorno e recuperação	03.3;06.1		03.3;06.1			triagem herdada; não recodificação integral
+C10-056	10	Acionar Ice Digger diante da parede	Obstáculo removido	01.2	VEI		D	VEI	triagem herdada; não recodificação integral
+C10-057	10	Entrar com Pale Divinity Key	Acesso à expedição	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C10-058	10	Abrir baú	Corona Key	03.5	BAU				triagem herdada; não recodificação integral
+C10-059	10	Abrir baú	Sawcer	03.5	BAU				triagem herdada; não recodificação integral
+C10-061	10	Iniciar confronto → Vencer Frost Dragon	Frost Dragon disponível; Aeroprism	05.2	COM				triagem herdada; não recodificação integral
+C10-062	10	Usar Soothing Flute	Sair com Soothing Flute	03.3		03.3			triagem herdada; não recodificação integral
+C10-063	10	Consultar grupo após vitória	Orientação para Corona Tower	02.2	CNS				triagem herdada; não recodificação integral
+C10-064	10	Teleport a Aukbar	Retorno à vila	03.3		03.3			triagem herdada; não recodificação integral
+C10-065	10	Viajar até Corona Pass	Acesso à passagem	03.4	MOV				triagem herdada; não recodificação integral
+C10-066	10	Percorrer trecho e usar escada	Escada D5	03.4	MOV				triagem herdada; não recodificação integral
+C10-067	10	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C10-068	10	Percorrer trecho e usar escada	Escada F5	03.4	MOV				triagem herdada; não recodificação integral
+C10-069	10	Percorrer trecho e sair	Saída H1	03.4	MOV				triagem herdada; não recodificação integral
+C10-070	10	Entrar com Corona Key	Acesso à torre	03.2;03.4	MOV	03.2			triagem herdada; não recodificação integral
+C10-071	10	Abrir baú	Escaper	03.5	BAU				triagem herdada; não recodificação integral
+C10-072	10	Percorrer trecho e usar escada	Escada para 2F	03.4	MOV				triagem herdada; não recodificação integral
+C10-074	10	Abrir baú	10 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C10-077	10	Abrir baú	Ruoginin	03.5	BAU				triagem herdada; não recodificação integral
+C10-080	10	Selecionar desarme	Prevenção candidata de armadilha	06.4	DES				triagem herdada; não recodificação integral
+C10-081	10	Abrir baú	5.000 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C10-083	10	Percorrer trecho e usar escada	Escada para 3F	03.4	MOV				triagem herdada; não recodificação integral
+C10-084	10	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C10-085	10	Abrir baú	Perolimate	03.5	BAU				triagem herdada; não recodificação integral
+C10-086	10	Abrir baú	Thick Fur / Toglis Claw (nome a conferir)	03.5	BAU				triagem herdada; não recodificação integral
+C10-087	10	Selecionar desarme	Prevenção candidata de armadilha	06.4	DES				triagem herdada; não recodificação integral
+C10-088	10	Abrir baú	10 mesetas — Trap	04.1	BAU				triagem herdada; não recodificação integral
+C10-089	10	Abrir baú	Golden Tusk	03.5	BAU				triagem herdada; não recodificação integral
+C10-090	10	Percorrer trecho e usar escada	Escada para 4F	03.4	MOV				triagem herdada; não recodificação integral
+C10-091	10	Percorrer trecho até interlocutor	NPC disponível	03.4	MOV				triagem herdada; não recodificação integral
+C10-092	10	Aceitar troca do olho pela tocha	Eclipse Torch	04.2	TRO				triagem herdada; não recodificação integral
+C10-093	10	Conversar novamente	Orientação sobre Laerma Tree	02.1	DIA				triagem herdada; não recodificação integral
+C10-094	10	Conversar novamente	Permissão de entrada na dungeon do escudo	02.1	DIA				triagem herdada; não recodificação integral
+C10-095	10	Usar Soothing Flute	Sair com Soothing Flute	03.3		03.3			triagem herdada; não recodificação integral
+C10-096	10	Retornar a Aukbar e viajar à dungeon do escudo	Acesso à região	03.4	MOV				triagem herdada; não recodificação integral
+C10-097	10	Apresentar-se ao guardião	Entrada autorizada						triagem herdada; não recodificação integral
+C10-098	10	Ouvir orientação do NPC	Indicação de caminho com armadilhas	02.1	DIA				triagem herdada; não recodificação integral
+C10-099	10	Percorrer caminho até escudo	Acesso ao baú final	03.4	MOV				triagem herdada; não recodificação integral
+C10-100	10	Abrir baú final	Laconian Shield	03.5	BAU				triagem herdada; não recodificação integral
+C10-101	10	Equipar Laconian Shield	Equipamento de Alis	01.3	EQP				triagem herdada; não recodificação integral
+C10-102	10	Usar Soothing Flute	Saída rápida	03.3		03.3			triagem herdada; não recodificação integral
+C10-103	10	Retornar via Aukbar e passagens	Acesso à parede de gelo	03.4	MOV				triagem herdada; não recodificação integral
+C10-104	10	Acionar Ice Digger	Acesso à região da árvore	01.2	VEI				triagem herdada; não recodificação integral
+C10-105	10	Interagir com árvore portando Eclipse Torch e Laconian Pot	Fruto obtido e armazenado	03.6;07.2	EXA	07.2	D	EXA	triagem herdada; não recodificação integral
+C10-106	10	Usar Consult	Orientação de retorno a Palma e Hashim	02.2	CNS				triagem herdada; não recodificação integral
+C10-107	10	Teleport a Skure e viajar a Gothic	Retorno a Palma	03.3;03.4	MOV	03.3			triagem herdada; não recodificação integral
+C12-001	12	Teleport de Gothic a Eppi	Acesso a Eppi	03.3		03.3			triagem herdada; não recodificação integral
+C12-002	12	Conversar com Hashim	Orientação sobre Damoah e Crystal	02.1	DIA				triagem herdada; não recodificação integral
+C12-003	12	Verificar Open de Lutz	Informação sobre disponibilidade da magia	02.3	VER				triagem herdada; não recodificação integral
+C12-004	12	Viajar até Torua e entrar	Acesso ao checkpoint	03.4	MOV				triagem herdada; não recodificação integral
+C12-005	12	Usar Open de Lutz na porta	Passagem liberada; consumo de MP	03.2		03.2	D	MAG	triagem herdada; não recodificação integral
+C12-006	12	Percorrer trecho até Robotcop	Encontro ou diálogo disponível	03.4	MOV				triagem herdada; não recodificação integral
+C12-007	12	Escolher enfrentar Robotcop	Combate iniciado	05.1	CON				triagem herdada; não recodificação integral
+C12-008	12	Vencer Robotcop	Passagem desobstruída	05.2	COM				triagem herdada; não recodificação integral
+C12-009	12	Percorrer trecho até saída ou topo	Saída	03.4	MOV				triagem herdada; não recodificação integral
+C12-010	12	Viajar até Baya Malay Cave e entrar	Acesso à passagem	03.4	MOV				triagem herdada; não recodificação integral
+C12-011	12	Abrir baú	Difluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-012	12	Percorrer trecho até saída ou topo	Saída B1	03.4	MOV				triagem herdada; não recodificação integral
+C12-013	12	Atravessar lava	Acesso à região da torre	03.4	MOV				triagem herdada; não recodificação integral
+C12-014	12	Entrar na torre	Acesso à expedição	03.4	MOV				triagem herdada; não recodificação integral
+C12-015	12	Abrir baú	Iron Gloves	03.5	BAU				triagem herdada; não recodificação integral
+C12-016	12	Percorrer trecho e usar escada	Escada 01	03.4	MOV				triagem herdada; não recodificação integral
+C12-017	12	Percorrer trecho e usar escada	Escada 02	03.4	MOV				triagem herdada; não recodificação integral
+C12-018	12	Percorrer trecho e usar escada	Escada 03	03.4	MOV				triagem herdada; não recodificação integral
+C12-019	12	Selecionar desarme do baú	Prevenção candidata de armadilha	06.4	DES				triagem herdada; não recodificação integral
+C12-020	12	Abrir baú	Atlas	03.5	BAU				triagem herdada; não recodificação integral
+C12-021	12	Percorrer trecho e usar escada	Escada 04	03.4	MOV				triagem herdada; não recodificação integral
+C12-022	12	Percorrer trecho até Damoah	Interlocutor acessível	03.4	MOV				triagem herdada; não recodificação integral
+C12-023	12	Responder ao bloco de perguntas de Damoah	Crystal entregue	02.4	OPC				triagem herdada; não recodificação integral
+C12-024	12	Conversar novamente com Damoah	Diálogos adicionais até repetição	02.1	DIA				triagem herdada; não recodificação integral
+C12-026	12	Percorrer trecho e usar escada	Escada 04	03.4	MOV				triagem herdada; não recodificação integral
+C12-027	12	Percorrer trecho e usar escada	Escada 03	03.4	MOV				triagem herdada; não recodificação integral
+C12-028	12	Percorrer trecho e usar escada	Escada 02	03.4	MOV				triagem herdada; não recodificação integral
+C12-029	12	Percorrer trecho e usar escada	Escada 01	03.4	MOV				triagem herdada; não recodificação integral
+C12-030	12	Selecionar desarme do baú	Prevenção candidata de armadilha	06.4	DES				triagem herdada; não recodificação integral
+C12-031	12	Abrir baú	1.000 mesetas — baú (Trap)	04.1	BAU				triagem herdada; não recodificação integral
+C12-032	12	Percorrer trecho e usar escada	Escada 20	03.4	MOV				triagem herdada; não recodificação integral
+C12-033	12	Usar Trap antes da travessia	Proteção candidata contra alçapão	06.5	MAG				triagem herdada; não recodificação integral
+C12-034	12	Abrir baú	Difluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-035	12	Abrir baú	5000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C12-036	12	Percorrer trecho e usar escada	Escada 22	03.4	MOV				triagem herdada; não recodificação integral
+C12-037	12	Percorrer trecho e usar escada	Escada 23	03.4	MOV				triagem herdada; não recodificação integral
+C12-038	12	Abrir baú	500 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C12-039	12	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-040	12	Abrir baú	Crystal Mail	03.5	BAU				triagem herdada; não recodificação integral
+C12-043	12	Percorrer trecho e usar escada	Escada 23	03.4	MOV				triagem herdada; não recodificação integral
+C12-044	12	Percorrer trecho e usar escada	Escada 22	03.4	MOV				triagem herdada; não recodificação integral
+C12-045	12	Percorrer trecho e usar escada	Escada 20	03.4	MOV				triagem herdada; não recodificação integral
+C12-046	12	Percorrer trecho e usar escada	Escada 05	03.4	MOV				triagem herdada; não recodificação integral
+C12-047	12	Abrir baú	Ruoginin	03.5	BAU				triagem herdada; não recodificação integral
+C12-048	12	Percorrer trecho e usar escada	Escada 06	03.4	MOV				triagem herdada; não recodificação integral
+C12-049	12	Selecionar desarme do baú	Prevenção candidata de armadilha	06.4	DES				triagem herdada; não recodificação integral
+C12-050	12	Abrir baú	1000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C12-051	12	Abrir baú	Ruoginin	03.5	BAU				triagem herdada; não recodificação integral
+C12-052	12	Abrir baú	Crystal Claw	03.5	BAU				triagem herdada; não recodificação integral
+C12-053	12	Percorrer trecho e usar escada	Escada 07	03.4	MOV				triagem herdada; não recodificação integral
+C12-054	12	Abrir baú	Ruoginin	03.5	BAU				triagem herdada; não recodificação integral
+C12-055	12	Percorrer trecho e usar escada	Escada 08	03.4	MOV				triagem herdada; não recodificação integral
+C12-056	12	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-057	12	Percorrer trecho e usar escada	Escada 09	03.4	MOV				triagem herdada; não recodificação integral
+C12-058	12	Percorrer trecho e usar escada	Escada 24	03.4	MOV				triagem herdada; não recodificação integral
+C12-059	12	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-060	12	Percorrer trecho e usar escada	Escada 24	03.4	MOV				triagem herdada; não recodificação integral
+C12-061	12	Abrir baú	Miracle Key	03.5	BAU				triagem herdada; não recodificação integral
+C12-062	12	Percorrer trecho e usar escada	Escada 10	03.4	MOV				triagem herdada; não recodificação integral
+C12-063	12	Percorrer trecho e usar escada	Escada 11	03.4	MOV				triagem herdada; não recodificação integral
+C12-064	12	Percorrer trecho e usar escada	Escada 12	03.4	MOV				triagem herdada; não recodificação integral
+C12-065	12	Abrir baú	Difluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-066	12	Percorrer trecho e usar escada	Escada 13	03.4	MOV				triagem herdada; não recodificação integral
+C12-067	12	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-068	12	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-069	12	Percorrer trecho e usar escada	Escada 14	03.4	MOV				triagem herdada; não recodificação integral
+C12-070	12	Abrir baú	Monofluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-071	12	Percorrer trecho e usar escada	Escada 15	03.4	MOV				triagem herdada; não recodificação integral
+C12-072	12	Abrir baú	Atlas	03.5	BAU				triagem herdada; não recodificação integral
+C12-073	12	Percorrer trecho e usar escada	Escada 16	03.4	MOV				triagem herdada; não recodificação integral
+C12-074	12	Abrir baú	Atlas	03.5	BAU				triagem herdada; não recodificação integral
+C12-075	12	Percorrer trecho e usar escada	Escada 17	03.4	MOV				triagem herdada; não recodificação integral
+C12-076	12	Abrir baú	Ruoginin	03.5	BAU				triagem herdada; não recodificação integral
+C12-077	12	Abrir baú	2000 mesetas	04.1	BAU				triagem herdada; não recodificação integral
+C12-078	12	Abrir baú	Difluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-079	12	Percorrer trecho e usar escada	Escada 26	03.4	MOV				triagem herdada; não recodificação integral
+C12-080	12	Abrir baú	Psycho Wand	03.5	BAU				triagem herdada; não recodificação integral
+C12-081	12	Percorrer trecho e usar escada	Escada 26	03.4	MOV				triagem herdada; não recodificação integral
+C12-082	12	Percorrer trecho e usar escada	Escada 18	03.4	MOV				triagem herdada; não recodificação integral
+C12-083	12	Usar Trap antes da travessia	Proteção candidata contra alçapão	06.5	MAG				triagem herdada; não recodificação integral
+C12-084	12	Percorrer trecho até saída ou topo	Topo da torre	03.4	MOV				triagem herdada; não recodificação integral
+C12-085	12	Evento automático: utilização do Aeroprism	Castelo aéreo revelado				A		triagem herdada; não recodificação integral
+C12-086	12	Evento automático: consumo do fruto e transformação de Myau	Chegada ao castelo aéreo				A		triagem herdada; não recodificação integral
+C12-088	12	Avançar até Gold Drake → Vencer Gold Drake	Combate disponível; Acesso ao setor dos guardiões	03.4;05.2	COM;MOV				triagem herdada; não recodificação integral
+C12-089	12	Derrotar guardiões	Acesso à entrada do castelo	05.2	COM				triagem herdada; não recodificação integral
+C12-090	12	Entrar no castelo	Acesso à expedição interna	03.4	MOV				triagem herdada; não recodificação integral
+C12-091	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-092	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-093	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-094	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-095	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-096	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-097	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-098	12	Percorrer trecho e usar escada	Escada 1	03.4	MOV				triagem herdada; não recodificação integral
+C12-099	12	Percorrer trecho até Black Dragon	Encontro ou diálogo disponível	03.4	MOV				triagem herdada; não recodificação integral
+C12-100	12	Vencer Black Dragon	Vitória e continuidade da expedição	05.2	COM				triagem herdada; não recodificação integral
+C12-101	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-102	12	Percorrer trecho e usar escada	Escada 2	03.4	MOV				triagem herdada; não recodificação integral
+C12-103	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-104	12	Percorrer trecho e usar escada	Escada 3	03.4	MOV				triagem herdada; não recodificação integral
+C12-105	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-106	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-107	12	Percorrer trecho e usar escada	Escada 4	03.4	MOV				triagem herdada; não recodificação integral
+C12-108	12	Percorrer trecho e usar escada	Escada 5	03.4	MOV				triagem herdada; não recodificação integral
+C12-109	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-110	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-111	12	Percorrer trecho e usar escada	Escada 6	03.4	MOV				triagem herdada; não recodificação integral
+C12-112	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-113	12	Percorrer trecho e usar escada	Escada 7	03.4	MOV				triagem herdada; não recodificação integral
+C12-114	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-115	12	Percorrer trecho e usar escada	Escada 8	03.4	MOV				triagem herdada; não recodificação integral
+C12-116	12	Abrir baú	Trifluid	03.5	BAU				triagem herdada; não recodificação integral
+C12-117	12	Percorrer trecho até LaShiec	Encontro ou diálogo disponível	03.4	MOV				triagem herdada; não recodificação integral
+C12-118	12	Interagir com LaShiec	Revelação narrativa e recuo do grupo	02.1	DIA				triagem herdada; não recodificação integral
+C12-120	12	Avançar novamente → Vencer LaShiec	Combate iniciado; Derrota do antagonista	03.4;05.2	COM;MOV				triagem herdada; não recodificação integral
+C12-121	12	Evento automático: retorno a Palma	Grupo fora do castelo						triagem herdada; não recodificação integral
+C12-122	12	Acionar Consult	Orientação para o governador de Motavia	02.2	CNS				triagem herdada; não recodificação integral
+C13-001	13	Entrar em Camineet	Acesso ao hospital	03.4	MOV				triagem herdada; não recodificação integral
+C13-002	13	Usar hospital	Recuperação do grupo	06.1		06.1			triagem herdada; não recodificação integral
+C13-003	13	Usar Teleport para Gothic	Acesso à nave	03.3		03.3			triagem herdada; não recodificação integral
+C13-004	13	Selecionar Uzo	Chegada a Motavia	01.4	OPC				triagem herdada; não recodificação integral
+C13-005	13	Usar Teleport para Paseo	Acesso à cidade	03.3		03.3			triagem herdada; não recodificação integral
+C13-006	13	Dirigir-se ao governador	Governador ausente; queda para última dungeon	03.4	MOV				triagem herdada; não recodificação integral
+C13-007	13	Percorrer trecho	Entrada	03.4	MOV				triagem herdada; não recodificação integral
+C13-008	13	Percorrer trecho e cair no alçapão	Queda obrigatória 1; acesso ao andar inferior	03.4;07.3	MOV		S	MOV	triagem herdada; não recodificação integral
+C13-009	13	Percorrer trecho e cair no alçapão	Queda obrigatória 2; acesso ao andar inferior	03.4;07.3	MOV		S	MOV	triagem herdada; não recodificação integral
+C13-010	13	Percorrer trecho	Localizar passagem secreta	03.4	MOV				triagem herdada; não recodificação integral
+C13-011	13	Atravessar passagem secreta	Continuação do percurso habilitada	03.1;03.4	MOV				triagem herdada; não recodificação integral
+C13-012	13	Percorrer trecho	Antes de Dark Falz	03.4	MOV				triagem herdada; não recodificação integral
+C13-013	13	Avançar e abrir porta final	Confronto disponível	03.4	MOV				triagem herdada; não recodificação integral
+C13-014	13	Vencer Dark Walz	Derrota do chefe final	05.2	COM		U	COM	triagem herdada; não recodificação integral
+C13-015	13	Evento automático: retorno ao palácio	Governador disponível						triagem herdada; não recodificação integral
+C13-016	13	Conversar com governador	Explicação narrativa e oferta do trono	02.1	DIA				triagem herdada; não recodificação integral
+C13-017	13	Selecionar YES	Sequência final e créditos	01.4	OPC				triagem herdada; não recodificação integral
+C13-018	13	Aceitar salvar Clear Data	Arquivo de conclusão no memory card	06.6	SAL		D	SAL	triagem herdada; não recodificação integral

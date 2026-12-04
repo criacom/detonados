@@ -1,0 +1,9 @@
+﻿codigo	operacao	todos_piloto	referencia_piloto	ref_dependencia_candidata
+AP	Apresentação	26	26	21
+RE	Retirada	4	4	2
+IN	Aumento quantitativo	3	2	2
+DE	Redução quantitativa	14	12	12
+AL	Alteração de estado	19	15	8
+PR	Prevenção/adiamento	5	4	4
+NP	Não produção	6	2	2
+TX	Transição	12	11	7
