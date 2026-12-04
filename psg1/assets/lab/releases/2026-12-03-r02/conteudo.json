@@ -1,0 +1,140 @@
+[
+ {
+  "title": "1. Uma câmara operante complexa",
+  "text": "O game designer organiza condições antecedentes, possibilidades de ação e alterações ambientais consequentes. O jogador é o organismo que se comporta. No RPG, a manipulação de um controle pode produzir estímulos visuais, sonoros, verbais, alterações de posição, saldo, inventário e oportunidades de novas atividades. O comportamento de jogar pode ser estudado com os conceitos usuais da Análise do Comportamento. BGRE é engenharia reversa documental dessa arquitetura, não análise funcional experimental do indivíduo. Um ECP é uma unidade documental que pode agregar respostas ou incluir evento automático. O corpus não equivale a uma gravação da campanha. Ver síntese v32 e protocolo ARC v11.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/bgre32/Sintese_e_plano_v32.md"
+  ]
+ },
+ {
+  "title": "2. A tríplice contingência",
+  "text": "A: condições precedentes; R: respostas do jogador; C: alterações ambientais subsequentes, especificando dependência quando documentada. Em C01-003, a interação com Nick/Nekise produz pote e pista; em C01-005, deslocamento mais abertura culminam em crédito de 2000 mesetas. Não chamar a presença de um NPC de SD sem contraste pertinente. Não inferir a função de um produto ambiental. A–R–C não equivale à sucessão temporal: eventos automáticos e temporais são separados. Ver ARC v01–04 e v11.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [
+   "C01-003",
+   "C01-005"
+  ],
+  "sources": [
+   "modulos/arc11/Protocolo_recodificacao_v11.md"
+  ]
+ },
+ {
+  "title": "3. Antecedentes e controle discriminativo",
+  "text": "A disponibilidade diferencial de uma consequência permite formular hipóteses de controle de estímulos. Distinguir condição interna do software, estímulo acessível ao jogador e função demonstrada. C01-020 e C01-029 ocorrem em portões diferentes (Parolit e Camineet), logo não formam teste controlado. A interação com Gasman altera oferta após entrega de Roginine; ambas as condições produzem estímulos verbais, então a oferta anterior não é simplesmente SΔ. Ver ARC v03 e correção v11.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [
+   "C01-020",
+   "C01-029"
+  ],
+  "sources": [
+   "modulos/arc03/Protocolo_antecedentes_v03.md"
+  ]
+ },
+ {
+  "title": "4. Classes de respostas e granularidade",
+  "text": "Separar modalidade de ação, produto, unidade composta e classe operante funcional. Derrotar um chefe é produto terminal de respostas de combate, não resposta discreta. Abrir baús monetários e não monetários pode compartilhar a mesma modalidade de ação; separar os produtos em C. No C01, 19 episódios de referência são sequências compostas, 15 ações semanticamente identificadas, 1 evento automático. Não contar deslocamentos previstos como comandos emitidos. Ver ARC v04/v11; P17 v02 é histórico e será refinado.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/arc04/Protocolo_respostas_v04.md"
+  ]
+ },
+ {
+  "title": "5. Reforçamento positivo e condicionado",
+  "text": "Produzir estímulo não basta para demonstrar reforçamento. As mesetas podem ser creditadas por distintas ações e trocadas por recursos, o que sustenta a hipótese de reforçamento condicionado generalizado. A função requer história e efeito sobre o responder. R histórico = 246 atribuições em 615 ECPs; 170 são episódios de baús, 78 monetários e 92 não monetários no recorte antigo, não número de reforços. A compra de Roadpass produz item e débito; não classificar preço como punição. A função reforçadora de estímulos audiovisuais é uma questão empírica. Ver ARC v05 e economia v23.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/arc05/Protocolo_reforco_positivo_v05.md"
+  ]
+ },
+ {
+  "title": "6. Reforçamento negativo, fuga, esquiva",
+  "text": "Identificar evento-alvo, relação de dependência e sua posição temporal. Fuga termina/reduz evento em curso; esquiva previne/adia evento. Desarmar um baú é operação que modifica consequências da abertura; a seleção de Trap pode ser precorrente e candidata à esquiva. Distinguir opção de desarme e magia de proteção contra quedas. Recuperar HP é aumento de atributo virtual, não necessariamente fuga. Soothing Flute reduz requisitos de deslocamento, sem provar reforçamento negativo. Ver ARC v06.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/arc06/Protocolo_reforco_negativo_v06.md"
+  ]
+ },
+ {
+  "title": "7. Punição, extinção, bloqueio",
+  "text": "Skinner (1953) descreve procedimento de punição em termos de retirada de reforçador positivo/apresentação de negativo; concepção funcional exige redução do responder. C06-012: deslocamento e perda de HP coexistem. Consumo de mesetas/MP não é automaticamente punição. Extinção exige história de reforçamento e suspensão da contingência que mantinha uma classe de respostas; esgotamento de baú, loja fechada e bloqueio não bastam. E histórico não aparece na referência, mas há dois ramos alternativos com E. A referência bem-sucedida sub-representa falhas. Ver ARC v07.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [
+   "C06-012"
+  ],
+  "sources": [
+   "modulos/arc07/Protocolo_PE_v07.md"
+  ]
+ },
+ {
+  "title": "8. Esquemas e sistemas recorrentes",
+  "text": "Distinguir FR, VR, RR, FI/VI e tempo independente de resposta; especificar unidade de resposta e evento. Encontro aleatório não é automaticamente VR; pode depender de deslocamentos, tempo, terreno ou estado. Diferentes magnitudes de baú não são esquema variável de razão. Aumento de nível pode depender de limiares de XP acumulado; número variável de batalhas não implica VR. O grind não foi enumerado molecularmente, sete registros são candidatos documentais fora da referência. Simulações são didáticas, não resultados. Ficha de observação disponível. Ver ARC v08.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/arc08/Protocolo_esquemas_v08.md"
+  ]
+ },
+ {
+  "title": "9. Comportamento verbal e controle por regras",
+  "text": "NPC e avatar são elementos do ambiente virtual; o jogador é o organismo. Textos programados podem especificar contingências e controlar respostas de ouvinte; não classificar mando/tato/intraverbal apenas pela frase. Consult pode produzir informação ou alterar o estado do software. C09-004 agrega diálogos e disponibilização da Tajim Key, número de acionamentos desconhecido. Há 98 episódios verbais de referência (48 orientação, sete Consult), com categorias sobrepostas. A correspondência de falas em Aukbar ainda exige conferência. Ver P16b v24, reindexação v32, ARC v09.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [
+   "C09-004"
+  ],
+  "sources": [
+   "modulos/arc09/Protocolo_verbal_v09.md"
+  ]
+ },
+ {
+  "title": "10. Encadeamento e precorrentes",
+  "text": "Produtos de contingências anteriores podem integrar condições antecedentes ou modificar o consequenciamento posterior. Encadeamento operante exige funções reforçadoras condicionadas e discriminativas demonstradas; a rede documental é candidata. N = necessidade local relativa a uma modalidade; F = facilitação candidata. Obter Soothing Flute é requisito para usá-la, mas não necessariamente para sair. Laerma Berries ilustra conjunção Pot/Torch; Triada ilustra vias alternativas. Recursos fungíveis não exigem um baú específico. Dos 217 vínculos não editoriais, 65 N e 67 F; 103 N/F ligam dois episódios de referência. Ver P14–P16 e ARC v10.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/arc10/Protocolo_molar_v10.md"
+  ]
+ },
+ {
+  "title": "11. Ritmo de contingências e Dewey",
+  "text": "A hipótese interpretativa relaciona preparação, desenvolvimento e consumação de atividades. Examinar alternância de códigos, recorrência, alcance ordinal, convergência e produtos terminais. 615 posições são ordenação editorial, não tempo. A sensibilidade v32 encontrou 32/73 origens I intracapítulo seguidas de I (43,8%) versus razão de expectativas de permutação intracapítulo 18,9%; a comparação depende do esquema de análise e não mede ritmo vivido. Não atribuir causalidade, estética subjetiva ou significância estatística não avaliada. Ver v29, v32, F15 e ARC v10. Revisão v0.43 (P12m.2c, leitura de Costello, 2018): ritmo de contingências é a organização identificável de recorrências, variações, transições e articulações de oportunidades de ação e produtos ambientais em escalas especificadas, incluindo as condições de produção e de modificação dessas organizações. Distinguem-se arquitetura rítmica (organizações de contingências realizáveis sob estados e requisitos especificados), trajetória rítmica (um percurso particular, real ou reconstruído, com eixo explícito), ritmo comportamental (distribuição efetiva do comportamento e dos eventos na interação) e experiência estética (a investigar por relatos e outras medidas). A documentação do PSG1 alcança as duas primeiras; as duas últimas exigem participantes. Periodicidade métrica não é requisito geral; ritmo não equivale a velocidade, repetição ou frequência de consequências. Costello já articula Dewey, ritmo, partitura e arquiteturas de ritmo; o BGRE não reivindica esses termos.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas. A revisão v0.43 é conceitual: não altera o corpus nem acrescenta coleta; os contrastes experimentais E01–E07 são prospectivos.",
+  "ecps": [],
+  "sources": [
+   "modulos/bgre29/LEIA_ME.md",
+   "modulos/bgre43/Matriz_conceitual_v43.tsv",
+   "modulos/bgre43/Contrastes_prospectivos_v43.tsv"
+  ]
+ },
+ {
+  "title": "12. Topologia, economia e metassistemas",
+  "text": "31 dungeons/75 folhas, 4850 células e 4774 arestas horizontais habilitadas, 37 rotas e 423 etapas editoriais. Iala possui duas etapas condicionais a Trap; não reabilitar globalmente conexões. O crédito nominal de baús de referência sem E14 é 298551 M, não saldo real. RA é camada externa de critérios adicionais; 50 conquistas/375 pontos no catálogo histórico, não desempenho do jogador. A relação com a plataforma deve ser distinguida das contingências do software. Ver v22–23, v26, v30, F11–14.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/bgre26/LEIA_ME.md"
+  ]
+ },
+ {
+  "title": "13. Árvore de comportamentos e learning sets",
+  "text": "Neves Filho et al. (2019) propõem a árvore como modelo conceitual de desenvolvimento de repertórios individuais, com ramificações e recombinações. P17 v02 mapeia 31 classes candidatas de oportunidades, 28 na referência e 657 associações. Primeira ocorrência é ordinal/documental, não aquisição. Harlow (1949): learning set é melhoria na aprendizagem ao longo de problemas novos, não simples transferência. Para avaliar criatividade-p, demonstrar componentes separadamente, ausência de solução anterior e nova combinação sem instrução da sequência. O grafo das contingências não é a árvore real do jogador. A metáfora de genes comportamentais é heurística, não biológica. Ver P17 v02 e ARC v04/v10.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/p17v02/Protocolo_P17_v02.md"
+  ]
+ },
+ {
+  "title": "14. Método, evidência e ciência aberta",
+  "text": "Etapas: delimitar versão e fonte, extrair ECP, normalizar IDs/camadas, preservar histórico, codificar A–R–C, distinguir operação e função, mapear relações tipadas, medir ordinalmente, auditar fontes e hipóteses. Conservar desconhecido e registrar divergências. Recodificação integrada em andamento: C01 concluído documentalmente, C02–13 pendentes. Para testar funções: delineamentos experimentais que manipulem contingências e meçam respostas, comparações controladas e avaliação independente de codificação. Não prometer funções, eficácia, aprendizagem ou replicabilidade demonstrada. Disponibilizar dados, scripts e versões após autorização de direitos.",
+  "limit": "Estatuto: interpretação documental em desenvolvimento. Funções comportamentais e história individual não demonstradas.",
+  "ecps": [],
+  "sources": [
+   "modulos/arc11/Protocolo_recodificacao_v11.md"
+  ]
+ }
+]
