@@ -1,0 +1,18 @@
+campo	tipo	definicao	regra
+session_id	texto	sessão e condição	obrigatório
+event_id	texto	identificador único	obrigatório
+clock_id	texto	origem do relógio	obrigatório
+t_ms	número	timestamp monotônico sincronizado	obrigatório
+uncertainty_ms	número/ND	incerteza temporal	obrigatório
+actor	enum	jogador/software/ambíguo	obrigatório
+event_type	enum	DOWN/UP/estado/produto/elegibilidade	obrigatório
+input_id	texto/ND	dispositivo, botão e instância	quando pertinente
+game_event_id	texto/ND	instância do evento virtual	quando pertinente
+state_before	texto/ND	estado ambiental antes	quando conhecido
+state_after	texto/ND	estado ambiental depois	quando conhecido
+eligible_actions	lista/ND	ações aceitas no estado	quando aferido
+position	texto/ND	mapa, andar, coordenada	quando conhecido
+ecp_id	texto/ND	vínculo documental	opcional
+pair_id	texto/ND	vínculo entrada/evento não necessariamente 1:1	quando estabelecido
+pair_status	enum	confirmado/candidato/ambíguo/ND	obrigatório
+source	texto	log/vídeo/inspeção/teste	obrigatório
