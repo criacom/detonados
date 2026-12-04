@@ -1,0 +1,29 @@
+﻿id	ramo	nivel	rotulo	repertorio_candidato	ancoras	teste_novo	estado
+P17-01.1	Interface e instrumentos	componente	Selecionar item em menu	Selecionar e usar o instrumento adequado	C02-008		oportunidade documental; aquisição não medida
+P17-01.2	Interface e instrumentos	componente	Acionar comando contextual	Relacionar comando, contexto e alteração ambiental	C08-009;C10-056		oportunidade documental; aquisição não medida
+P17-01.3	Interface e instrumentos	componente	Selecionar equipamento	Alterar equipamento em função do efeito disponível	C07-073;C08-038		oportunidade documental; aquisição não medida
+P17-01.T	Interface e instrumentos	classe candidata à transferência	Operar interfaces e instrumentos novos	Operar interfaces e instrumentos novos	P17-01.1;P17-01.2;P17-01.3	Menu redesenhado: localizar e usar um item funcionalmente equivalente, sem instrução.	hipótese; não testada
+P17-02.1	Informação e investigação	componente	Buscar informação com NPC	Consultar interlocutor e retornar após pista/recusa	C01-020;C01-021;C01-024;C01-025		oportunidade documental; aquisição não medida
+P17-02.2	Informação e investigação	componente	Consultar o próprio grupo	Procurar orientação contextual ou produto instrumental	C08-005;C09-004;C10-037		oportunidade documental; aquisição não medida
+P17-02.3	Informação e investigação	componente	Verificar fontes e condições	Selecionar fonte e confrontar a informação com consequências	C10-037;C10-038;C10-039;C10-041		oportunidade documental; aquisição não medida
+P17-02.T	Informação e investigação	classe candidata à transferência	Investigar restrições e testar pistas	Investigar restrições e testar pistas	P17-02.1;P17-02.2;P17-02.3	NPCs desconhecidos: localizar uma pista útil entre descrições divergentes.	hipótese; não testada
+P17-03.1	Exploração e espaço	componente	Localizar recursos e passagens	Inspecionar ramificações e passagens alternativas	C02-014;C04-009;C13-011		oportunidade documental; aquisição não medida
+P17-03.2	Exploração e espaço	componente	Superar obstáculos com recurso	Utilizar recurso em contexto de restrição espacial	C02-008;C08-009;C10-056		oportunidade documental; aquisição não medida
+P17-03.3	Exploração e espaço	componente	Abreviar ou retomar percursos	Selecionar transporte ou saída conforme contexto	C07-043;C07-074;C08-022		oportunidade documental; aquisição não medida
+P17-03.T	Exploração e espaço	classe candidata à transferência	Explorar e reorganizar trajetos	Explorar e reorganizar trajetos	P17-03.1;P17-03.2;P17-03.3	Labirinto inédito: localizar saída e recurso sem mapa conhecido.	hipótese; não testada
+P17-04.1	Economia e troca	componente	Obter recursos monetários	Buscar fontes de recursos para despesas posteriores	C01-005;C02-009		oportunidade documental; aquisição não medida
+P17-04.2	Economia e troca	componente	Comprar ou entregar itens	Selecionar troca compatível com objetivo e saldo	C03-022;C03-028;C06-039		oportunidade documental; aquisição não medida
+P17-04.3	Economia e troca	componente	Modificar condições de oferta	Revisar oferta após ação intermediária	C08-017;C08-018;C08-019;C08-020;C08-021		oportunidade documental; aquisição não medida
+P17-04.T	Economia e troca	classe candidata à transferência	Administrar recursos e limiares	Administrar recursos e limiares	P17-04.1;P17-04.2;P17-04.3	Loja nova: produzir saldo e obter item sem ultrapassar orçamento.	hipótese; não testada
+P17-05.1	Combate e configuração	componente	Alterar equipamento	Selecionar atributos/equipamentos em contexto	C01-040;C07-073;C08-038		oportunidade documental; aquisição não medida
+P17-05.2	Combate e configuração	componente	Resolver confronto	Emitir sequência suficiente para vencer; golpes não individualizados	C06-037;C09-029;C10-061;C13-014		oportunidade documental; aquisição não medida
+P17-05.3	Combate e configuração	componente	Configurar combinações	Preparar combinações compatíveis de armas e cristais	C11-003;C13-020		oportunidade documental; aquisição não medida
+P17-05.T	Combate e configuração	classe candidata à transferência	Ajustar repertórios de combate	Ajustar repertórios de combate	P17-05.1;P17-05.2;P17-05.3	Inimigo inédito: testar ataques e ajustar configuração diante de feedback.	hipótese; não testada
+P17-06.1	Preparação e recuperação	componente	Recuperar recursos	Repor HP/MP antes ou após exigências	C06-048;C09-071;C13-002		oportunidade documental; aquisição não medida
+P17-06.2	Preparação e recuperação	componente	Preservar estado	Salvar em contexto relevante para retomada	C04-021;C11-004;C13-021		oportunidade documental; aquisição não medida
+P17-06.3	Preparação e recuperação	componente	Retomar ou acumular	Retornar após falha ou repetir atividade produtiva	C09-116;C12-134;C12-135;C12-136;C12-137		oportunidade documental; aquisição não medida
+P17-06.T	Preparação e recuperação	classe candidata à transferência	Preparar, recuperar e retomar	Preparar, recuperar e retomar	P17-06.1;P17-06.2;P17-06.3	Expedição inédita: escolher preparação e recuperação diante de recursos limitados.	hipótese; não testada
+P17-07.1	Flexibilidade e solução	componente	Revisitar após mudança	Testar novamente interação ou acesso após mudar condição	C07-029;C07-030;C07-035;C06-041		oportunidade documental; aquisição não medida
+P17-07.2	Flexibilidade e solução	componente	Combinar produtos distantes	Articular instrumento de acesso e recursos específicos	C10-104;C10-105		oportunidade documental; aquisição não medida
+P17-07.3	Flexibilidade e solução	componente	Alterar estratégia contextual	Distinguir situações em que queda é evitada ou necessária	C07-054;C13-008;C13-027;C13-028		oportunidade documental; aquisição não medida
+P17-07.T	Flexibilidade e solução	classe candidata à transferência	Recombinar repertórios e revisar regras	Recombinar repertórios e revisar regras	P17-07.1;P17-07.2;P17-07.3	Obstáculo parecido com anterior, mas com contingência invertida: adaptar a solução.	hipótese; não testada

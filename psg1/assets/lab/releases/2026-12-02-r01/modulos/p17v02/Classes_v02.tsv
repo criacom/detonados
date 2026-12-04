@@ -1,0 +1,32 @@
+﻿classe	ramo	rotulo	regra	exclusao_limite	n_ecp	primeira_posicao	primeiro_ecp	primeiro_capitulo	ultimo_ecp	n_capitulos	n_rotulos_contexto	estado
+01.1	Interface e instrumentos	Usar item de iluminação	Uso explícito de Searchlight ou iluminação	Compra ou coleta não basta	5	42	C02-008	2	C09-007	5	5	oportunidade documental
+01.2	Interface e instrumentos	Acionar veículo ou comando contextual	Acionar/usar veículo, R1 ou navegar explicitamente	Deslocamento genérico não prova domínio do comando	7	245	C08-009	8	C10-104	3	5	oportunidade documental
+01.3	Interface e instrumentos	Equipar item	Equipar explicitamente; alterar equipamento	Obter equipamento não basta	11	235	C07-073	7	C10-101	4	11	oportunidade documental
+01.4	Interface e instrumentos	Selecionar opção de interface	Iniciar jogo, selecionar destino, confirmar viagem ou YES	Não supor interface específica quando ausente	8	1	C01-001	1	C13-017	5	5	oportunidade documental
+02.1	Informação e investigação	Interagir com NPC	Falar, conversar ou consultar interlocutor	Não implica buscar informação de modo independente	68	3	C01-003	1	C13-016	12	34	oportunidade documental
+02.2	Informação e investigação	Acionar Consult	Consult ou consultar grupo explícito	Bloco integrado conta uma unidade	7	241	C08-005	8	C12-122	4	6	oportunidade documental
+02.3	Informação e investigação	Verificar disponibilidade de ação	Examinar disponibilidade de recurso ou magia explicitamente	Advertência sobre confiabilidade não prova discriminação	1	483	C12-003	12	C12-003	1	1	oportunidade documental
+02.5	Informação e investigação	Confrontar informação com contingência	Verificação explícita de correspondência entre pista e resultado	Advertência sobre confiabilidade não prova discriminação; hipótese sem âncora direta	0					0	0	sem correspondência na referência por estas regras
+02.4	Informação e investigação	Responder ou transmitir informação	Responder pergunta, transmitir recado	Não prova compreensão	6	11	C01-011	1	C12-023	4	6	oportunidade documental
+03.1	Exploração e espaço	Acessar passagem secreta	Localizar/acessar/atravessar parede secreta ou oculta	Baú aberto não prova exploração independente	7	86	C04-009	4	C13-011	3	7	oportunidade documental
+03.2	Exploração e espaço	Transpor restrição mediante recurso	Passagem com chave, passe, Compass, máscaras, magia Open ou recurso explícito	Não implica necessidade exclusiva	16	29	C01-029	1	C12-005	10	16	oportunidade documental
+03.3	Exploração e espaço	Empregar saída ou transporte rápido	Fly, Teleport, Exit, Soothing Flute	Não imputar economia de movimentos	28	157	C06-038	6	C13-005	7	19	oportunidade documental
+03.4	Exploração e espaço	Deslocar-se entre locais/setores	Movimento, viagem, acesso espacial ou escada explícita	Não tratar como número de comandos ou tempo	232	4	C01-004	1	C13-013	12	137	oportunidade documental
+03.5	Exploração e espaço	Abrir baú não monetário	Abertura explícita de baú com produto não monetário ou incerto	Produto nominal, não aquisição observada	92	44	C02-010	2	C12-116	9	45	oportunidade documental
+03.6	Exploração e espaço	Examinar objeto no ambiente	Examinar sucata, árvore, chave no chão ou objeto	Não supor busca anterior	8	104	C05-006	5	C10-105	6	6	oportunidade documental
+04.1	Economia e troca	Abrir baú monetário	Abertura explícita com produto em mesetas	Não prova intenção de financiar compra	78	5	C01-005	1	C12-077	11	65	oportunidade documental
+04.2	Economia e troca	Comprar, pagar ou trocar	Compra, pagamento, entrega, troca explícitos	Preço anunciado não é gasto	21	26	C01-026	1	C10-092	8	15	oportunidade documental
+04.3	Economia e troca	Interagir sob oferta modificável	Episódios explícitos da negociação Gasman ou recusa/insistência Roadpass	Não inferir estratégia ótima ou conhecimento do preço	8	24	C01-024	1	C08-021	2	4	oportunidade documental
+05.1	Combate e configuração	Iniciar ou escolher confronto	Início/seleção explícita de confronto não agregado a vitória	Não supor tática	3	299	C09-028	9	C12-007	2	3	oportunidade documental
+05.2	Combate e configuração	Concluir confronto com vitória	Vencer/derrotar chefe ou inimigos explicitamente	Golpes e estratégia não individualizados	14	111	C05-013	5	C13-014	7	12	oportunidade documental
+05.3	Combate e configuração	Configurar combinação de combate	Armas/cristais/Collabos configurados explicitamente	Não inferir variabilidade ou domínio	0					0	0	sem correspondência na referência por estas regras
+06.1	Preparação e recuperação	Recuperar HP/MP	Hospital, recuperar grupo/HP/MP	Não implica antecipação independente	4	298	C09-027	9	C13-002	3	4	oportunidade documental
+06.2	Preparação e recuperação	Salvar estado convencional	Salvar estado convencional	Não supor retorno ao save	3	98	C04-021	4	C05-021	2	2	oportunidade documental
+06.3	Preparação e recuperação	Retomar ou repetir atividade produtiva	Repetição produtiva/retomada após fracasso explícita	Retorno geográfico não basta	0					0	0	sem correspondência na referência por estas regras
+06.4	Preparação e recuperação	Desarmar armadilha de baú	Desarme do baú; comando Trap na interface do baú	Não equivale à magia Trap contra alçapão	16	149	C06-030	6	C12-049	5	13	oportunidade documental
+06.5	Preparação e recuperação	Prevenir queda com Trap	Uso de magia Trap antes de alçapão ou travessia	Não confundir com desarme de baú	4	217	C07-054	7	C12-083	2	2	oportunidade documental
+06.6	Preparação e recuperação	Salvar registro de conclusão	Salvar Clear Data	Não inferir recuperação ou acesso pós-jogo	1	615	C13-018	13	C13-018	1	1	oportunidade documental
+07.1	Flexibilidade e solução	Revisitar após mudança documentada	Retorno e interação após alteração explícita de condição, casos curados	Não tratar todo retorno como revisão de regra	5	21	C01-021	1	C07-030	3	4	oportunidade documental
+07.2	Flexibilidade e solução	Articular recursos em contexto	Uso concomitante de dois recursos nomeados ou combinação instrumental documentada	Não prova recombinação espontânea	1	478	C10-105	10	C10-105	1	1	oportunidade documental
+07.3	Flexibilidade e solução	Atravessar por queda necessária	Percurso final com alçapão explicitamente necessário	Contraste com proteção anterior, não aprendizagem observada	2	605	C13-008	13	C13-009	1	1	oportunidade documental
+01.5	Interface e instrumentos	Aplicar item a alvo	Uso explícito de item sobre alvo não espacial	Não confundir com aquisição	1	46	C02-013	2	C02-013	1	1	oportunidade documental

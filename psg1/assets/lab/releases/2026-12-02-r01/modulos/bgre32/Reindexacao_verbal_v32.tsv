@@ -1,0 +1,127 @@
+﻿id_v24	id_canonico_v25	modalidade	ativo_v24	destino_ativo	destino_ref	decisao
+C01-002	C01-002	narrativa_automatica	1	1	1	preservado
+C01-003	C01-003	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-009	C01-009	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-010	C01-010	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-011	C01-011	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-012	C01-012	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-015	C01-015	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-016	C01-016	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-019	C01-019	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-020	C01-020	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-021	C01-021	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-025	C01-025	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-030	C01-030	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-034	C01-034	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-035	C01-035	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C01-036	C01-036	NPC_evento_dialogico_ou_escolha	0	0	0	preservado
+C01-045	C01-045	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C01-046	C01-046	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C01-047	C01-047	Consult	1	1	0	preservado
+C01-052	C01-052	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C02-011	C02-011	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C02-013	C02-013	NPC_evento_dialogico_ou_escolha	1	1	1	episodio agregado
+C01-053	C01-053	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C03-003	C03-003	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C03-009	C03-009	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C03-011	C03-011	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C03-028	C03-028	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C03-029	C03-029	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C03-038	C03-038	Consult	0	0	0	preservado
+C04-018	C04-018	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C04-026	C04-026	Consult	0	0	0	preservado
+C05-005	C05-005	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C05-010	C05-010	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C05-015	C05-015	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C05-016	C05-016	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C05-017	C05-017	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C05-018	C05-018	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C05-025	C05-025	NPC_evento_dialogico_ou_escolha	0	0	0	preservado
+C05-026	C05-026	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C05-027	C05-027	Consult	0	0	0	preservado
+C05-028	C05-028	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C05-033	C05-033	NPC_evento_dialogico_ou_escolha	0	0	0	preservado
+C06-001	C06-001	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-003	C06-003	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-005	C06-005	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-006	C06-006	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-007	C06-007	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-009	C06-009	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-010	C06-010	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-015	C06-015	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-016	C06-016	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-019	C06-019	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-028	C06-028	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-036	C06-036	NPC_evento_dialogico_ou_escolha	1	1	1	inicio preservado
+C06-043	C06-043	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-044	C06-044	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C06-053	C06-053	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C07-003	C07-003	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-004	C07-004	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-023	C07-023	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-024	C07-024	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-025	C07-025	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-026	C07-026	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-028	C07-028	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-029	C07-029	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-030	C07-030	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-038	C07-038	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-039	C07-039	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-040	C07-040	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C07-079	C07-079	Consult	1	1	0	preservado
+C07-080	C07-080	Consult	1	1	0	preservado
+C08-002	C08-002	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-003	C08-003	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-004	C08-004	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-005	C08-005	Consult	1	1	1	preservado
+C08-007	C08-007	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-017	C08-017	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-018	C08-018	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-019	C08-019	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-020	C08-020	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-021	C08-021	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-029	C08-029	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C08-030	C08-030	NPC_evento_dialogico_ou_escolha	1	1	1	descricao corrigida
+C08-031	C08-031	NPC_evento_dialogico_ou_escolha	1	1	1	descricao corrigida
+C08-032	C08-032	NPC_evento_dialogico_ou_escolha	1	1	1	descricao corrigida
+C08-033	C08-033	NPC_evento_dialogico_ou_escolha	1	1	1	descricao corrigida
+C08-034	C08-034	NPC_evento_dialogico_ou_escolha	1	1	1	descricao corrigida
+C08-035	C08-035	NPC_evento_dialogico_ou_escolha	1	1	1	descricao corrigida
+C08-040	C08-040	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C09-001	C09-004	Consult	1	1	1	subepisodio integrado
+C09-002	C09-004	Consult	1	1	1	subepisodio integrado
+C09-003	C09-004	Consult	1	1	1	subepisodio integrado
+C09-004	C09-004	Consult	1	1	1	episodio agregado
+C09-034	C09-034	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C09-035	C09-035	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C09-038	C09-038	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C09-039	C09-039	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C09-115	C09-115	Consult	1	1	1	preservado
+C10-033	C10-033	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-037	C10-037	Consult	1	1	1	preservado
+C10-038	C10-038	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-039	C10-039	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-041	C10-041	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-063	C10-063	Consult	1	1	1	preservado
+C10-092	C10-092	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-093	C10-093	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-094	C10-094	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-097	C10-097	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-098	C10-098	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C10-106	C10-106	Consult	1	1	1	preservado
+C12-002	C12-002	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C12-007	C12-007	NPC_evento_dialogico_ou_escolha	1	1	1	inicio preservado
+C12-023	C12-023	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C12-024	C12-024	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C12-025		Consult	1	0	0	suspenso da referencia
+C12-041	C12-041	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C12-118	C12-118	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C12-122	C12-122	Consult	1	1	1	preservado
+C12-123	C12-123	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C12-124	C12-124	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C12-126	C12-126	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C12-127	C12-127	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C13-016	C13-016	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C13-017	C13-017	NPC_evento_dialogico_ou_escolha	1	1	1	preservado
+C13-029	C13-029	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
+C13-030	C13-030	NPC_evento_dialogico_ou_escolha	1	1	0	preservado
