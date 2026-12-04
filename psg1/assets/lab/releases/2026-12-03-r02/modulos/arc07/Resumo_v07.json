@@ -1,0 +1,128 @@
+{
+  "n": 781,
+  "ref": 615,
+  "historicos_P_E_B_C_uniao": 105,
+  "selecionados": 125,
+  "adicionais": 20,
+  "vinculos": 126,
+  "selecionados_ref": 60,
+  "triagem": {
+    "sem marcador; não equivale a ausência": 618,
+    "classificado documentalmente; revisão independente pendente": 125,
+    "marcador textual; revisar": 38
+  },
+  "grupos_ref": {
+    "TROCA_MONETARIA": 15,
+    "CUSTO_NAO_INDIVIDUALIZADO": 11,
+    "NAO_DISP": 7,
+    "CONSUMO_MP": 7,
+    "ENTREGA_ITEM": 6,
+    "BAU_ARMADO": 4,
+    "CONSUMO_INCERTO": 3,
+    "QUEDA_ACESSO": 2,
+    "RECUSA_OFERTA": 1,
+    "INDISP_ALIADO": 1,
+    "DANO_HP": 1,
+    "DERROTA_NARRATIVA": 1,
+    "CONSUMO_AUTOMATICO": 1
+  },
+  "grupos_total": {
+    "TROCA_MONETARIA": 32,
+    "CUSTO_NAO_INDIVIDUALIZADO": 20,
+    "NAO_DISP": 19,
+    "CONSUMO_MP": 14,
+    "ENTREGA_ITEM": 6,
+    "BAU_ARMADO": 4,
+    "CONSUMO_INCERTO": 3,
+    "OMISSAO_ESCOLHA": 3,
+    "DANO_POSSIVEL": 2,
+    "EXPOSICAO_QUEDA": 2,
+    "RECOLETA": 2,
+    "SUSP_CONTEXTUAL": 2,
+    "RETOMADA": 2,
+    "QUEDA_ACESSO": 2,
+    "RECUSA_OFERTA": 1,
+    "DERROTA_NARRATIVA": 1,
+    "DERROTA_DUELO": 1,
+    "DANO_HP": 1,
+    "INDISP_ALIADO": 1,
+    "CONSUMO_AUTOMATICO": 1,
+    "CONSUMO_CRISTAL": 1,
+    "REMOCAO_ESTADO": 1,
+    "PRISAO": 1,
+    "ALTERNATIVA_SEM_CONSUMO": 1,
+    "PREVENCAO_DANO": 1,
+    "PREVENCAO_INCOMPAT": 1,
+    "FIM_EFEITO": 1
+  },
+  "familias_ref": {
+    "Não produção / bloqueio": 7,
+    "Custos / consumo descritos": 29,
+    "Custo não individualizado": 14,
+    "Dano / restrição / exposição": 6,
+    "Contrastes / outros": 4
+  },
+  "camadas": [
+    {
+      "ativo": "0",
+      "camada": "branch",
+      "n": 13,
+      "P": 2,
+      "E": 0,
+      "B": 3,
+      "C": 0,
+      "selecionados": 5
+    },
+    {
+      "ativo": "0",
+      "camada": "opt",
+      "n": 9,
+      "P": 0,
+      "E": 0,
+      "B": 0,
+      "C": 1,
+      "selecionados": 1
+    },
+    {
+      "ativo": "0",
+      "camada": "ref",
+      "n": 23,
+      "P": 0,
+      "E": 0,
+      "B": 0,
+      "C": 0,
+      "selecionados": 0
+    },
+    {
+      "ativo": "1",
+      "camada": "branch",
+      "n": 57,
+      "P": 1,
+      "E": 2,
+      "B": 18,
+      "C": 5,
+      "selecionados": 30
+    },
+    {
+      "ativo": "1",
+      "camada": "opt",
+      "n": 64,
+      "P": 0,
+      "E": 0,
+      "B": 0,
+      "C": 28,
+      "selecionados": 29
+    },
+    {
+      "ativo": "1",
+      "camada": "ref",
+      "n": 615,
+      "P": 1,
+      "E": 0,
+      "B": 7,
+      "C": 40,
+      "selecionados": 60
+    }
+  ],
+  "contrastes": 10
+}

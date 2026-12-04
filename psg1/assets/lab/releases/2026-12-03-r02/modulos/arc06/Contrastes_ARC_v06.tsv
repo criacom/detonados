@@ -1,0 +1,10 @@
+﻿caso	ids	comparacao	teste	limite
+BAU	C06-030;C06-031;C06-054	Abrir baú com ou sem desarme	R de desarmar vs omitir; mesma abertura e conteúdo	Contraste sem desarme inativo; dano não observado
+IALA	C07-054;C07-055;C07-058;C07-059	Trap antes do alçapão J1	Proteção ativa vs ausente; registrar queda	Sem proteção não individualizada na mesma célula
+FINAL	C13-027;C13-028;C13-008;C13-009	Trap impede queda necessária	Proteção ativa vs ausente; acesso ao andar inferior	Ramo alternativo e rota de referência documentais; efeito temporal separado
+LAVA	C12-013;C12-128;C06-012	Travessia com veículo vs a pé	Mesmo terreno com e sem LandMaster; HP antes/depois	Perda em C06 não prova perda em C12
+LUZ	C04-005;C04-030	Iluminação	Mesma navegação com e sem luz	Bloqueio candidato; função aversiva não avaliada
+FLAUTA	C09-036;C09-032;C13-026	Saída rápida vs a pé e bloqueio final	Mesma dungeon com alternativas; distância, custo e consequência	Não inferir fuga; contraste final em outro contexto
+CHAVE	C12-005;C12-129	Open vs Miracle Key	Porta comparável, custo MP e seleção	Economia de MP não é esquiva
+SALVA	C04-021;C09-116;C13-018	Salvamento vs derrota vs Clear Data	Disponibilidade de restauração e uso efetivo	Não documenta recuperação do mesmo save; não é teste controlado
+MEDUSA	C08-038;C09-118	Proteção anterior e remoção de petrificação	Escudo equipado vs ausente; Cure após estado presente	Contingências distintas; proteção e terminação não demonstram função

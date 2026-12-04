@@ -1,0 +1,782 @@
+﻿id	capitulo	camada	ativo	ES_v08_grupos	ES_v08_triagem	ES_v08_esquema
+C01-001	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-002	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-003	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-004	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-005	1	ref	1	BAU	âncora documental selecionada	não determinado
+C01-006	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-007	1	ref	1	EXPOSICAO	âncora documental selecionada	não determinado
+C01-008	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-009	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-010	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-011	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-012	1	ref	1		marcador textual; revisão pendente	não determinado
+C01-013	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-014	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-015	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-016	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-017	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-018	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-019	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-020	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-021	1	ref	1		marcador textual; revisão pendente	não determinado
+C01-022	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-023	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-024	1	ref	1	REPETICAO_NPC	âncora documental selecionada	não determinado
+C01-025	1	ref	1	REPETICAO_NPC	âncora documental selecionada	não determinado
+C01-026	1	ref	1		marcador textual; revisão pendente	não determinado
+C01-027	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-028	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-029	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-030	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-031	1	ref	1		marcador textual; revisão pendente	não determinado
+C01-032	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-033	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-034	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-035	1	ref	1		sem marcador; não implica ausência	não determinado
+C01-036	1	ref	0		sem marcador; não implica ausência	não determinado
+C01-037	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-038	1	opt	1		marcador textual; revisão pendente	não determinado
+C01-039	1	opt	1		marcador textual; revisão pendente	não determinado
+C01-040	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-041	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-042	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-043	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-044	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-045	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-046	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-047	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-048	1	opt	1		marcador textual; revisão pendente	não determinado
+C01-049	1	opt	1		sem marcador; não implica ausência	não determinado
+C01-050	1	branch	0		sem marcador; não implica ausência	não determinado
+C01-051	1	branch	1	RECOLETA	âncora documental selecionada	não determinado
+C01-052	1	branch	1		sem marcador; não implica ausência	não determinado
+C02-001	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-002	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-003	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-004	2	ref	1		marcador textual; revisão pendente	não determinado
+C02-005	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-006	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-007	2	ref	0		sem marcador; não implica ausência	não determinado
+C02-008	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-009	2	ref	1	BAU	âncora documental selecionada	não determinado
+C02-010	2	ref	1	BAU	âncora documental selecionada	não determinado
+C02-011	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-012	2	ref	0		sem marcador; não implica ausência	não determinado
+C02-013	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-014	2	ref	1	BAU	âncora documental selecionada	não determinado
+C02-015	2	ref	1		sem marcador; não implica ausência	não determinado
+C02-016	2	opt	1		sem marcador; não implica ausência	não determinado
+C02-017	2	opt	1		sem marcador; não implica ausência	não determinado
+C02-018	2	opt	1		sem marcador; não implica ausência	não determinado
+C02-019	2	opt	1		sem marcador; não implica ausência	não determinado
+C02-020	2	opt	1		marcador textual; revisão pendente	não determinado
+C02-021	2	branch	1		sem marcador; não implica ausência	não determinado
+C02-022	2	branch	1		sem marcador; não implica ausência	não determinado
+C02-023	2	branch	1		sem marcador; não implica ausência	não determinado
+C02-024	2	branch	1		sem marcador; não implica ausência	não determinado
+C02-025	2	branch	0		marcador textual; revisão pendente	não determinado
+C02-026	2	branch	1		sem marcador; não implica ausência	não determinado
+C02-027	2	branch	1	RECOLETA	âncora documental selecionada	não determinado
+C01-053	1	branch	1		sem marcador; não implica ausência	não determinado
+C03-001	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-002	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-003	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-004	3	ref	1		marcador textual; revisão pendente	não determinado
+C03-005	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-006	3	ref	1	BAU	âncora documental selecionada	não determinado
+C03-007	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-008	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-009	3	ref	1		marcador textual; revisão pendente	não determinado
+C03-010	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-011	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-012	3	ref	1		marcador textual; revisão pendente	não determinado
+C03-013	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-014	3	ref	0		sem marcador; não implica ausência	não determinado
+C03-015	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-016	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-017	3	ref	1	BAU	âncora documental selecionada	não determinado
+C03-018	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-019	3	ref	1	BAU	âncora documental selecionada	não determinado
+C03-020	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-021	3	ref	1	BAU	âncora documental selecionada	não determinado
+C03-022	3	ref	1		marcador textual; revisão pendente	não determinado
+C03-023	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-024	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-025	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-026	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-027	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-028	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-029	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-030	3	ref	1	CONTRASTE_COMBATE	âncora documental selecionada	não determinado
+C03-031	3	branch	1		sem marcador; não implica ausência	não determinado
+C03-032	3	ref	1		sem marcador; não implica ausência	não determinado
+C03-033	3	opt	1		marcador textual; revisão pendente	não determinado
+C03-034	3	opt	1		marcador textual; revisão pendente	não determinado
+C03-035	3	opt	1		marcador textual; revisão pendente	não determinado
+C03-036	3	opt	1		sem marcador; não implica ausência	não determinado
+C03-037	3	opt	0	GRIND	âncora documental selecionada	não determinado
+C03-038	3	opt	0		sem marcador; não implica ausência	não determinado
+C03-039	3	branch	1		sem marcador; não implica ausência	não determinado
+C03-040	3	branch	1		sem marcador; não implica ausência	não determinado
+C04-001	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-002	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-003	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-004	4	ref	0		sem marcador; não implica ausência	não determinado
+C04-005	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-006	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-007	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-008	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-009	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-010	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-011	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-012	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-013	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-014	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-015	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-016	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-017	4	ref	1	BAU	âncora documental selecionada	não determinado
+C04-018	4	ref	1		marcador textual; revisão pendente	não determinado
+C04-019	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-020	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-021	4	ref	1		sem marcador; não implica ausência	não determinado
+C04-022	4	opt	0		sem marcador; não implica ausência	não determinado
+C04-023	4	opt	1		sem marcador; não implica ausência	não determinado
+C04-024	4	opt	1		marcador textual; revisão pendente	não determinado
+C04-025	4	opt	0	GRIND	âncora documental selecionada	não determinado
+C04-026	4	opt	0		sem marcador; não implica ausência	não determinado
+C04-027	4	branch	1		sem marcador; não implica ausência	não determinado
+C04-028	4	branch	1		sem marcador; não implica ausência	não determinado
+C04-029	4	branch	1	EXPOSICAO	âncora documental selecionada	não determinado
+C04-030	4	branch	1		sem marcador; não implica ausência	não determinado
+C04-031	4	branch	0		sem marcador; não implica ausência	não determinado
+C05-001	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-002	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-003	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-004	5	ref	1		marcador textual; revisão pendente	não determinado
+C05-005	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-006	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-007	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-008	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-009	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-010	5	ref	1	CONTRASTE_COMBATE	âncora documental selecionada	não determinado
+C05-011	5	ref	1	BAU	âncora documental selecionada	não determinado
+C05-012	5	ref	1	BAU	âncora documental selecionada	não determinado
+C05-013	5	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C05-014	5	ref	1	BAU	âncora documental selecionada	não determinado
+C05-015	5	ref	1	REPETICAO_NPC	âncora documental selecionada	não determinado
+C05-016	5	ref	1	REPETICAO_NPC	âncora documental selecionada	não determinado
+C05-017	5	ref	1	REPETICAO_NPC	âncora documental selecionada	não determinado
+C05-018	5	ref	1	EXPOSICAO	âncora documental selecionada	não determinado
+C05-019	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-020	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-021	5	ref	1		sem marcador; não implica ausência	não determinado
+C05-022	5	opt	1		marcador textual; revisão pendente	não determinado
+C05-023	5	opt	1		sem marcador; não implica ausência	não determinado
+C05-024	5	opt	1		sem marcador; não implica ausência	não determinado
+C05-025	5	opt	0		sem marcador; não implica ausência	não determinado
+C05-026	5	opt	1		sem marcador; não implica ausência	não determinado
+C05-027	5	opt	0		sem marcador; não implica ausência	não determinado
+C05-028	5	branch	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C05-029	5	branch	1		sem marcador; não implica ausência	não determinado
+C05-030	5	branch	1		sem marcador; não implica ausência	não determinado
+C05-031	5	branch	0	GRIND	âncora documental selecionada	não determinado
+C05-032	5	branch	0	EXPOSICAO	âncora documental selecionada	não determinado
+C05-033	5	branch	0		sem marcador; não implica ausência	não determinado
+C06-001	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-002	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-003	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-004	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-005	6	ref	1	CONSTRUCAO	âncora documental selecionada	não determinado
+C06-006	6	ref	1		marcador textual; revisão pendente	não determinado
+C06-007	6	ref	1	CONSTRUCAO	âncora documental selecionada	não determinado
+C06-008	6	ref	1	CONSTRUCAO	âncora documental selecionada	não determinado
+C06-009	6	ref	1	CONSTRUCAO	âncora documental selecionada	não determinado
+C06-010	6	ref	1	CONSTRUCAO	âncora documental selecionada	não determinado
+C06-011	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-012	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-013	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-014	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-015	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-016	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-017	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-018	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-019	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-020	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-021	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-022	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-023	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-024	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-025	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-026	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-027	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-028	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-029	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-030	6	ref	1		marcador textual; revisão pendente	não determinado
+C06-031	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-032	6	ref	1		marcador textual; revisão pendente	não determinado
+C06-033	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-034	6	ref	1	BAU	âncora documental selecionada	não determinado
+C06-035	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-036	6	ref	1	INICIO_COMBATE	âncora documental selecionada	não determinado
+C06-037	6	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C06-038	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-039	6	ref	1		marcador textual; revisão pendente	não determinado
+C06-040	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-041	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-042	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-043	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-044	6	ref	1		marcador textual; revisão pendente	não determinado
+C06-045	6	ref	1		sem marcador; não implica ausência	não determinado
+C06-046	6	opt	1		sem marcador; não implica ausência	não determinado
+C06-047	6	opt	1		sem marcador; não implica ausência	não determinado
+C06-048	6	opt	1		sem marcador; não implica ausência	não determinado
+C06-049	6	opt	1		sem marcador; não implica ausência	não determinado
+C06-050	6	opt	1		marcador textual; revisão pendente	não determinado
+C06-051	6	branch	1		sem marcador; não implica ausência	não determinado
+C06-052	6	branch	1		sem marcador; não implica ausência	não determinado
+C06-053	6	branch	1	REPETICAO_NPC	âncora documental selecionada	não determinado
+C06-054	6	branch	0	BAU	âncora documental selecionada	não determinado
+C07-001	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-002	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-003	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-004	7	ref	1		marcador textual; revisão pendente	não determinado
+C07-005	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-006	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-007	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-008	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-009	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-010	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-011	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-012	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-013	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-014	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-015	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-016	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-017	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-018	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-019	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-020	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-021	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-022	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-023	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-024	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-025	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-026	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-027	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-028	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-029	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-030	7	ref	1	EXPOSICAO	âncora documental selecionada	não determinado
+C07-031	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-032	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-033	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-034	7	ref	0	INICIO_COMBATE	âncora documental selecionada	não determinado
+C07-035	7	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C07-036	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-037	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-038	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-039	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-040	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-041	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-042	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-043	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-044	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-045	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-046	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-047	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-048	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-049	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-050	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-051	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-052	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-053	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-054	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-055	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-056	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-057	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-058	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-059	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-060	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-061	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-062	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-063	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-064	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-065	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-066	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-067	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-068	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-069	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-070	7	ref	1	BAU	âncora documental selecionada	não determinado
+C07-071	7	ref	0	INICIO_COMBATE	âncora documental selecionada	não determinado
+C07-072	7	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C07-073	7	ref	1		marcador textual; revisão pendente	não determinado
+C07-074	7	ref	1		sem marcador; não implica ausência	não determinado
+C07-075	7	opt	1		marcador textual; revisão pendente	não determinado
+C07-076	7	opt	1		sem marcador; não implica ausência	não determinado
+C07-077	7	opt	1		marcador textual; revisão pendente	não determinado
+C07-078	7	opt	1		marcador textual; revisão pendente	não determinado
+C07-079	7	opt	1		sem marcador; não implica ausência	não determinado
+C07-080	7	opt	1		sem marcador; não implica ausência	não determinado
+C07-081	7	branch	1	EXPOSICAO	âncora documental selecionada	não determinado
+C07-082	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-083	7	branch	0	EXPOSICAO	âncora documental selecionada	não determinado
+C07-084	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-085	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-086	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-087	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-088	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-089	7	branch	1		sem marcador; não implica ausência	não determinado
+C07-090	7	branch	1		sem marcador; não implica ausência	não determinado
+C08-001	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-002	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-003	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-004	8	ref	1		marcador textual; revisão pendente	não determinado
+C08-005	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-006	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-007	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-008	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-009	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-010	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-011	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-012	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-013	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-014	8	ref	1	BAU	âncora documental selecionada	não determinado
+C08-015	8	ref	1	BAU	âncora documental selecionada	não determinado
+C08-016	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-017	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-018	8	ref	1		marcador textual; revisão pendente	não determinado
+C08-019	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-020	8	ref	1		marcador textual; revisão pendente	não determinado
+C08-021	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-022	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-023	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-024	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-025	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-026	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-027	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-028	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-029	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-030	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-031	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-032	8	ref	1		marcador textual; revisão pendente	não determinado
+C08-033	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-034	8	ref	1		marcador textual; revisão pendente	não determinado
+C08-035	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-036	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-037	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-038	8	ref	1		sem marcador; não implica ausência	não determinado
+C08-039	8	branch	1		sem marcador; não implica ausência	não determinado
+C08-040	8	branch	1		sem marcador; não implica ausência	não determinado
+C08-041	8	branch	1		sem marcador; não implica ausência	não determinado
+C08-042	8	opt	1		sem marcador; não implica ausência	não determinado
+C09-001	9	ref	0		sem marcador; não implica ausência	não determinado
+C09-002	9	ref	0		sem marcador; não implica ausência	não determinado
+C09-003	9	ref	0		sem marcador; não implica ausência	não determinado
+C09-004	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-005	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-006	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-007	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-008	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-009	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-010	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-011	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-012	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-013	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-014	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-015	9	ref	1		marcador textual; revisão pendente	não determinado
+C09-016	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-017	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-018	9	ref	1		marcador textual; revisão pendente	não determinado
+C09-019	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-020	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-021	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-022	9	ref	1		marcador textual; revisão pendente	não determinado
+C09-023	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-024	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-025	9	ref	1		marcador textual; revisão pendente	não determinado
+C09-026	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-027	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-028	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-029	9	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C09-030	9	branch	1		sem marcador; não implica ausência	não determinado
+C09-031	9	branch	1		sem marcador; não implica ausência	não determinado
+C09-032	9	branch	1		sem marcador; não implica ausência	não determinado
+C09-033	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-034	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-035	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-036	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-037	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-038	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-039	9	ref	1		marcador textual; revisão pendente	não determinado
+C09-040	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-041	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-042	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-043	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-044	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-045	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-046	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-047	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-048	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-049	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-050	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-051	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-052	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-053	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-054	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-055	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-056	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-057	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-058	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-059	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-060	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-061	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-062	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-063	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-064	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-065	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-066	9	ref	0	INICIO_COMBATE	âncora documental selecionada	não determinado
+C09-067	9	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C09-068	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-069	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-070	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-071	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-072	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-073	9	ref	0	BAU	âncora documental selecionada	não determinado
+C09-074	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-075	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-076	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-077	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-078	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-079	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-080	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-081	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-082	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-083	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-084	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-085	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-086	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-087	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-088	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-089	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-090	9	ref	1		marcador textual; revisão pendente	não determinado
+C09-091	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-092	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-093	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-094	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-095	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-096	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-097	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-098	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-099	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-100	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-101	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-102	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-103	9	ref	1	BAU;CONTRASTE_COMBATE	âncora documental selecionada	não determinado
+C09-104	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-105	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-106	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-107	9	ref	1	BAU	âncora documental selecionada	não determinado
+C09-108	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-109	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-110	9	ref	1	INICIO_COMBATE	âncora documental selecionada	não determinado
+C09-111	9	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C09-112	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-113	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-114	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-115	9	ref	1		sem marcador; não implica ausência	não determinado
+C09-116	9	branch	1	RETOMADA	âncora documental selecionada	não determinado
+C09-117	9	opt	1	GRIND	âncora documental selecionada	não determinado
+C09-118	9	branch	1		sem marcador; não implica ausência	não determinado
+C09-119	9	opt	1		sem marcador; não implica ausência	não determinado
+C10-001	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-002	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-003	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-004	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-005	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-006	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-007	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-008	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-009	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-010	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-011	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-012	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-013	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-014	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-015	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-016	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-017	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-018	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-019	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-020	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-021	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-022	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-023	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-024	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-025	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-026	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-027	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-028	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-029	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-030	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-031	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-032	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-033	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-034	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-035	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-036	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-037	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-038	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-039	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-040	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-041	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-042	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-043	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-044	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-045	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-046	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-047	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-048	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-049	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-050	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-051	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-052	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-053	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-054	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-055	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-056	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-057	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-058	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-059	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-060	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-061	10	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C10-062	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-063	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-064	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-065	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-066	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-067	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-068	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-069	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-070	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-071	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-072	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-073	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-074	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-075	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-076	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-077	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-078	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-079	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-080	10	ref	1		marcador textual; revisão pendente	não determinado
+C10-081	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-082	10	ref	0		sem marcador; não implica ausência	não determinado
+C10-083	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-084	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-085	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-086	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-087	10	ref	1		marcador textual; revisão pendente	não determinado
+C10-088	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-089	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-090	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-091	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-092	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-093	10	ref	1		marcador textual; revisão pendente	não determinado
+C10-094	10	ref	1		marcador textual; revisão pendente	não determinado
+C10-095	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-096	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-097	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-098	10	ref	1		marcador textual; revisão pendente	não determinado
+C10-099	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-100	10	ref	1	BAU	âncora documental selecionada	não determinado
+C10-101	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-102	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-103	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-104	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-105	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-106	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-107	10	ref	1		sem marcador; não implica ausência	não determinado
+C10-108	10	opt	1	GRIND	âncora documental selecionada	não determinado
+C10-109	10	opt	1		sem marcador; não implica ausência	não determinado
+C10-110	10	opt	1		sem marcador; não implica ausência	não determinado
+C10-111	10	branch	1		sem marcador; não implica ausência	não determinado
+C10-112	10	branch	1		sem marcador; não implica ausência	não determinado
+C11-001	11	opt	0		sem marcador; não implica ausência	não determinado
+C11-002	11	opt	1		sem marcador; não implica ausência	não determinado
+C11-003	11	opt	1		sem marcador; não implica ausência	não determinado
+C11-004	11	opt	1		sem marcador; não implica ausência	não determinado
+C11-005	11	opt	0		sem marcador; não implica ausência	não determinado
+C12-001	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-002	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-003	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-004	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-005	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-006	12	ref	1	EXPOSICAO	âncora documental selecionada	não determinado
+C12-007	12	ref	1	INICIO_COMBATE	âncora documental selecionada	não determinado
+C12-008	12	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C12-009	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-010	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-011	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-012	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-013	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-014	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-015	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-016	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-017	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-018	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-019	12	ref	1		marcador textual; revisão pendente	não determinado
+C12-020	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-021	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-022	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-023	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-024	12	ref	1		marcador textual; revisão pendente	não determinado
+C12-025	12	ref	0		sem marcador; não implica ausência	não determinado
+C12-026	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-027	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-028	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-029	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-030	12	ref	1		marcador textual; revisão pendente	não determinado
+C12-031	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-032	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-033	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-034	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-035	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-036	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-037	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-038	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-039	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-040	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-041	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-042	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-043	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-044	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-045	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-046	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-047	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-048	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-049	12	ref	1		marcador textual; revisão pendente	não determinado
+C12-050	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-051	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-052	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-053	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-054	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-055	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-056	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-057	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-058	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-059	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-060	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-061	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-062	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-063	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-064	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-065	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-066	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-067	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-068	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-069	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-070	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-071	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-072	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-073	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-074	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-075	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-076	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-077	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-078	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-079	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-080	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-081	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-082	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-083	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-084	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-085	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-086	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-087	12	ref	0	INICIO_COMBATE	âncora documental selecionada	não determinado
+C12-088	12	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C12-089	12	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C12-090	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-091	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-092	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-093	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-094	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-095	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-096	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-097	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-098	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-099	12	ref	1	EXPOSICAO	âncora documental selecionada	não determinado
+C12-100	12	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C12-101	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-102	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-103	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-104	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-105	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-106	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-107	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-108	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-109	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-110	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-111	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-112	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-113	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-114	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-115	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-116	12	ref	1	BAU	âncora documental selecionada	não determinado
+C12-117	12	ref	1	EXPOSICAO	âncora documental selecionada	não determinado
+C12-118	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-119	12	ref	0	INICIO_COMBATE	âncora documental selecionada	não determinado
+C12-120	12	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C12-121	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-122	12	ref	1		sem marcador; não implica ausência	não determinado
+C12-123	12	branch	1		sem marcador; não implica ausência	não determinado
+C12-124	12	branch	1	CONTRASTE_COMBATE	âncora documental selecionada	não determinado
+C12-125	12	branch	1		sem marcador; não implica ausência	não determinado
+C12-126	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-127	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-128	12	branch	1		sem marcador; não implica ausência	não determinado
+C12-129	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-130	12	branch	1		marcador textual; revisão pendente	não determinado
+C12-131	12	branch	1	RETOMADA	âncora documental selecionada	não determinado
+C12-132	12	branch	1		sem marcador; não implica ausência	não determinado
+C12-133	12	branch	1		sem marcador; não implica ausência	não determinado
+C12-134	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-135	12	opt	1		sem marcador; não implica ausência	não determinado
+C12-136	12	opt	1		marcador textual; revisão pendente	não determinado
+C12-137	12	opt	1	GRIND	âncora documental selecionada	não determinado
+C12-138	12	branch	1	RETOMADA	âncora documental selecionada	não determinado
+C12-139	12	branch	1	GRIND	âncora documental selecionada	não determinado
+C13-001	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-002	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-003	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-004	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-005	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-006	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-007	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-008	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-009	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-010	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-011	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-012	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-013	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-014	13	ref	1	TERMINAL_COMBATE	âncora documental selecionada	não determinado
+C13-015	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-016	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-017	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-018	13	ref	1		sem marcador; não implica ausência	não determinado
+C13-019	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-020	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-021	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-022	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-023	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-024	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-025	13	opt	1		sem marcador; não implica ausência	não determinado
+C13-026	13	branch	1		sem marcador; não implica ausência	não determinado
+C13-027	13	branch	1		sem marcador; não implica ausência	não determinado
+C13-028	13	branch	1	TEMPO_TRAP	âncora documental selecionada	não determinado
+C13-029	13	branch	1		sem marcador; não implica ausência	não determinado
+C13-030	13	branch	1		marcador textual; revisão pendente	não determinado
+C13-031	13	branch	1		sem marcador; não implica ausência	não determinado
+C10-COL-01	10	branch	0	BAU	âncora documental selecionada	não determinado
+C10-COL-02	10	branch	0	BAU	âncora documental selecionada	não determinado
+C10-COL-03	10	branch	0	BAU	âncora documental selecionada	não determinado
+C10-COL-04	10	branch	0	BAU	âncora documental selecionada	não determinado
+C10-COL-05	10	branch	0	BAU	âncora documental selecionada	não determinado
