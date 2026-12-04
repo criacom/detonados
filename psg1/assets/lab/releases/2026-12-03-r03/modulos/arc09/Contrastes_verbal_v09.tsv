@@ -1,0 +1,10 @@
+﻿ids	caso	produto_documental	teste_proposto	estatuto	controle_por_regras
+C01-020;C01-029	Portão	Informação do guarda sobre passe; acesso negado / depois acesso	Separar texto de condição de posse; comparar tentativa com/sem passe e com/sem mensagem	contraste candidato; sem novo teste	não avaliado
+C01-024;C01-025	Scion	Recusa e oferta posterior	Contar interações elegíveis; não inferir regra de insistência	contraste candidato; sem novo teste	não avaliado
+C08-017;C08-019;C08-020	Gasman	Oferta anterior; entrega Roginine; oferta posterior	Separar texto, entrega e preço interno; testar compra e oferta com/sem entrega	contraste candidato; sem novo teste	não avaliado
+C08-005;C08-007	FlowMover	Consult orienta; reparo descrito após inspeção	Comparar estados equivalentes com/sem Consult; não presumir necessidade	contraste candidato; sem novo teste	não avaliado
+C09-004	Tajim Key	Quatro marcos históricos; chave no último marco	Registrar cada acionamento, texto e inventário; comparar sem Consult após condições equivalentes	contraste candidato; sem novo teste	não avaliado
+C10-037;C10-038	Aukbar	Advertência sobre confiabilidade; orientações de moradores	Transcrever cada fala e testar correspondência com contingência; não atribuir mentira por grupo	contraste candidato; sem novo teste	não avaliado
+C12-023;C12-024;C12-041	Damoah/Cero	Perguntas, Crystal, diálogos e sidequest	Separar produtos e sondar requisitos de revisitação; não inferir flag de Consult	contraste candidato; sem novo teste	não avaliado
+C05-015;C05-016;C05-017	Luveno	Recusas e proposta na interação posterior	Não confundir sequência de estados com FR3 ou regra demonstrada	contraste candidato; sem novo teste	não avaliado
+C01-030;C01-052	Passport	Escolha de respostas e elegibilidade / possível recusa	Testar alternativas; selecionar texto não demonstra operante verbal	contraste candidato; sem novo teste	não avaliado

@@ -1,0 +1,24 @@
+﻿source	target	type	justification	evidence	status	origem_verbal_canonica	ambos_ref	estatuto_CV
+C01-035	C02-001	orientação	Informação de Myau direciona retorno a Palma	D cap.02; P2 §Paseo, retorno	proposta documental	1	1	relação editorial de orientação; controle não testado
+C01-010	C01-011	orientação	Recado a Joe	Timeline_C01; PS Cave parte 2	proposta documental	1	1	relação editorial de orientação; controle não testado
+C01-047	C01-018	orientação	Consult indica Parolit	Timeline_C01; PS Cave parte 2	proposta documental	1	0	relação editorial de orientação; controle não testado
+C01-021	C01-024	orientação	Pista sobre comerciante	Timeline_C01; PS Cave parte 2	proposta documental	1	1	relação editorial de orientação; controle não testado
+C03-009	C03-011	orientação	Hashim indica Mary	PS Cave parte 2; Atlas v109; Diário cap.03	proposta documental	1	1	relação editorial de orientação; controle não testado
+C04-023	C04-009	orientação	Minimapa pode auxiliar passagem	Atlas v109; guia 148–170; Diário cap.04	proposta documental	0	0	relação editorial de orientação; controle não testado
+C05-005	C05-008	orientação	Pista indica prisão; não implica flag obrigatória	Atlas v109; Diário v108 C05; guias C05	proposta documental	1	1	relação editorial de orientação; controle não testado
+C05-024	C05-011	orientação	Atlas pode auxiliar coleta	Atlas v109; Diário v108 C05; guias C05	proposta documental	0	0	relação editorial de orientação; controle não testado
+C04-018	C05-001	orientação	Lutz indica Gothic no recrutamento	Atlas v109; Diário v108 C05; guias C05	proposta documental	1	1	relação editorial de orientação; controle não testado
+C06-001	C06-003	orientação	Pedido identifica Naz	C06 localizadores E/I/A	proposta documental	1	1	relação editorial de orientação; controle não testado
+C06-010	C06-014	orientação	Busca de Hapsby	C06 localizadores E/I/A	proposta documental	1	1	relação editorial de orientação; controle não testado
+C06-015	C06-016	orientação	Indicação de Garling	C06 localizadores E/I/A	proposta documental	1	1	relação editorial de orientação; controle não testado
+C06-028	C06-029	orientação	Entrada secreta	C06 localizadores E/I/A	proposta documental	1	1	relação editorial de orientação; controle não testado
+C07-004	C07-006	orientação	Visita a Pascal	C07 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C07-026	C07-028	orientação	Indicação de Vivian	C07 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C07-040	C07-042	orientação	Pista da árvore	C07 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C08-004	C08-007	orientação	Localização da sucata	C08 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C08-035	C08-037	orientação candidata	Informação acumulada; requisito não testado	C08 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C09-035	C09-038	orientação	Localização do interlocutor	C09 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C09-039	C09-040	orientação	Árvore seca	C09 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C10-098	C10-111	orientação alternativa	Caminho com alçapões	C10 localizadores	proposta documental	1	0	relação editorial de orientação; controle não testado
+C12-002	C12-023	orientação	Damoah	C12 localizadores	proposta documental	1	1	relação editorial de orientação; controle não testado
+C13-025	C13-011	orientação	Passagem pode ser encontrada sem Atlas	C13 localizadores	proposta documental	0	0	relação editorial de orientação; controle não testado

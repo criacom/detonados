@@ -1,0 +1,12 @@
+﻿id	capitulo	camada	ativo	codigos_v25	resposta_historica	produto_historico	fonte	localizador	I_historico	marcador_textual	estatuto
+C01-037	1	opt	1	R I	Consultar compatibilidade e atributos	Informação comparativa de equipamento	P1	Timeline_C01 original; ID C01-037	1	1	histórico v24 fora do recorte canônico
+C02-019	2	opt	1	R I	Usar Atlas se necessário	Informação espacial adicional	D	cap.02	1	1	histórico v24 fora do recorte canônico
+C02-020	2	opt	1	I	Selecionar Trap antes de abrir um baú	Inspeção/desarme quando aplicável	P2; G5	P2 109–112; G5 160–161	1	0	histórico v24 fora do recorte canônico
+C03-036	3	opt	1	R I	Usar Atlas	Minimapa temporário	PS Cave parte 2; Atlas v109; Diário v108 cap.03	Diário v108 cap.03; naula-100-01	1	0	histórico v24 fora do recorte canônico
+C04-023	4	opt	1	R I	Utilizar Atlas	Minimapa temporário	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	Atlas etapa 05; Diário cap.04	1	0	histórico v24 fora do recorte canônico
+C05-024	5	opt	1	R I C	Usar Atlas	Minimapa temporário	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Iudico 305; mecânica P13	1	0	histórico v24 fora do recorte canônico
+C06-014	6	ref	1	B I	Examinar pilha pertinente	Hapsby inacessível na sucata	Atlas v109 (A); Engleth (E); Iudico (I)	I338; E82	1	0	histórico v24 fora do recorte canônico
+C06-047	6	opt	1	R I C	Usar Atlas	Minimapa temporário	Engleth (E); Iudico (I)	I344	1	0	histórico v24 fora do recorte canônico
+C07-001	7	ref	1	I	Selecionar Uzo	Destino selecionado	Atlas v109; Engleth (E); Diário v43 (D)	E part3 138	1	0	histórico v24 fora do recorte canônico
+C12-003	12	ref	1	I	Verificar Open de Lutz	Informação sobre disponibilidade da magia	Engleth	parte 8, 144	1	1	histórico v24 fora do recorte canônico
+C13-025	13	opt	1	I	Usar item Atlas	Revelação da passagem secreta	Engleth; Iudico	Engleth 11:30; Iudico 327	1	0	histórico v24 fora do recorte canônico

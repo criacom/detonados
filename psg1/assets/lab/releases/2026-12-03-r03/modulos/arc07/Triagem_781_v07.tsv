@@ -1,0 +1,782 @@
+id	camada	ativo	codigos_v25	PE_v07_triagem	PE_v07_grupos	PE_v07_operacao	PE_v07_hipotese_limite	PE_v07_teste	PE_v07_funcao_demonstrada
+C01-001	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-002	ref	1	I X	marcador textual; revisar					não avaliada
+C01-003	ref	1	R I G	sem marcador; não equivale a ausência					não avaliada
+C01-004	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-005	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C01-006	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-007	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-009	ref	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-010	ref	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-011	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C01-012	ref	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-014	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-015	ref	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-016	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C01-017	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-018	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-019	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C01-020	ref	1	B I	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C01-021	ref	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-022	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-023	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-024	ref	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C01-025	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C01-026	ref	1	R G C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C01-027	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-028	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-029	ref	1	R X	marcador textual; revisar					não avaliada
+C01-030	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C01-031	ref	1	R G C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C01-032	ref	1	R X	sem marcador; não equivale a ausência					não avaliada
+C01-033	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C01-034	ref	1	R	classificado documentalmente; revisão independente pendente	RECUSA_OFERTA	Oferta alternativa após recusa do preço	Contraexemplo: recusa do jogador produz estímulo novo	Comparar escolhas e ofertas; não tratar recusa como punição	não avaliada
+C01-035	ref	1	R I G C	classificado documentalmente; revisão independente pendente	ENTREGA_ITEM	Entrega ou consumo de item em transação	Retirada em contingência composta; função punitiva não inferida	Verificar inventário antes/depois e produto	não avaliada
+C01-036	ref	0	R I G	marcador textual; revisar					não avaliada
+C01-037	opt	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-038	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C01-039	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C01-040	opt	1	R	sem marcador; não equivale a ausência					não avaliada
+C01-041	opt	1	R	sem marcador; não equivale a ausência					não avaliada
+C01-042	opt	1	V C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C01-043	opt	1	V C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C01-044	opt	1	G	marcador textual; revisar					não avaliada
+C01-045	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C01-046	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C01-047	opt	1	R I	sem marcador; não equivale a ausência					não avaliada
+C01-048	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C01-049	opt	1	R	marcador textual; revisar					não avaliada
+C01-050	branch	0	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C01-051	branch	1	B	classificado documentalmente; revisão independente pendente	RECOLETA	Possível não produção de novo produto em baú já aberto	Esgotamento localizado candidato; extinção não demonstrada	Testar reabertura, reentrada e recarga; identificar história de reforçamento e unidade de resposta	não avaliada
+C01-052	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C02-001	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C02-002	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C02-003	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C02-004	ref	1	R G C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C02-005	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C02-006	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C02-007	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C02-008	ref	1	R G	classificado documentalmente; revisão independente pendente	CONSUMO_INCERTO	Iluminação; consumo do item não confirmado	Não atribuir perda a partir de uso	Comparar inventário antes/depois	não avaliada
+C02-009	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C02-010	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C02-011	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C02-012	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C02-013	ref	1	R I G	marcador textual; revisar					não avaliada
+C02-014	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C02-015	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C02-016	opt	1	G	marcador textual; revisar					não avaliada
+C02-017	opt	1	V C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C02-018	opt	1	R C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C02-019	opt	1	R I	marcador textual; revisar					não avaliada
+C02-020	opt	1	I	marcador textual; revisar					não avaliada
+C02-021	branch	1	R	sem marcador; não equivale a ausência					não avaliada
+C02-022	branch	1	R	sem marcador; não equivale a ausência					não avaliada
+C02-023	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C02-024	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C02-025	branch	0	P	classificado documentalmente; revisão independente pendente	DANO_POSSIVEL	Dano ou explosão previstos, não individualizados	Hipótese de operação aversiva; nenhuma ocorrência confirmada	Testar baú identificado com/sem desarme; registrar evento real	não avaliada
+C02-026	branch	1	V	marcador textual; revisar					não avaliada
+C02-027	branch	1	B	classificado documentalmente; revisão independente pendente	RECOLETA	Possível não produção de novo produto em baú já aberto	Esgotamento localizado candidato; extinção não demonstrada	Testar reabertura, reentrada e recarga; identificar história de reforçamento e unidade de resposta	não avaliada
+C01-053	branch	1	I	sem marcador; não equivale a ausência					não avaliada
+C03-001	ref	1	G X	sem marcador; não equivale a ausência					não avaliada
+C03-002	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-003	ref	1	R I G	sem marcador; não equivale a ausência					não avaliada
+C03-004	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-005	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-006	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C03-007	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-009	ref	1	R I	sem marcador; não equivale a ausência					não avaliada
+C03-010	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-011	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C03-012	ref	1	R G C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C03-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-014	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C03-015	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C03-016	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C03-017	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C03-018	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-019	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C03-020	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-021	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C03-022	ref	1	R G C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C03-023	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-024	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-025	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-026	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-027	ref	1	G X	sem marcador; não equivale a ausência					não avaliada
+C03-028	ref	1	R G C	classificado documentalmente; revisão independente pendente	ENTREGA_ITEM	Entrega ou consumo de item em transação	Retirada em contingência composta; função punitiva não inferida	Verificar inventário antes/depois e produto	não avaliada
+C03-029	ref	1	R G I	sem marcador; não equivale a ausência					não avaliada
+C03-030	ref	1	X	classificado documentalmente; revisão independente pendente	DERROTA_NARRATIVA	Evento narrativo de derrota; narrativa continua	Não equivale a Game Over nem demonstra consequência contingente a comandos específicos	Testar alternativas de desempenho; verificar se desfecho é invariável	não avaliada
+C03-031	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C03-032	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C03-033	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C03-034	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C03-035	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C03-036	opt	1	R I	sem marcador; não equivale a ausência					não avaliada
+C03-037	opt	0		sem marcador; não equivale a ausência					não avaliada
+C03-038	opt	0		sem marcador; não equivale a ausência					não avaliada
+C03-039	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C03-040	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C04-001	ref	1	R G C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C04-002	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-003	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-004	ref	0		sem marcador; não equivale a ausência					não avaliada
+C04-005	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C04-006	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C04-007	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C04-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-009	ref	1	G X	sem marcador; não equivale a ausência					não avaliada
+C04-010	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C04-011	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C04-012	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-013	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C04-014	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C04-015	ref	1	R	marcador textual; revisar					não avaliada
+C04-016	ref	1	R	marcador textual; revisar					não avaliada
+C04-017	ref	1	R	marcador textual; revisar					não avaliada
+C04-018	ref	1	R G I	sem marcador; não equivale a ausência					não avaliada
+C04-019	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-020	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-021	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C04-022	opt	0		sem marcador; não equivale a ausência					não avaliada
+C04-023	opt	1	R I	sem marcador; não equivale a ausência					não avaliada
+C04-024	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C04-025	opt	0		sem marcador; não equivale a ausência					não avaliada
+C04-026	opt	0		sem marcador; não equivale a ausência					não avaliada
+C04-027	branch	1	V C X	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C04-028	branch	1	X	classificado documentalmente; revisão independente pendente	EXPOSICAO_QUEDA	Exposição a alçapão ou possível transição adicional	Não atribuir dano nem punição sem evento definido	Verificar destino, perda de HP, requisitos e alternativas	não avaliada
+C04-029	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C04-030	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C04-031	branch	0		sem marcador; não equivale a ausência					não avaliada
+C05-001	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-002	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-003	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-004	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-005	ref	1	R I C	classificado documentalmente; revisão independente pendente	ENTREGA_ITEM	Entrega ou consumo de item em transação	Retirada em contingência composta; função punitiva não inferida	Verificar inventário antes/depois e produto	não avaliada
+C05-006	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C05-007	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C05-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-009	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-010	ref	1	G V	sem marcador; não equivale a ausência					não avaliada
+C05-011	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C05-012	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C05-013	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C05-014	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C05-015	ref	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C05-016	ref	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C05-017	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C05-018	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C05-019	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-020	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C05-021	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C05-022	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C05-023	opt	1	V	marcador textual; revisar					não avaliada
+C05-024	opt	1	R I C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C05-025	opt	0		sem marcador; não equivale a ausência					não avaliada
+C05-026	opt	1	I	sem marcador; não equivale a ausência					não avaliada
+C05-027	opt	0		sem marcador; não equivale a ausência					não avaliada
+C05-028	branch	1	R G	marcador textual; revisar					não avaliada
+C05-029	branch	1	V C X	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C05-030	branch	1	V C X	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C05-031	branch	0		sem marcador; não equivale a ausência					não avaliada
+C05-032	branch	0		sem marcador; não equivale a ausência					não avaliada
+C05-033	branch	0	B	classificado documentalmente; revisão independente pendente	OMISSAO_ESCOLHA	Produto não obtido após omissão ou seleção alternativa	Não é suspensão da consequência para a mesma resposta	Comparar escolhas e produtos mantendo requisitos equivalentes	não avaliada
+C06-001	ref	1	I G	sem marcador; não equivale a ausência					não avaliada
+C06-002	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-003	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C06-004	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-005	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C06-006	ref	1	C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C06-007	ref	1	B I	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C06-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-009	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C06-010	ref	1	R I G	sem marcador; não equivale a ausência					não avaliada
+C06-011	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-012	ref	1	P	classificado documentalmente; revisão independente pendente	DANO_HP	Redução de HP concomitante à travessia	Punição negativa candidata se HP/estímulos associados têm função reforçadora; positiva se apresentação aversiva identificada	Comparar travessia protegida/desprotegida; controlar acesso e custo; medir alocação	não avaliada
+C06-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-014	ref	1	B I	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C06-015	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C06-016	ref	1	R I G	sem marcador; não equivale a ausência					não avaliada
+C06-017	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-018	ref	1	R	classificado documentalmente; revisão independente pendente	CONSUMO_INCERTO	Iluminação; consumo do item não confirmado	Não atribuir perda a partir de uso	Comparar inventário antes/depois	não avaliada
+C06-019	ref	1	R I G	sem marcador; não equivale a ausência					não avaliada
+C06-020	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-021	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-022	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-023	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-024	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C06-025	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-026	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-027	ref	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C06-028	ref	1	I G	sem marcador; não equivale a ausência					não avaliada
+C06-029	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-030	ref	1	V	marcador textual; revisar					não avaliada
+C06-031	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-032	ref	1	V	marcador textual; revisar					não avaliada
+C06-033	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-034	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C06-035	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C06-036	ref	1	G X	classificado documentalmente; revisão independente pendente	INDISP_ALIADO	Início de combate e indisponibilidade de Myau	Restrição de repertório virtual; dependência e função não demonstradas	Verificar estado anterior, condição de disparo e opções disponíveis	não avaliada
+C06-037	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C06-038	ref	1	X C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C06-039	ref	1	R C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C06-040	ref	1	X C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C06-041	ref	1	R C G	classificado documentalmente; revisão independente pendente	ENTREGA_ITEM	Entrega ou consumo de item em transação	Retirada em contingência composta; função punitiva não inferida	Verificar inventário antes/depois e produto	não avaliada
+C06-042	ref	1	X C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C06-043	ref	1	R G I	sem marcador; não equivale a ausência					não avaliada
+C06-044	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C06-045	ref	1	G X	sem marcador; não equivale a ausência					não avaliada
+C06-046	opt	1	R C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C06-047	opt	1	R I C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C06-048	opt	1	V C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C06-049	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C06-050	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C06-051	branch	1	X C V	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C06-052	branch	1	X	marcador textual; revisar					não avaliada
+C06-053	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C06-054	branch	0	P	classificado documentalmente; revisão independente pendente	DANO_POSSIVEL	Dano ou explosão previstos, não individualizados	Hipótese de operação aversiva; nenhuma ocorrência confirmada	Testar baú identificado com/sem desarme; registrar evento real	não avaliada
+C07-001	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-002	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C07-003	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-004	ref	1	I R	sem marcador; não equivale a ausência					não avaliada
+C07-005	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-006	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-007	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-009	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-010	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-011	ref	1	V	sem marcador; não equivale a ausência					não avaliada
+C07-012	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-013	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-014	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-015	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-016	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-017	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-018	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-019	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-020	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-021	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-022	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-023	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-024	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-025	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-026	ref	1	I R	sem marcador; não equivale a ausência					não avaliada
+C07-027	ref	1	X C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C07-028	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-029	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-030	ref	1	I G	marcador textual; revisar					não avaliada
+C07-031	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-032	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-033	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-034	ref	0	G X	sem marcador; não equivale a ausência					não avaliada
+C07-035	ref	1	R G X	sem marcador; não equivale a ausência					não avaliada
+C07-036	ref	1	V C X	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C07-037	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-038	ref	1	I R	sem marcador; não equivale a ausência					não avaliada
+C07-039	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C07-040	ref	1	I R	sem marcador; não equivale a ausência					não avaliada
+C07-041	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-042	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C07-043	ref	1	X C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C07-044	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C07-045	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-046	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-047	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-048	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-049	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-050	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-051	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-052	ref	1	V	sem marcador; não equivale a ausência					não avaliada
+C07-053	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-054	ref	1	V C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C07-055	ref	1	X	marcador textual; revisar					não avaliada
+C07-056	ref	1	V	sem marcador; não equivale a ausência					não avaliada
+C07-057	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-058	ref	1	V C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C07-059	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-060	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-061	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-062	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-063	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-064	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-065	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-066	ref	1	V	sem marcador; não equivale a ausência					não avaliada
+C07-067	ref	1	R	classificado documentalmente; revisão independente pendente	BAU_ARMADO	Produto monetário com menção a armadilha	Menção ao risco não demonstra acionamento nem perda; identidade incerta em três casos	Identificar baú e comparar abertura com/sem desarme	não avaliada
+C07-068	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-069	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-070	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C07-071	ref	0	G X	sem marcador; não equivale a ausência					não avaliada
+C07-072	ref	1	R G X	sem marcador; não equivale a ausência					não avaliada
+C07-073	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C07-074	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C07-075	opt	1	R C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C07-076	opt	1	G V	sem marcador; não equivale a ausência					não avaliada
+C07-077	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C07-078	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C07-079	opt	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-080	opt	1	I	sem marcador; não equivale a ausência					não avaliada
+C07-081	branch	1	G	sem marcador; não equivale a ausência					não avaliada
+C07-082	branch	1	B	classificado documentalmente; revisão independente pendente	OMISSAO_ESCOLHA	Produto não obtido após omissão ou seleção alternativa	Não é suspensão da consequência para a mesma resposta	Comparar escolhas e produtos mantendo requisitos equivalentes	não avaliada
+C07-083	branch	0	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C07-084	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-085	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-086	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-087	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-088	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-089	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C07-090	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-001	ref	1	X C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C08-002	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-003	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-004	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-005	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-006	ref	1	X C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C08-007	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C08-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-009	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C08-010	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-011	ref	1	R C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C08-012	ref	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C08-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-014	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C08-015	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C08-016	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-017	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-018	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-019	ref	1	C	classificado documentalmente; revisão independente pendente	ENTREGA_ITEM	Entrega ou consumo de item em transação	Retirada em contingência composta; função punitiva não inferida	Verificar inventário antes/depois e produto	não avaliada
+C08-020	ref	1	I G	sem marcador; não equivale a ausência					não avaliada
+C08-021	ref	1	R C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C08-022	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C08-023	ref	1	X C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C08-024	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-025	ref	1	X C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C08-026	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-027	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C08-028	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-029	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-030	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-031	ref	1	R I C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C08-032	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-033	ref	1	R I C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C08-034	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-035	ref	1	R I C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C08-036	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-037	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C08-038	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C08-039	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C08-040	branch	1	I	sem marcador; não equivale a ausência					não avaliada
+C08-041	branch	1	G	sem marcador; não equivale a ausência					não avaliada
+C08-042	opt	1	R C	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C09-001	ref	0	I	sem marcador; não equivale a ausência					não avaliada
+C09-002	ref	0	I	sem marcador; não equivale a ausência					não avaliada
+C09-003	ref	0	I	sem marcador; não equivale a ausência					não avaliada
+C09-004	ref	1	R I G	sem marcador; não equivale a ausência					não avaliada
+C09-005	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-006	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C09-007	ref	1	R G	classificado documentalmente; revisão independente pendente	CONSUMO_INCERTO	Iluminação; consumo do item não confirmado	Não atribuir perda a partir de uso	Comparar inventário antes/depois	não avaliada
+C09-008	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-009	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-010	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-011	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-012	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-013	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-014	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-015	ref	1	V	marcador textual; revisar					não avaliada
+C09-016	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-017	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-018	ref	1	V	marcador textual; revisar					não avaliada
+C09-019	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-020	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-021	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-022	ref	1	V	marcador textual; revisar					não avaliada
+C09-023	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-024	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-025	ref	1	V	marcador textual; revisar					não avaliada
+C09-026	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-027	ref	1	V	marcador textual; revisar					não avaliada
+C09-028	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-029	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C09-030	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-031	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-032	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-033	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C09-034	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C09-035	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C09-036	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C09-037	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-038	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C09-039	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C09-040	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C09-041	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-042	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C09-043	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-044	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-045	ref	1	R	classificado documentalmente; revisão independente pendente	BAU_ARMADO	Produto monetário com menção a armadilha	Menção ao risco não demonstra acionamento nem perda; identidade incerta em três casos	Identificar baú e comparar abertura com/sem desarme	não avaliada
+C09-046	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-047	ref	1	R	classificado documentalmente; revisão independente pendente	BAU_ARMADO	Produto monetário com menção a armadilha	Menção ao risco não demonstra acionamento nem perda; identidade incerta em três casos	Identificar baú e comparar abertura com/sem desarme	não avaliada
+C09-048	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-049	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-050	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-051	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-052	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-053	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-054	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-055	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-056	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-057	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-058	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-059	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-060	ref	1	R	classificado documentalmente; revisão independente pendente	BAU_ARMADO	Produto monetário com menção a armadilha	Menção ao risco não demonstra acionamento nem perda; identidade incerta em três casos	Identificar baú e comparar abertura com/sem desarme	não avaliada
+C09-061	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-062	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-063	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-064	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-065	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-066	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C09-067	ref	1	R G X	sem marcador; não equivale a ausência					não avaliada
+C09-068	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C09-069	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C09-070	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-071	ref	1	V C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C09-072	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C09-073	ref	0	R	sem marcador; não equivale a ausência					não avaliada
+C09-074	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-075	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-076	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-077	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-078	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-079	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-080	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-081	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-082	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-083	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-084	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-085	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-086	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-087	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-088	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-089	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-090	ref	1	V	marcador textual; revisar					não avaliada
+C09-091	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-092	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-093	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-094	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-095	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-096	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-097	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-098	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-099	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-100	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-101	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-102	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-103	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-104	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-105	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-106	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-107	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-108	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-109	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-110	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-111	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C09-112	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C09-113	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C09-114	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C09-115	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C09-116	branch	1	P X	classificado documentalmente; revisão independente pendente	DERROTA_DUELO	Retorno para recuperação; nova expedição	Interrupção e perda de acesso imediata; resposta de combate antecedente não individualizada	Registrar comandos, atributos, perda efetiva e retomada; não usar derrota como resposta	não avaliada
+C09-117	opt	1	R	sem marcador; não equivale a ausência					não avaliada
+C09-118	branch	1	V	classificado documentalmente; revisão independente pendente	REMOCAO_ESTADO	Remoção de petrificação após Cure	Recuperação; não prova origem da petrificação nem punição	Verificar alvo, recurso e estado antes/depois	não avaliada
+C09-119	opt	1	R C G	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C10-001	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-002	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-003	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-004	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-005	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-006	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-007	ref	1	R C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C10-008	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-009	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-010	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-011	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-012	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-014	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-015	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-016	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-017	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-018	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-019	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-020	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-021	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-022	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-023	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-024	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-025	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-026	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-027	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-028	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-029	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-030	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-031	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-032	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-033	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-034	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-035	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-036	ref	1	R C G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C10-037	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C10-038	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C10-039	ref	1	G I	sem marcador; não equivale a ausência					não avaliada
+C10-040	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-041	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C10-042	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-043	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-044	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-045	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-046	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-047	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-048	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-049	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-050	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-051	ref	0	X	marcador textual; revisar					não avaliada
+C10-052	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-053	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C10-054	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-055	ref	1	X V C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C10-056	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-057	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C10-058	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-059	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-060	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-061	ref	1	R G X	sem marcador; não equivale a ausência					não avaliada
+C10-062	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C10-063	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C10-064	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-065	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-066	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-067	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-068	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-069	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-070	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C10-071	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-072	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-073	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-074	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-075	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-076	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-077	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-078	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-079	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-080	ref	1	V	marcador textual; revisar					não avaliada
+C10-081	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-082	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C10-083	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-084	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-085	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-086	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-087	ref	1	V	marcador textual; revisar					não avaliada
+C10-088	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-089	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-090	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-091	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-092	ref	1	R C G	classificado documentalmente; revisão independente pendente	ENTREGA_ITEM	Entrega ou consumo de item em transação	Retirada em contingência composta; função punitiva não inferida	Verificar inventário antes/depois e produto	não avaliada
+C10-093	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C10-094	ref	1	G I	sem marcador; não equivale a ausência					não avaliada
+C10-095	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C10-096	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-097	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C10-098	ref	1	I	marcador textual; revisar					não avaliada
+C10-099	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-100	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-101	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-102	ref	1	X V	sem marcador; não equivale a ausência					não avaliada
+C10-103	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-104	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C10-105	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C10-106	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C10-107	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C10-108	opt	1	R	sem marcador; não equivale a ausência					não avaliada
+C10-109	opt	1	R C G	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C10-110	opt	1	V C	classificado documentalmente; revisão independente pendente	CONSUMO_CRISTAL	Consumo de cristal ao usar habilidade	Custo de utilização; função punitiva não inferida	Verificar inventário e consequência de combate	não avaliada
+C10-111	branch	1	X B	classificado documentalmente; revisão independente pendente	EXPOSICAO_QUEDA	Exposição a alçapão ou possível transição adicional	Não atribuir dano nem punição sem evento definido	Verificar destino, perda de HP, requisitos e alternativas	não avaliada
+C10-112	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C11-001	opt	0	R C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C11-002	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C11-003	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C11-004	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C11-005	opt	0		sem marcador; não equivale a ausência					não avaliada
+C12-001	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-002	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C12-003	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C12-004	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-005	ref	1	G C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C12-006	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-007	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-008	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C12-009	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-010	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-011	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-012	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-014	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-015	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-016	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-017	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-018	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-019	ref	1	V	marcador textual; revisar					não avaliada
+C12-020	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-021	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-022	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-023	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C12-024	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C12-025	ref	0		sem marcador; não equivale a ausência					não avaliada
+C12-026	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-027	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-028	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-029	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-030	ref	1	V	marcador textual; revisar					não avaliada
+C12-031	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-032	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-033	ref	1	V C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C12-034	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-035	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-036	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-037	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-038	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-039	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-040	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-041	opt	1	R I	sem marcador; não equivale a ausência					não avaliada
+C12-042	opt	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-043	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-044	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-045	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-046	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-047	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-048	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-049	ref	1	V	marcador textual; revisar					não avaliada
+C12-050	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-051	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-052	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-053	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-054	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-055	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-056	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-057	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-058	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-059	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-060	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-061	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C12-062	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-063	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-064	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-065	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-066	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-067	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-068	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-069	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-070	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-071	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-072	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-073	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-074	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-075	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-076	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-077	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-078	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-079	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-080	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-081	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-082	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-083	ref	1	V C	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C12-084	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-085	ref	1	G	sem marcador; não equivale a ausência					não avaliada
+C12-086	ref	1	C X G	classificado documentalmente; revisão independente pendente	CONSUMO_AUTOMATICO	Consumo de fruto em evento narrativo automático	Não imputar perda a resposta isolada	Identificar condição de disparo e separação de eventos	não avaliada
+C12-087	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C12-088	ref	1	R G X	sem marcador; não equivale a ausência					não avaliada
+C12-089	ref	1	R G	marcador textual; revisar					não avaliada
+C12-090	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-091	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-092	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-093	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-094	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-095	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-096	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-097	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-098	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-099	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-100	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C12-101	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-102	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-103	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-104	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-105	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-106	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-107	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-108	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-109	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-110	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-111	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-112	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-113	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-114	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-115	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-116	ref	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-117	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-118	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C12-119	ref	0	X	sem marcador; não equivale a ausência					não avaliada
+C12-120	ref	1	R G X	marcador textual; revisar					não avaliada
+C12-121	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-122	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C12-123	branch	1	I G	marcador textual; revisar					não avaliada
+C12-124	branch	1	B X	classificado documentalmente; revisão independente pendente	PRISAO	Prisão e interrupção da travessia após recusar	Consequência contingente candidata da recusa; restrição de acesso, possível adição de estímulos	Comparar aceitar/recusar; registrar condições posteriores e escolhas em novas oportunidades	não avaliada
+C12-125	branch	1	X V	classificado documentalmente; revisão independente pendente	RETOMADA	Retorno à região ou nova oferta	Reinstalação de condições de ação; não prova recuperação de responder extinto	Registrar contingência anterior, sequência de respostas e novo acesso	não avaliada
+C12-126	opt	1	I C	classificado documentalmente; revisão independente pendente	CONSUMO_MP	Consumo de MP associado a ação	Redução de recurso concomitante a produto; não implica punição	Medir MP antes/depois e produto; testar alocação	não avaliada
+C12-127	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C12-128	branch	1	V X	classificado documentalmente; revisão independente pendente	PREVENCAO_DANO	Travessia protegida	Contraste candidato de exposição a dano	Comparar HP e deslocamento com/sem veículo	não avaliada
+C12-129	opt	1	G V	classificado documentalmente; revisão independente pendente	ALTERNATIVA_SEM_CONSUMO	Abertura sem custo de MP associado a Open	Diferença no requisito, não prova punição da alternativa	Comparar requisito, produto e escolhas	não avaliada
+C12-130	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-131	branch	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-132	branch	1	B	classificado documentalmente; revisão independente pendente	NAO_DISP	Consequência-alvo não disponibilizada; especificar qual	Contraste de disponibilidade; não basta para extinção ou punição	Comparar mesma resposta com/sem requisito; distinguir tentativa de impedimento físico	não avaliada
+C12-133	branch	1	G X	sem marcador; não equivale a ausência					não avaliada
+C12-134	opt	1	X	sem marcador; não equivale a ausência					não avaliada
+C12-135	opt	1	V	marcador textual; revisar					não avaliada
+C12-136	opt	1	X G	sem marcador; não equivale a ausência					não avaliada
+C12-137	opt	1	R	sem marcador; não equivale a ausência					não avaliada
+C12-138	branch	1	X V	sem marcador; não equivale a ausência					não avaliada
+C12-139	branch	1	X G	sem marcador; não equivale a ausência					não avaliada
+C13-001	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-002	ref	1	V	sem marcador; não equivale a ausência					não avaliada
+C13-003	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-004	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-005	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-006	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C13-007	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-008	ref	1	X G	classificado documentalmente; revisão independente pendente	QUEDA_ACESSO	Queda produz acesso a andar inferior	Contraexemplo: transição instrumental; não é necessariamente aversiva	Comparar queda com bloqueio por Trap; registrar acesso	não avaliada
+C13-009	ref	1	X G	classificado documentalmente; revisão independente pendente	QUEDA_ACESSO	Queda produz acesso a andar inferior	Contraexemplo: transição instrumental; não é necessariamente aversiva	Comparar queda com bloqueio por Trap; registrar acesso	não avaliada
+C13-010	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-011	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C13-012	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-013	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-014	ref	1	R G	marcador textual; revisar					não avaliada
+C13-015	ref	1	X	sem marcador; não equivale a ausência					não avaliada
+C13-016	ref	1	I	sem marcador; não equivale a ausência					não avaliada
+C13-017	ref	1	X G	sem marcador; não equivale a ausência					não avaliada
+C13-018	ref	1	R G	sem marcador; não equivale a ausência					não avaliada
+C13-019	opt	1	C R	classificado documentalmente; revisão independente pendente	CUSTO_NAO_INDIVIDUALIZADO	Código C sem operação de débito suficientemente individualizada no texto histórico	Custo candidato; não imputar quantidade ou perda	Conferir fonte, recurso, quantidade e dependência	não avaliada
+C13-020	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C13-021	opt	1	G	sem marcador; não equivale a ausência					não avaliada
+C13-022	opt	1	C R G	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C13-023	opt	1	R	sem marcador; não equivale a ausência					não avaliada
+C13-024	opt	1	C R	classificado documentalmente; revisão independente pendente	TROCA_MONETARIA	Compra, pagamento ou serviço com débito descrito	Custo de troca; não implica punição negativa	Verificar saldo antes/depois, produto e preço; testar escolha	não avaliada
+C13-025	opt	1	I	sem marcador; não equivale a ausência					não avaliada
+C13-026	branch	1	B E	classificado documentalmente; revisão independente pendente	SUSP_CONTEXTUAL	Consequência disponível em outros contextos não produzida neste	Suspensão contextual candidata; discriminação ou generalização; não demonstrada extinção	Individualizar comando e condição; comparar locais equivalentes; verificar histórico individual	não avaliada
+C13-027	branch	1	B C	classificado documentalmente; revisão independente pendente	PREVENCAO_INCOMPAT;CUSTO_NAO_INDIVIDUALIZADO	Queda necessária temporariamente prevenida | Código C sem operação de débito suficientemente individualizada no texto histórico	Proteção programada com efeito instrumental incompatível; não é punição ou extinção automaticamente | Custo candidato; não imputar quantidade ou perda	Comparar Trap ativo/inativo; separar resposta de lançar magia da de atravessar | Conferir fonte, recurso, quantidade e dependência	não avaliada
+C13-028	branch	1	G	classificado documentalmente; revisão independente pendente	FIM_EFEITO	Término temporal do efeito e retorno da possibilidade de queda	Evento temporal; não é extinção operante	Verificar duração, influência de deslocamentos e efeito de novo uso	não avaliada
+C13-029	branch	1	G	classificado documentalmente; revisão independente pendente	OMISSAO_ESCOLHA	Produto não obtido após omissão ou seleção alternativa	Não é suspensão da consequência para a mesma resposta	Comparar escolhas e produtos mantendo requisitos equivalentes	não avaliada
+C13-030	branch	1	G I	classificado documentalmente; revisão independente pendente	RETOMADA	Retorno à região ou nova oferta	Reinstalação de condições de ação; não prova recuperação de responder extinto	Registrar contingência anterior, sequência de respostas e novo acesso	não avaliada
+C13-031	branch	1	B E	classificado documentalmente; revisão independente pendente	SUSP_CONTEXTUAL	Consequência disponível em outros contextos não produzida neste	Suspensão contextual candidata; discriminação ou generalização; não demonstrada extinção	Individualizar comando e condição; comparar locais equivalentes; verificar histórico individual	não avaliada
+C10-COL-01	branch	0	R	sem marcador; não equivale a ausência					não avaliada
+C10-COL-02	branch	0	R	sem marcador; não equivale a ausência					não avaliada
+C10-COL-03	branch	0	R	sem marcador; não equivale a ausência					não avaliada
+C10-COL-04	branch	0	R	sem marcador; não equivale a ausência					não avaliada
+C10-COL-05	branch	0	R	sem marcador; não equivale a ausência					não avaliada

@@ -1,0 +1,2 @@
+# BGRE ARC v0.9
+Executar `python construir_v09.py` na pasta (pandas, matplotlib, numpy). Inputs congelados; base ARC v0.8 preservada no ZIP interno. O script não realiza nova coleta nem altera versões anteriores. Protocolo_verbal_v09.md descreve as regras; Resumo_v09.json registra as contagens. Os rótulos verbais são herdados e ainda requerem adjudicação. Figuras são ordinal e composição, não comportamento observado.

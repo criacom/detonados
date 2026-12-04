@@ -1,0 +1,81 @@
+{
+  "registros": 781,
+  "ref": 615,
+  "ancoras_distintas": 237,
+  "vinculos": 238,
+  "triagem": {
+    "sem marcador; não implica ausência": 489,
+    "âncora documental selecionada": 237,
+    "marcador textual; revisão pendente": 55
+  },
+  "grupos": {
+    "BAU": {
+      "ref": 170,
+      "opt": 0,
+      "branch": 0,
+      "inativo": 7
+    },
+    "CONSTRUCAO": {
+      "ref": 5,
+      "opt": 0,
+      "branch": 0,
+      "inativo": 0
+    },
+    "CONTRASTE_COMBATE": {
+      "ref": 3,
+      "opt": 0,
+      "branch": 1,
+      "inativo": 0
+    },
+    "EXPOSICAO": {
+      "ref": 6,
+      "opt": 0,
+      "branch": 2,
+      "inativo": 2
+    },
+    "GRIND": {
+      "ref": 0,
+      "opt": 3,
+      "branch": 1,
+      "inativo": 3
+    },
+    "INICIO_COMBATE": {
+      "ref": 3,
+      "opt": 0,
+      "branch": 0,
+      "inativo": 5
+    },
+    "RECOLETA": {
+      "ref": 0,
+      "opt": 0,
+      "branch": 2,
+      "inativo": 0
+    },
+    "REPETICAO_NPC": {
+      "ref": 5,
+      "opt": 0,
+      "branch": 1,
+      "inativo": 0
+    },
+    "RETOMADA": {
+      "ref": 0,
+      "opt": 0,
+      "branch": 3,
+      "inativo": 0
+    },
+    "TEMPO_TRAP": {
+      "ref": 0,
+      "opt": 0,
+      "branch": 1,
+      "inativo": 0
+    },
+    "TERMINAL_COMBATE": {
+      "ref": 14,
+      "opt": 0,
+      "branch": 1,
+      "inativo": 0
+    }
+  },
+  "esquemas_demonstrados": null,
+  "parametros_observados": null
+}

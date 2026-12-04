@@ -1,0 +1,63 @@
+{
+  "registros": 781,
+  "campos_anteriores": 89,
+  "campos_novos": 12,
+  "arestas_total": 831,
+  "nao_sequenciais": 217,
+  "pares_distintos": 216,
+  "classes": {
+    "F": 67,
+    "N": 65,
+    "FORA": 46,
+    "U": 37,
+    "AUTO": 2
+  },
+  "ambos_ref": {
+    "N": 55,
+    "F": 48,
+    "U": 21,
+    "FORA": 11,
+    "AUTO": 2
+  },
+  "intercapitulo": {
+    "N": 10,
+    "U": 7,
+    "F": 6,
+    "AUTO": 2
+  },
+  "distancias": {
+    "N": {
+      "mediana": 3.0,
+      "max": 322
+    },
+    "F": {
+      "mediana": 2.5,
+      "max": 102
+    },
+    "U": {
+      "mediana": 2.0,
+      "max": 267
+    },
+    "AUTO": {
+      "mediana": 103.5,
+      "max": 122
+    },
+    "FORA": {
+      "mediana": 1.0,
+      "max": 6
+    }
+  },
+  "segmentos": 10,
+  "elos": 28,
+  "elos_classes": {
+    "N": 19,
+    "U": 6,
+    "F": 3
+  },
+  "segmentos_so_N": 5,
+  "segmentos_todos_ref": 9,
+  "janelas": 11,
+  "janelas_fora_ref": 1,
+  "exemplares": 7,
+  "funcoes_testadas": 0
+}
