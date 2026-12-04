@@ -1,0 +1,16 @@
+rel_id	produto_isolado	alvo_e_limite	decisao
+P14-015	Laconian Pot	Troca em Paseo; posse não demonstra função nem unicidade da origem	N local candidata
+P14-016	Recado de Faith	Interação com Joe; efeito do texto sobre responder não medido	F candidata
+P14-017	Produto imediato não individualizado	Pista posterior de Joe; flag não testada	U mantida
+P14-018	Pista sobre gato	Consult opcional; ordem não implica requisito	FORA mantida
+P14-019	Indicação de Parolit por Consult	Entrada em Parolit; fora da referência para a origem; não atribuir causalidade	FORA mantida; avaliar F em teste
+P14-020	Recusa e informação do guarda	Retorno a Keith; necessidade do bloqueio não testada	U mantida
+P14-021	Pista sobre comerciante	Interação em Scion; controle verbal não medido	F candidata
+P14-022	Recusa inicial	Repetição do diálogo; sequência de estados, sem contagem de respostas	FORA mantida
+P14-023	Oferta de Roadpass	Compra; oferta necessária à modalidade selecionada, sem teste de outras vias	N local candidata
+P14-024	Roadpass	Travessia de Camineet; contraste de Parolit não é teste do mesmo portão	N local candidata
+P14-025	Elegibilidade/oferta	Pagamento; outras condições incluindo saldo	N local candidata
+P14-026	Passport	Modalidade de viagem; outros requisitos não isolados	N local candidata
+P14-027	Oferta de troca após recusa	Troca pelo pote; necessidade da recusa não verificada	N local candidata
+P14-028	Crédito de mesetas	Compra de Roadpass; saldo fungível, baú não necessário	F candidata
+P14-029	Crédito de mesetas	Compra de Passport; saldo fungível, baú não necessário	F candidata

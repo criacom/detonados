@@ -1,0 +1,102 @@
+﻿id	chapter	layer	active	codes	category	amount_M	criterion	detail	response	outcome	source	locator
+C01-024	1	ref	1	B	compra bloqueada		não somar como gasto	passe inicialmente indisponível	Solicitar acesso ao passe	Comerciante inicialmente nega a venda	P2; I	Timeline_C01 original; ID C01-024
+C01-025	1	ref	1	R G	oferta habilitada		não somar como gasto	passe disponível; sem gasto neste episódio	Insistir no diálogo	Roadpass/Secrets passa a ser ofertado	P2; I	Timeline_C01 original; ID C01-025
+C01-026	1	ref	1	R G C	compra/serviço quantificado	600	route	Roadpass	Confirmar compra do Roadpass	Recebe passe e paga 600 mesetas	P2; I; Q	Timeline_C01 original; ID C01-026
+C01-031	1	ref	1	R G C	compra/serviço quantificado	100	route	Passport	Confirmar pagamento	Passport por 100 mesetas	P2; I	Timeline_C01 original; ID C01-031
+C01-034	1	ref	1	R	oferta		não somar como gasto	animal raro; oferta inicial sem valor recuperado	Recusar preço inicial do animal	Oferta de troca do pote	P2	Timeline_C01 original; ID C01-034
+C01-035	1	ref	1	R I G C	troca não monetária		sem preço imputado	Laconian Pot → recrutamento Myau	Aceitar troca pelo pote	Myau passa a integrar o grupo; pote entregue; diálogo subsequente: Tyrone petrificado; Alsulin disponível; nova meta	D; P2; I	Timeline_C01 original; ID C01-035
+C01-038	1	opt	1	R C	compra/serviço quantificado	320	optional	Leather Clothes	Comprar Leather Clothes	Armadura por 320 mesetas	P1; I	Timeline_C01 original; ID C01-038
+C01-039	1	opt	1	R C	compra/serviço quantificado	150	optional	Leather Shield	Comprar Leather Shield	Escudo por 150 mesetas	P1; I	Timeline_C01 original; ID C01-039
+C01-042	1	opt	1	V C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Heal se HP reduzido	Recupera HP, consome MP	P1	Timeline_C01 original; ID C01-042
+C01-043	1	opt	1	V C	custo não quantificado		não somar; desconhecido não é zero	hospital: valor variável	Solicitar cura quando necessário	Restaura HP/MP mediante pagamento	P1; I	Timeline_C01 original; ID C01-043
+C01-048	1	opt	1	R C	compra/serviço quantificado	430	optional	Iron Sword	Comprar Iron Sword	Arma por 430 mesetas	P2; I	Timeline_C01 original; ID C01-048
+C02-004	2	ref	1	R G C	compra/serviço quantificado	80	route	Searchlight	Comprar Searchlight	Lanterna obtida por 80 mesetas	P2; P1; L	P2 linha 101; P1 loja; L Flash
+C02-008	2	ref	1	R G	uso de item; consumo não verificado		não somar como gasto	Searchlight	Usar Searchlight	Iluminação e remoção da restrição à navegação	P2; G5; A	P2 104–107; G5 158–159; etapa 01
+C02-013	2	ref	1	R I G	uso de item; consumo não verificado		não somar como gasto	Alsulin	Usar Alsulin e concluir diálogo	Tyrone despetrificado e recrutado; pista sobre Hashim e Compass	D; A; P2; G5; Q	cap.02; etapa 03; P2 113–115; G5 162–165
+C02-017	2	opt	1	V C	custo não quantificado		não somar; desconhecido não é zero	hospital: valor variável	Solicitar recuperação	HP/MP restaurados mediante pagamento	P1; D	P1 hospital; D cap.02
+C02-018	2	opt	1	R C	compra/serviço quantificado	150	optional_stock_inferred	Atlas	Adquirir Atlas se necessário	Item de mapeamento	D	cap.02 (usar iluminação/Atlas se necessário)
+C03-012	3	ref	1	R G C	compra/serviço quantificado	80	stock	Searchlight	Comprar Searchlight se sem estoque	Lanterna por 80 mesetas	PS Cave parte 2; Atlas v109; Diário v108 cap.03	141; tabela Scion 45
+C03-015	3	ref	1	R G	uso de item; consumo não verificado		não somar como gasto	Searchlight	Usar Searchlight	Iluminação habilita exploração	PS Cave parte 2; Atlas v109; Diário v108 cap.03	143
+C03-022	3	ref	1	R G C	compra/serviço quantificado	280	route	Shortcake	Comprar Shortcake	Bolo por 280 mesetas	PS Cave parte 2; Atlas v109; Diário v108 cap.03	143–144; naula-100-08
+C03-028	3	ref	1	R G C	entrega/uso de item		consumo conforme ECP; baixa no inventário não auditada	Acesso ao palácio; bolo consumido	Entregar Shortcake ao Robotcop	Acesso ao palácio; bolo consumido	PS Cave parte 2; Atlas v109; Diário v108 cap.03	146; paseo-pass-100-02
+C03-033	3	opt	1	R C	compra/serviço quantificado	1800	optional	Titanium Sword	Comprar Titanium Sword	Arma por 1.800 mesetas	PS Cave parte 2; Atlas v109; Diário v108 cap.03	124; 138
+C03-034	3	opt	1	R C	compra/serviço quantificado	1540	optional	Heat Gun	Comprar Heat Gun	Arma por 1.540 mesetas	PS Cave parte 2; Atlas v109; Diário v108 cap.03	125; 138
+C03-035	3	opt	1	R C	compra/serviço quantificado	150	optional	Atlas	Comprar Atlas	Informação espacial futura por 150 mesetas	PS Cave parte 2; Atlas v109; Diário v108 cap.03	137
+C03-037	3	opt	0		grind não quantificado		não somar como gasto	XP e mesetas; inativo	Grind pré-Naula	XP e mesetas; nível 10 recomendado, não exigido	PS Cave parte 2; Atlas v109; Diário v108 cap.03	141
+C04-001	4	ref	1	R G C	compra/serviço quantificado	80	stock_inferred	Searchlight	Adquirir Searchlight	Iluminação disponível para uso futuro	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 149; Atlas etapa 01
+C04-005	4	ref	1	R G	uso de item; consumo não verificado		não somar como gasto	Searchlight	Utilizar Searchlight	Iluminação; exploração habilitada	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 149; procedimento 104–107
+C04-024	4	opt	1	R C	compra/serviço quantificado	450	optional	White Mantle	Comprar White Mantle para Lutz	Equipamento por 450 mesetas	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 72,170
+C04-025	4	opt	0		grind não quantificado		não somar como gasto	XP e mesetas; inativo	Grind pré-Mahal	XP e mesetas	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 148–149
+C04-027	4	branch	1	V C X	MP		4 MP documentados	custo em MP; quantidade não agregada	Usar Exit em vez de retornar a pé	Saída da dungeon por 4 MP, se disponível	Atlas v109; Diário v108 cap.04; PS Cave parte 2 / Mahal	guia 95,160,169; Atlas etapa 14
+C05-005	5	ref	1	R I C	entrega/uso de item		consumo conforme ECP; baixa no inventário não auditada	Informação sobre prisão de Luveno; consumo de Dimate	Entregar Dimate ao informante	Informação sobre prisão de Luveno; consumo de Dimate	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Diário C05; Iudico linha 296
+C05-022	5	opt	1	R C	compra/serviço quantificado	2200	optional	Light Suit	Comprar Light Suit	Equipamento; 2.200 mesetas	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Engleth 29–49
+C05-023	5	opt	1	V	custo não quantificado		não somar; desconhecido não é zero	recuperação: meio e custo indeterminados	Recuperar HP/MP	Reposição de recursos	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Diário C05; serviços Gothic
+C05-024	5	opt	1	R I C	entrega/uso de item		consumo de Atlas não verificado nesta rodada	Minimapa temporário	Usar Atlas	Minimapa temporário	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Iudico 305; mecânica P13
+C05-029	5	branch	1	V C X	MP		4 MP documentados	custo em MP; quantidade não agregada	Usar Exit	Saída; consumo de 4 MP	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Engleth 54–55; Atlas triada-100-06
+C05-030	5	branch	1	V C X	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Teleport/Fly para Gothic	Chegada à cidade anteriormente visitada; custo MP	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Engleth 55; Iudico 308
+C05-033	5	branch	0	B	alternativa inativa		não somar como gasto	não entrega Dimate	Não entregar Dimate	Pista não obtida; outras vias de informação possíveis	Atlas v109; Diário v108 C05; Engleth PS Cave parte 3; Iudico; Orakio Rob	Iudico 296; contraste Engleth 50
+C06-005	6	ref	1	I	oferta	5000	não somar como gasto	nave; anúncio anterior à transação	Conversar com Luveno	Solicitação de 5000 mesetas	Atlas v109 (A); Engleth (E); Iudico (I)	E56; I330
+C06-006	6	ref	1	C G	compra/serviço quantificado	5000	route	construção da nave	Aceitar pagamento	Financiamento da construção; 5000 mesetas consumidas	Atlas v109 (A); Engleth (E); Iudico (I)	E56; I330
+C06-027	6	ref	1	B	compra bloqueada		não somar como gasto	comércio indisponível	Tentar acessar comércio	Compra indisponível	Atlas v109 (A); Engleth (E); Iudico (I)	E127; I351
+C06-038	6	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Fly	Retorno à área comercial; consumo de MP	Atlas v109 (A); Engleth (E); Iudico (I)	E135; I367
+C06-039	6	ref	1	R C G	compra/serviço quantificado	5800	route	Polymetryl	Comprar Polymetryl	Item adquirido; 5800 mesetas consumidas	Atlas v109 (A); Engleth (E); Iudico (I)	E126-135; I367
+C06-040	6	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Fly	Retorno à vila; consumo de MP	Atlas v109 (A); Engleth (E); Iudico (I)	E136; I372
+C06-041	6	ref	1	R C G	entrega/uso de item		consumo conforme ECP; baixa no inventário não auditada	Uso automático do item; Hapsby recuperado	Examinar pilha com Polymetryl	Uso automático do item; Hapsby recuperado	Atlas v109 (A); Engleth (E); Iudico (I)	E136; I372
+C06-042	6	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Fly	Retorno a Gothic; consumo de MP	Atlas v109 (A); Engleth (E); Iudico (I)	E136; I377
+C06-046	6	opt	1	R C	compra/serviço quantificado	150	optional_inferred	Atlas	Comprar Atlas	Minimapa disponível	Engleth (E); Iudico (I)	E72; I303
+C06-047	6	opt	1	R I C	entrega/uso de item		consumo de Atlas não verificado nesta rodada	Minimapa temporário	Usar Atlas	Minimapa temporário	Engleth (E); Iudico (I)	I344
+C06-048	6	opt	1	V C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Curar grupo com Myau antes de entrar	Reposição de HP; consumo MP	Engleth (E); Iudico (I)	E132
+C06-050	6	opt	1	R C	compra/serviço quantificado	4100	optional	Wild Clothes	Comprar Wild Clothes	Equipamento adquirido; 4100 mesetas	Engleth (E); Iudico (I)	E108; I347
+C06-051	6	branch	1	X C V	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Fly para Bartevo já visitada	Evita travessia terrestre; consumo MP	Engleth (E); Iudico (I)	I334
+C07-027	7	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Teleport para Uzo	Retorno; consumo MP	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 74
+C07-036	7	ref	1	V C X	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Exit	Saída; consumo MP	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 79
+C07-043	7	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Teleport para Scion	Retorno; consumo MP	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 83
+C07-054	7	ref	1	V C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Trap antes do alçapão	Proteção temporária candidata	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-10; E85
+C07-058	7	ref	1	V C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Trap antes do alçapão	Proteção temporária candidata	Atlas v109; Engleth (E); Diário v43 (D)	iala-100-12; E85
+C07-075	7	opt	1	R C G	compra/serviço quantificado	21500	optional	LandMaster	Comprar LandMaster	Veículo adquirido; 21500 mesetas	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 72-73; D cap07
+C07-077	7	opt	1	R C	compra/serviço quantificado	3260	optional	Silk Mantle	Comprar Silk Mantle	Equipamento; 3260 mesetas	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 36-47
+C07-078	7	opt	1	R C	compra/serviço quantificado	3620	optional	Ceramic Shield	Comprar Ceramic Shield	Equipamento; 3620 mesetas	Atlas v109; Engleth (E); Diário v43 (D)	E part4 linhas 37-47
+C08-001	8	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Retornar a Gothic e viajar a Uzo; Teleport a Casba	Acesso ao NPC	Engleth; Diário v108	E4 73-74; D cap07
+C08-006	8	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Retornar via nave e Teleport a Bartevo	Acesso à sucata	Engleth	parte 4 linhas 82
+C08-011	8	ref	1	R C G	compra/serviço quantificado	4000	route	Mota Ring	Comprar Mota Ring	Anel; custo 4000	Engleth	parte 5 linhas 44–45
+C08-012	8	ref	1	R C	compra/serviço quantificado	150	stock	Roginine	Comprar Roginine se não disponível	Consumível; custo 150	Engleth	parte 5 linhas 42–45
+C08-017	8	ref	1	I	oferta	288000	não somar como gasto	quatro máscaras; 72000 por unidade; executabilidade não demonstrada	Conversar com Gasman	Preço inicial 72000 por máscara; 288000 pelas quatro	Engleth	parte 5 linhas 47
+C08-019	8	ref	1	C	entrega/uso de item		consumo conforme ECP; baixa no inventário não auditada	Consumível entregue	Entregar Roginine	Consumível entregue	Engleth	parte 5 linhas 47
+C08-020	8	ref	1	I G	oferta	7200	não somar como gasto	quatro máscaras; oferta após entrega	Conversar novamente	Oferta de quatro máscaras por 7200	Engleth	parte 5 linhas 48
+C08-021	8	ref	1	R C G	compra/serviço quantificado	7200	route	quatro Gas Masks	Aceitar oferta	Gas Masks; custo 7200	Engleth	parte 5 linhas 48
+C08-023	8	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Teleport para Gothic	Retorno à nave	Engleth	parte 5 linhas 48
+C08-025	8	ref	1	X C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Teleport a Paseo	Acesso ao litoral oeste	Engleth	parte 5 linhas 48
+C08-030	8	ref	1	I	oferta	2000	não somar como gasto	informação 1 (mesmo informante; Engleth parte 5, linhas 68–69)	Conversar com informante 1	Oferta de informação por 2000	Engleth	parte 5 linhas 68–69
+C08-031	8	ref	1	R I C	compra/serviço quantificado	2000	route	informação 1 (mesmo informante; Engleth parte 5, linhas 68–69)	Aceitar pagamento 1	Informação obtida; custo 2000; conteúdo não individualizado	Engleth	parte 5 linhas 68–69
+C08-032	8	ref	1	I	oferta	3000	não somar como gasto	informação 2 (mesmo informante; Engleth parte 5, linhas 68–69)	Conversar com informante 2	Oferta de informação por 3000	Engleth	parte 5 linhas 68–69
+C08-033	8	ref	1	R I C	compra/serviço quantificado	3000	route	informação 2 (mesmo informante; Engleth parte 5, linhas 68–69)	Aceitar pagamento 2	Informação obtida; custo 3000; conteúdo não individualizado	Engleth	parte 5 linhas 68–69
+C08-034	8	ref	1	I	oferta	5000	não somar como gasto	informação 3 (mesmo informante; Engleth parte 5, linhas 68–69)	Conversar com informante 3	Oferta de informação por 5000	Engleth	parte 5 linhas 68–69
+C08-035	8	ref	1	R I C	compra/serviço quantificado	5000	route	informação 3 (mesmo informante; Engleth parte 5, linhas 68–69)	Aceitar pagamento 3	Informação obtida; custo 5000; conteúdo não individualizado	Engleth	parte 5 linhas 68–69
+C08-041	8	branch	1	G	alternativa sem nova compra		não somar como gasto	Roginine previamente adquirido	Usar Roginine previamente adquirido	Dispensa compra local	Engleth	parte 5 linhas 45
+C08-042	8	opt	1	R C	compra/serviço quantificado	6530	optional	Elegant Fur	Comprar Elegant Fur	Equipamento; custo 6530	Engleth	parte 5 linhas 59–70
+C09-007	9	ref	1	R G	uso de item; consumo não verificado		não somar como gasto	Searchlight	Usar Searchlight	Iluminação; consumo	Engleth	parte 6, 29
+C09-027	9	ref	1	V	custo não quantificado		não somar; desconhecido não é zero	recuperação: meio e custo indeterminados	Recuperar HP de Lutz antes do duelo	Reserva de HP	Engleth	parte 6, 29–35
+C09-071	9	ref	1	V C	custo não quantificado		não somar; desconhecido não é zero	hospital: valor variável	Recuperar grupo no hospital	HP/MP recuperados; custo não especificado	Engleth	parte 7, 33
+C09-117	9	opt	1	R	grind não quantificado		não somar como gasto	XP e mesetas	Buscar encontros antes das torres	Oportunidades de XP e mesetas	Engleth	parte 6, 37–41
+C09-119	9	opt	1	R C G	compra/serviço quantificado	46800	optional_inferred	Light Pendant	Comprar Light Pendant	Alternativa à aquisição repetida de Searchlight	Engleth	parte 7, 32–33
+C10-007	10	ref	1	R C G	compra/serviço quantificado	6000	route	Dezorian Ring	Comprar Dezorian Ring	Recurso de comunicação; 6.000 M	Engleth	parte 8, 52–55
+C10-036	10	ref	1	R C G	compra/serviço quantificado	56200	route	Ice Digger	Comprar Ice Digger	Veículo; 56.200 M	Engleth	parte 8, 95–96
+C10-055	10	ref	1	X V C	custo não quantificado		não somar; desconhecido não é zero	viagem + recuperação: MP e eventual mesetas; não individualizados	Teleport a Aukbar e recuperar grupo	Retorno e recuperação	Engleth	parte 8, 107
+C10-092	10	ref	1	R C G	troca não monetária		sem preço imputado	Carbuncle/Amber Eye → Eclipse Torch	Aceitar troca do olho pela tocha	Eclipse Torch	Engleth	parte 8, 130–132
+C10-108	10	opt	1	R	grind não quantificado		não somar como gasto	XP e mesetas	Buscar encontros	Oportunidades de XP e mesetas	Engleth	parte 8, 55–58; 121–123
+C10-109	10	opt	1	R C G	custo não quantificado		não somar; desconhecido não é zero	cristais: quantidade e preço não individualizados	Comprar e equipar cristais para Thunderstorm	Preparação para Frost Dragon	Engleth	parte 8, 108–109
+C10-110	10	opt	1	V C	consumo de cristal a verificar		não somar como gasto	Thunderstorm; não pressupor baixa de estoque	Usar Thunderstorm	Paralisia candidata e consumo de cristal	Engleth	parte 8, 114–116
+C11-001	11	opt	0	R C	custo não quantificado		não somar; desconhecido não é zero	preparação agregada, inativa	Adquirir itens de preparação	Itens disponíveis no inventário	Diário v108	Cap. 11 — Preparar a reta final
+C12-005	12	ref	1	G C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Open de Lutz na porta	Passagem liberada; consumo de MP	Atlas v109; Engleth parte 9, 29	torua-direct-02
+C12-033	12	ref	1	V C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Trap antes da travessia	Proteção candidata contra alçapão	Atlas v109	baya-v103-017
+C12-083	12	ref	1	V C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Trap antes da travessia	Proteção candidata contra alçapão	Atlas v109	baya-v103-068
+C12-086	12	ref	1	C X G	entrega/uso de item		consumo conforme ECP; baixa no inventário não auditada	Chegada ao castelo aéreo	Evento automático: consumo do fruto e transformação de Myau	Chegada ao castelo aéreo	Engleth	parte 9, 51
+C12-126	12	opt	1	I C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Abrir portas de celas e conversar	Informações opcionais; custo de MP	Engleth	parte 9, 29
+C12-135	12	opt	1	V	custo não quantificado		não somar; desconhecido não é zero	hospital: pagamento não individualizado	Recuperar grupo no hospital	HP/MP restaurados	Engleth	parte 9, 58–63
+C12-137	12	opt	1	R	grind não quantificado		não somar como gasto	XP e mesetas	Combater guardiões novamente	Oportunidades recorrentes de XP e mesetas	Engleth	parte 9, 60–63
+C13-002	13	ref	1	V	custo não quantificado		não somar; desconhecido não é zero	hospital: pagamento não individualizado	Usar hospital	Recuperação do grupo	Engleth; Iudico	Engleth 10:40; Iudico 319
+C13-019	13	opt	1	C R	custo não quantificado		não somar; desconhecido não é zero	cristais: quantidade e preço não individualizados	Comprar cristais	Recursos para Collabos	Engleth	Engleth 10:40
+C13-022	13	opt	1	C R G	compra/serviço quantificado	98000	optional	Soundtrack Player	Comprar Soundtrack Player	Item para acessar músicas; preço documental 98.000 M	Engleth; Diário v108	Engleth 10:40–41; Diário v108 cap.13
+C13-024	13	opt	1	C R	compra/serviço quantificado	1000	optional_unit	Trifluid	Comprar Trifluid	Consumível; preço relatado 1.000 M	Engleth; Orakio Rob	Engleth 10:40; Orakio Rob 38
+C13-027	13	branch	1	B C	MP		quantidade não individualizada	custo em MP; quantidade não agregada	Usar Trap no alçapão necessário	Queda temporariamente impedida	Engleth; Atlas v109	Engleth 11:30; Atlas passo 02
+C13-031	13	branch	1	B E	compra bloqueada		não somar como gasto	loja fechada; sem gasto	Tentar comprar em loja fechada	Transação indisponível	Engleth; Iudico; Orakio Rob	Engleth 11:31; Iudico 315; Orakio Rob 38

@@ -1,0 +1,35 @@
+{
+  "rows": 776,
+  "edges": 864,
+  "economic_rows": 101,
+  "C_coded": 74,
+  "category_counts": {
+    "compra bloqueada": 3,
+    "oferta habilitada": 1,
+    "compra/serviço quantificado": 34,
+    "oferta": 7,
+    "troca não monetária": 2,
+    "MP": 23,
+    "custo não quantificado": 11,
+    "uso de item; consumo não verificado": 5,
+    "entrega/uso de item": 7,
+    "grind não quantificado": 5,
+    "alternativa inativa": 1,
+    "alternativa sem nova compra": 1,
+    "consumo de cristal a verificar": 1
+  },
+  "monetary_chests": 81,
+  "reference_monetary_chests": 79,
+  "without_E14_count": 78,
+  "totals": {
+    "catalog_M": 303551,
+    "reference_chests_M": 300551,
+    "reference_without_E14_M": 298551,
+    "unlinked_catalog_M": 3000,
+    "selected_fixed_price_M": 95260,
+    "conditional_stock_M": 230,
+    "inferred_stock_price_M": 80,
+    "partial_difference_max_selected_M": 202981
+  },
+  "optional_price_entries": 18
+}

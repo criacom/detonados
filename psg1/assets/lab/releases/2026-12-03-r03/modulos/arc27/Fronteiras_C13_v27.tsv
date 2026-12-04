@@ -1,0 +1,11 @@
+﻿id	proposta
+C13-002	Separar atendimento, comandos, recuperação e débito se documentado.
+C13-006	Separar aproximação do setor e queda automática; ausência do governador é estado contextual.
+C13-008/009	Separar aproximação, entrada na célula, queda automática e posição de chegada; pareamentos inferidos.
+C13-010/011	Distinguir aproximação, identificação e travessia; não inferir identificação pela chegada.
+C13-013	Separar abertura da porta final e avanço; uma travessia prevista de porta não é um comando aferido.
+C13-014	Separar início, ações de combate e vitória; requisito RA não é resposta.
+C13-015	Retorno automático, R NA.
+C13-017/018	Distinguir opção YES, créditos automáticos e confirmação de Clear Data.
+C13-026/031	Separar indisponibilidade de opção e tentativa sem produto; ocorrência não observada.
+C13-027/028	Separar ativação, travessia protegida, expiração e nova entrada no alçapão; não duplicar prevenção.

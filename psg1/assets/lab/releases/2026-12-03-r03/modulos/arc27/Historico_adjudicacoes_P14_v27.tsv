@@ -1,0 +1,249 @@
+﻿rel_id	versao	source	target	classe	decisao	limite_adicional	arquivo
+P14-001	11	C01-035	C02-001	F			v11.tsv
+P14-002	11	C01-005	C02-004	F			v11.tsv
+P14-007	11	C01-035	C02-013	U			v11.tsv
+P14-008	11	C01-035	C02-013	N			v11.tsv
+P14-011	11	C01-035	C02-020	U			v11.tsv
+P14-015	11	C01-003	C01-035	N	N local candidata	Troca em Paseo; posse não demonstra função nem unicidade da origem	v11.tsv
+P14-016	11	C01-010	C01-011	F	F candidata	Interação com Joe; efeito do texto sobre responder não medido	v11.tsv
+P14-017	11	C01-011	C01-012	U	U mantida	Pista posterior de Joe; flag não testada	v11.tsv
+P14-018	11	C01-012	C01-047	FORA	FORA mantida	Consult opcional; ordem não implica requisito	v11.tsv
+P14-019	11	C01-047	C01-018	FORA	FORA mantida; avaliar F em teste	Entrada em Parolit; fora da referência para a origem; não atribuir causalidade	v11.tsv
+P14-020	11	C01-020	C01-021	U	U mantida	Retorno a Keith; necessidade do bloqueio não testada	v11.tsv
+P14-021	11	C01-021	C01-024	F	F candidata	Interação em Scion; controle verbal não medido	v11.tsv
+P14-022	11	C01-024	C01-025	FORA	FORA mantida	Repetição do diálogo; sequência de estados, sem contagem de respostas	v11.tsv
+P14-023	11	C01-025	C01-026	N	N local candidata	Compra; oferta necessária à modalidade selecionada, sem teste de outras vias	v11.tsv
+P14-024	11	C01-026	C01-029	N	N local candidata	Travessia de Camineet; contraste de Parolit não é teste do mesmo portão	v11.tsv
+P14-025	11	C01-030	C01-031	N	N local candidata	Pagamento; outras condições incluindo saldo	v11.tsv
+P14-026	11	C01-031	C01-032	N	N local candidata	Modalidade de viagem; outros requisitos não isolados	v11.tsv
+P14-027	11	C01-034	C01-035	N	N local candidata	Troca pelo pote; necessidade da recusa não verificada	v11.tsv
+P14-028	11	C01-005	C01-026	F	F candidata	Compra de Roadpass; saldo fungível, baú não necessário	v11.tsv
+P14-029	11	C01-005	C01-031	F	F candidata	Compra de Passport; saldo fungível, baú não necessário	v11.tsv
+P14-041	11	C01-031	C03-025	N			v11.tsv
+P14-001	12	C01-035	C02-001	F	F candidata	Retorno ao espaçoporto; orientação não necessária nem controle verbal medido	v12.tsv
+P14-002	12	C01-005	C02-004	F	F candidata	Compra por 80 M; saldo fungível, origem específica não necessária	v12.tsv
+P14-003	12	C02-006	C02-008	FORA	FORA mantida	Uso de Searchlight; escuridão é condição contextual, não produto instrumental de proteção	v12.tsv
+P14-004	12	C02-004	C02-008	N	N local candidata, restrita ao recurso	Uso do item; posse necessária para modalidade, compra específica dispensável se já em inventário	v12.tsv
+P14-005	12	C02-008	C02-009	F	F candidata	Acesso ao baú L6; necessidade do efeito no percurso não isolada	v12.tsv
+P14-006	12	C02-008	C02-011	F	F candidata	Acesso a Tyrone; testar mesmo percurso sem iluminação	v12.tsv
+P14-007	12	C01-035	C02-013	U	U mantida	Uso de Alsulin; separar requisito de portador do requisito do item	v12.tsv
+P14-008	12	C01-035	C02-013	N	N local candidata	Uso de Alsulin; dependência do item e origem específica a distinguir	v12.tsv
+P14-009	12	C02-013	C02-014	U	U mantida	Acesso ao Compass F1; testar presença e produto antes/depois	v12.tsv
+P14-010	12	C02-018	C02-019	F	F candidata	Uso posterior; aquisição específica pode ser dispensável	v12.tsv
+P14-011	12	C01-035	C02-020	U	U mantida	Disponibilidade de Trap de baú; testar requisito do personagem	v12.tsv
+P14-012	12	C02-010	C02-021	F	F candidata	Transferência apenas se compatibilidade e identidade confirmadas	v12.tsv
+P14-013	12	C02-021	C02-022	N	N local candidata	Equipar quando item estava em outro portador; necessidade condicional	v12.tsv
+P14-014	12	C02-014	C03-001	N	N histórica preservada; pendente segundo extremo	Travessia de Eppi; alvo C03 ainda não recodificado	v12.tsv
+P14-014	13	C02-014	C03-001	N	N local candidata	Compass como condição da travessia; não inferir seleção manual nem exclusividade da rota.	v13.tsv
+P14-030	13	C03-003	C03-006	U	U preservada	Contrastar presença do baú, possibilidade de abrir e produto com e sem diálogo; não confundir pista com flag.	v13.tsv
+P14-031	13	C03-006	C03-027	N	N local candidata	Chave como condição da via descrita; não necessariamente o episódio específico de coleta.	v13.tsv
+P14-032	13	C03-009	C03-011	F	F informacional candidata	Pista indica Mary; controle sobre deslocamento/interação não demonstrado.	v13.tsv
+P14-033	13	C03-011	C03-016	N	N local candidata	Chave disponível para abertura; não inferir consumo ou seleção.	v13.tsv
+P14-034	13	C03-012	C03-015	F	F condicional	Compra apenas se falta item; ocorrência não estabelecida; posse é condição de uso.	v13.tsv
+P14-035	13	C03-015	C03-016	F	F candidata	Iluminação altera estimulação; bloqueio total não demonstrado.	v13.tsv
+P14-036	13	C03-017	C03-022	F	F fungível	Crédito de 4000 M pode contribuir para saldo; baú não é necessário para compra.	v13.tsv
+P14-037	13	C03-022	C03-028	N	N local candidata	Bolo é requisito da entrega, não a compra específica nem prova de necessidade global.	v13.tsv
+P14-038	13	C03-027	C03-028	N	N local candidata	Passagem permite acesso ao guarda pela via documentada.	v13.tsv
+P14-039	13	C03-028	C03-029	N	N local candidata	Entrega produz acesso ao palácio; verificar via alternativa e estado mínimo.	v13.tsv
+P14-040	13	C03-003	C03-009	FORA	FORA preservada	Diálogos em etapas distintas; sequência não prova flag causal.	v13.tsv
+P14-041	13	C01-031	C03-025	N	N local candidata	Passport adquirido antes; nova checagem e consumo não demonstrados.	v13.tsv
+P14-042	13	C03-029	C04-018	N	N local candidata; alvo pendente	Letter integra condição de recrutamento descrita; revisar C04.	v13.tsv
+P14-048	13	C03-035	C04-023	F	F candidata; alvo pendente	Atlas opcional, disponibilidade posterior e efeito espacial a verificar no C04.	v13.tsv
+P14-042	14	C03-029	C04-018	N	N local candidata	Letter integra a via de recrutamento; testar ausência e eventual uso/retirada, não inferir manualidade.	v14.tsv
+P14-043	14	C04-001	C04-005	F	F condicional	Compra só se faltar item; posse necessária à modalidade, aquisição específica não necessária; consumo desconhecido.	v14.tsv
+P14-044	14	C04-005	C04-006	F	F ambiental candidata	Luz modifica estimulação; comparar acesso e abertura do mesmo baú com/sem luz.	v14.tsv
+P14-045	14	C04-008	C04-009	FORA	FORA contextual	Chegada a B2F antecede passagem; não demonstra função precorrente nem exclusividade.	v14.tsv
+P14-046	14	C04-009	C04-010	N	N local candidata	Via documentada N12–M12/J12 permite acesso a B3F B14; testar conexões e alternativas.	v14.tsv
+P14-047	14	C04-009	C04-011	N	N local candidata	Via documentada permite acesso a B3F G7; não implica necessidade para recrutar Lutz.	v14.tsv
+P14-048	14	C03-035	C04-023	F	F condicional	Compra anterior de Atlas pode fornecer recurso; posse atual e uso não aferidos.	v14.tsv
+P14-049	14	C04-023	C04-009	F	F informacional candidata	Atlas pode facilitar navegação; não pressupor uso real, descoberta ou necessidade da pista.	v14.tsv
+P14-050	14	C04-018	C04-027	U	U preservada	Lutz pode disponibilizar Exit, mas Myau pode fazê-lo; verificar conjurador e estado de magia/MP.	v14.tsv
+P14-051	14	C04-018	C04-024	FORA	FORA contextual	Recrutamento e compra opcional não demonstram dependência; oferta e saldo relevantes.	v14.tsv
+P14-052	14	C04-007	C04-024	F	F recurso fungível	Crédito 1.000 M pode financiar compra de 450 M; baú específico não necessário.	v14.tsv
+P14-053	14	C04-011	C04-024	F	F recurso fungível	Crédito 5.000 M pode financiar compra; não inferir alocação monetária real.	v14.tsv
+P14-054	14	C04-027	C04-020	FORA	FORA alternativa contextual	Exit leva para fora da dungeon; retorno posterior a Paseo requer outras ações; não contar duas saídas na mesma rota.	v14.tsv
+P14-055	14	C04-003	C04-028	FORA	FORA contextual	Entrada B1F possibilita contato com alçapão L9; destino e perdas desconhecidos.	v14.tsv
+P14-056	14	C04-002	C04-029	FORA	FORA contextual	Campo possibilita contato com redemoinho; encontro não demonstra punição.	v14.tsv
+P14-075	14	C04-018	C05-001	F	F orientação candidata	Diálogo de Lutz pode orientar Gothic; texto literal e controle não avaliados; C05 pendente.	v14.tsv
+P14-076	14	C04-018	C05-029	U	U preservada	Possível disponibilidade de Exit por Lutz ou Myau; testar em C05; não inferir exclusividade.	v14.tsv
+P14-057	15	C05-004	C05-005	FORA	Acesso ao contexto de NPCs, sem demonstração de necessidade de via específica.		v15.tsv
+P14-058	15	C05-005	C05-008	F	Pista potencialmente orientadora; dispensabilidade da entrega segundo guia alternativo.		v15.tsv
+P14-059	15	C05-006	C05-010	N	Chave candidata a requisito da opção sem confronto; testar mesma escolha com/sem chave.		v15.tsv
+P14-060	15	C05-009	C05-010	FORA	Contato contextual com guarda; não equivale a comportamento precorrente demonstrado.		v15.tsv
+P14-061	15	C05-010	C05-011	N	Acesso produzido pela via editorial sem combate; não condição global de coleta.		v15.tsv
+P14-062	15	C05-028	C05-011	N	Via por combate relatada; acesso instrumental, não necessidade de luta para todo jogador.		v15.tsv
+P14-063	15	C05-010	C05-028	FORA	Alternativas à primeira escolha; não aresta sequencial nem relação causal entre respostas.		v15.tsv
+P14-064	15	C05-013	C05-014	N	Vitória como requisito local candidato de coleta; posição do confronto não aferida.		v15.tsv
+P14-065	15	C05-015	C05-017	U	Primeira recusa na sequência; necessidade de cada diálogo e contador desconhecidos.		v15.tsv
+P14-066	15	C05-016	C05-017	U	Segunda recusa na sequência; necessidade de cada diálogo e contador desconhecidos.		v15.tsv
+P14-067	15	C05-017	C05-018	N	Disponibilização da proposta candidata a requisito de aceitação; não FR3 demonstrado.		v15.tsv
+P14-068	15	C05-018	C05-019	FORA	Mudança de encontros segundo guia; retorno a pé editorial, sem frequência observada.		v15.tsv
+P14-069	15	C05-018	C05-029	F	Exposição alterada pode favorecer escolha de Exit; função não medida.		v15.tsv
+P14-070	15	C05-029	C05-020	FORA	Saída alternativa; não impor retorno a pé nem passagem por esta modalidade.		v15.tsv
+P14-071	15	C05-029	C05-030	FORA	Possível sequência de magias; não necessidade universal ou execução observada.		v15.tsv
+P14-072	15	C05-024	C05-011	F	Minimapa pode favorecer exploração; uso efetivo e função de controle desconhecidos.		v15.tsv
+P14-073	15	C05-012	C05-023	FORA	Preparação por equipamento e recuperação não constitui relação de necessidade.		v15.tsv
+P14-074	15	C05-006	C05-028	FORA	Posse de chave no contexto de escolha não prova requisito para combate.		v15.tsv
+P14-075	15	C04-018	C05-001	F	Orientação de Lutz candidata; estímulo não necessariamente presente na viagem.		v15.tsv
+P14-076	15	C04-018	C05-029	U	Conjurador e MP a verificar; Myau alternativa anterior, não atribuir Exit exclusivamente a Lutz.		v15.tsv
+P14-098	15	C05-014	C06-006	F	Crédito fungível; não inferir saldo suficiente de 5000 M nem necessidade deste baú.		v15.tsv
+P14-077	16	C06-001	C06-003	F	Orientação verbal candidata; testar deslocamento sem diálogo.		v16.tsv
+P14-078	16	C06-003	C06-005	U	Necessidade do retorno de Naz para a oferta não isolada.		v16.tsv
+P14-079	16	C06-006	C06-010	N	Financiamento requisito candidato da via descrita; saldo não medido.		v16.tsv
+P14-080	16	C06-009	C06-010	U	Separar tempo, número de diálogos, reentrada e visita a Naz.		v16.tsv
+P14-081	16	C06-010	C06-014	F	Pedido de Hapsby pode orientar busca; não demonstra controle.		v16.tsv
+P14-082	16	C06-014	C06-015	FORA	Não produção precede procura de informação; não implica relação causal.		v16.tsv
+P14-083	16	C06-015	C06-016	F	Indicação de Garling pode orientar deslocamento; não implica flag.		v16.tsv
+P14-084	16	C06-016	C06-017	N	Loar Key requisito candidato de acesso; testar presença no inventário e abertura.		v16.tsv
+P14-085	16	C06-019	C06-028	U	Diário relata requisito narrativo; testar acesso e fala de Clyde com/sem diálogo de M1.		v16.tsv
+P14-086	16	C06-028	C06-029	F	Pista pode orientar entrada; acesso independente ainda a verificar.		v16.tsv
+P14-087	16	C06-030	C06-031	F	Desarmar altera consequências da abertura, sem função de esquiva demonstrada.		v16.tsv
+P14-088	16	C06-032	C06-033	F	Desarmar altera consequências da abertura, sem função de esquiva demonstrada.		v16.tsv
+P14-089	16	C06-037	C06-039	N	Reabertura comercial associada à vitória; testar estados antes/depois.		v16.tsv
+P14-090	16	C06-039	C06-041	N	Polymetryl é requisito candidato para recuperação; compra não necessariamente única origem.		v16.tsv
+P14-091	16	C06-041	C06-043	N	Hapsby requisito candidato para liberação da nave, distinta da construção.		v16.tsv
+P14-092	16	C06-043	C06-045	N	Liberação requisito candidato para menu; não comprova viagem executada.		v16.tsv
+P14-093	16	C06-048	C06-036	F	Cura prévia modifica HP/MP; efeito sobre combate não aferido.		v16.tsv
+P14-094	16	C06-049	C06-036	F	Transferência prévia modifica acesso aos itens; não demonstra efeito no desfecho.		v16.tsv
+P14-095	16	C06-051	C06-014	FORA	Alternativa hipotética de transporte a Bartevo, não elo necessário.		v16.tsv
+P14-096	16	C06-052	C06-039	FORA	Alternativa de retorno após chefe, não sequência adicional obrigatória.		v16.tsv
+P14-097	16	C06-053	C06-010	U	Contraste hipotético sem Naz; separar outros estados e tempo.		v16.tsv
+P14-098	16	C05-014	C06-006	F	Crédito nominal 4000 M pode contribuir para 5000 M; não é saldo.		v16.tsv
+P14-099	16	C06-021	C06-039	F	Crédito fungível 4000 M; não requer baú específico para compra.		v16.tsv
+P14-100	16	C06-023	C06-039	F	Crédito fungível 3000 M; localização N5 provisória.		v16.tsv
+P14-101	16	C06-031	C06-039	F	Crédito fungível 15000 M; não pressupor conservação do saldo.		v16.tsv
+P14-102	16	C06-033	C06-039	F	Crédito fungível 10000 M; não pressupor conservação do saldo.		v16.tsv
+P14-103	16	C06-034	C06-039	F	Crédito fungível 5000 M; não pressupor conservação do saldo.		v16.tsv
+P14-164	16	C06-037	C10-105	N	Pot recuperado pode integrar requisitos de Laerma; não inferir retenção contínua nem recodificar C10 agora.		v16.tsv
+P14-104	17	C07-011	C07-012	F	Desarme J8 → abertura; PR da configuração conjunta, tipo de armadilha ND.		v17.tsv
+P14-105	17	C07-052	C07-053	F	Desarme D9 → abertura; não magia de campo.		v17.tsv
+P14-106	17	C07-054	C07-055	F	Alvo histórico é aproximação D9→K1, não travessia. Propor componente de 056 como alvo; ordem 054/055 divergente da instrução.		v17.tsv
+P14-107	17	C07-056	C07-057	F	Desarme I1 → abertura; separar travessia de J1 do desarme.		v17.tsv
+P14-108	17	C07-058	C07-059	F	Magia de campo → retorno I1→K1; efeito ativo e duração a testar.		v17.tsv
+P14-109	17	C07-066	C07-067	F	Desarme A14 → abertura; prevenção condicional.		v17.tsv
+P14-110	17	C07-001	C07-002	FORA	Seleção de destino precede confirmação; não demonstra função precorrente.		v17.tsv
+P14-111	17	C07-004	C07-006	F	Orientação de Edgar a Pascal; testar necessidade de diálogo.		v17.tsv
+P14-112	17	C07-026	C07-028	F	Pista de Pascal sobre Vivian; conteúdo intermediário ND.		v17.tsv
+P14-113	17	C07-028	C07-030	U	Testar Vivian com/sem diálogo e demais estados equivalentes.		v17.tsv
+P14-114	17	C07-030	C07-035	U	Testar disponibilidade de M1 antes/depois do desafio, sem confundir pista e flag.		v17.tsv
+P14-115	17	C07-035	C07-039	U	Testar Iala Key antes/depois da vitória, controlar Edgar e Vivian.		v17.tsv
+P14-116	17	C07-039	C07-044	N	Iala Key requisito candidato da entrada documentada, consumo ND.		v17.tsv
+P14-117	17	C07-040	C07-042	F	Pista sobre árvore; verificar se exame sem pista produz flauta.		v17.tsv
+P14-118	17	C07-042	C07-074	N	Flauta requisito da modalidade de saída, não da saída em geral.		v17.tsv
+P14-119	17	C07-072	C07-073	N	Iron Claw requisito da equipagem específica; não aquisição de repertório.		v17.tsv
+P14-120	17	C07-075	C07-076	N	LandMaster requisito da modalidade de veículo, não progressão global.		v17.tsv
+P14-121	17	C07-007	C07-075	F	Crédito monetário fungível; saldo suficiente é requisito da compra, não este baú específico.		v17.tsv
+P14-122	17	C07-010	C07-075	F	Crédito monetário fungível; saldo suficiente é requisito da compra, não este baú específico.		v17.tsv
+P14-123	17	C07-012	C07-075	F	Crédito monetário fungível; saldo suficiente é requisito da compra, não este baú específico.		v17.tsv
+P14-124	17	C07-013	C07-075	F	Crédito monetário fungível; saldo suficiente é requisito da compra, não este baú específico.		v17.tsv
+P14-125	17	C07-015	C07-075	F	Crédito monetário fungível; saldo suficiente é requisito da compra, não este baú específico.		v17.tsv
+P14-137	17	C07-042	C08-022	N	Flauta requisito da modalidade posterior; alvo C08 pendente.		v17.tsv
+P14-158	17	C07-042	C09-036	N	Flauta requisito da modalidade posterior; alvo C09 pendente.		v17.tsv
+P14-159	17	C07-042	C09-069	N	Flauta requisito da modalidade posterior; alvo C09 pendente.		v17.tsv
+P14-160	17	C07-042	C09-113	N	Flauta requisito da modalidade posterior; alvo C09 pendente.		v17.tsv
+P14-165	17	C07-035	C10-092	U	Nome do olho diverge nas fontes; não assumir identidade sem conferir patch; alvo C10 pendente.		v17.tsv
+P14-166	17	C07-035	C10-033	U	Nome do olho diverge nas fontes; não assumir identidade sem conferir patch; alvo C10 pendente.		v17.tsv
+P14-183	17	C07-075	C12-128	N	LandMaster requisito da modalidade; alvo C12 pendente.		v17.tsv
+P14-126	18	C08-004	C08-007	F	Pista da sucata: facilitação informacional, não requisito demonstrado; testar Consult e diálogo separadamente.		v18.tsv
+P14-127	18	C08-007	C08-009	N	Disponibilidade do veículo é requisito candidato do embarque específico; não da progressão global.		v18.tsv
+P14-128	18	C08-007	C08-026	N	Disponibilidade do veículo é requisito candidato da modalidade de navegação.		v18.tsv
+P14-129	18	C08-012	C08-019	N	Roginine é requisito da entrega; compra local não necessária se há estoque. Revisão candidata N do recurso, F/U da compra específica.		v18.tsv
+P14-130	18	C08-019	C08-020	U	Entrega precede nova oferta; controlar número de diálogos e estado do inventário, não concluir causalidade.		v18.tsv
+P14-131	18	C08-020	C08-021	U	Nova oferta antecede aceitação; testar disponibilidade real da compra inicial e da modificada.		v18.tsv
+P14-132	18	C08-021	C08-027	F	Máscaras e travessia protegida: verificar produto específico prevenido e acesso sem item; equipagem ND.		v18.tsv
+P14-133	18	C08-011	C08-029	N	Anel como condição da modalidade de comunicação; testar necessidade e possibilidade de diálogo sem anel.		v18.tsv
+P14-134	18	C08-011	C08-031	F	Anel pode facilitar contato com ofertas; não prova necessidade para pagamento específico.		v18.tsv
+P14-135	18	C08-035	C08-037	F	Informação do terceiro pagamento pode orientar busca; conteúdo ND, testar aquisição do escudo sem pagamentos.		v18.tsv
+P14-136	18	C08-037	C08-038	N	Escudo disponível é condição da equipagem específica; não aquisição de repertório.		v18.tsv
+P14-137	18	C07-042	C08-022	N	Flauta é requisito da saída por flauta, não de sair da mina.		v18.tsv
+P14-138	18	C08-014	C08-021	F	Crédito fungível; saldo suficiente é requisito da compra, não o baú específico.		v18.tsv
+P14-139	18	C08-015	C08-021	F	Crédito fungível; saldo suficiente é requisito da compra, não o baú específico.		v18.tsv
+P14-140	18	C08-041	C08-019	F	Estoque prévio é condição possível; não constitui nova entrega nem prova de origem.		v18.tsv
+P14-141	18	C08-040	C08-004	FORA	Contraste entre versões, NO do guia antigo não é alternativa testada no patch.		v18.tsv
+P14-142	18	C08-016	C08-039	FORA	Retorno a pé alternativo, não consequência necessária da aproximação ao NPC.		v18.tsv
+P14-143	18	C08-037	C09-004	U	C09 pendente: separar escudo disponível, Consult e outros requisitos da Tajim Key.		v18.tsv
+P14-151	18	C08-038	C09-110	F	C09 pendente: comparar petrificação com e sem escudo, alvo Odin, outras condições equivalentes.		v18.tsv
+P14-143	19	C08-037	C09-004	U	Ordem documental escudo–Consult; testar escudo, diálogo e demais flags separadamente.		v19.tsv
+P14-144	19	C09-004	C09-006	N	Chave como requisito candidato da modalidade de entrada; consumo e necessidade a testar.		v19.tsv
+P14-145	19	C09-029	C09-033	N	Frad Mantle disponível é condição da equipagem; origem única não demonstrada.		v19.tsv
+P14-146	19	C09-029	C09-034	FORA	Sucessão pós-vitória; testar diálogo antes do duelo; não inferir reforçamento condicionado.		v19.tsv
+P14-147	19	C09-035	C09-038	F	Pista sobre Garling candidata a controle verbal; alvo C09-038 ainda pendente.		v19.tsv
+P14-154	19	C09-028	C09-116	FORA	Derrota alternativa não é resposta; separar início, comandos e produto terminal.		v19.tsv
+P14-155	19	C09-116	C09-028	FORA	Possibilidade de nova expedição; etapas intermediárias não individualizadas; não tratar ciclo como sequência observada.		v19.tsv
+P14-157	19	C09-027	C09-028	F	HP recuperado pode modificar condições de combate; não prova facilitação do início nem vitória.		v19.tsv
+P14-158	19	C07-042	C09-036	N	Flauta necessária para modalidade de saída por flauta, não para saída em geral.		v19.tsv
+P14-161	19	C09-030	C09-031	FORA	Sequência de retorno a pé alternativa; pareamentos inferidos.		v19.tsv
+P14-162	19	C09-031	C09-032	FORA	Sequência de retorno a pé alternativa; não necessidade global.		v19.tsv
+P14-163	19	C09-035	C09-030	FORA	Ramo de retorno a pé após diálogo; alternativa à flauta, não requisito do diálogo.		v19.tsv
+P14-147	20	C09-035	C09-038	F	Pista de Tajim candidata ao controle verbal; verificar Garling antes do diálogo.		v20.tsv
+P14-148	20	C09-039	C09-040	F	Pista sobre árvore; testar disponibilidade da chave antes/depois do diálogo; não necessidade demonstrada.		v20.tsv
+P14-149	20	C09-040	C09-042	N	Chave como requisito candidato da entrada de Abion, não necessariamente da via de aquisição; testar consumo.		v20.tsv
+P14-150	20	C09-040	C09-072	N	Chave candidata à entrada de Medusa; alvo 072 ainda pendente.		v20.tsv
+P14-152	20	C09-067	C09-068	N	Disponibilidade da espada como condição de equipagem; aquisição específica não isolada.		v20.tsv
+P14-159	20	C07-042	C09-069	N	Flauta necessária à modalidade por flauta, não à saída em geral.		v20.tsv
+P14-150	21	C09-040	C09-072	N	Palma Key como requisito da via de entrada; necessidade da aquisição específica e consumo não isolados.		v21.tsv
+P14-151	21	C08-038	C09-110	F	Proteção candidata de Odin: comparar equipamento com/sem escudo, sob exposição equivalente. Alvo 110 inicia combate, não ocorrência de ataque; novo alvo componente de exposição em 111 proposto.		v21.tsv
+P14-153	21	C09-111	C09-112	N	Disponibilidade de machado como condição de equipagem, não necessidade da fonte específica isolada.		v21.tsv
+P14-156	21	C09-110	C09-118	U	Início do combate não demonstra petrificação nem necessidade de Cure. Ramo condicional; antecedente é estado de petrificação, não mero encontro.		v21.tsv
+P14-160	21	C07-042	C09-113	N	Flauta necessária para modalidade por flauta, não saída geral.		v21.tsv
+P14-166	22	C07-035	C10-033	U	Olho como requisito local candidato de autorização; identidade Amber/Carbuncle, forma de apresentação e necessidade independente do anel não isoladas. U preservado.		v22.tsv
+P14-167	22	C10-007	C10-038	N	Anel como condição de comunicação candidata, não prova necessidade da compra específica nem do equipamento; comparar presença e ausência, distinguir autorização de compreensão.		v22.tsv
+P14-168	22	C10-039	C10-041	N	Permissão candidata; testar visita anterior ao guardião de Guaran antes do chefe, conforme HINTS citado. Alvo pendente.		v22.tsv
+P14-169	22	C10-036	C10-056	N	Disponibilidade do veículo para modalidade de remoção de obstáculo, não necessidade global da compra específica. Alvo pendente.		v22.tsv
+P14-170	22	C10-036	C10-104	N	Disponibilidade do veículo para modalidade de acesso à árvore; não suficiência para obtenção do fruto. Alvo pendente.		v22.tsv
+P14-168	23	C10-039	C10-041	N	Permissão como requisito local candidato; testar visita anterior ao guarda e conversa com chefe; não inferir necessidade da rota de aquisição.		v23.tsv
+P14-169	23	C10-036	C10-056	N	Ice Digger como requisito candidato da modalidade de remoção; separar posse, embarque e deslocamento; não imputar necessidade da compra específica.		v23.tsv
+P14-171	23	C10-049	C10-057	N	Pale Divinity Key como requisito candidato de entrada; identidade nominal do patch confirmada no Diário; não inferir consumo; testar presença e ausência com parede removida.		v23.tsv
+P14-172	23	C10-058	C10-070	N	Corona Key como requisito candidato de entrada em Corona Tower; alvo ainda pendente; não inferir consumo.		v23.tsv
+P14-176	23	C10-109	C10-110	N	Configuração de cristais candidata para Thunderstorm; reavaliar N histórica: compra específica não necessária se recursos já disponíveis, e requisito exato de composição não isolado.		v23.tsv
+P14-186	23	C10-061	C12-085	AUTO	Aeroprism como produto de 061 e condição de evento automático em C12-085; não imputar resposta manual de utilização ao alvo. Alvo pendente.		v23.tsv
+P14-164	24	C06-037	C10-105	N	Disponibilidade do pote como condição candidata, não a recuperação específica como necessidade global; distância ordinal 322 não é tempo; considerar entrega anterior e recuperação.		v24.tsv
+P14-165	24	C07-035	C10-092	U	Diário v92 confirma nome Carbuncle Eye no patch e troca; Amber Eye no guia; verificar identidade interna e requisitos da troca.		v24.tsv
+P14-170	24	C10-036	C10-104	N	Veículo como requisito candidato da modalidade de acesso; não inferir necessidade da compra específica.		v24.tsv
+P14-172	24	C10-058	C10-070	N	Corona Key como requisito local candidato; consumo não estabelecido.		v24.tsv
+P14-173	24	C10-094	C10-097	N	Permissão candidata para entrada, não demonstrada isoladamente; verificar interação e ordem de diálogos.		v24.tsv
+P14-174	24	C10-092	C10-105	N	Eclipse Torch como condição candidata conjuntiva; distinguir posse, seleção e consumo.		v24.tsv
+P14-175	24	C10-098	C10-111	F	Rever alvo e produto: esquerda pode ser desvio para escudo e via de acesso ao último baú; não imputar falsidade geral à orientação; controle verbal não avaliado.		v24.tsv
+P14-187	24	C10-105	C12-086	AUTO	AUTO: fruto disponível como condição de evento posterior, não imputar ação manual; C12 pendente.		v24.tsv
+P14-177	25	C12-123	C12-005	U	Faith→Open: requisito e suficiência indeterminados.		v25.tsv
+P14-178	25	C12-002	C12-023	U	Hashim→Damoah: orientação vs habilitação não isoladas.		v25.tsv
+P14-179	25	C12-007	C12-008	U	Iniciar confronto não é precorrente necessário no sentido funcional demonstrado; vitória depende da atividade.		v25.tsv
+P14-180	25	C12-006	C12-124	FORA	Ramo de recusa; não atribuir função de punição.		v25.tsv
+P14-181	25	C12-124	C12-125	FORA	Prisão→saída: contexto, chegada ND.		v25.tsv
+P14-182	25	C12-125	C12-004	FORA	Retorno à região, nova travessia candidata.		v25.tsv
+P14-183	25	C07-075	C12-128	N	Posse do veículo é requisito candidato da modalidade, não compra específica.		v25.tsv
+P14-184	25	C12-061	C12-129	N	Disponibilidade Miracle Key para modalidade; não consumo de MP de Open não é custo nulo.		v25.tsv
+P14-185	25	C12-023	C12-085	U	Crystal→Aeroprism: requisito não testado; não inferir suficiente.		v25.tsv
+P14-186	25	C10-061	C12-085	AUTO	AUTO: dependência candidata do recurso, evento do software.		v25.tsv
+P14-187	25	C10-105	C12-086	AUTO	AUTO: fruto e consumo narrativo; não seleção manual.		v25.tsv
+P14-188	25	C12-085	C12-086	FORA	Sequência automática; não encadeamento de duas respostas.		v25.tsv
+P14-189	25	C12-023	C12-130	U	Crystal antecede interrupção editorial; não necessidade.		v25.tsv
+P14-190	25	C12-130	C12-131	FORA	Reentrada alternativa, ordem e distância ND.		v25.tsv
+P14-191	25	C12-084	C12-132	U	Chegada sem evento é ramo, não falha observada nesta campanha.		v25.tsv
+P14-192	25	C12-132	C12-133	FORA	Retorno a Damoah e topo agrega respostas; não inferir causa.		v25.tsv
+P14-193	25	C12-133	C12-085	U	Associação documental; teste de requisitos pendente.		v25.tsv
+P14-194	26	C12-089	C12-134	FORA	Ramo opcional, não necessidade de sair após vitória.		v26.tsv
+P14-195	26	C12-134	C12-135	FORA	Acesso ao hospital, não demonstra recuperação.		v26.tsv
+P14-196	26	C12-135	C12-136	FORA	Recuperação não é requisito comprovado de retorno.		v26.tsv
+P14-197	26	C12-136	C12-137	N	Necessidade candidata do encontro disponível para lutar, não de Teleport específico; reaparecimento a testar.		v26.tsv
+P14-198	26	C12-137	C12-134	FORA	Ciclo opcional, não esquema ou repetição observada.		v26.tsv
+P14-199	26	C12-100	C12-138	U	Vitória antecede saída editorial; necessidade não demonstrada.		v26.tsv
+P14-200	26	C12-138	C12-139	FORA	Reentrada alternativa, não inferir mesma modalidade de retorno.		v26.tsv
+P14-201	26	C12-139	C12-120	FORA	Contexto de retomada, não necessidade de combate repetido para LaShiec.		v26.tsv
+P14-217	26	C12-120	C13-031	U	Fechamento de comércio em C13: escopo e requisito da vitória indeterminados; alvo pendente.		v26.tsv
+P14-202	27	C13-019	C13-020	N	Necessidade candidata dos cristais disponíveis, não da compra específica.		Relacoes_C13_v27.tsv
+P14-203	27	C13-020	C13-014	F	Configuração pode facilitar combate; não requisito comprovado de vitória ou Collabo específico.		Relacoes_C13_v27.tsv
+P14-204	27	C13-022	C13-023	N	Necessidade local candidata do item para modalidade descrita, não de compra particular.		Relacoes_C13_v27.tsv
+P14-205	27	C13-005	C13-022	U	Chegada a Paseo não demonstra disponibilidade comercial; loja e preço a testar.		Relacoes_C13_v27.tsv
+P14-206	27	C13-005	C13-024	U	Chegada a Paseo não demonstra venda de Trifluid; exceção comercial descrita, a verificar.		Relacoes_C13_v27.tsv
+P14-207	27	C13-002	C13-014	F	Recuperação candidata; HP/MP e função não aferidos; não requisito de vitória.		Relacoes_C13_v27.tsv
+P14-208	27	C13-021	C13-006	FORA	Persistência opcional, não condição comprovada de entrada.		Relacoes_C13_v27.tsv
+P14-209	27	C13-025	C13-011	F	Atlas possível fonte de informação, não requisito de atravessar; controle verbal/visual a testar.		Relacoes_C13_v27.tsv
+P14-210	27	C13-006	C13-026	U	Indisponibilidade de saída contextual; distinguir opção ausente e tentativa sem efeito.		Relacoes_C13_v27.tsv
+P14-211	27	C13-007	C13-027	U	Chegada a entrada não basta para proteção; recurso, comando e alçapão pertinentes a testar.		Relacoes_C13_v27.tsv
+P14-212	27	C13-027	C13-028	U	Término do efeito não é consequência contingente a esperar; duração ND.		Relacoes_C13_v27.tsv
+P14-213	27	C13-028	C13-008	N	Necessidade condicional de ausência de proteção impeditiva, não de aguardar se Trap nunca ativo; queda depende de entrar na célula.		Relacoes_C13_v27.tsv
+P14-214	27	C13-016	C13-029	FORA	Ramo de escolha alternativa, não elo obrigatório.		Relacoes_C13_v27.tsv
+P14-215	27	C13-029	C13-030	FORA	Oferta novamente acessível segundo guias; retorno não observado.		Relacoes_C13_v27.tsv
+P14-216	27	C13-030	C13-017	FORA	Aceitação posterior possível; não requer recusa anterior.		Relacoes_C13_v27.tsv
+P14-217	27	C12-120	C13-031	U	Escopo e dependência da vitória indeterminados; distinguir suspensão de oportunidade e extinção.		Relacoes_C13_v27.tsv

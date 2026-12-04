@@ -1,0 +1,8 @@
+﻿tema	teste_proposto
+Alçapões	Variar estado de Trap antes de entrar na mesma célula, controlar posição e demais estados; registrar destino, dano e acesso. Comparar Iala, Baya e The Unknown; não inferir função.
+Expiração	Variar tempo e deslocamentos independentemente; registrar vigência de Trap e consequências de travessia; não atribuir expiração a uma resposta de esperar.
+Saída	Verificar menu, elegibilidade, comando e produto de Exit e Soothing Flute antes/durante dungeon final.
+Comércio	Comparar lojas específicas antes/depois de LaShiec, controlar outros eventos; verificar disponibilidade e transação, não presumir fechamento universal.
+Final	Variar escolha YES/NO e repetição de diálogo; registrar sequência narrativa, possibilidades antes dos créditos e opção Clear Data.
+RA	Verificar critério de vitória sem mortes e gatilhos dos três achievements, mantendo distintos registro da plataforma e comandos do jogador.
+Passagem secreta	Comparar Atlas disponível/usado e sem instrução, controlar posição e história; verificar acesso, latência e tentativas.

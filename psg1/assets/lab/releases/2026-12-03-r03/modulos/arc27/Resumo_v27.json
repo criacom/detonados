@@ -1,0 +1,198 @@
+{
+  "versao": "v27",
+  "n_total": 781,
+  "n_campos": 116,
+  "recodificados": 781,
+  "referencia_recodificada": 615,
+  "C13_historicos": 31,
+  "C13_ref": 18,
+  "contagens_C13": {
+    "A": {
+      "LOC": 16,
+      "IF": 3,
+      "INV": 2,
+      "Q": 0,
+      "VER": 1,
+      "EST": 18,
+      "TEM": 0,
+      "ND": 0,
+      "NA": 0
+    },
+    "R": {
+      "MOV": 9,
+      "DIA": 1,
+      "OPC": 5,
+      "BAU": 0,
+      "TRO": 0,
+      "EQP": 0,
+      "VER": 0,
+      "MAG": 2,
+      "SAL": 1,
+      "CNS": 0,
+      "EXA": 1,
+      "VEI": 1,
+      "DES": 0,
+      "ENT": 0,
+      "ITE": 0,
+      "CON": 0,
+      "COM": 1,
+      "REP": 1,
+      "ND": 0,
+      "NA": 1
+    },
+    "C": {
+      "AP": 3,
+      "RE": 0,
+      "IN": 1,
+      "DE": 0,
+      "AL": 4,
+      "PR": 0,
+      "NP": 0,
+      "TX": 14,
+      "ND": 0,
+      "NA": 0
+    }
+  },
+  "acumulado": {
+    "A": {
+      "LOC": 589,
+      "IF": 69,
+      "INV": 77,
+      "Q": 15,
+      "VER": 15,
+      "EST": 423,
+      "TEM": 0,
+      "ND": 0,
+      "NA": 0
+    },
+    "R": {
+      "MOV": 407,
+      "DIA": 71,
+      "OPC": 65,
+      "BAU": 170,
+      "TRO": 18,
+      "EQP": 11,
+      "VER": 1,
+      "MAG": 24,
+      "SAL": 4,
+      "CNS": 7,
+      "EXA": 12,
+      "VEI": 18,
+      "DES": 16,
+      "ENT": 3,
+      "ITE": 14,
+      "CON": 8,
+      "COM": 14,
+      "REP": 4,
+      "ND": 8,
+      "NA": 5
+    },
+    "C": {
+      "AP": 211,
+      "RE": 6,
+      "IN": 81,
+      "DE": 23,
+      "AL": 94,
+      "PR": 22,
+      "NP": 6,
+      "TX": 267,
+      "ND": 10,
+      "NA": 0
+    }
+  },
+  "resolucao_C13": {
+    "S": 10,
+    "D": 5,
+    "U": 2,
+    "A": 1
+  },
+  "resolucao_ref": {
+    "S": 438,
+    "D": 143,
+    "U": 25,
+    "A": 5,
+    "H": 4
+  },
+  "dependencia_ref": {
+    "D": 574,
+    "M": 23,
+    "H": 9,
+    "A": 5,
+    "U": 4
+  },
+  "camadas": [
+    {
+      "camada": "branch",
+      "ativo": "0",
+      "n": 13
+    },
+    {
+      "camada": "branch",
+      "ativo": "1",
+      "n": 57
+    },
+    {
+      "camada": "opt",
+      "ativo": "0",
+      "n": 9
+    },
+    {
+      "camada": "opt",
+      "ativo": "1",
+      "n": 64
+    },
+    {
+      "camada": "ref",
+      "ativo": "0",
+      "n": 23
+    },
+    {
+      "camada": "ref",
+      "ativo": "1",
+      "n": 615
+    }
+  ],
+  "relacoes_C13": {
+    "U": 6,
+    "FORA": 4,
+    "F": 3,
+    "N": 3
+  },
+  "rede_P14_historica": {
+    "F": 67,
+    "N": 65,
+    "FORA": 46,
+    "U": 37,
+    "AUTO": 2
+  },
+  "espaco": [
+    {
+      "floor": "paseo-dungeon-b1",
+      "etapas": 2,
+      "movimentos": 31,
+      "portas": 3,
+      "segredos": 0,
+      "quedas": 1
+    },
+    {
+      "floor": "paseo-dungeon-b2",
+      "etapas": 1,
+      "movimentos": 85,
+      "portas": 5,
+      "segredos": 0,
+      "quedas": 1
+    },
+    {
+      "floor": "paseo-dungeon-b3",
+      "etapas": 4,
+      "movimentos": 24,
+      "portas": 1,
+      "segredos": 1,
+      "quedas": 0
+    }
+  ],
+  "hashes_base": 44,
+  "adjudicacoes_P14_historicas": 248,
+  "arestas_P14_com_adjudicacao_recuperada": 217,
+  "arestas_P14_sem_adjudicacao": []
+}

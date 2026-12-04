@@ -1,0 +1,8 @@
+﻿dungeon	route	step	kind	label	floor	origin	destination	point_id	moves	path_valid	invalid_edges	shortest	extra	shortest_without_doors_secrets	doors	secrets	requires_trap	external	optional_walking	arrival_floor	arrival_coord	connection_status	continuity	prior_step_cells_revisited	linked_ecps	active_ecps	reference_ecps	reference_chapters
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-01	checkpoint	Entrada	paseo-dungeon-b1	A14	A13	paseo-dungeon-b1-A13	1	1	0	1	0	1	0	0	0	0	0				first	0	1	1	1	13
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-02	pitfall	Queda obrigatória 1	paseo-dungeon-b1	A13	E1	paseo-dungeon-b1-E1	30	1	0	30	0		3	0	0	0	0	paseo-dungeon-b2	I1	inferred_historical_sequence	match	0	1	1	1	13
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-03	pitfall	Queda obrigatória 2	paseo-dungeon-b2	I1	H7	paseo-dungeon-b2-H7	85	1	0	85	0		5	0	0	0	0	paseo-dungeon-b3	E4	inferred_historical_sequence	match	0	1	1	1	13
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-04	checkpoint	Localizar passagem secreta	paseo-dungeon-b3	E4	D7		14	1	0	14	0	14	0	0	0	0	0				match	0	1	1	1	13
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-05	secret	Atravessar passagem secreta	paseo-dungeon-b3	D7	D8		1	1	0	1	0		0	1	0	0	0				match	0	1	1	1	13
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-06	checkpoint	Antes de Dark Falz	paseo-dungeon-b3	D8	I9		8	1	0	8	0	8	0	0	0	0	0				match	0	1	1	1	13
+paseo-dungeon	paseo-dungeon-100	paseo-dungeon-100-07	boss	Dark Walz (Dark Falz)	paseo-dungeon-b3	I9	I8	paseo-dungeon-b3-I8	1	1	0	1	0		1	0	0	0	0				match	0	1	1	1	13
