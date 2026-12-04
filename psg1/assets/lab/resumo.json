@@ -1,0 +1,167 @@
+{
+ "escrito_para_release": "2026-12-03-r03",
+ "nota": "Camada editorial do resumo do Laboratório. Os números entre chaves são calculados do release ativo; os textos são revisados a cada rodada científica. Cada achado se liga a uma linha da Matriz_alegacoes_v32 pelo campo 'alegacao'.",
+ "abertura": {
+  "pt": "Um RPG (jogo de interpretação de papéis) é um ambiente cheio de regras do tipo “se você fizer isto, aqui, acontece aquilo”. Desmontamos Phantasy Star Generation:1 do começo ao fim em {registros} episódios e {relacoes} relações entre eles, para ver como o jogo arranja as condições, as ações possíveis e o que vem depois de cada uma. Abaixo estão os achados mais sólidos até agora, o que eles sugerem e o que ainda não dá para afirmar.",
+  "en": "An RPG (role-playing game) is an environment full of rules of the kind “if you do this, here, that happens”. We took Phantasy Star Generation:1 apart from start to finish into {registros} episodes and {relacoes} relations between them, to see how the game arranges conditions, possible actions and what follows each one. Below are the most solid findings so far, what they suggest and what cannot yet be claimed."
+ },
+ "como_ler": {
+  "pt": "Todo episódio é lido com três termos: o que estava presente antes (A), o que o jogador faz (R) e o que muda no ambiente depois (C). Clique em cada termo deste exemplo do capítulo 1.",
+  "en": "Every episode is read with three terms: what was there before (A), what the player does (R) and what changes in the environment afterwards (C). Click each term of this chapter 1 example."
+ },
+ "exemplo": "C01-003",
+ "termos": {
+  "A": {
+   "pt": "Antecedente: a condição em que a ação acontece. Aqui, um personagem acessível numa cidade.",
+   "en": "Antecedent: the condition under which the action takes place. Here, a character available in a town."
+  },
+  "R": {
+   "pt": "Resposta: o que o jogador faz. Aqui, iniciar a conversa.",
+   "en": "Response: what the player does. Here, starting the conversation."
+  },
+  "C": {
+   "pt": "Consequente: o que o ambiente apresenta ou retira em seguida. Aqui, um item e uma pista. Se isso mantém o comportamento de jogar (se funciona como reforço), é uma pergunta que exige observar jogadores.",
+   "en": "Consequent: what the environment presents or removes next. Here, an item and a clue. Whether this maintains playing (whether it works as reinforcement) is a question that requires observing players."
+  }
+ },
+ "achados": [
+  {
+   "id": "partitura",
+   "alegacao": "Distribuição documental",
+   "estacao": "trilhas",
+   "titulo": {
+    "pt": "A campanha inteira cabe numa partitura",
+    "en": "The whole campaign fits in a score"
+   },
+   "texto": {
+    "pt": "Cada uma das {ref} colunas é um episódio da rota de referência, na ordem do guia. Cada linha marca um tipo de mudança no ambiente. Transições de lugar ({X}) e produção de itens ou resultados ({R}) aparecem o tempo todo; perdas ({P}) e bloqueios ({B}) quase não aparecem na rota bem-sucedida. Passe o cursor para ver cada episódio.",
+    "en": "Each of the {ref} columns is an episode of the reference route, in guide order. Each row marks a kind of change in the environment. Location transitions ({X}) and production of items or results ({R}) show up all the time; losses ({P}) and blocks ({B}) hardly appear on the successful route. Hover to see each episode."
+   }
+  },
+  {
+   "id": "blocos",
+   "alegacao": "Agrupamento informacional",
+   "estacao": "trilhas",
+   "titulo": {
+    "pt": "A informação chega em blocos",
+    "en": "Information arrives in blocks"
+   },
+   "texto": {
+    "pt": "Quando um episódio entrega informação (uma pista, uma orientação), o seguinte tende a entregar informação também. Dentro dos capítulos, {p_obs} dos episódios com informação são seguidos por outro com informação, contra {p_esp} esperados se a ordem fosse embaralhada. O resultado se mantém nas quatro variações da análise.",
+    "en": "When an episode delivers information (a clue, a piece of guidance), the next one tends to deliver information too. Within chapters, {p_obs} of information episodes are followed by another one, against {p_esp} expected if the order were shuffled. The result holds across the four variants of the analysis."
+   }
+  },
+  {
+   "id": "dependencia",
+   "alegacao": "Dependência instrumental",
+   "estacao": "molar",
+   "titulo": {
+    "pt": "Um produto abre caminho para outro",
+    "en": "One product opens the way to another"
+   },
+   "texto": {
+    "pt": "O que se ganha num episódio muitas vezes vira condição para outro, às vezes muito depois. O Laconian Pot aparece no capítulo 1, volta depois da vitória sobre Dr. Mad e só é exigido de novo nas Laerma Berries, {dist} posições adiante, junto com a Eclipse Torch. Cada arco liga dois episódios assim: acima, necessidades locais (N); abaixo, facilitações (F).",
+    "en": "What is gained in one episode often becomes a condition for another, sometimes much later. The Laconian Pot appears in chapter 1, returns after the victory over Dr. Mad and is only required again for the Laerma Berries, {dist} positions later, together with the Eclipse Torch. Each arc links two such episodes: above, local necessities (N); below, facilitations (F)."
+   }
+  },
+  {
+   "id": "economia",
+   "alegacao": "Economia",
+   "estacao": "economia",
+   "titulo": {
+    "pt": "Mesetas: juntar para trocar",
+    "en": "Meseta: saving up to exchange"
+   },
+   "texto": {
+    "pt": "Os baús da rota de referência creditam {cred} mesetas; as compras com preço documentado somam {gasto}. Mesetas valem pelo que permitem comprar, como fichas. Por isso a hipótese é de reforçamento condicionado generalizado, que ainda precisa ser testada com jogadores.",
+    "en": "Chests on the reference route credit {cred} meseta; purchases with a documented price add up to {gasto}. Meseta are worth what they can buy, like tokens. Hence the hypothesis of generalised conditioned reinforcement, which still needs testing with players."
+   }
+  },
+  {
+   "id": "verbal",
+   "alegacao": "Controle verbal",
+   "estacao": "verbal",
+   "titulo": {
+    "pt": "Falas que orientam e falas que mudam o jogo",
+    "en": "Lines that guide and lines that change the game"
+   },
+   "texto": {
+    "pt": "{v} episódios da referência têm conteúdo verbal, e {vi} deles também entregam informação. Uma fala pode apontar o próximo destino e, ao mesmo tempo, liberar um item ou abrir um caminho. Isso descreve o que o texto do jogo oferece; o que o jogador entendeu ou seguiu não foi medido.",
+    "en": "{v} reference episodes carry verbal content, and {vi} of them also deliver information. A line can point to the next destination and, at the same time, release an item or open a path. This describes what the game text offers; what the player understood or followed was not measured."
+   }
+  },
+  {
+   "id": "ritmo",
+   "alegacao": "Ritmo de contingências",
+   "estacao": "trilhas",
+   "titulo": {
+    "pt": "Preparar, resolver, recomeçar",
+    "en": "Prepare, resolve, start again"
+   },
+   "texto": {
+    "pt": "Vistas numa janela que desliza pela campanha, as proporções de cada tipo de mudança sobem e descem. A hipótese, inspirada em Dewey (1934), é que o jogo alterna trechos de preparação e de resolução. A série P12 dividiu a rota em blocos de atividade e pôs a ideia à prova: só a repetição do tipo de ação entre episódios vizinhos passou do controle mais exigente; repetição a longa distância e “frases” maiores não se sustentaram. O eixo é a ordem dos episódios, não o tempo de jogo. O estudo completo, com os blocos, as conclusões e sete experimentos propostos, está em destaque em Trilhas e ritmo.",
+    "en": "Seen through a window sliding along the campaign, the share of each kind of change rises and falls. The hypothesis, inspired by Dewey (1934), is that the game alternates stretches of preparation and of resolution. The P12 series divided the route into activity blocks and put the idea to the test: only repetition of the kind of action between neighbouring episodes exceeded the strictest control; long-distance repetition and longer “phrases” did not hold. The axis is episode order, not play time. The full study, with the blocks, the conclusions and seven proposed experiments, is featured in Tracks and rhythm."
+   }
+  }
+ ],
+ "tambem": [
+  {
+   "estacao": "espaco",
+   "titulo": {
+    "pt": "As dungeons como grafos",
+    "en": "Dungeons as graphs"
+   },
+   "texto": {
+    "pt": "{dungeons} dungeons e {folhas} plantas viram redes de células, portas e passagens secretas.",
+    "en": "{dungeons} dungeons and {folhas} maps become networks of cells, doors and secret passages."
+   }
+  },
+  {
+   "estacao": "arvore",
+   "titulo": {
+    "pt": "A árvore de oportunidades",
+    "en": "The opportunity tree"
+   },
+   "texto": {
+    "pt": "{classes} classes de ação em sete ramos, da primeira vez que aparecem até o fim.",
+    "en": "{classes} action classes in seven branches, from their first appearance to the end."
+   }
+  },
+  {
+   "estacao": "ra",
+   "titulo": {
+    "pt": "Conquistas como camada à parte",
+    "en": "Achievements as a separate layer"
+   },
+   "texto": {
+    "pt": "{ra} conquistas do RetroAchievements sobrepostas às contingências do jogo.",
+    "en": "{ra} RetroAchievements laid over the game contingencies."
+   }
+  },
+  {
+   "estacao": "bancada",
+   "titulo": {
+    "pt": "Bancada de experimentos",
+    "en": "Experiment workbench"
+   },
+   "texto": {
+    "pt": "Mude uma condição de cada vez e veja a lógica da tríplice contingência.",
+    "en": "Change one condition at a time and see the logic of the three-term contingency."
+   }
+  }
+ ],
+ "limites": [
+  {
+   "pt": "Nada aqui é registro de um jogador: não há telemetria, tempo nem frequência medidos.",
+   "en": "Nothing here is a player record: no telemetry, time or frequency was measured."
+  },
+  {
+   "pt": "A leitura individual em A, R e C cobre {revisados} de {registros} episódios. É leitura de documentos, feita por uma equipe; a validação independente continua pendente.",
+   "en": "The individual A, R and C reading covers {revisados} of {registros} episodes. It is a reading of documents, done by one team; independent validation is still pending."
+  },
+  {
+   "pt": "Reforço, punição e controle por regras continuam hipóteses: nenhuma função foi testada experimentalmente.",
+   "en": "Reinforcement, punishment and rule-governed control remain hypotheses: no function was tested experimentally."
+  }
+ ]
+}

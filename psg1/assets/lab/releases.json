@@ -1,0 +1,26 @@
+{
+ "schema_version": "1.0.0",
+ "releases": [
+  {
+   "release": "2026-12-02-r01",
+   "schema_version": "1.0.0",
+   "date": "2026-12-02",
+   "label": "r01 · versão inicial",
+   "sources": "base v0.25 · síntese v0.32 · Atlas v109 · A–R–C v0.11 (C01) · P17 v0.2"
+  },
+  {
+   "release": "2026-12-03-r02",
+   "schema_version": "1.0.0",
+   "date": "2026-12-03",
+   "label": "r02 · ritmo de contingências (v0.43)",
+   "sources": "base v0.25 · síntese v0.32 · Atlas v109 · A–R–C v0.11 (C01) · P17 v0.2 · ritmo v0.43 (P12m.2c, conceitual; corpus inalterado)"
+  },
+  {
+   "release": "2026-12-03-r03",
+   "schema_version": "1.0.0",
+   "date": "2026-12-03",
+   "label": "r03 · leitura integral e série de ritmo (v0.27–v0.43)",
+   "sources": "base v0.25 · síntese v0.32 · Atlas v109 · A–R–C v0.27 C01–C13 (integral) · P17 v0.2 · ritmo P12a–P12m.2c, v0.28–v0.43 (v0.41 só como texto editorial)"
+  }
+ ]
+}

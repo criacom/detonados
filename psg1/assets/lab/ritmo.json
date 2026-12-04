@@ -1,0 +1,2041 @@
+{
+ "escrito_para_release": "2026-12-03-r03",
+ "rodada": {
+  "pt": "Série P12 (v0.28–v0.43) sobre a leitura integral v0.27",
+  "en": "P12 series (v0.28–v0.43) on the full v0.27 reading"
+ },
+ "abertura": {
+  "pt": "Quando alguém diz que um jogo “tem ritmo”, costuma pensar em velocidade, em repetição ou em recompensas frequentes. Este estudo propõe outra coisa: ritmo é o modo como as oportunidades de agir e os resultados dessas ações se organizam, se repetem, variam e se articulam ao longo do jogo. Com a campanha inteira lida episódio a episódio, a série P12 dividiu a rota em blocos de atividade, mediu repetição, alcance, ligações, espaço, confrontos, conquistas e rotas, e separou o que se sustenta do que não se sustenta. A última rodada leu o livro de Brigid Costello, Rhythm, Play and Interaction Design (2018), e propôs sete experimentos para testar as ideias.",
+  "en": "When people say a game “has rhythm”, they usually think of speed, repetition or frequent rewards. This study proposes something else: rhythm is the way opportunities to act, and the results of those actions, are organised, repeat, vary and link up across the game. With the whole campaign read episode by episode, the P12 series divided the route into activity blocks, measured repetition, reach, links, space, encounters, achievements and routes, and separated what holds from what does not. The latest round read Brigid Costello’s book Rhythm, Play and Interaction Design (2018) and proposed seven experiments to test the ideas."
+ },
+ "mitos": [
+  {
+   "id": "velocidade",
+   "titulo": {
+    "pt": "Ritmo não é velocidade",
+    "en": "Rhythm is not speed"
+   },
+   "texto": {
+    "pt": "As duas linhas ao lado têm a mesma organização: o mesmo padrão de batidas fortes e fracas. Só a velocidade muda. Um jogo lento pode ser muito bem articulado, e um jogo rápido pode não ter organização nenhuma.",
+    "en": "The two lines alongside share the same organisation: the same pattern of strong and weak beats. Only the speed changes. A slow game can be very well articulated, and a fast one can have no organisation at all."
+   }
+  },
+  {
+   "id": "repeticao",
+   "titulo": {
+    "pt": "Ritmo não é só repetição",
+    "en": "Rhythm is not just repetition"
+   },
+   "texto": {
+    "pt": "Repetir cria uma referência, e é contra ela que percebemos a diferença. Mas variar, agrupar, interromper e mudar de direção também fazem parte do ritmo. E repetir não é o mesmo que um esquema de reforçamento.",
+    "en": "Repeating creates a reference, and it is against it that we notice difference. But varying, grouping, interrupting and changing direction are part of rhythm too. And repeating is not the same as a reinforcement schedule."
+   }
+  },
+  {
+   "id": "recompensa",
+   "titulo": {
+    "pt": "Ritmo não é recompensa frequente",
+    "en": "Rhythm is not frequent reward"
+   },
+   "texto": {
+    "pt": "Dar mais recompensas por minuto não deixa um jogo mais rítmico por si só. O estudo também não supõe que o arranjo mais articulado ou mais variado seja o melhor: isso teria de ser investigado, não pressuposto.",
+    "en": "Giving more rewards per minute does not by itself make a game more rhythmic. Nor does the study assume that the most articulated or most varied arrangement is the best: that would have to be investigated, not presupposed."
+   }
+  }
+ ],
+ "definicao": {
+  "pt": "Ritmo de contingências: a organização identificável de recorrências, variações, transições e articulações das oportunidades de ação e dos produtos ambientais, em escalas especificadas, incluindo as condições que produzem e modificam essa organização.",
+  "en": "Rhythm of contingencies: the identifiable organisation of recurrences, variations, transitions and articulations of opportunities to act and of environmental products, at specified scales, including the conditions that produce and modify that organisation."
+ },
+ "definicao_simples": {
+  "pt": "Em palavras simples: o que o jogo deixa você fazer, quando, o que isso produz, e como essas coisas voltam, mudam e se ligam umas às outras.",
+  "en": "In plain words: what the game lets you do, when, what that produces, and how those things come back, change and connect to one another."
+ },
+ "camadas": [
+  {
+   "id": "arquitetura",
+   "nome": {
+    "pt": "Arquitetura rítmica",
+    "en": "Rhythmic architecture"
+   },
+   "simples": {
+    "pt": "Tudo o que o jogo torna possível: os caminhos, as escolhas e os requisitos, sob cada estado do jogo.",
+    "en": "Everything the game makes possible: paths, choices and requirements, under each game state."
+   },
+   "lab": true
+  },
+  {
+   "id": "trajetoria",
+   "nome": {
+    "pt": "Trajetória rítmica",
+    "en": "Rhythmic trajectory"
+   },
+   "simples": {
+    "pt": "Um percurso particular por essa arquitetura, real ou reconstruído, com um eixo explícito (aqui, a ordem dos episódios no guia).",
+    "en": "One particular path through that architecture, real or reconstructed, with an explicit axis (here, the order of episodes in the guide)."
+   },
+   "lab": true
+  },
+  {
+   "id": "comportamento",
+   "nome": {
+    "pt": "Ritmo comportamental",
+    "en": "Behavioural rhythm"
+   },
+   "simples": {
+    "pt": "Como o comportamento de uma pessoa e os eventos do jogo se distribuem de fato enquanto ela joga.",
+    "en": "How a person’s behaviour and the game’s events are actually distributed while they play."
+   },
+   "lab": false
+  },
+  {
+   "id": "experiencia",
+   "nome": {
+    "pt": "Experiência estética",
+    "en": "Aesthetic experience"
+   },
+   "simples": {
+    "pt": "O que a pessoa vive e relata. Investiga-se por relatos e outras medidas, sem reduzir a uma nota de preferência.",
+    "en": "What the person lives through and reports. Studied through reports and other measures, without reducing it to a preference score."
+   },
+   "lab": false
+  }
+ ],
+ "evidencias": [
+  {
+   "id": "textura",
+   "conceito": {
+    "pt": "Variação e textura",
+    "en": "Variation and texture"
+   },
+   "nao": {
+    "pt": "Não é transição de comportamento observado nem probabilidade estimada.",
+    "en": "Not a transition in observed behaviour nor an estimated probability."
+   }
+  },
+  {
+   "id": "repeticao",
+   "conceito": {
+    "pt": "Repetição curta e interrompida",
+    "en": "Short, interrupted repetition"
+   },
+   "nao": {
+    "pt": "Não é periodicidade nem ciclo regular.",
+    "en": "Not periodicity nor a regular cycle."
+   }
+  },
+  {
+   "id": "agrupamento",
+   "conceito": {
+    "pt": "Agrupamento",
+    "en": "Grouping"
+   },
+   "nao": {
+    "pt": "Não é teste de significância e depende do esquema de análise.",
+    "en": "Not a significance test, and it depends on the analysis scheme."
+   }
+  },
+  {
+   "id": "articulacao",
+   "conceito": {
+    "pt": "Articulação de longo alcance",
+    "en": "Long-range articulation"
+   },
+   "nao": {
+    "pt": "Distância na ordem não é tempo guardado nem prova de controle precorrente.",
+    "en": "Distance in order is not time held nor proof of precurrent control."
+   }
+  },
+  {
+   "id": "preparacao",
+   "conceito": {
+    "pt": "Preparação e resolução",
+    "en": "Preparation and resolution"
+   },
+   "nao": {
+    "pt": "Não é medida de tensão, emoção ou experiência.",
+    "en": "Not a measure of tension, emotion or experience."
+   }
+  }
+ ],
+ "matriz": {
+  "C01": {
+   "curto": {
+    "pt": "Processo e produto",
+    "en": "Process and product"
+   },
+   "explica": {
+    "pt": "Para Costello, ritmo é ao mesmo tempo algo que se faz e algo que resulta da interação. O BGRE separa o eixo do tempo do eixo da ordem: os 615 episódios do PSG1 têm ordem, mas não têm duração medida.",
+    "en": "For Costello, rhythm is both something done and something that results from interaction. BGRE separates the time axis from the order axis: the 615 PSG1 episodes have an order but no measured duration."
+   }
+  },
+  "C02": {
+   "curto": {
+    "pt": "Familiaridade cultural",
+    "en": "Cultural familiarity"
+   },
+   "explica": {
+    "pt": "Quem já jogou outros RPGs japoneses percebe e produz ritmos de outro modo. Num estudo com jogadores, essa história teria de ser medida antes, com um pré-teste de menus e controles, e não suposta pela idade ou pelas horas declaradas.",
+    "en": "Someone who has played other Japanese RPGs perceives and produces rhythms differently. In a player study that history would have to be measured beforehand, with a pre-test of menus and controls, not assumed from age or declared hours."
+   }
+  },
+  "C03": {
+   "curto": {
+    "pt": "O corpo que joga",
+    "en": "The playing body"
+   },
+   "explica": {
+    "pt": "O ritmo também está no corpo: apertar e soltar botões. O BGRE registra separadamente o que a pessoa faz no controle e o efeito na tela. Quem age é o jogador, não o avatar.",
+    "en": "Rhythm is also in the body: pressing and releasing buttons. BGRE records separately what the person does on the controller and the effect on screen. The player acts, not the avatar."
+   }
+  },
+  "C04": {
+   "curto": {
+    "pt": "A rotina fora do jogo",
+    "en": "Everyday life outside the game"
+   },
+   "explica": {
+    "pt": "O jogo convive com o dia de quem joga. Pausar, sair e voltar entre sessões formam uma camada própria, separada do progresso no jogo e das conquistas.",
+    "en": "The game shares the player’s day. Pausing, leaving and returning between sessions form a layer of their own, separate from in-game progress and from achievements."
+   }
+  },
+  "C05": {
+   "curto": {
+    "pt": "Improvisar dentro de limites",
+    "en": "Improvising within limits"
+   },
+   "explica": {
+    "pt": "Improvisar é variar dentro de restrições. O BGRE separa as alternativas que o jogo permite das que o jogador de fato escolhe. Contar rotas possíveis não mede escolha.",
+    "en": "Improvising is varying within constraints. BGRE separates the alternatives the game allows from those the player actually chooses. Counting possible routes does not measure choice."
+   }
+  },
+  "C06": {
+   "curto": {
+    "pt": "Entrar e sair",
+    "en": "Entering and leaving"
+   },
+   "explica": {
+    "pt": "Começar e parar também têm ritmo. Quanto custa voltar depois de salvar e sair? O custo de retomada é uma medida candidata; o tempo ainda não foi medido.",
+    "en": "Starting and stopping have rhythm too. How much does it cost to come back after saving and leaving? The cost of resuming is a candidate measure; time has not yet been measured."
+   }
+  },
+  "C07": {
+   "curto": {
+    "pt": "Modos de atenção e prazer",
+    "en": "Modes of attention and pleasure"
+   },
+   "explica": {
+    "pt": "Costello descreve modos de prestar atenção (encontrar, aprender, prever, completar e compartilhar padrões) e de agir (repetir, expressar, combinar, criar, romper). O BGRE os transforma em tarefas diferentes, cada uma com sua medida. Prazer não é sinônimo de reforço.",
+    "en": "Costello describes modes of attending (finding, learning, predicting, completing and sharing patterns) and of acting (repeating, expressing, combining, creating, breaking). BGRE turns them into distinct tasks, each with its own measure. Pleasure is not a synonym for reinforcement."
+   }
+  },
+  "C08": {
+   "curto": {
+    "pt": "Partituras de design",
+    "en": "Design scores"
+   },
+   "explica": {
+    "pt": "Designers desenham partituras e mapas de eventos para planejar o percurso. O BGRE acrescenta o que a partitura não mostra: o que cada evento exige de antes. Exemplo: o pote recuperado depois do Dr. Mad e as Laerma Berries, centenas de episódios adiante.",
+    "en": "Designers draw scores and event maps to plan the journey. BGRE adds what the score does not show: what each event requires from before. Example: the pot recovered after Dr. Mad and the Laerma Berries, hundreds of episodes later."
+   },
+   "acao": "dependencia"
+  },
+  "C09": {
+   "curto": {
+    "pt": "Contraste e recomeço",
+    "en": "Contrast and restart"
+   },
+   "explica": {
+    "pt": "Pausas, mudanças de velocidade e recomeços criam contraste. O BGRE separa uma falha em partes: o que deu errado, quanto tempo até a próxima tentativa, o que se perdeu e o que é preciso fazer para voltar. Recomeçar rápido não é melhor por definição.",
+    "en": "Pauses, changes of speed and restarts create contrast. BGRE splits a failure into parts: what went wrong, how long until the next attempt, what was lost and what it takes to get back. A quick restart is not better by definition."
+   },
+   "exemplo": {
+    "pt": "Um recuo do grupo imposto pela história diante de LaShiec não é falha do jogador.",
+    "en": "A party retreat imposed by the story before LaShiec is not a player failure."
+   }
+  },
+  "C10": {
+   "curto": {
+    "pt": "Contar o que aparece",
+    "en": "Counting what appears"
+   },
+   "explica": {
+    "pt": "Costello conta, capítulo a capítulo, quantos seres vivos e mortos aparecem em Limbo. Contar baús por trecho do PSG1 dá uma densidade parecida. Densidade, porém, não diz que função cada baú tem, e a ordem não é tempo.",
+    "en": "Costello counts, chapter by chapter, how many living and dead beings appear in Limbo. Counting chests per stretch of PSG1 gives a similar density. Density, however, does not say what function each chest has, and order is not time."
+   },
+   "acao": "economia"
+  },
+  "C11": {
+   "curto": {
+    "pt": "Textura e transições",
+    "en": "Texture and transitions"
+   },
+   "explica": {
+    "pt": "Textura é como as camadas se somam, saem, se trocam ou se agrupam. O BGRE pergunta que ordens o jogo de fato admite. Embaralhar os dados não cria um caminho jogável.",
+    "en": "Texture is how layers add up, drop out, swap or group. BGRE asks which orders the game actually allows. Shuffling the data does not create a playable path."
+   },
+   "exemplo": {
+    "pt": "Caso de estudo da rodada v39 (ainda não incorporada ao Laboratório): o Air Castle e as ordens admissíveis de seus trechos.",
+    "en": "Case study from round v39 (not yet in the Lab): the Air Castle and the admissible orders of its stretches."
+   }
+  },
+  "C12": {
+   "curto": {
+    "pt": "O diamante rítmico",
+    "en": "The rhythm diamond"
+   },
+   "explica": {
+    "pt": "O “rhythm diamond” de Sheehan troca a ordem de blocos mantendo a mesma extensão total. Inspira um experimento: jogar A-B-C ou A-C-B, com o mesmo tamanho, e ver se a ordem muda o comportamento, desde que as duas ordens sejam jogáveis.",
+    "en": "Sheehan’s “rhythm diamond” swaps the order of blocks while keeping the same total length. It inspires an experiment: play A-B-C or A-C-B, same length, and see whether order changes behaviour, provided both orders are playable."
+   }
+  },
+  "C13": {
+   "curto": {
+    "pt": "Repetir e mudar a regra",
+    "en": "Repeating and changing the rule"
+   },
+   "explica": {
+    "pt": "Repetir cria uma referência; mudar a regra testa o hábito. O BGRE separa a regularidade que o programa tem da que o jogador aprendeu. Uma mesma ação pode valer coisas opostas em lugares diferentes, mas isso não demonstra que alguém aprendeu a inversão.",
+    "en": "Repeating creates a reference; changing the rule tests the habit. BGRE separates the regularity the program has from the one the player has learned. One action can be worth opposite things in different places, but that does not show anyone learned the reversal."
+   },
+   "exemplo": {
+    "pt": "Em Iala, a magia Trap protege das quedas; em The Unknown, cair é necessário para avançar.",
+    "en": "In Iala, the Trap spell protects against falls; in The Unknown, falling is necessary to progress."
+   }
+  },
+  "C14": {
+   "curto": {
+    "pt": "Instrumento ou sequência",
+    "en": "Instrument or sequence"
+   },
+   "explica": {
+    "pt": "Um bom instrumento responde a quem toca. O BGRE descreve quando a próxima tela depende do que o jogador fez e quando ela simplesmente segue sozinha. O software não é um organismo que se comporta.",
+    "en": "A good instrument responds to whoever plays it. BGRE describes when the next screen depends on what the player did and when it simply follows on its own. Software is not an organism that behaves."
+   }
+  },
+  "C15": {
+   "curto": {
+    "pt": "Arquiteturas de ritmo",
+    "en": "Architectures of rhythm"
+   },
+   "explica": {
+    "pt": "O último capítulo de Costello já fala em arquiteturas de ritmo. A contribuição candidata do BGRE é traduzir isso em unidades, escalas e relações de dependência que se possam medir e manipular, sem reivindicar o termo.",
+    "en": "Costello’s last chapter already speaks of architectures of rhythm. BGRE’s candidate contribution is to translate this into units, scales and dependency relations that can be measured and manipulated, without claiming the term."
+   }
+  }
+ },
+ "experimentos": {
+  "E01": {
+   "icone": "🎒",
+   "pergunta": {
+    "pt": "Saber para que algo serve muda o quanto se coleta?",
+    "en": "Does knowing what something is for change how much is gathered?"
+   },
+   "A": {
+    "pt": "O item coletado agora será útil mais tarde.",
+    "en": "The item gathered now will be useful later."
+   },
+   "B": {
+    "pt": "O mesmo item não tem uso posterior.",
+    "en": "The same item has no later use."
+   }
+  },
+  "E02": {
+   "icone": "🔔",
+   "pergunta": {
+    "pt": "Um sinal que avisa o que vem ajuda a antecipar?",
+    "en": "Does a signal that announces what comes help anticipation?"
+   },
+   "A": {
+    "pt": "O sinal aparece antes do evento.",
+    "en": "The signal appears before the event."
+   },
+   "B": {
+    "pt": "O mesmo sinal aparece ao acaso.",
+    "en": "The same signal appears at random."
+   }
+  },
+  "E03": {
+   "icone": "🎛️",
+   "pergunta": {
+    "pt": "Escolher a variação faz diferença?",
+    "en": "Does choosing the variation make a difference?"
+   },
+   "A": {
+    "pt": "As variações dependem das escolhas do jogador.",
+    "en": "Variations depend on the player’s choices."
+   },
+   "B": {
+    "pt": "A mesma sequência de variações chega sem depender delas.",
+    "en": "The same sequence of variations arrives regardless of them."
+   }
+  },
+  "E04": {
+   "icone": "🔁",
+   "pergunta": {
+    "pt": "O que pesa mais: demorar a recomeçar ou perder o que se tinha?",
+    "en": "What weighs more: waiting to restart or losing what you had?"
+   },
+   "A": {
+    "pt": "Varia só a demora até a nova tentativa.",
+    "en": "Only the delay to the next attempt varies."
+   },
+   "B": {
+    "pt": "Varia só o quanto se perde ao falhar.",
+    "en": "Only how much is lost on failure varies."
+   }
+  },
+  "E05": {
+   "icone": "🎯",
+   "pergunta": {
+    "pt": "Controlar o momento é o mesmo que controlar o plano?",
+    "en": "Is controlling the moment the same as controlling the plan?"
+   },
+   "A": {
+    "pt": "Liberdade no tempo fino: quando apertar.",
+    "en": "Freedom in fine timing: when to press."
+   },
+   "B": {
+    "pt": "Liberdade na ordem: o que fazer primeiro.",
+    "en": "Freedom in order: what to do first."
+   }
+  },
+  "E06": {
+   "icone": "🧩",
+   "pergunta": {
+    "pt": "Ordem livre ou ordem fixa?",
+    "en": "Free order or fixed order?"
+   },
+   "A": {
+    "pt": "Os trechos podem ser feitos em qualquer ordem admissível.",
+    "en": "Stretches can be done in any admissible order."
+   },
+   "B": {
+    "pt": "Os mesmos trechos numa ordem prescrita.",
+    "en": "The same stretches in a prescribed order."
+   }
+  },
+  "E07": {
+   "icone": "⏸️",
+   "pergunta": {
+    "pt": "Poder parar quando quiser muda o jeito de jogar?",
+    "en": "Does being able to stop at will change how people play?"
+   },
+   "A": {
+    "pt": "Pontos de pausa e retorno sempre disponíveis.",
+    "en": "Pause and return points always available."
+   },
+   "B": {
+    "pt": "Pontos de pausa restritos (sair continua sempre permitido).",
+    "en": "Restricted pause points (leaving is still always allowed)."
+   }
+  }
+ },
+ "proposicoes": [
+  {
+   "pt": "O que um item permitirá mais tarde pode mudar quanto tempo e esforço se dedica a coletá-lo.",
+   "en": "What an item will allow later may change how much time and effort go into gathering it."
+  },
+  {
+   "pt": "Os efeitos da previsibilidade dependem da história de quem joga e dos sinais disponíveis.",
+   "en": "The effects of predictability depend on the player’s history and on the available signals."
+  },
+  {
+   "pt": "Controlar quais variações acontecem pode mudar as escolhas mesmo quando a quantidade total de variação é a mesma.",
+   "en": "Controlling which variations happen may change choices even when the total amount of variation is the same."
+  },
+  {
+   "pt": "Consequências intermediárias e o custo de voltar podem mudar a retomada depois de uma falha ou pausa.",
+   "en": "Intermediate consequences and the cost of returning may change resumption after a failure or pause."
+  },
+  {
+   "pt": "O controle do momento fino e o controle da organização maior podem se separar.",
+   "en": "Control of fine timing and control of the larger organisation may come apart."
+  }
+ ],
+ "etica": {
+  "pt": "Ritmo também é saber parar. Pausas e fechamentos podem ser bons momentos para encerrar uma sessão, não só para prolongá-la. Duração de sessão não é medida de qualidade, e nenhum dado do projeto permite falar em uso problemático, compulsão ou bem-estar. Num estudo com participantes, interromper será sempre permitido e nunca penalizado.",
+  "en": "Rhythm is also knowing when to stop. Pauses and closures can be good moments to end a session, not only to prolong it. Session length is not a measure of quality, and none of the project’s data allow talk of problematic use, compulsion or wellbeing. In a study with participants, stopping will always be allowed and never penalised."
+ },
+ "familias": {
+  "NARR": {
+   "cor": "#4C8FD6",
+   "nome": {
+    "pt": "narrativa",
+    "en": "narrative"
+   },
+   "simples": {
+    "pt": "cenas e anúncios da história",
+    "en": "story scenes and announcements"
+   }
+  },
+  "PREP": {
+   "cor": "#F39C3D",
+   "nome": {
+    "pt": "preparação ou recuperação",
+    "en": "preparation or recovery"
+   },
+   "simples": {
+    "pt": "juntar recursos, curar o grupo, salvar",
+    "en": "gathering resources, healing the party, saving"
+   }
+  },
+  "INFO": {
+   "cor": "#3BB273",
+   "nome": {
+    "pt": "investigação e orientação",
+    "en": "investigation and guidance"
+   },
+   "simples": {
+    "pt": "colher pistas e descobrir para onde ir",
+    "en": "collecting clues and finding where to go"
+   }
+  },
+  "ACESS": {
+   "cor": "#E0524D",
+   "nome": {
+    "pt": "acesso e transporte",
+    "en": "access and transport"
+   },
+   "simples": {
+    "pt": "conseguir passagem, chave ou meio de viagem",
+    "en": "getting a pass, a key or a way to travel"
+   }
+  },
+  "RECR": {
+   "cor": "#9B7BD0",
+   "nome": {
+    "pt": "recrutamento ou libertação",
+    "en": "recruitment or rescue"
+   },
+   "simples": {
+    "pt": "trazer alguém para o grupo",
+    "en": "bringing someone into the party"
+   }
+  },
+  "INSTR": {
+   "cor": "#E27FC4",
+   "nome": {
+    "pt": "instrumento",
+    "en": "instrument"
+   },
+   "simples": {
+    "pt": "obter ou liberar um item ou veículo que abre outras ações",
+    "en": "getting or unlocking an item or vehicle that opens other actions"
+   }
+  },
+  "NEG": {
+   "cor": "#9AA0A6",
+   "nome": {
+    "pt": "negociação e comércio",
+    "en": "negotiation and trade"
+   },
+   "simples": {
+    "pt": "comprar, trocar, convencer",
+    "en": "buying, trading, persuading"
+   }
+  },
+  "EXP": {
+   "cor": "#B07A5C",
+   "nome": {
+    "pt": "expedição e exploração",
+    "en": "expedition and exploration"
+   },
+   "simples": {
+    "pt": "atravessar uma área ou dungeon até um destino",
+    "en": "crossing an area or dungeon to a destination"
+   }
+  },
+  "AUTO": {
+   "cor": "#C2C23A",
+   "nome": {
+    "pt": "evento automático",
+    "en": "automatic event"
+   },
+   "simples": {
+    "pt": "o jogo age sozinho",
+    "en": "the game acts on its own"
+   }
+  }
+ },
+ "blocos_intro": {
+  "pt": "A rota principal foi dividida à mão em blocos de atividade: uma expedição, uma negociação, um recrutamento. Cada bloco termina quando muda a atividade documentada, e se divide em subfases menores. A cor indica a família do bloco. Clique num bloco para ver o que acontece nele, de que é feito e com que outros blocos ele se liga.",
+  "en": "The main route was divided by hand into activity blocks: an expedition, a negotiation, a recruitment. Each block ends when the documented activity changes, and splits into smaller sub-phases. Colour shows the block’s family. Click a block to see what happens in it, what it is made of and which other blocks it links to."
+ },
+ "blocos_limite": {
+  "pt": "Divisão analítica feita por uma pessoa com critério explícito, não segmentação de comportamento observado nem unidade funcional demonstrada. A família é uma escolha de descrição do bloco, não a classificação de cada ação. Posição na rota não é tempo.",
+  "en": "An analytic division made by one person with an explicit criterion, not a segmentation of observed behaviour nor a demonstrated functional unit. The family is a choice of how to describe the block, not a classification of each action. Route position is not time."
+ },
+ "estatutos": {
+  "apoio": {
+   "pt": "apoiado, com condições",
+   "en": "supported, with conditions"
+  },
+  "parcial": {
+   "pt": "apoiado em parte",
+   "en": "partly supported"
+  },
+  "descr": {
+   "pt": "descrição, sem teste",
+   "en": "description, no test"
+  },
+  "nao": {
+   "pt": "não sustentado ou frágil",
+   "en": "not supported or fragile"
+  },
+  "aval": {
+   "pt": "não avaliado",
+   "en": "not assessed"
+  }
+ },
+ "conclusoes_intro": {
+  "pt": "O manual de mensuração (v0.40) reuniu as afirmações da série numa matriz. Cada linha diz o que foi perguntado, em que estado a afirmação ficou, de onde vem o resultado e qual o limite. Resultados negativos contam tanto quanto os positivos.",
+  "en": "The measurement manual (v0.40) gathered the series’ claims in a matrix. Each row says what was asked, where the claim stands, where the result comes from and what its limit is. Negative results count as much as positive ones."
+ },
+ "conclusoes": {
+  "R local": {
+   "pergunta": {
+    "pt": "Episódios vizinhos repetem o tipo de ação mais do que uma ordem embaralhada repetiria?",
+    "en": "Do neighbouring episodes repeat the kind of action more than a shuffled order would?"
+   },
+   "simples": {
+    "pt": "Sim, mas só entre vizinhos imediatos e só para a ação (R). O excesso é pequeno e sobrevive ao controle mais exigente.",
+    "en": "Yes, but only between immediate neighbours and only for the action (R). The excess is small and survives the strictest control."
+   }
+  },
+  "R-C": {
+   "pergunta": {
+    "pt": "A ação (R) se repete mais do que a mudança no ambiente (C)?",
+    "en": "Does the action (R) repeat more than the change in the environment (C)?"
+   },
+   "simples": {
+    "pt": "Não se pode afirmar: a diferença desaparece no controle mais exigente.",
+    "en": "It cannot be claimed: the difference disappears under the strictest control."
+   }
+  },
+  "Recorrência distante": {
+   "pergunta": {
+    "pt": "A semelhança volta a distâncias maiores, como um compasso?",
+    "en": "Does similarity return at longer distances, like a musical bar?"
+   },
+   "simples": {
+    "pt": "Não nos contrastes feitos. Isso não prova que não exista.",
+    "en": "Not in the contrasts run. That does not prove it does not exist."
+   }
+  },
+  "Aumento intrasubfase": {
+   "pergunta": {
+    "pt": "Dentro de uma subfase longa, a semelhança cresce com a distância?",
+    "en": "Within a long sub-phase, does similarity grow with distance?"
+   },
+   "simples": {
+    "pt": "Em parte, numa amostra pequena de subfases longas, e de modo irregular.",
+    "en": "Partly, in a small sample of long sub-phases, and irregularly."
+   }
+  },
+  "Sintaxe de ordem superior": {
+   "pergunta": {
+    "pt": "Há “frases” de três ou mais episódios que se repetem além do que os pares vizinhos explicam?",
+    "en": "Are there “phrases” of three or more episodes that repeat beyond what neighbouring pairs explain?"
+   },
+   "simples": {
+    "pt": "O indicador não sustenta: nenhum contraste ajustado passou da referência.",
+    "en": "The indicator does not support it: no adjusted contrast exceeded the reference."
+   }
+  },
+  "Articulação distante": {
+   "pergunta": {
+    "pt": "O que um bloco produz serve de condição em blocos distantes?",
+    "en": "Does what one block produces serve as a condition in distant blocks?"
+   },
+   "simples": {
+    "pt": "Sim, como descrição: várias dependências candidatas pulam blocos inteiros. A cobertura da rede é incompleta.",
+    "en": "Yes, as a description: several candidate dependencies skip whole blocks. The network’s coverage is incomplete."
+   }
+  },
+  "Domínio instrumental longitudinal": {
+   "pergunta": {
+    "pt": "Poucos itens carregam as dependências de longo alcance?",
+    "en": "Do a few items carry the long-range dependencies?"
+   },
+   "simples": {
+    "pt": "Depende das fontes: sem dois itens (o pote e a flauta), a fração cai bastante.",
+    "en": "It depends on the sources: without two items (the pot and the flute), the share drops a lot."
+   }
+  },
+  "Convergência conjuntiva": {
+   "pergunta": {
+    "pt": "Quando várias ligações chegam ao mesmo alvo, todas são exigidas juntas?",
+    "en": "When several links reach the same target, are all of them required together?"
+   },
+   "simples": {
+    "pt": "Não dá para deduzir da forma da rede. Muitas convergências somam dinheiro, que é intercambiável.",
+    "en": "It cannot be deduced from the network’s shape. Many convergences add up money, which is interchangeable."
+   }
+  },
+  "Intervalos espaciais": {
+   "pergunta": {
+    "pt": "Quanto se anda entre um baú e o seguinte?",
+    "en": "How far does one walk from one chest to the next?"
+   },
+   "simples": {
+    "pt": "A distribuição se mantém quando muda o recorte de rotas. Mede passos previstos, não tempo.",
+    "en": "The distribution holds when the route selection changes. It measures predicted steps, not time."
+   }
+  },
+  "Reorganização após COM": {
+   "pergunta": {
+    "pt": "O que muda depois de um confronto?",
+    "en": "What changes after an encounter?"
+   },
+   "simples": {
+    "pt": "Antes dos confrontos predomina o deslocamento; depois, ele cai. Os confrontos comparados não são equivalentes.",
+    "en": "Before encounters, movement dominates; afterwards it drops. The encounters compared are not equivalent."
+   }
+  },
+  "Sobreposição externa": {
+   "pergunta": {
+    "pt": "Quanto da campanha as conquistas externas cobrem?",
+    "en": "How much of the campaign do the external achievements cover?"
+   },
+   "simples": {
+    "pt": "Muito, se contados os intervalos entre o primeiro e o último marco de cada critério. Isso não mede atividade.",
+    "en": "A lot, if the spans between the first and last marker of each criterion are counted. That does not measure activity."
+   }
+  },
+  "Variabilidade espacial": {
+   "pergunta": {
+    "pt": "Rotas com os mesmos marcos podem ter extensões diferentes?",
+    "en": "Can routes with the same landmarks have different lengths?"
+   },
+   "simples": {
+    "pt": "Sim: num par comparado, uma rota exige muito mais deslocamento que a outra.",
+    "en": "Yes: in one compared pair, one route requires much more movement than the other."
+   }
+  },
+  "Experiência estética": {
+   "pergunta": {
+    "pt": "O jogo produz uma experiência estética rítmica?",
+    "en": "Does the game produce a rhythmic aesthetic experience?"
+   },
+   "simples": {
+    "pt": "Não foi avaliado. Exige dados de pessoas jogando.",
+    "en": "Not assessed. It requires data from people playing."
+   }
+  }
+ },
+ "serie_intro": {
+  "pt": "A série P12 é uma sequência de rodadas, cada uma com uma pergunta. Escolha uma etapa para ver o que foi feito, o que se encontrou, os números principais (lidos dos arquivos do release) e o limite de cada resultado.",
+  "en": "The P12 series is a sequence of rounds, each with one question. Pick a step to see what was done, what was found, the main numbers (read from the release files) and the limit of each result."
+ },
+ "serie": [
+  {
+   "id": "P12a",
+   "v": "0.28",
+   "mod": "p12a",
+   "eixo": "unidade",
+   "titulo": {
+    "pt": "Do que é feito um episódio",
+    "en": "What an episode is made of"
+   },
+   "pergunta": {
+    "pt": "Um episódio é uma ação só ou várias?",
+    "en": "Is an episode one action or several?"
+   },
+   "fez": {
+    "pt": "Auditou os 781 registros e as propostas de fronteira acumuladas nas rodadas de leitura, e ligou os episódios às etapas do mapa.",
+    "en": "Audited the 781 records and the boundary proposals accumulated across the reading rounds, and linked episodes to map steps."
+   },
+   "achou": {
+    "pt": "A maioria dos episódios da rota principal é uma sequência de várias ações, não um comando. Muitas fronteiras ainda têm proposta de ajuste em aberto; nenhuma foi aplicada, para não mudar a ordem.",
+    "en": "Most main-route episodes are a sequence of several actions, not one command. Many boundaries still have open adjustment proposals; none was applied, so the order stays unchanged."
+   },
+   "limite": {
+    "pt": "O episódio é uma unidade de documento, não de comportamento. “Ação individualizada” não é contagem de botões.",
+    "en": "The episode is a document unit, not a behavioural one. “Individualised action” is not a count of button presses."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "sequências compostas na rota",
+      "en": "composite sequences on the route"
+     },
+     "arq": "Resumo_v28.json",
+     "cam": "resolucao.S",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "ações individualizadas",
+      "en": "individualised actions"
+     },
+     "arq": "Resumo_v28.json",
+     "cam": "resolucao.D",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "propostas de fronteira",
+      "en": "boundary proposals"
+     },
+     "arq": "Resumo_v28.json",
+     "cam": "propostas",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "episódios da rota com proposta",
+      "en": "route episodes with a proposal"
+     },
+     "arq": "Resumo_v28.json",
+     "cam": "ids_ref_propostas",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Resolucao_capitulos_v28"
+  },
+  {
+   "id": "P12b",
+   "v": "0.29",
+   "mod": "p12b",
+   "eixo": "unidade",
+   "ir": "rt-blocos",
+   "titulo": {
+    "pt": "Blocos de atividade",
+    "en": "Activity blocks"
+   },
+   "pergunta": {
+    "pt": "Em que grandes atividades a campanha se divide?",
+    "en": "Into which large activities does the campaign divide?"
+   },
+   "fez": {
+    "pt": "Dividiu a rota principal em blocos (uma expedição, uma negociação, um recrutamento) e cada bloco em subfases, à mão, com critério explícito de início e fim.",
+    "en": "Divided the main route into blocks (an expedition, a negotiation, a recruitment) and each block into sub-phases, by hand, with an explicit start and end criterion."
+   },
+   "achou": {
+    "pt": "Expedições ocupam a maior parte da rota. Poucos blocos são longos e muitos são curtos. As dependências entre episódios foram contadas à parte quando ficam dentro do bloco e quando cruzam para outro.",
+    "en": "Expeditions take up most of the route. A few blocks are long and many are short. Dependencies between episodes were counted separately when they stay inside a block and when they cross to another."
+   },
+   "limite": {
+    "pt": "Divisão analítica, não segmentação observada. Outras divisões são possíveis; o P12d compara várias.",
+    "en": "Analytic division, not observed segmentation. Other divisions are possible; P12d compares several."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "blocos",
+      "en": "blocks"
+     },
+     "arq": "Resumo_v29.json",
+     "cam": "blocos",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "subfases",
+      "en": "sub-phases"
+     },
+     "arq": "Resumo_v29.json",
+     "cam": "subfases",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "episódios num bloco típico (mediana)",
+      "en": "episodes in a typical block (median)"
+     },
+     "arq": "Resumo_v29.json",
+     "cam": "tamanho_bloco.mediana",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "episódios no bloco mais longo",
+      "en": "episodes in the longest block"
+     },
+     "arq": "Resumo_v29.json",
+     "cam": "tamanho_bloco.max",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "episódios em expedições",
+      "en": "episodes in expeditions"
+     },
+     "arq": "Resumo_v29.json",
+     "cam": "familias.EXP.ecps",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Atlas_molar_v29"
+  },
+  {
+   "id": "P12c",
+   "v": "0.30",
+   "mod": "p12c",
+   "eixo": "continuidade",
+   "titulo": {
+    "pt": "Vizinhos parecidos",
+    "en": "Similar neighbours"
+   },
+   "pergunta": {
+    "pt": "Episódios vizinhos se parecem? E subfases e blocos vizinhos?",
+    "en": "Do neighbouring episodes look alike? And neighbouring sub-phases and blocks?"
+   },
+   "fez": {
+    "pt": "Mediu a semelhança entre vizinhos em três escalas (episódio, subfase, bloco), as transições mais comuns e a diversidade de códigos em janelas deslizantes, e comparou com ordens embaralhadas.",
+    "en": "Measured similarity between neighbours at three scales (episode, sub-phase, block), the most common transitions and code diversity in sliding windows, and compared them with shuffled orders."
+   },
+   "achou": {
+    "pt": "O contexto (A) muda pouco de um episódio para o seguinte; a ação (R) muda mais; a mudança no ambiente (C), mais ainda. Nas escalas maiores os valores mudam porque o denominador muda: as escalas não são réplicas umas das outras.",
+    "en": "The context (A) changes little from one episode to the next; the action (R) changes more; the change in the environment (C), more still. At larger scales the values shift because the denominator shifts: the scales are not replicas of one another."
+   },
+   "limite": {
+    "pt": "Alternância é o contrário de semelhança, não periodicidade. Ordens embaralhadas são contrafactuais estatísticos, não rotas jogáveis.",
+    "en": "Alternation is the opposite of similarity, not periodicity. Shuffled orders are statistical counterfactuals, not playable routes."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "semelhança média entre vizinhos: antes (A)",
+      "en": "mean similarity between neighbours: before (A)"
+     },
+     "arq": "Resumo_v30.json",
+     "cam": "alternancia[escala=ECP;camada=A;recorte=documental].jaccard_densidade",
+     "fmt": "dec2"
+    },
+    {
+     "rot": {
+      "pt": "ação (R)",
+      "en": "action (R)"
+     },
+     "arq": "Resumo_v30.json",
+     "cam": "alternancia[escala=ECP;camada=R;recorte=documental].jaccard_densidade",
+     "fmt": "dec2"
+    },
+    {
+     "rot": {
+      "pt": "depois (C)",
+      "en": "after (C)"
+     },
+     "arq": "Resumo_v30.json",
+     "cam": "alternancia[escala=ECP;camada=C;recorte=documental].jaccard_densidade",
+     "fmt": "dec2"
+    },
+    {
+     "rot": {
+      "pt": "ordens embaralhadas por contraste",
+      "en": "shuffled orders per contrast"
+     },
+     "arq": "Resumo_v30.json",
+     "cam": "permutacoes",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Similaridade_multiescalar_v30"
+  },
+  {
+   "id": "P12d",
+   "v": "0.31",
+   "mod": "p12d",
+   "eixo": "continuidade",
+   "titulo": {
+    "pt": "Robustez",
+    "en": "Robustness"
+   },
+   "pergunta": {
+    "pt": "O resultado depende de como se recorta a campanha?",
+    "en": "Does the result depend on how the campaign is cut?"
+   },
+   "fez": {
+    "pt": "Refez as comparações em recortes do corpus (sem baús, sem eventos automáticos, só ações individualizadas…), em divisões alternativas da campanha (capítulos, janelas de tamanho fixo, divisões equilibradas) e omitindo um capítulo por vez.",
+    "en": "Re-ran the comparisons on cuts of the corpus (no chests, no automatic events, only individualised actions…), on alternative divisions of the campaign (chapters, fixed-size windows, balanced divisions) and leaving out one chapter at a time."
+   },
+   "achou": {
+    "pt": "A robustez da repetição da ação (R) é parcial: resiste à retirada de vários trechos, enfraquece sem os episódios de baú e não se sustenta dentro das subfases. A mudança no ambiente (C) não mostra excesso claro de repetição sob esses controles.",
+    "en": "The robustness of action (R) repetition is partial: it withstands removing several parts, weakens without chest episodes and does not hold within sub-phases. Change in the environment (C) shows no clear excess repetition under these controls."
+   },
+   "limite": {
+    "pt": "Análises exploratórias, sem correção para comparações múltiplas. As faixas de referência não são intervalos de confiança.",
+    "en": "Exploratory analyses, without correction for multiple comparisons. Reference bands are not confidence intervals."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "recortes testados",
+      "en": "cuts tested"
+     },
+     "arq": "Resumo_v31.json",
+     "cam": "cenarios",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "divisões alternativas",
+      "en": "alternative divisions"
+     },
+     "arq": "Resumo_v31.json",
+     "cam": "particoes",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "menor excesso de R nas omissões",
+      "en": "smallest excess of R under omissions"
+     },
+     "arq": "Resumo_v31.json",
+     "cam": "delta_R_omissao_min",
+     "fmt": "dec3"
+    },
+    {
+     "rot": {
+      "pt": "maior excesso",
+      "en": "largest excess"
+     },
+     "arq": "Resumo_v31.json",
+     "cam": "delta_R_omissao_max",
+     "fmt": "dec3"
+    }
+   ],
+   "figura": "Robustez_particoes_v31"
+  },
+  {
+   "id": "P12e",
+   "v": "0.32",
+   "mod": "p12e",
+   "eixo": "articulacao",
+   "titulo": {
+    "pt": "Ligações entre blocos",
+    "en": "Links between blocks"
+   },
+   "pergunta": {
+    "pt": "Como os blocos se ligam uns aos outros?",
+    "en": "How do blocks link to one another?"
+   },
+   "fez": {
+    "pt": "Localizou as dependências candidatas de necessidade (N) e de facilitação (F) que cruzam a fronteira de um bloco e mediu a distância entre origem e destino.",
+    "en": "Located the candidate necessity (N) and facilitation (F) dependencies that cross a block boundary and measured the distance between source and target."
+   },
+   "achou": {
+    "pt": "Quase metade dessas ligações pula pelo menos um bloco inteiro, e a mais longa atravessa centenas de posições. Na maioria dos casos, a ligação não sai do fim de um bloco nem chega no começo do outro.",
+    "en": "Almost half of these links skip at least one whole block, and the longest spans hundreds of positions. In most cases, the link neither leaves from the end of a block nor arrives at the start of the next."
+   },
+   "limite": {
+    "pt": "Relações candidatas, reconstruídas de documentos. Uma ligação não mede quanto tempo algo fica guardado nem prova que o jogador conhecia a relação.",
+    "en": "Candidate relations, reconstructed from documents. A link does not measure how long something is kept nor prove the player knew about the relation."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "ligações N/F entre blocos",
+      "en": "N/F links between blocks"
+     },
+     "arq": "Resumo_v32.json",
+     "cam": "NF_interblocos",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "que pulam ao menos um bloco",
+      "en": "that skip at least one block"
+     },
+     "arq": "Resumo_v32.json",
+     "cam": "resumo[classe=N+F].com_bloco_intermediario",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "maior distância (posições)",
+      "en": "longest distance (positions)"
+     },
+     "arq": "Resumo_v32.json",
+     "cam": "resumo[classe=N+F].maior_distancia_ordinal",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Articulacao_entre_blocos_v32"
+  },
+  {
+   "id": "P12f",
+   "v": "0.33",
+   "mod": "p12f",
+   "eixo": "continuidade",
+   "titulo": {
+    "pt": "Alcance da repetição",
+    "en": "Reach of repetition"
+   },
+   "pergunta": {
+    "pt": "Até onde a semelhança alcança?",
+    "en": "How far does similarity reach?"
+   },
+   "fez": {
+    "pt": "Comparou cada episódio com o seguinte, o segundo seguinte e assim por diante, até 40 posições adiante, contra um envelope simultâneo de ordens embaralhadas, em três níveis de controle.",
+    "en": "Compared each episode with the next, the one after, and so on up to 40 positions ahead, against a simultaneous envelope of shuffled orders, at three levels of control."
+   },
+   "achou": {
+    "pt": "No controle mais exigente, só a ação (R) entre vizinhos imediatos passa do envelope. Não aparece repetição a distâncias maiores. Quando o embaralhamento respeita as subfases, nenhum contraste passa.",
+    "en": "Under the strictest control, only the action (R) between immediate neighbours exceeds the envelope. No repetition appears at longer distances. When shuffling respects sub-phases, no contrast exceeds it."
+   },
+   "limite": {
+    "pt": "Perfil por distância não é espectro nem autocorrelação no tempo. A distâncias grandes sobram poucos pares e poucos capítulos.",
+    "en": "A distance profile is not a spectrum nor a time autocorrelation. At long distances few pairs and few chapters remain."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "distâncias testadas",
+      "en": "distances tested"
+     },
+     "arq": "Resumo_v33.json",
+     "cam": "max_lag",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "excesso de R entre vizinhos (controle estrito)",
+      "en": "excess of R between neighbours (strict control)"
+     },
+     "arq": "Resumo_v33.json",
+     "cam": "lag1[condicao=capitulo_res_BAU;camada=R].delta",
+     "fmt": "dec3"
+    },
+    {
+     "rot": {
+      "pt": "ordens embaralhadas",
+      "en": "shuffled orders"
+     },
+     "arq": "Resumo_v33.json",
+     "cam": "B",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Perfis_lag_v33"
+  },
+  {
+   "id": "P12g",
+   "v": "0.34",
+   "mod": "p12g",
+   "eixo": "continuidade",
+   "titulo": {
+    "pt": "Motivos e “frases”",
+    "en": "Motifs and “phrases”"
+   },
+   "pergunta": {
+    "pt": "Existem frases de episódios que se repetem?",
+    "en": "Are there phrases of episodes that repeat?"
+   },
+   "fez": {
+    "pt": "Catalogou motivos: configurações de 2 a 5 episódios seguidos e padrões na rede (convergência, divergência, série). Comparou com uma referência que preserva os pares vizinhos.",
+    "en": "Catalogued motifs: configurations of 2 to 5 consecutive episodes and patterns in the network (convergence, divergence, series). Compared them with a reference that preserves neighbouring pairs."
+   },
+   "achou": {
+    "pt": "Há muitos motivos repetidos. Quando a referência conserva os pares vizinhos, nenhum contraste ajustado passa dela: os pares explicam as “frases”.",
+    "en": "There are many repeated motifs. When the reference keeps neighbouring pairs, no adjusted contrast exceeds it: the pairs explain the “phrases”."
+   },
+   "limite": {
+    "pt": "Não prova processo markoviano nem ausência de unidades maiores no comportamento de quem joga.",
+    "en": "It does not prove a Markov process nor the absence of larger units in the player’s behaviour."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "motivos catalogados",
+      "en": "motifs catalogued"
+     },
+     "arq": "Resumo_v34.json",
+     "cam": "n_motivos_catalogados",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "ocorrências",
+      "en": "occurrences"
+     },
+     "arq": "Resumo_v34.json",
+     "cam": "n_ocorrencias",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "convergências na rede",
+      "en": "convergences in the network"
+     },
+     "arq": "Resumo_v34.json",
+     "cam": "graph[tipo=convergencia].instancias",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "séries na rede",
+      "en": "series in the network"
+     },
+     "arq": "Resumo_v34.json",
+     "cam": "graph[tipo=serial].instancias",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Motivos_rede_v34"
+  },
+  {
+   "id": "P12h",
+   "v": "0.35",
+   "mod": "p12h",
+   "eixo": "articulacao",
+   "titulo": {
+    "pt": "O que atravessa a campanha",
+    "en": "What runs across the campaign"
+   },
+   "pergunta": {
+    "pt": "O que liga pontos distantes da campanha?",
+    "en": "What links distant points of the campaign?"
+   },
+   "fez": {
+    "pt": "Identificou o “portador” de cada dependência (um item, um acesso, dinheiro, uma informação) e contou quantas dependências estão abertas em cada ponto da rota.",
+    "en": "Identified the “carrier” of each dependency (an item, an access, money, a piece of information) and counted how many dependencies are open at each point of the route."
+   },
+   "achou": {
+    "pt": "Poucos portadores concentram as dependências de longo alcance; sem o pote e a flauta, a fração instrumental cai muito. Convergências de dinheiro somam fontes intercambiáveis, não requisitos conjuntos.",
+    "en": "A few carriers concentrate the long-range dependencies; without the pot and the flute, the instrumental share drops a lot. Money convergences add up interchangeable sources, not joint requirements."
+   },
+   "limite": {
+    "pt": "Contar ligações não é medir retenção. Uma fonte pode alimentar várias ligações, e a rede é parcial.",
+    "en": "Counting links is not measuring retention. One source can feed several links, and the network is partial."
+   },
+   "exemplo": {
+    "cap": 10,
+    "pt": "O Laconian Pot, recuperado depois de Dr. Mad, só volta a ser exigido nas Laerma Berries, muito adiante na rota.",
+    "en": "The Laconian Pot, recovered after Dr. Mad, is only required again at the Laerma Berries, much further along the route."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "dependências na rota principal",
+      "en": "dependencies on the main route"
+     },
+     "arq": "Resumo_v35.json",
+     "cam": "n_relacoes",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "cruzamentos ligação × posição",
+      "en": "link × position crossings"
+     },
+     "arq": "Resumo_v35.json",
+     "cam": "total_aresta_cortes",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "máximo de dependências abertas num ponto",
+      "en": "maximum dependencies open at one point"
+     },
+     "arq": "Resumo_v35.json",
+     "cam": "pico_arestas",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "pares de convergência com dois créditos em dinheiro",
+      "en": "convergence pairs with two money credits"
+     },
+     "arq": "Resumo_v35.json",
+     "cam": "tipos_pares.dois_creditos_fungiveis",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Cortes_dependencias_v35"
+  },
+  {
+   "id": "P12i",
+   "v": "0.36",
+   "mod": "p12i",
+   "eixo": "espaco",
+   "titulo": {
+    "pt": "Ritmo no espaço",
+    "en": "Rhythm in space"
+   },
+   "pergunta": {
+    "pt": "Como o ritmo aparece no mapa?",
+    "en": "How does rhythm show up on the map?"
+   },
+   "fez": {
+    "pt": "Alinhou episódios, baús, portas e escadas às etapas do mapa e mediu quantos deslocamentos previstos separam um baú do seguinte.",
+    "en": "Aligned episodes, chests, doors and stairs to the map steps and measured how many predicted moves separate one chest from the next."
+   },
+   "achou": {
+    "pt": "A distância típica entre baús se mantém quando muda o recorte de rotas. Portas, escadas e proteção aparecem em parte dos intervalos e foram contadas à parte.",
+    "en": "The typical distance between chests holds when the route selection changes. Doors, stairs and protection appear in some intervals and were counted separately."
+   },
+   "limite": {
+    "pt": "Deslocamento previsto pelo guia não é tempo, taxa nem esforço. Rotas alternativas não se somam como se fossem uma campanha.",
+    "en": "Moves predicted by the guide are not time, rate or effort. Alternative routes are not added up as if they were one campaign."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "rotas mapeadas",
+      "en": "mapped routes"
+     },
+     "arq": "Resumo_v36.json",
+     "cam": "routes",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "deslocamentos previstos",
+      "en": "predicted moves"
+     },
+     "arq": "Resumo_v36.json",
+     "cam": "moves",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "deslocamentos entre baús (mediana)",
+      "en": "moves between chests (median)"
+     },
+     "arq": "Resumo_v36.json",
+     "cam": "scenarios[cenario=declarado;escopo=todas_rotas].mediana",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "intervalos medidos",
+      "en": "intervals measured"
+     },
+     "arq": "Resumo_v36.json",
+     "cam": "scenarios[cenario=declarado;escopo=todas_rotas].n",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Intervalos_espaciais_v36"
+  },
+  {
+   "id": "P12j",
+   "v": "0.37",
+   "mod": "p12j",
+   "eixo": "resolucao",
+   "titulo": {
+    "pt": "Antes e depois dos confrontos",
+    "en": "Before and after encounters"
+   },
+   "pergunta": {
+    "pt": "O que acontece antes e depois de um confronto?",
+    "en": "What happens before and after an encounter?"
+   },
+   "fez": {
+    "pt": "Abriu janelas de três episódios antes e depois de cada confronto ancorado e comparou que ações e mudanças aparecem de cada lado.",
+    "en": "Opened windows of three episodes before and after each anchored encounter and compared which actions and changes appear on each side."
+   },
+   "achou": {
+    "pt": "Antes dos confrontos predomina o deslocamento; depois, ele cai. Poucos confrontos fecham um bloco: vencer um confronto raramente encerra a atividade maior.",
+    "en": "Before encounters, movement dominates; afterwards it drops. Few encounters close a block: winning an encounter rarely ends the larger activity."
+   },
+   "limite": {
+    "pt": "Os confrontos comparados não são equivalentes. O fim de um confronto não é consumação estética, e obstáculo não é punição.",
+    "en": "The encounters compared are not equivalent. The end of an encounter is not aesthetic consummation, and an obstacle is not punishment."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "confrontos ancorados",
+      "en": "anchored encounters"
+     },
+     "arq": "Resumo_v37.json",
+     "cam": "n_anchors",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "que fecham um bloco",
+      "en": "that close a block"
+     },
+     "arq": "Resumo_v37.json",
+     "cam": "n_final",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "episódios com deslocamento, antes",
+      "en": "episodes with movement, before"
+     },
+     "arq": "Resumo_v37.json",
+     "cam": "windows[coorte=combate;criterio=intracapitulo;k=3;codigo=MOV].pre",
+     "fmt": "pct"
+    },
+    {
+     "rot": {
+      "pt": "depois",
+      "en": "after"
+     },
+     "arq": "Resumo_v37.json",
+     "cam": "windows[coorte=combate;criterio=intracapitulo;k=3;codigo=MOV].pos",
+     "fmt": "pct"
+    }
+   ],
+   "figura": "Janelas_resolucao_v37"
+  },
+  {
+   "id": "P12k",
+   "v": "0.38",
+   "mod": "p12k",
+   "eixo": "sobreposicao",
+   "titulo": {
+    "pt": "Polirritmia com as conquistas",
+    "en": "Polyrhythm with achievements"
+   },
+   "pergunta": {
+    "pt": "Como as conquistas externas se sobrepõem à campanha?",
+    "en": "How do external achievements overlay the campaign?"
+   },
+   "fez": {
+    "pt": "Ligou as conquistas do RetroAchievements aos episódios e baús e desenhou a campanha com duas partituras sobrepostas: a do jogo e a das conquistas.",
+    "en": "Linked the RetroAchievements achievements to episodes and chests and drew the campaign with two overlaid scores: the game’s and the achievements’."
+   },
+   "achou": {
+    "pt": "As conquistas tocam diretamente uma parte das posições, e seus intervalos, do primeiro ao último marco de cada critério, cobrem a maior parte da campanha. É polirritmia num sentido estrito: dois sistemas de critérios ao mesmo tempo.",
+    "en": "Achievements directly touch part of the positions, and their spans, from the first to the last marker of each criterion, cover most of the campaign. It is polyrhythm in a strict sense: two systems of criteria at once."
+   },
+   "limite": {
+    "pt": "Pontos são pontuação nominal. Intervalos são extremos documentais, não janelas de desbloqueio. A camada de conquistas não faz parte do jogo original.",
+    "en": "Points are nominal scores. Spans are documentary extremes, not unlock windows. The achievement layer is not part of the original game."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "conquistas",
+      "en": "achievements"
+     },
+     "arq": "Resumo_v38.json",
+     "cam": "total",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "pontos-base",
+      "en": "base points"
+     },
+     "arq": "Resumo_v38.json",
+     "cam": "pontos",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "posições ligadas diretamente",
+      "en": "directly linked positions"
+     },
+     "arq": "Resumo_v38.json",
+     "cam": "posicoes_uniao",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "posições dentro dos intervalos",
+      "en": "positions inside the spans"
+     },
+     "arq": "Resumo_v38.json",
+     "cam": "envelope_posicoes",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Polirritmia_v38"
+  },
+  {
+   "id": "P12l",
+   "v": "0.39",
+   "mod": "p12l",
+   "eixo": "plasticidade",
+   "titulo": {
+    "pt": "Rotas alternativas",
+    "en": "Alternative routes"
+   },
+   "pergunta": {
+    "pt": "Rotas diferentes têm o mesmo ritmo?",
+    "en": "Do different routes have the same rhythm?"
+   },
+   "fez": {
+    "pt": "Comparou rotas documentadas em pares com os mesmos pontos de partida e chegada, trecho por trecho.",
+    "en": "Compared documented routes in pairs with the same start and end points, segment by segment."
+   },
+   "achou": {
+    "pt": "Rotas com os mesmos marcos podem diferir muito em deslocamento e em produtos intermediários. A arquitetura do jogo admite trajetórias diferentes.",
+    "en": "Routes with the same landmarks can differ a lot in movement and in intermediate products. The game’s architecture allows different trajectories."
+   },
+   "exemplo": {
+    "cap": 12,
+    "pt": "Os pares comparados incluem Air Castle e Baya Malay Cave.",
+    "en": "The pairs compared include Air Castle and Baya Malay Cave."
+   },
+   "limite": {
+    "pt": "Compara rotas documentadas, não pessoas jogando. A mesma distância não implica a mesma dinâmica.",
+    "en": "It compares documented routes, not people playing. The same distance does not imply the same dynamics."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "rotas comparadas",
+      "en": "routes compared"
+     },
+     "arq": "Resumo_v39.json",
+     "cam": "routes",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "pares",
+      "en": "pairs"
+     },
+     "arq": "Resumo_v39.json",
+     "cam": "pairs",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "trechos pareados",
+      "en": "paired segments"
+     },
+     "arq": "Resumo_v39.json",
+     "cam": "segments",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "deslocamentos em trechos opcionais",
+      "en": "moves in optional segments"
+     },
+     "arq": "Resumo_v39.json",
+     "cam": "suffix_moves",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Rotas_comparadas_v39"
+  },
+  {
+   "id": "P12m.1",
+   "v": "0.40",
+   "mod": "p12m1",
+   "eixo": "medida",
+   "ir": "rt-concl",
+   "titulo": {
+    "pt": "Manual de mensuração",
+    "en": "Measurement manual"
+   },
+   "pergunta": {
+    "pt": "Como medir ritmo sem exagerar?",
+    "en": "How can rhythm be measured without overstating?"
+   },
+   "fez": {
+    "pt": "Reuniu os resultados num manual com um catálogo de indicadores, conferiu os registros de integridade das versões anteriores e escreveu a matriz de conclusões.",
+    "en": "Gathered the results in a manual with a catalogue of indicators, checked the integrity records of earlier versions and wrote the matrix of conclusions."
+   },
+   "achou": {
+    "pt": "Recomenda um painel com sete famílias de indicadores e nenhum escore único: as dimensões não têm unidade, escala nem direção comuns, e mais repetição não é necessariamente melhor.",
+    "en": "Recommends a panel with seven families of indicators and no single score: the dimensions share no unit, scale or direction, and more repetition is not necessarily better."
+   },
+   "limite": {
+    "pt": "O painel foi escolhido depois de ver os dados; não é pré-registro. Valores reproduzidos entre versões vêm da mesma base, não são replicações independentes.",
+    "en": "The panel was chosen after seeing the data; it is not a preregistration. Values reproduced across versions come from the same base and are not independent replications."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "indicadores no catálogo",
+      "en": "indicators in the catalogue"
+     },
+     "conta": "Catalogo_indicadores_v40",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "conclusões na matriz",
+      "en": "conclusions in the matrix"
+     },
+     "conta": "Matriz_conclusoes_v40",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "registros de integridade conferidos",
+      "en": "integrity records checked"
+     },
+     "arq": "Resumo_v40.json",
+     "cam": "hashes",
+     "fmt": "int"
+    }
+   ],
+   "figura": "Suporte_fixo_v40"
+  },
+  {
+   "id": "P12m.2",
+   "v": "0.41",
+   "mod": null,
+   "eixo": "teoria",
+   "ir": "rt-fund",
+   "titulo": {
+    "pt": "Fundamentos",
+    "en": "Foundations"
+   },
+   "pergunta": {
+    "pt": "Com quem o estudo conversa?",
+    "en": "Who does the study talk to?"
+   },
+   "fez": {
+    "pt": "Leitura dirigida de Dewey, Skinner, Baum, Shimp, Fetterman e Stubbs, Polson e Parsons, Costello, Kalmanlehto e outros.",
+    "en": "A targeted reading of Dewey, Skinner, Baum, Shimp, Fetterman and Stubbs, Polson and Parsons, Costello, Kalmanlehto and others."
+   },
+   "achou": {
+    "pt": "Define cinco eixos descritivos e seis proposições que podem ser refutadas.",
+    "en": "Defines five descriptive axes and six propositions that can be refuted."
+   },
+   "limite": {
+    "pt": "Não é revisão sistemática; algumas obras ainda precisam de leitura integral. O texto-base desta rodada é material de trabalho e fica no acervo privado.",
+    "en": "Not a systematic review; some works still need a full reading. This round’s base text is working material and stays in the private archive."
+   },
+   "numeros": []
+  },
+  {
+   "id": "P12m.2b",
+   "v": "0.42",
+   "mod": "p12m2b",
+   "eixo": "medida",
+   "ir": "rt-medir",
+   "titulo": {
+    "pt": "O que falta medir",
+    "en": "What is left to measure"
+   },
+   "pergunta": {
+    "pt": "O que seria preciso registrar para falar de tempo?",
+    "en": "What would have to be recorded to talk about time?"
+   },
+   "fez": {
+    "pt": "Leu o artigo de Costello sobre ritmo em Minecraft e Don’t Starve e montou um esquema de registro temporal para estudos futuros.",
+    "en": "Read Costello’s article on rhythm in Minecraft and Don’t Starve and built a timing record scheme for future studies."
+   },
+   "achou": {
+    "pt": "Em episódios exemplares, latência, duração e intervalo entre ações são todos desconhecidos: a documentação não mede tempo.",
+    "en": "In exemplar episodes, latency, duration and interval between actions are all unknown: the documentation does not measure time."
+   },
+   "limite": {
+    "pt": "Esquema prospectivo, sem coleta nova.",
+    "en": "A prospective scheme, with no new data collection."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "campos do esquema",
+      "en": "fields in the scheme"
+     },
+     "conta": "Esquema_registro_temporal_v42",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "episódios exemplares",
+      "en": "exemplar episodes"
+     },
+     "conta": "Exemplares_interface_v42",
+     "fmt": "int"
+    }
+   ]
+  },
+  {
+   "id": "P12m.2c",
+   "v": "0.43",
+   "mod": "bgre43",
+   "eixo": "teoria",
+   "ir": "rt-livro",
+   "titulo": {
+    "pt": "O livro de Costello",
+    "en": "Costello’s book"
+   },
+   "pergunta": {
+    "pt": "O que a literatura sobre ritmo e interação já diz?",
+    "en": "What does the literature on rhythm and interaction already say?"
+   },
+   "fez": {
+    "pt": "Leu o livro de Costello e cruzou suas ideias, página por página, com o BGRE.",
+    "en": "Read Costello’s book and crossed its ideas, page by page, with BGRE."
+   },
+   "achou": {
+    "pt": "Partitura e arquitetura de ritmo já estão em Costello; o projeto não reivindica esses termos. Propõe sete experimentos.",
+    "en": "Score and rhythm architecture are already in Costello; the project does not claim these terms. It proposes seven experiments."
+   },
+   "limite": {
+    "pt": "Contrastes prospectivos, não resultados experimentais.",
+    "en": "Prospective contrasts, not experimental results."
+   },
+   "numeros": [
+    {
+     "rot": {
+      "pt": "ideias do livro",
+      "en": "ideas from the book"
+     },
+     "conta": "Matriz_conceitual_v43",
+     "fmt": "int"
+    },
+    {
+     "rot": {
+      "pt": "experimentos propostos",
+      "en": "proposed experiments"
+     },
+     "conta": "Contrastes_prospectivos_v43",
+     "fmt": "int"
+    }
+   ]
+  }
+ ],
+ "eixos_nome": {
+  "unidade": {
+   "pt": "unidades",
+   "en": "units"
+  },
+  "continuidade": {
+   "pt": "continuidade",
+   "en": "continuity"
+  },
+  "variacao": {
+   "pt": "variação",
+   "en": "variation"
+  },
+  "articulacao": {
+   "pt": "articulação",
+   "en": "articulation"
+  },
+  "resolucao": {
+   "pt": "resolução",
+   "en": "resolution"
+  },
+  "plasticidade": {
+   "pt": "plasticidade",
+   "en": "plasticity"
+  },
+  "espaco": {
+   "pt": "espaço",
+   "en": "space"
+  },
+  "sobreposicao": {
+   "pt": "sobreposição",
+   "en": "overlap"
+  },
+  "medida": {
+   "pt": "medida",
+   "en": "measurement"
+  },
+  "teoria": {
+   "pt": "teoria",
+   "en": "theory"
+  }
+ },
+ "fundamentos": {
+  "tese": {
+   "pt": "Ritmo não é uma causa a mais do comportamento, nem uma variável escondida, nem um processo novo de aprendizagem. É uma propriedade das relações entre oportunidades de ação, requisitos e produtos, útil para decidir o que manipular e o que observar.",
+   "en": "Rhythm is not an extra cause of behaviour, a hidden variable or a new learning process. It is a property of the relations between action opportunities, requirements and products, useful for deciding what to manipulate and what to observe."
+  },
+  "eixos": [
+   {
+    "id": "continuidade",
+    "def": {
+     "pt": "o que se repete numa escala definida",
+     "en": "what repeats at a defined scale"
+    },
+    "ind": {
+     "pt": "semelhança entre vizinhos (P12c, P12f)",
+     "en": "similarity between neighbours (P12c, P12f)"
+    }
+   },
+   {
+    "id": "variacao",
+    "def": {
+     "pt": "o que muda de uma configuração para outra",
+     "en": "what changes from one configuration to the next"
+    },
+    "ind": {
+     "pt": "alternância e diversidade em janelas (P12c)",
+     "en": "alternation and diversity in windows (P12c)"
+    }
+   },
+   {
+    "id": "articulacao",
+    "def": {
+     "pt": "quando o produto de uma atividade entra nas condições de outra",
+     "en": "when one activity’s product enters the conditions of another"
+    },
+    "ind": {
+     "pt": "dependências entre blocos e portadores (P12e, P12h)",
+     "en": "dependencies between blocks and carriers (P12e, P12h)"
+    }
+   },
+   {
+    "id": "resolucao",
+    "def": {
+     "pt": "produtos que fecham uma atividade, por critério explícito",
+     "en": "products that close an activity, by an explicit criterion"
+    },
+    "ind": {
+     "pt": "janelas em torno de confrontos (P12j)",
+     "en": "windows around encounters (P12j)"
+    }
+   },
+   {
+    "id": "plasticidade",
+    "def": {
+     "pt": "diferenças possíveis entre trajetórias",
+     "en": "possible differences between trajectories"
+    },
+    "ind": {
+     "pt": "rotas comparadas (P12l)",
+     "en": "compared routes (P12l)"
+    }
+   }
+  ],
+  "transversais": {
+   "pt": "Espaço, tempo e sobreposição de critérios atravessam os cinco eixos (P12i, P12k). Os eixos não se somam num escore: cada indicador informa unidade e denominador.",
+   "en": "Space, time and overlapping criteria cut across the five axes (P12i, P12k). The axes are not added into a score: each indicator states its unit and denominator."
+  },
+  "dialogo": [
+   {
+    "quem": "Dewey (1896; 1934)",
+    "ideia": {
+     "pt": "Uma experiência integra fases; não é mera sucessão nem simples término. Ritmo estético não é regularidade física.",
+     "en": "An experience integrates phases; it is neither mere succession nor simple ending. Aesthetic rhythm is not physical regularity."
+    },
+    "uso": {
+     "pt": "Motiva separar o que o jogo permite, o caminho descrito e o que a pessoa vive.",
+     "en": "It motivates separating what the game allows, the path described and what the person lives through."
+    },
+    "limite": {
+     "pt": "Interlocução proposta, não derivação da estética de Dewey a partir da tríplice contingência.",
+     "en": "A proposed dialogue, not a derivation of Dewey’s aesthetics from the three-term contingency."
+    }
+   },
+   {
+    "quem": "Skinner (1935; 1969)",
+    "ideia": {
+     "pt": "Estímulo e resposta são classes genéricas. Resolver problemas envolve atividades que alteram as condições de outra atividade (comportamento precorrente).",
+     "en": "Stimulus and response are generic classes. Problem solving involves activities that change the conditions of another activity (precurrent behaviour)."
+    },
+    "uso": {
+     "pt": "Separa instâncias de classes analíticas e dá o modelo para as ligações entre atividades.",
+     "en": "It separates instances from analytic classes and gives the model for links between activities."
+    },
+    "limite": {
+     "pt": "Não faz de cada episódio um operante, nem de cada ligação N uma precorrência funcional.",
+     "en": "It does not make each episode an operant, nor each N link a functional precurrence."
+    }
+   },
+   {
+    "quem": "Baum (2002; 2013)",
+    "ideia": {
+     "pt": "Atividades se estendem no tempo e são compostas de outras atividades (visão molar).",
+     "en": "Activities extend in time and are made of other activities (molar view)."
+    },
+    "uso": {
+     "pt": "Inspira os níveis episódio, subfase e bloco.",
+     "en": "It inspires the episode, sub-phase and block levels."
+    },
+    "limite": {
+     "pt": "O corpus não mede tempo: os níveis são descrição documental, não alocação de tempo.",
+     "en": "The corpus does not measure time: the levels are documentary description, not time allocation."
+    }
+   },
+   {
+    "quem": "Shimp (2013)",
+    "ideia": {
+     "pt": "Propõe integrar análises locais e agregadas e distinguir agregados ligados a fluxos observáveis dos que não estão.",
+     "en": "Proposes integrating local and aggregate analyses and distinguishing aggregates tied to observable streams from those that are not."
+    },
+    "uso": {
+     "pt": "Advertência central: agregar um detonado não o transforma em análise molar de comportamento.",
+     "en": "A central warning: aggregating a walkthrough does not turn it into a molar analysis of behaviour."
+    },
+    "limite": null
+   },
+   {
+    "quem": "Fetterman & Stubbs (1982)",
+    "ideia": {
+     "pt": "Sequências de respostas podem funcionar como unidades, quando se manipulam suas consequências.",
+     "en": "Response sequences can work as units when their consequences are manipulated."
+    },
+    "uso": {
+     "pt": "Mostra o teste que falta: achar motivos repetidos (P12g) não demonstra uma unidade.",
+     "en": "It shows the missing test: finding repeated motifs (P12g) does not demonstrate a unit."
+    },
+    "limite": null
+   },
+   {
+    "quem": "Polson & Parsons (1994); Belo da Fonseca, Lewon & Laurenti (2025)",
+    "ideia": {
+     "pt": "Uma resposta precorrente que aumenta a chance de reforço de outra atividade foi demonstrada em laboratório; a análise contextual recupera o conceito nos escritos de Skinner.",
+     "en": "A precurrent response that raises another activity’s chance of reinforcement was shown in the laboratory; the contextual analysis traces the concept in Skinner’s writings."
+    },
+    "uso": {
+     "pt": "Modelo para o próximo passo experimental (P12m.3).",
+     "en": "A model for the next experimental step (P12m.3)."
+    },
+    "limite": {
+     "pt": "Não importa os parâmetros nem presume o mesmo efeito num RPG.",
+     "en": "It imports neither the parameters nor the assumption of the same effect in an RPG."
+    }
+   },
+   {
+    "quem": "Costello (2018)",
+    "ideia": {
+     "pt": "Ritmo de interação, partituras e arquiteturas de ritmo em jogos e em design de interação.",
+     "en": "Interaction rhythm, scores and rhythm architectures in games and interaction design."
+    },
+    "uso": {
+     "pt": "Fonte prioritária; impede qualquer alegação de originalidade desses termos.",
+     "en": "A priority source; it rules out any claim of originality for these terms."
+    },
+    "limite": null
+   },
+   {
+    "quem": "Kalmanlehto (2024)",
+    "ideia": {
+     "pt": "Ritmo como dimensão da estética da agência; distingue o ritmo de quem joga do ritmo do artefato.",
+     "en": "Rhythm as a dimension of the aesthetics of agency; distinguishes the player’s rhythm from the artefact’s."
+    },
+    "uso": {
+     "pt": "A interlocução mais próxima da distinção entre arquitetura, trajetória e comportamento.",
+     "en": "The closest dialogue to the distinction between architecture, trajectory and behaviour."
+    },
+    "limite": {
+     "pt": "Compromissos fenomenológicos diferentes dos do behaviorismo.",
+     "en": "Phenomenological commitments that differ from behaviourism’s."
+    }
+   },
+   {
+    "quem": "Nguyen (2020); Apperley (2010); Mechner (2018); Smith, Cha & Whitehead (2008)",
+    "ideia": {
+     "pt": "Jogos como arte da agência; ritmos numa ecologia de práticas; hipóteses para a estética experimental; análise estrutural de fases.",
+     "en": "Games as an art of agency; rhythms in an ecology of practices; hypotheses for experimental aesthetics; structural analysis of levels."
+    },
+    "uso": {
+     "pt": "Contexto e hipóteses. A polirritmia daqui é mais estreita que a de Apperley.",
+     "en": "Context and hypotheses. The polyrhythm here is narrower than Apperley’s."
+    },
+    "limite": null
+   },
+   {
+    "quem": "de Oliveira, Mazza & Neves Filho (2026)",
+    "ideia": {
+     "pt": "Gêneros de jogo como arquiteturas funcionais de controle comportamental (Behavioral Game Design).",
+     "en": "Game genres as functional architectures of behavioural control (Behavioral Game Design)."
+    },
+    "uso": {
+     "pt": "Ponto de partida que o BGRE amplia para um jogo particular.",
+     "en": "The starting point that BGRE extends to one particular game."
+    },
+    "limite": null
+   }
+  ],
+  "contribuicao": {
+   "pt": "O que o projeto propõe é uma combinação de métodos: leitura antes–ação–depois com vários rótulos por episódio, rede de relações, alinhamento com o mapa, sobreposição de critérios e comparação de rotas, com uma agenda de testes funcionais. Não alega ser a primeira teoria de ritmo em jogos.",
+   "en": "What the project proposes is a combination of methods: a before–action–after reading with several labels per episode, a network of relations, alignment with the map, overlapping criteria and route comparison, with an agenda of functional tests. It does not claim to be the first theory of rhythm in games."
+  },
+  "proposicoes": [
+   {
+    "id": "P1",
+    "txt": {
+     "pt": "Se há continuidade a mais numa escala específica, a semelhança pode passar de uma referência condicional.",
+     "en": "If there is extra continuity at a specific scale, similarity can exceed a conditional reference."
+    },
+    "evid": {
+     "pt": "Só a ação entre vizinhos imediatos, no controle estrito (P12f); nenhuma sintaxe de ordem superior (P12g).",
+     "en": "Only action between immediate neighbours, under strict control (P12f); no higher-order syntax (P12g)."
+    },
+    "teste": null
+   },
+   {
+    "id": "P2",
+    "txt": {
+     "pt": "Articulação e repetição são coisas distintas.",
+     "en": "Articulation and repetition are distinct."
+    },
+    "evid": {
+     "pt": "Ligações distantes unem atividades pouco parecidas; a rede depende muito de dois itens (P12h).",
+     "en": "Distant links join dissimilar activities; the network depends heavily on two items (P12h)."
+    },
+    "teste": {
+     "pt": "Mudar a utilidade futura de um produto, mantendo igual a repetição local.",
+     "en": "Change a product’s future usefulness while keeping local repetition the same."
+    }
+   },
+   {
+    "id": "P3",
+    "txt": {
+     "pt": "Resolver algo localmente não é encerrar a atividade maior.",
+     "en": "Resolving something locally is not ending the larger activity."
+    },
+    "evid": {
+     "pt": "Poucos confrontos fecham um bloco (P12j).",
+     "en": "Few encounters close a block (P12j)."
+    },
+    "teste": {
+     "pt": "Cruzar a posição do confronto com a utilidade posterior do que ele produz.",
+     "en": "Cross the encounter’s position with the later usefulness of what it produces."
+    }
+   },
+   {
+    "id": "P4",
+    "txt": {
+     "pt": "Extensão no espaço não é extensão no tempo nem esforço.",
+     "en": "Extent in space is not extent in time nor effort."
+    },
+    "evid": {
+     "pt": "Rotas com os mesmos marcos e deslocamentos muito diferentes (P12l).",
+     "en": "Routes with the same landmarks and very different movement (P12l)."
+    },
+    "teste": {
+     "pt": "Medir trajetória e tempo de pessoas jogando.",
+     "en": "Measure the trajectory and time of people playing."
+    }
+   },
+   {
+    "id": "P5",
+    "txt": {
+     "pt": "Critérios sobrepostos podem mudar a atividade, mas não necessariamente.",
+     "en": "Overlapping criteria may change the activity, but not necessarily."
+    },
+    "evid": {
+     "pt": "As conquistas cobrem boa parte da campanha (P12k); nenhum desses números é taxa de atividade.",
+     "en": "Achievements cover much of the campaign (P12k); none of these numbers is an activity rate."
+    },
+    "teste": {
+     "pt": "Jogar com e sem a camada de conquistas, em ordem contrabalanceada.",
+     "en": "Play with and without the achievement layer, in counterbalanced order."
+    }
+   },
+   {
+    "id": "P6",
+    "txt": {
+     "pt": "Mais ligações podem facilitar ou restringir a atividade.",
+     "en": "More links can ease or constrain the activity."
+    },
+    "evid": {
+     "pt": "Dependências rígidas aumentam custos, limitam rotas e criam interrupções.",
+     "en": "Rigid dependencies raise costs, limit routes and create interruptions."
+    },
+    "teste": {
+     "pt": "Comparar arranjos equivalentes, com manipulação reversível e medidas individuais.",
+     "en": "Compare equivalent arrangements, with reversible manipulation and individual measures."
+    }
+   }
+  ]
+ },
+ "medir": {
+  "intro": {
+   "pt": "Para falar de ritmo comportamental seria preciso registrar quando cada coisa acontece. A rodada v0.42 propôs um esquema de registro para estudos futuros e mostrou, em episódios exemplares, que a documentação atual não tem nenhum desses valores. Desconhecido não é zero.",
+   "en": "To talk about behavioural rhythm one would have to record when each thing happens. Round v0.42 proposed a recording scheme for future studies and showed, in exemplar episodes, that the current documentation has none of these values. Unknown is not zero."
+  },
+  "pendente": {
+   "pt": "Ainda não feito (P12m.3): um protocolo experimental com microjogos, registro de tempo, controle de exposição e avaliação individual. Nenhum arquivo deste release mostra microjogos implementados nem coleta nova.",
+   "en": "Not done yet (P12m.3): an experimental protocol with microgames, timing records, exposure control and individual assessment. No file in this release shows implemented microgames or new data collection."
+  },
+  "projeto": {
+   "pt": "Um artigo independente sobre ritmo de contingências, em diálogo com Costello. É uma ideia em preparação, não um texto publicado nem aprovado.",
+   "en": "A standalone article on the rhythm of contingencies, in dialogue with Costello. It is an idea in preparation, not a published or approved text."
+  }
+ }
+}
