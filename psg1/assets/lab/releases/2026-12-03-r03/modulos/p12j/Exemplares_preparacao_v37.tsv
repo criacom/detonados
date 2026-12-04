@@ -1,0 +1,9 @@
+origem	alvo	tipo	limite	camada_origem	produto_origem	produto_alvo
+C07-030	C07-035	habilitação candidata	U P14-114; diálogo pode habilitar encontro, não treinamento de combate	ref	Desafio de derrotar dragão; habilitação do encontro candidata.	Vitória sobre Wise Dragon e olho catalogado (Amber/Carbuncle Eye).
+C09-027	C09-029	recuperação recomendada	Diário recomenda cura; execução e efeito sobre vitória ND	ref	Reserva de HP recuperada, magnitude ND.	Vitória e Frad Mantle.
+C09-028	C09-029	aproximação e início	Disponibilização do duelo; não PC-N funcional demonstrado	ref	Duelo individual de Lutz disponibilizado.	Vitória e Frad Mantle.
+C08-038	C09-111	equipagem protetiva candidata	P14-151 aponta C09-110 (início); não reatribuir aresta à vitória	ref	Alteração da configuração de equipamento para confronto posterior.	Vitória relatada e Laconian Axe catalogado como produto de vitória.
+C10-109	C10-061	configuração opcional	C10-110 paralisia candidata; critério RA terminal separado	opt	Recursos disponíveis e configuração candidata do Collabo.	Vitória e Aeroprism disponibilizado.
+C12-117	C12-120	aproximação anterior ao recuo	C12-118 recuo narrativo; distância de novo avanço ND	ref	Chegada ao contexto de encontro ou diálogo.	Encontro e derrota de LaShiec; vitória relatada no Diário v107.
+C13-002	C13-014	recuperação candidata	P14-207 F; não requisito comprovado	ref	Recuperação candidata de atributos do grupo.	Derrota do chefe final, produto documental previsto.
+C13-020	C13-014	configuração opcional	P14-203 F; fora da referência bilateral	opt	Alteração de configuração; Collabos candidatos.	Derrota do chefe final, produto documental previsto.

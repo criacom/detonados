@@ -1,0 +1,8 @@
+﻿route	dungeon	moves	steps	doors	secrets	vertical	unique_edges	repeated	unique_cells	chests	npc	boss	chests_RA	door_per100	vertical_per100	scope
+torua-100	torua	75	11	15	0	0	61	14	62	0	7	1	0	20.0	0.0	marcadores e arestas da rota; não telemetria
+torua-direct	torua	47	4	1	0	0	47	0	48	0	0	1	0	2.127659574468085	0.0	marcadores e arestas da rota; não telemetria
+baya-cave-100	baya-cave	17	2	0	0	0	14	3	15	1	0	0	1	0.0	0.0	marcadores e arestas da rota; não telemetria
+baya-cave-direct	baya-cave	11	1	0	0	0	11	0	12	0	0	0	0	0.0	0.0	marcadores e arestas da rota; não telemetria
+baya-cave-explore	baya-cave	39	7	0	0	0	31	8	31	1	0	0	1	0.0	0.0	marcadores e arestas da rota; não telemetria
+air-castle-100	air-castle	338	29	18	0	8	278	60	287	16	0	2	16	5.325443786982248	2.366863905325444	marcadores e arestas da rota; não telemetria
+air-castle-direct	air-castle	206	13	18	0	8	206	0	215	0	0	2	0	8.737864077669903	3.883495145631068	marcadores e arestas da rota; não telemetria

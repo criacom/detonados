@@ -1,0 +1,2 @@
+# BGRE v0.39 — P12l
+Variabilidade do ritmo entre rotas. Leia Protocolo_P12l_v39.md. Tabelas principais: Rotas_7, Pares_5, Segmentos_pareados, Marcadores_comparados, ECP_coleta_omitidos, Arestas_rotas, Sufixos_opcionais e Modalidades_alternativas. Todos os nomes incluem v39. Figuras PNG/SVG e script reproduzível, fontes congeladas em inputs. Nenhuma nova trajetória observada. Próxima etapa: P12m (síntese e operacionalização experimental); P17 permanece pausado.

@@ -1,0 +1,8 @@
+﻿ord	id	marco	desafio	pontos_marco	pontos_desafio	criterio	classe
+156	C06-037	RA-07	RA-08	10	10	Vencer Dr. Mad sem Collabos e sem mortes de aliados	restrição de modalidade + sobrevivência
+198	C07-035	RA-10	RA-11	10	10	Vencer Wise Dragon sem dano de magia ou Collabos	restrição de dano por modalidade
+300	C09-029	RA-14	RA-15	10	5	Vencer Majim em uma ação	limite de ações
+334	C09-067	RA-16	RA-17	10	10	Vencer Red Dragon somente com Collabos	restrição de modalidade
+377	C09-111	RA-18	RA-19	10	10	Vencer Medusa com dano apenas de Tyrone, que deve sobreviver	restrição de autoria do dano + sobrevivência
+440	C10-061	RA-22	RA-23	10	10	Finalizar Frost Dragon paralisado e sem mortes de aliados	estado do alvo no golpe final + sobrevivência
+595	C12-120	RA-29	RA-30	10	10	Golpe final de Alisa em LaShiec e Alisa sobrevivente	autoria do golpe final + sobrevivência

@@ -1,0 +1,32 @@
+﻿id	dimensao	indicador	unidade	operacao	denominador_ou_escopo	origem	papel	limite
+Q01	auditoria	Resolução e cobertura	ECP	contagem por estatuto / N	781 históricos; 615 ref	v28 Auditoria_unidades_781	condição de uso	D não equivale a comando; S composto
+Q02	auditoria	Etapas espaciais únicas	etapa	soma em IDs de etapa distintos	327; 4895 movimentos	v28 Etapas_unicas_referencia	condição de uso	não somar por ECP; 305 duplicados no join
+S01	sequencial	Jaccard adjacente A/R/C	par original	média min/max; binário	603 intracapítulo	v33 Perfis_lag; v40 Concordancia	primário	coocorrência classificatória, não função
+S02	sequencial	Excesso de similaridade	par original	J observado menos referência permutada	603; 2000 por condição	v33 Perfis_lag	primário	condicionar capítulo, resolução, BAU; envelope simultâneo
+S03	sequencial	Alternância	par original	1-J	mesmos pares de S01	v30 Alternancia_multiescalar	derivado	redundante com J; não indicador independente
+S04	sequencial	Recorrência por defasagem	par ordinal	J_k, k=1..40; suporte reportado	603 a 240 pares na v33	v33 Perfis_lag; Suporte_capitulos	primário	mudança de capítulos elegíveis; não tempo
+S05	sequencial	Recorrência de suporte fixo	origem ordinal em subfase	mesmas origens k=1..K; média pares e subfases	K=3:257/64; K=5:154/24; K=10:80/8	v40 Recorrencia_suporte_fixo	primário complementar	seleção de subfases extensas; destinos variam
+S06	sequencial	Transição multirrótulo	par original	P(j seguinte|i atual)	614 pares globais; denominador por código	v30 Transicoes_multirrotulo	auxiliar	linhas não somam 1; não transições causais
+S07	sequencial	Sequência de presença contínua	trecho ordinal	extensão de run com código presente	615 ECPs	v30 Sequencias_contiguas	auxiliar	não n respostas; outros códigos podem coexistir
+S08	sequencial	Diversidade classificatória local	janela	Shannon normalizada por domínio	5334 janelas; 10/20/40 ECPs	v30 Janelas_ordinais	auxiliar	excluir ND/NA da composição sem retirar posições; sobreposição
+S09	sequencial	Motivos exatos	janela contígua	colisões n(n-1)/2 total e intercapítulo	542 motivos; 2982 vínculos; k=2..5	v34 Motivos_recorrentes; Contrastes_ordem_superior	auxiliar	testar k>=3 contra bigramas; 0/18 após Holm
+M01	molar	Presença e densidade por unidade	bloco/subfase	indicador presente ou proporção de ECPs	60/134	v30 Perfis_multiescala	auxiliar	não intercambiáveis; não duração
+M02	molar	Contraste de fronteiras	par de ECPs	J interno menos J fronteira	555 internos; 59 fronteiras	v31 Robustez_fronteiras	auxiliar	circularidade parcial do critério de segmentação
+M03	molar	Alternância de famílias	par de blocos	n mesma família / n pares	13/59	v30 Transicoes_familias_blocos	auxiliar	sem excesso frente à permutação
+R01	relacional	Extensão de dependência	aresta	ord destino - ord origem	105 N/F/AUTO; 217 históricos	v35 Portadores_105	primário	distância não retenção; preservar classe e projeção
+R02	relacional	Articulação interblocos	aresta N/F	n interblocos e saltos / N/F	52/103; 24/52 saltam bloco	v32 Dependencias_NF_entre_blocos	primário	não duração de atividade
+R03	relacional	Perfil de cortes	corte ordinal	B(k)=n arestas i<=k<j	615 cortes; 105 arestas	v35 Cortes_dependencias	primário	não estoque; agrupar fonte/portador
+R04	relacional	Extensão acumulada	aresta×corte	soma B = soma distâncias	1786	v35 Massa_ordinal_dependencias	derivado	redundante com soma R01; concentração em vínculos longos
+R05	relacional	Motivos de dois vínculos	par de arestas	serial/divergente/convergente	94; 103 N/F	v34 Motivos_relacionais	auxiliar	graus determinam contagens; não enriquecimento
+T01	transformativa	Portador e lógica candidata	vínculo/estado	classificar portador, retirada, limiar/AND/OR	105 vínculos; 22 convergências	v35 Portadores_105; Convergencias_22	primário qualitativo	sem inventário completo; fungibilidade não necessidade
+E01	espacial	Intervalos entre marcadores	intervalo	diferença de deslocamento acumulado	143 em 20 rotas declaradas	v36 Intervalos_entre_baus	primário	cortar lacunas e condições; não duração
+E02	espacial	Densidade e concentração	rota/segmento	marcadores/100 deslocamentos; distribuição cumulativa	37 rotas; 171 marcadores, 170 pontos	v36 Concentracao_espacial_ordinal	auxiliar	alternativas e duplicatas; não taxa de reforçamento
+E03	espacial	Requisitos de travessia	etapa/intervalo	contagens de portas, verticais, proteção	423 etapas	v36 Perfis_mecanismos_rotas	primário complementar	não comandos nem esforço
+P01	resolução	Janelas alinhadas	âncora e janela	prevalência pré/pós por código	14 COM; k3 12 âncoras/36 por lado	v37 Contrastes_janelas	primário	janelas sobrepostas; não efeito causal
+P02	resolução	Localização da resolução	âncora	distância ao fim do bloco/rota	3/14 no final; 10 marcos espaciais	v37 Ancoras_14; Ancoras_cartograficas	auxiliar	não consumação estética
+X01	extrínseca	Vínculo direto RA	posição ECP	união âncoras/coleta / ref	193/615; 24+169	v38 Partitura_dupla_615	primário	não proporção de comportamento causado pelo RA
+X02	extrínseca	Envelope de coleta	conjunto/posição	mínimo-máximo ordinal; união e interseção	6 conjuntos; 500 posições; 24 duplas	v38 Envelopes_coleta	primário	não janela real de disponibilidade
+V01	variabilidade	Distância e requisitos pareados	par de rotas	diferença absoluta/relativa por dimensão	5 pares; 3 ambientes	v39 Pares_5; Segmentos_pareados	primário	mesmos extremos não garantem equivalência dinâmica
+V02	variabilidade	Similaridade espacial	par de rotas	J de arestas e J ponderado por travessias	5 pares	v39 Pares_5	primário complementar	distinto de semelhança funcional
+V03	variabilidade	Contato espacial vs coleta	marcador	célula visitada e etapa de abertura	17 ECP omitidos; 16 Air Castle + 1 Baya	v39 Marcadores_comparados; ECP_coleta_omitidos	auxiliar	visita não equivale a abertura
+O01	comportamental	Tempo, comandos e função	resposta/atividade	a definir em coleta individual	ND	v28 Auditoria_unidades_781	pendente	não imputar a partir dos ECPs ou cartografia

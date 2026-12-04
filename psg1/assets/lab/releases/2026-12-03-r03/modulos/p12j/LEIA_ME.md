@@ -1,0 +1,2 @@
+# P12j — Preparação, resistência e resolução
+Leia Protocolo_P12j_v37.md. O corpus congelado permanece inalterado. Errata_proveniencia_v37.tsv distingue conclusão global da campanha v108 de evidência local dos ECPs. As tabelas permitem reproduzir as análises de janelas, posição no bloco, rede incidente e marcos cartográficos. Próxima etapa P12k: ritmos intrínsecos e RetroAchievements. P13 permanece pausado.

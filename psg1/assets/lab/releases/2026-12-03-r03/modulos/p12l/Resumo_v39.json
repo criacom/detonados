@@ -1,0 +1,10 @@
+{
+  "routes": 7,
+  "pairs": 5,
+  "segments": 16,
+  "points_comparisons": 20,
+  "omitted_links": 18,
+  "omitted_unique_ecps": 17,
+  "suffix_moves": 256,
+  "sources": 8
+}

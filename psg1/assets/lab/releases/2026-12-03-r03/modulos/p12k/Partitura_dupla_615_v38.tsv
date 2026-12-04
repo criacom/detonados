@@ -1,0 +1,616 @@
+﻿ord	id	capitulo	bloco	ra_diretas	n_ra_diretas	baus_grupo	n_baus	envelopes	n_envelopes	n_envelopes_corte	dependencias_intrinsecas_corte
+1	C01-001	1	M01		0		0		0	0	0
+2	C01-002	1	M01		0		0		0	0	0
+3	C01-003	1	M02		0		0		0	0	1
+4	C01-004	1	M02		0		0		0	0	1
+5	C01-005	1	M02		0	camineet-1-A1	1	Rich Pickings	1	1	4
+6	C01-006	1	M02		0		0	Rich Pickings	1	1	4
+7	C01-007	1	M02		0		0	Rich Pickings	1	1	4
+8	C01-008	1	M03		0		0	Rich Pickings	1	1	4
+9	C01-009	1	M03		0		0	Rich Pickings	1	1	4
+10	C01-010	1	M03		0		0	Rich Pickings	1	1	5
+11	C01-011	1	M03		0		0	Rich Pickings	1	1	4
+12	C01-012	1	M03		0		0	Rich Pickings	1	1	4
+13	C01-013	1	M03		0		0	Rich Pickings	1	1	4
+14	C01-014	1	M03		0		0	Rich Pickings	1	1	4
+15	C01-015	1	M03		0		0	Rich Pickings	1	1	4
+16	C01-016	1	M03		0		0	Rich Pickings	1	1	4
+17	C01-017	1	M04		0		0	Rich Pickings	1	1	4
+18	C01-018	1	M04		0		0	Rich Pickings	1	1	4
+19	C01-019	1	M04		0		0	Rich Pickings	1	1	4
+20	C01-020	1	M04		0		0	Rich Pickings	1	1	4
+21	C01-021	1	M04		0		0	Rich Pickings	1	1	5
+22	C01-022	1	M04		0		0	Rich Pickings	1	1	5
+23	C01-023	1	M04		0		0	Rich Pickings	1	1	5
+24	C01-024	1	M04		0		0	Rich Pickings	1	1	4
+25	C01-025	1	M04		0		0	Rich Pickings	1	1	5
+26	C01-026	1	M04		0		0	Rich Pickings	1	1	4
+27	C01-027	1	M05		0		0	Rich Pickings	1	1	4
+28	C01-028	1	M05		0		0	Rich Pickings	1	1	4
+29	C01-029	1	M05		0		0	Rich Pickings	1	1	3
+30	C01-030	1	M05		0		0	Rich Pickings	1	1	4
+31	C01-031	1	M05		0		0	Rich Pickings	1	1	4
+32	C01-032	1	M05		0		0	Rich Pickings	1	1	3
+33	C01-033	1	M05		0		0	Rich Pickings	1	1	3
+34	C01-034	1	M06		0		0	Rich Pickings	1	1	4
+35	C01-035	1	M06	RA-01	1		0	Rich Pickings	1	1	4
+36	C02-001	2	M07		0		0	Rich Pickings	1	1	3
+37	C02-002	2	M07		0		0	Rich Pickings	1	1	3
+38	C02-003	2	M07		0		0	Rich Pickings	1	1	3
+39	C02-004	2	M07		0		0	Rich Pickings	1	1	3
+40	C02-005	2	M07		0		0	Rich Pickings	1	1	3
+41	C02-006	2	M07		0		0	Rich Pickings	1	1	3
+42	C02-008	2	M07		0		0	Rich Pickings	1	1	4
+43	C02-009	2	M07		0	medusa-cave-1-L6	1	Rich Pickings	1	1	3
+44	C02-010	2	M07		0	medusa-cave-1-H13	1	Rich Pickings	1	1	3
+45	C02-011	2	M07		0		0	Rich Pickings	1	1	2
+46	C02-013	2	M07	RA-02	1		0	Rich Pickings	1	1	1
+47	C02-014	2	M07		0	medusa-cave-1-F1	1	Rich Pickings	1	1	2
+48	C02-015	2	M07		0		0	Rich Pickings	1	1	2
+49	C03-001	3	M08		0		0	Rich Pickings	1	1	1
+50	C03-002	3	M08		0		0	Rich Pickings	1	1	1
+51	C03-003	3	M08		0		0	Rich Pickings	1	1	1
+52	C03-004	3	M08		0		0	Rich Pickings	1	1	1
+53	C03-005	3	M08		0		0	Rich Pickings	1	1	1
+54	C03-006	3	M08		0	camineet-1-B6	1	Rich Pickings	1	1	2
+55	C03-007	3	M08		0		0	Rich Pickings	1	1	2
+56	C03-008	3	M08		0		0	Rich Pickings	1	1	2
+57	C03-009	3	M08		0		0	Rich Pickings	1	1	3
+58	C03-010	3	M08		0		0	Rich Pickings	1	1	3
+59	C03-011	3	M08		0		0	Rich Pickings	1	1	3
+60	C03-012	3	M09		0		0	Rich Pickings	1	1	4
+61	C03-013	3	M09		0		0	Rich Pickings	1	1	4
+62	C03-015	3	M09		0		0	Rich Pickings	1	1	4
+63	C03-016	3	M09		0		0	Rich Pickings	1	1	2
+64	C03-017	3	M09		0	naula-sheet1-A11	1	Rich Pickings	1	1	3
+65	C03-018	3	M09		0		0	Rich Pickings	1	1	3
+66	C03-019	3	M09		0	naula-sheet1-O10	1	Rich Pickings	1	1	3
+67	C03-020	3	M09		0		0	Rich Pickings	1	1	3
+68	C03-021	3	M09		0	naula-final-C1	1	Rich Pickings	1	1	3
+69	C03-022	3	M09	RA-03	1		0	Rich Pickings	1	1	3
+70	C03-023	3	M09		0		0	Rich Pickings	1	1	3
+71	C03-024	3	M10		0		0	Rich Pickings	1	1	3
+72	C03-025	3	M10		0		0	Rich Pickings	1	1	2
+73	C03-026	3	M10		0		0	Rich Pickings	1	1	2
+74	C03-027	3	M10		0		0	Rich Pickings	1	1	2
+75	C03-028	3	M10		0		0	Rich Pickings	1	1	1
+76	C03-029	3	M10		0		0	Rich Pickings	1	1	1
+77	C03-030	3	M10		0		0	Rich Pickings	1	1	1
+78	C03-032	3	M10		0		0	Rich Pickings	1	1	1
+79	C04-001	4	M11		0		0	Rich Pickings	1	1	2
+80	C04-002	4	M11		0		0	Rich Pickings	1	1	2
+81	C04-003	4	M11		0		0	Rich Pickings	1	1	2
+82	C04-005	4	M11		0		0	Rich Pickings	1	1	2
+83	C04-006	4	M11		0	mahal-1-A14	1	Rich Pickings	1	1	1
+84	C04-007	4	M11		0	mahal-1-A1	1	Rich Pickings	1	1	1
+85	C04-008	4	M11		0		0	Rich Pickings	1	1	1
+86	C04-009	4	M11		0		0	Rich Pickings	1	1	3
+87	C04-010	4	M11		0	mahal-3-B14	1	Rich Pickings	1	1	2
+88	C04-011	4	M11		0	mahal-3-G7	1	Rich Pickings	1	1	1
+89	C04-012	4	M11		0		0	Rich Pickings	1	1	1
+90	C04-013	4	M11		0	mahal-2-H3	1	Rich Pickings	1	1	1
+91	C04-014	4	M11		0	mahal-2-L5	1	Rich Pickings	1	1	1
+92	C04-015	4	M11		0	mahal-2-A4	1	Rich Pickings	1	1	1
+93	C04-016	4	M11		0	mahal-2-B14	1	Rich Pickings	1	1	1
+94	C04-017	4	M11		0	mahal-2-D14	1	Rich Pickings	1	1	1
+95	C04-018	4	M11	RA-04	1		0	Rich Pickings	1	1	1
+96	C04-019	4	M11		0		0	Rich Pickings	1	1	1
+97	C04-020	4	M11		0		0	Rich Pickings	1	1	1
+98	C04-021	4	M11		0		0	Rich Pickings	1	1	1
+99	C05-001	5	M12		0		0	Rich Pickings	1	1	0
+100	C05-002	5	M12		0		0	Rich Pickings	1	1	0
+101	C05-003	5	M12		0		0	Rich Pickings	1	1	0
+102	C05-004	5	M12		0		0	Rich Pickings	1	1	0
+103	C05-005	5	M12		0		0	Rich Pickings	1	1	1
+104	C05-006	5	M12		0		0	Rich Pickings	1	1	2
+105	C05-007	5	M12		0		0	Rich Pickings	1	1	2
+106	C05-008	5	M13		0		0	Rich Pickings	1	1	1
+107	C05-009	5	M13		0		0	Rich Pickings	1	1	1
+108	C05-010	5	M13		0		0	Rich Pickings	1	1	1
+109	C05-011	5	M13		0	triada-1-I8	1	Rich Pickings	1	1	0
+110	C05-012	5	M13		0	triada-1-F1	1	Rich Pickings	1	1	0
+111	C05-013	5	M13		0		0	Rich Pickings	1	1	1
+112	C05-014	5	M13		0	triada-1-K4	1	Rich Pickings	1	0	1
+113	C05-015	5	M13		0		0		0	0	1
+114	C05-016	5	M13		0		0		0	0	1
+115	C05-017	5	M13		0		0		0	0	2
+116	C05-018	5	M13		0		0		0	0	1
+117	C05-019	5	M13		0		0		0	0	1
+118	C05-020	5	M13	RA-06	1		0		0	0	1
+119	C05-021	5	M13		0		0		0	0	1
+120	C06-001	6	M14		0		0		0	0	2
+121	C06-002	6	M14		0		0		0	0	2
+122	C06-003	6	M14		0		0		0	0	1
+123	C06-004	6	M14		0		0		0	0	1
+124	C06-005	6	M14		0		0		0	0	1
+125	C06-006	6	M14		0		0		0	0	1
+126	C06-007	6	M14		0		0		0	0	1
+127	C06-008	6	M14		0		0		0	0	1
+128	C06-009	6	M14		0		0		0	0	1
+129	C06-010	6	M14		0		0		0	0	1
+130	C06-011	6	M15		0		0		0	0	1
+131	C06-012	6	M15		0		0		0	0	1
+132	C06-013	6	M15		0		0		0	0	1
+133	C06-014	6	M15		0		0		0	0	0
+134	C06-015	6	M15		0		0		0	0	1
+135	C06-016	6	M15		0		0		0	0	1
+136	C06-017	6	M16		0		0		0	0	0
+137	C06-018	6	M16		0		0		0	0	0
+138	C06-019	6	M16		0		0		0	0	0
+139	C06-020	6	M16		0	bartevo-1-A8	1	Loot Hoarder	1	1	0
+140	C06-021	6	M16		0	bartevo-1-N3	1	Loot Hoarder	1	1	1
+141	C06-022	6	M16		0	bartevo-1-H12	1	Loot Hoarder	1	1	1
+142	C06-023	6	M16		0	bartevo-1-N5	1	Loot Hoarder	1	1	2
+143	C06-024	6	M16		0		0	Loot Hoarder	1	1	2
+144	C06-025	6	M17		0		0	Loot Hoarder	1	1	2
+145	C06-026	6	M17		0		0	Loot Hoarder	1	1	2
+146	C06-027	6	M17		0		0	Loot Hoarder	1	1	2
+147	C06-028	6	M17		0		0	Loot Hoarder	1	1	3
+148	C06-029	6	M17		0		0	Loot Hoarder	1	1	2
+149	C06-030	6	M17		0		0	Loot Hoarder	1	1	3
+150	C06-031	6	M17		0	abion-pass-1-C5	1	Loot Hoarder	1	1	3
+151	C06-032	6	M17		0		0	Loot Hoarder	1	1	4
+152	C06-033	6	M17		0	abion-pass-1-F11	1	Loot Hoarder	1	1	4
+153	C06-034	6	M17		0	abion-pass-1-N9	1	Loot Hoarder	1	1	5
+154	C06-035	6	M17		0		0	Loot Hoarder	1	1	5
+155	C06-036	6	M17		0		0	Loot Hoarder	1	1	5
+156	C06-037	6	M17	RA-07;RA-08	2		0	Loot Hoarder	1	1	7
+157	C06-038	6	M18		0		0	Loot Hoarder	1	1	7
+158	C06-039	6	M18		0		0	Loot Hoarder	1	1	2
+159	C06-040	6	M18		0		0	Loot Hoarder	1	1	2
+160	C06-041	6	M18		0		0	Loot Hoarder	1	1	2
+161	C06-042	6	M18		0		0	Loot Hoarder	1	1	2
+162	C06-043	6	M18	RA-09	1		0	Loot Hoarder	1	1	2
+163	C06-044	6	M18		0		0	Loot Hoarder	1	1	2
+164	C06-045	6	M18		0		0	Loot Hoarder	1	1	1
+165	C07-001	7	M19		0		0	Loot Hoarder	1	1	1
+166	C07-002	7	M19		0		0	Loot Hoarder	1	1	1
+167	C07-003	7	M19		0		0	Loot Hoarder	1	1	1
+168	C07-004	7	M19		0		0	Loot Hoarder	1	1	2
+169	C07-005	7	M20		0		0	Loot Hoarder	1	1	2
+170	C07-006	7	M20		0		0	Loot Hoarder	1	1	1
+171	C07-007	7	M20		0	casba-1-A7	1	Loot Hoarder	1	1	1
+172	C07-008	7	M20		0		0	Loot Hoarder	1	1	1
+173	C07-009	7	M20		0		0	Loot Hoarder	1	1	1
+174	C07-010	7	M20		0	casba-3-N3	1	Loot Hoarder	1	1	1
+175	C07-011	7	M20		0		0	Loot Hoarder	1	1	2
+176	C07-012	7	M20		0	casba-3-J8	1	Loot Hoarder	1	1	1
+177	C07-013	7	M20		0	casba-3-F8	1	Loot Hoarder	1	1	1
+178	C07-014	7	M20		0		0	Loot Hoarder	1	1	1
+179	C07-015	7	M20		0	casba-2-J7	1	Loot Hoarder	1	1	1
+180	C07-016	7	M20		0		0	Loot Hoarder	1	1	1
+181	C07-017	7	M20		0		0	Loot Hoarder	1	1	1
+182	C07-018	7	M20		0		0	Loot Hoarder	1	1	1
+183	C07-019	7	M20		0		0	Loot Hoarder	1	1	1
+184	C07-020	7	M20		0		0	Loot Hoarder	1	1	1
+185	C07-021	7	M20		0		0	Loot Hoarder	1	1	1
+186	C07-022	7	M21		0		0	Loot Hoarder	1	1	1
+187	C07-023	7	M21		0		0	Loot Hoarder	1	1	1
+188	C07-024	7	M21		0		0	Loot Hoarder	1	1	1
+189	C07-025	7	M21		0		0	Loot Hoarder	1	1	1
+190	C07-026	7	M21		0		0	Loot Hoarder	1	1	2
+191	C07-027	7	M21		0		0	Loot Hoarder	1	1	2
+192	C07-028	7	M21		0		0	Loot Hoarder	1	1	1
+193	C07-029	7	M21		0		0	Loot Hoarder	1	1	1
+194	C07-030	7	M21		0		0	Loot Hoarder	1	1	1
+195	C07-031	7	M22		0		0	Loot Hoarder	1	1	1
+196	C07-032	7	M22		0		0	Loot Hoarder	1	1	1
+197	C07-033	7	M22		0		0	Loot Hoarder	1	1	1
+198	C07-035	7	M22	RA-10;RA-11	2		0	Loot Hoarder	1	1	1
+199	C07-036	7	M22		0		0	Loot Hoarder	1	1	1
+200	C07-037	7	M23		0		0	Loot Hoarder	1	1	1
+201	C07-038	7	M23		0		0	Loot Hoarder	1	1	1
+202	C07-039	7	M23		0		0	Loot Hoarder	1	1	2
+203	C07-040	7	M23		0		0	Loot Hoarder	1	1	3
+204	C07-041	7	M23		0		0	Loot Hoarder	1	1	3
+205	C07-042	7	M23	RA-34	1		0	Loot Hoarder	1	1	7
+206	C07-043	7	M23		0		0	Loot Hoarder	1	1	7
+207	C07-044	7	M24		0		0	Loot Hoarder	1	1	6
+208	C07-045	7	M24		0	iala-1-L14	1	Loot Hoarder	1	1	6
+209	C07-046	7	M24		0	iala-1-N1	1	Loot Hoarder	1	1	6
+210	C07-047	7	M24		0	iala-1-C3	1	Loot Hoarder	1	1	6
+211	C07-048	7	M24		0	iala-1-E10	1	Loot Hoarder	1	1	6
+212	C07-049	7	M24		0		0	Loot Hoarder	1	1	6
+213	C07-050	7	M24		0	iala-2-B10	1	Loot Hoarder	1	1	6
+214	C07-051	7	M24		0	iala-2-K12	1	Loot Hoarder	1	1	6
+215	C07-052	7	M24		0		0	Loot Hoarder	1	1	7
+216	C07-053	7	M24		0	iala-2-D9	1	Loot Hoarder	1	1	6
+217	C07-054	7	M24		0		0	Loot Hoarder	1	1	7
+218	C07-055	7	M24		0		0	Loot Hoarder	1	1	6
+219	C07-056	7	M24		0		0	Loot Hoarder	1	1	7
+220	C07-057	7	M24		0	iala-2-I1	1	Loot Hoarder	1	1	6
+221	C07-058	7	M24		0		0	Loot Hoarder	1	1	7
+222	C07-059	7	M24		0		0	Loot Hoarder	1	1	6
+223	C07-060	7	M24		0	iala-2-N1	1	Loot Hoarder	1	1	6
+224	C07-061	7	M24		0		0	Loot Hoarder	1	1	6
+225	C07-062	7	M24		0	iala-3-K7	1	Loot Hoarder	1	1	6
+226	C07-063	7	M24		0	iala-3-M5	1	Loot Hoarder	1	1	6
+227	C07-064	7	M24		0	iala-3-A8	1	Loot Hoarder	1	1	6
+228	C07-065	7	M24		0		0	Loot Hoarder	1	1	6
+229	C07-066	7	M24		0		0	Loot Hoarder	1	1	7
+230	C07-067	7	M24		0	iala-4-A14	1	Loot Hoarder	1	1	6
+231	C07-068	7	M24		0	iala-4-L9	1	Loot Hoarder	1	1	6
+232	C07-069	7	M24		0	iala-4-O1	1	Loot Hoarder	1	1	6
+233	C07-070	7	M24		0	iala-4-M10	1	Loot Hoarder	1	1	6
+234	C07-072	7	M24		0		0	Loot Hoarder	1	1	7
+235	C07-073	7	M24		0		0	Loot Hoarder	1	1	6
+236	C07-074	7	M24		0		0	Loot Hoarder	1	1	5
+237	C08-001	8	M25		0		0	Loot Hoarder	1	1	5
+238	C08-002	8	M25		0		0	Loot Hoarder	1	1	5
+239	C08-003	8	M25		0		0	Loot Hoarder	1	1	5
+240	C08-004	8	M25		0		0	Loot Hoarder	1	1	6
+241	C08-005	8	M25		0		0	Loot Hoarder	1	1	6
+242	C08-006	8	M25		0		0	Loot Hoarder	1	1	6
+243	C08-007	8	M25		0		0	Loot Hoarder	1	1	7
+244	C08-008	8	M26		0		0	Loot Hoarder	1	1	7
+245	C08-009	8	M26		0		0	Loot Hoarder	1	1	6
+246	C08-010	8	M26		0		0	Loot Hoarder	1	1	6
+247	C08-011	8	M27		0		0	Loot Hoarder	1	1	8
+248	C08-012	8	M27		0		0	Loot Hoarder	1	1	9
+249	C08-013	8	M27		0		0	Loot Hoarder	1	1	9
+250	C08-014	8	M27		0	drasgow-1-C5	1	Loot Hoarder	1	1	10
+251	C08-015	8	M27		0	drasgow-1-J4	1	Loot Hoarder	1	0	11
+252	C08-016	8	M27		0		0		0	0	11
+253	C08-017	8	M27		0		0		0	0	11
+254	C08-018	8	M27		0		0		0	0	11
+255	C08-019	8	M27		0		0		0	0	10
+256	C08-020	8	M27		0		0		0	0	10
+257	C08-021	8	M27	RA-12	1		0		0	0	9
+258	C08-022	8	M27		0		0		0	0	8
+259	C08-023	8	M28		0		0		0	0	8
+260	C08-024	8	M28		0		0		0	0	8
+261	C08-025	8	M28		0		0		0	0	8
+262	C08-026	8	M28		0		0		0	0	7
+263	C08-027	8	M28		0		0		0	0	6
+264	C08-028	8	M28		0		0		0	0	6
+265	C08-029	8	M29		0		0		0	0	5
+266	C08-030	8	M29		0		0		0	0	5
+267	C08-031	8	M29		0		0		0	0	4
+268	C08-032	8	M29		0		0		0	0	4
+269	C08-033	8	M29		0		0		0	0	4
+270	C08-034	8	M29		0		0		0	0	4
+271	C08-035	8	M29		0		0		0	0	5
+272	C08-036	8	M30		0		0		0	0	5
+273	C08-037	8	M30	RA-13	1		0		0	0	5
+274	C08-038	8	M30		0		0		0	0	5
+275	C09-004	9	M31		0		0		0	0	6
+276	C09-005	9	M31		0		0		0	0	6
+277	C09-006	9	M31		0		0		0	0	5
+278	C09-007	9	M31		0		0		0	0	5
+279	C09-008	9	M31		0	tajim-1-N14	1	More than Meets the Eye	1	1	5
+280	C09-009	9	M31		0	tajim-1-N1	1	More than Meets the Eye	1	1	5
+281	C09-010	9	M31		0	tajim-1-A1	1	More than Meets the Eye	1	1	5
+282	C09-011	9	M31		0	tajim-1-G5	1	More than Meets the Eye	1	1	5
+283	C09-012	9	M31		0		0	More than Meets the Eye	1	1	5
+284	C09-013	9	M31		0	tajim-2-A12	1	More than Meets the Eye	1	1	5
+285	C09-014	9	M31		0	tajim-2-I7	1	More than Meets the Eye	1	1	5
+286	C09-015	9	M31		0		0	More than Meets the Eye	1	1	5
+287	C09-016	9	M31		0	tajim-2-A9	1	More than Meets the Eye	1	1	5
+288	C09-017	9	M31		0		0	More than Meets the Eye	1	1	5
+289	C09-018	9	M31		0		0	More than Meets the Eye	1	1	5
+290	C09-019	9	M31		0	tajim-3-N14	1	More than Meets the Eye	1	1	5
+291	C09-020	9	M31		0	tajim-3-A1	1	More than Meets the Eye	1	1	5
+292	C09-021	9	M31		0	tajim-3-A9	1	More than Meets the Eye	1	1	5
+293	C09-022	9	M31		0		0	More than Meets the Eye	1	1	5
+294	C09-023	9	M31		0	tajim-3-C14	1	More than Meets the Eye	1	1	5
+295	C09-024	9	M31		0	tajim-3-J14	1	More than Meets the Eye	1	1	5
+296	C09-025	9	M31		0		0	More than Meets the Eye	1	1	5
+297	C09-026	9	M31		0	tajim-3-N6	1	More than Meets the Eye	1	1	5
+298	C09-027	9	M31		0		0	More than Meets the Eye	1	1	6
+299	C09-028	9	M31		0		0	More than Meets the Eye	1	1	5
+300	C09-029	9	M31	RA-14;RA-15	2		0	More than Meets the Eye	1	1	6
+301	C09-033	9	M31		0		0	More than Meets the Eye	1	1	5
+302	C09-034	9	M31		0		0	More than Meets the Eye	1	1	5
+303	C09-035	9	M31		0		0	More than Meets the Eye	1	1	6
+304	C09-036	9	M31		0		0	More than Meets the Eye	1	1	5
+305	C09-037	9	M32		0		0	More than Meets the Eye	1	1	5
+306	C09-038	9	M32		0		0	More than Meets the Eye	1	1	4
+307	C09-039	9	M32		0		0	More than Meets the Eye	1	1	5
+308	C09-040	9	M32		0		0	More than Meets the Eye	1	1	6
+309	C09-041	9	M33		0		0	More than Meets the Eye	1	1	6
+310	C09-042	9	M33		0		0	More than Meets the Eye	1	1	5
+311	C09-043	9	M33		0	abion-tower-1-I10	1	More than Meets the Eye	1	1	5
+312	C09-044	9	M33		0		0	More than Meets the Eye	1	1	5
+313	C09-045	9	M33		0	abion-tower-2-E1	1	More than Meets the Eye	1	1	5
+314	C09-046	9	M33		0		0	More than Meets the Eye	1	1	5
+315	C09-047	9	M33		0	abion-tower-3-E3	1	More than Meets the Eye	1	1	5
+316	C09-048	9	M33		0		0	More than Meets the Eye	1	1	5
+317	C09-049	9	M33		0	abion-tower-4-C3	1	More than Meets the Eye	1	1	5
+318	C09-050	9	M33		0	abion-tower-4-A5	1	More than Meets the Eye	1	1	5
+319	C09-051	9	M33		0		0	More than Meets the Eye	1	1	5
+320	C09-052	9	M33		0	abion-tower-3-D7	1	More than Meets the Eye	1	1	5
+321	C09-053	9	M33		0	abion-tower-3-C10	1	More than Meets the Eye	1	1	5
+322	C09-054	9	M33		0	abion-tower-3-C12	1	More than Meets the Eye	1	1	5
+323	C09-055	9	M33		0		0	More than Meets the Eye	1	1	5
+324	C09-056	9	M33		0		0	More than Meets the Eye	1	1	5
+325	C09-057	9	M33		0		0	More than Meets the Eye	1	1	5
+326	C09-058	9	M33		0		0	More than Meets the Eye	1	1	5
+327	C09-059	9	M33		0	abion-tower-3-I11	1	More than Meets the Eye	1	1	5
+328	C09-060	9	M33		0	abion-tower-3-J1	1	More than Meets the Eye	1	1	5
+329	C09-061	9	M33		0		0	More than Meets the Eye	1	1	5
+330	C09-062	9	M33		0	abion-tower-4-N1	1	More than Meets the Eye	1	1	5
+331	C09-063	9	M33		0	abion-tower-4-K12	1	More than Meets the Eye	1	1	5
+332	C09-064	9	M33		0		0	More than Meets the Eye	1	1	5
+333	C09-065	9	M33		0	abion-tower-5-B14	1	More than Meets the Eye	1	1	5
+334	C09-067	9	M33	RA-16;RA-17	2		0	More than Meets the Eye	1	1	6
+335	C09-068	9	M33		0		0	More than Meets the Eye	1	1	5
+336	C09-069	9	M33		0		0	More than Meets the Eye	1	1	4
+337	C09-070	9	M34		0		0	More than Meets the Eye	1	1	4
+338	C09-071	9	M34		0		0	More than Meets the Eye	1	1	4
+339	C09-072	9	M35		0		0	More than Meets the Eye	1	1	3
+340	C09-074	9	M35		0		0	More than Meets the Eye	1	1	3
+341	C09-075	9	M35		0	medusa-temple-b1f-H13	1	More than Meets the Eye	1	1	3
+342	C09-076	9	M35		0	medusa-temple-b1f-L8	1	More than Meets the Eye	1	1	3
+343	C09-077	9	M35		0	medusa-temple-b1f-O8	1	More than Meets the Eye	1	1	3
+344	C09-078	9	M35		0	medusa-temple-b1f-F5	1	More than Meets the Eye	1	1	3
+345	C09-079	9	M35		0	medusa-temple-b1f-H5	1	More than Meets the Eye	1	1	3
+346	C09-080	9	M35		0	medusa-temple-b1f-A13	1	More than Meets the Eye	1	1	3
+347	C09-081	9	M35		0		0	More than Meets the Eye	1	1	3
+348	C09-082	9	M35		0	medusa-temple-1f-B1	1	More than Meets the Eye	1	1	3
+349	C09-083	9	M35		0		0	More than Meets the Eye	1	1	3
+350	C09-084	9	M35		0	medusa-temple-2f-O5	1	More than Meets the Eye	1	1	3
+351	C09-085	9	M35		0	medusa-temple-2f-A10	1	More than Meets the Eye	1	1	3
+352	C09-086	9	M35		0		0	More than Meets the Eye	1	1	3
+353	C09-087	9	M35		0	medusa-temple-3f-E5	1	More than Meets the Eye	1	1	3
+354	C09-088	9	M35		0		0	More than Meets the Eye	1	1	3
+355	C09-089	9	M35		0		0	More than Meets the Eye	1	1	3
+356	C09-090	9	M35		0		0	More than Meets the Eye	1	1	3
+357	C09-091	9	M35		0	medusa-temple-1f-M1	1	More than Meets the Eye	1	1	3
+358	C09-092	9	M35		0		0	More than Meets the Eye	1	1	3
+359	C09-093	9	M35		0	medusa-temple-2f-C10	1	More than Meets the Eye	1	1	3
+360	C09-094	9	M35		0	medusa-temple-2f-L13	1	More than Meets the Eye	1	1	3
+361	C09-095	9	M35		0		0	More than Meets the Eye	1	1	3
+362	C09-096	9	M35		0	medusa-temple-3f-C9	1	More than Meets the Eye	1	1	3
+363	C09-097	9	M35		0	medusa-temple-3f-I2	1	More than Meets the Eye	1	1	3
+364	C09-098	9	M35		0		0	More than Meets the Eye	1	1	3
+365	C09-099	9	M35		0	medusa-temple-4f-L10	1	More than Meets the Eye	1	1	3
+366	C09-100	9	M35		0	medusa-temple-4f-H7	1	More than Meets the Eye	1	1	3
+367	C09-101	9	M35		0	medusa-temple-4f-E5	1	More than Meets the Eye	1	1	3
+368	C09-102	9	M35		0		0	More than Meets the Eye	1	1	3
+369	C09-103	9	M35		0	medusa-temple-5f-E4	1	More than Meets the Eye	1	1	3
+370	C09-104	9	M35		0		0	More than Meets the Eye	1	1	3
+371	C09-105	9	M35		0	medusa-temple-6f-D5	1	More than Meets the Eye	1	1	3
+372	C09-106	9	M35		0		0	More than Meets the Eye	1	1	3
+373	C09-107	9	M35		0	medusa-temple-7f-A4	1	More than Meets the Eye	1	0	3
+374	C09-108	9	M35		0		0		0	0	3
+375	C09-109	9	M35		0		0		0	0	3
+376	C09-110	9	M35		0		0		0	0	2
+377	C09-111	9	M35	RA-18;RA-19	2		0		0	0	3
+378	C09-112	9	M35		0		0		0	0	2
+379	C09-113	9	M35		0		0		0	0	1
+380	C09-114	9	M36		0		0		0	0	1
+381	C09-115	9	M36		0		0		0	0	1
+382	C10-001	10	M36		0		0		0	0	1
+383	C10-002	10	M37		0		0		0	0	1
+384	C10-003	10	M37		0		0		0	0	1
+385	C10-004	10	M37		0		0		0	0	1
+386	C10-005	10	M37		0		0		0	0	1
+387	C10-006	10	M37		0		0		0	0	1
+388	C10-007	10	M37		0		0		0	0	2
+389	C10-008	10	M38		0		0		0	0	2
+390	C10-009	10	M38		0		0		0	0	2
+391	C10-010	10	M38		0		0		0	0	2
+392	C10-011	10	M38		0	caucus-1-L10	1	Treasure Hunter	1	1	2
+393	C10-012	10	M38		0	caucus-1-A6	1	Treasure Hunter	1	1	2
+394	C10-013	10	M38		0		0	Treasure Hunter	1	1	2
+395	C10-014	10	M38		0		0	Treasure Hunter	1	1	2
+396	C10-015	10	M39		0		0	Treasure Hunter	1	1	2
+397	C10-016	10	M39		0	tino-1-A1	1	Treasure Hunter	1	1	2
+398	C10-017	10	M39		0		0	Treasure Hunter	1	1	2
+399	C10-018	10	M39		0	tino-1-I13	1	Treasure Hunter	1	1	2
+400	C10-019	10	M39		0		0	Treasure Hunter	1	1	2
+401	C10-020	10	M39		0		0	Treasure Hunter	1	1	2
+402	C10-021	10	M40		0		0	Treasure Hunter	1	1	2
+403	C10-022	10	M40		0		0	Treasure Hunter	1	1	2
+404	C10-023	10	M40		0	troia-1-C1	1	Treasure Hunter	1	1	2
+405	C10-024	10	M40		0		0	Treasure Hunter	1	1	2
+406	C10-025	10	M40		0		0	Treasure Hunter	1	1	2
+407	C10-026	10	M41		0		0	Treasure Hunter	1	1	2
+408	C10-027	10	M41		0	raquel-1-I7	1	Treasure Hunter	1	1	2
+409	C10-028	10	M41		0	raquel-1-E13	1	Treasure Hunter	1	1	2
+410	C10-029	10	M41		0	raquel-1-G7	1	Treasure Hunter	1	1	2
+411	C10-030	10	M41		0	raquel-1-B1	1	Treasure Hunter	1	1	2
+412	C10-031	10	M41		0		0	Treasure Hunter	1	1	2
+413	C10-032	10	M41		0		0	Treasure Hunter	1	1	2
+414	C10-033	10	M42		0		0	Treasure Hunter	1	1	2
+415	C10-034	10	M42		0	aukbar-1-F1	1	Treasure Hunter	1	1	2
+416	C10-035	10	M42	RA-21	1		0	Treasure Hunter	1	1	2
+417	C10-036	10	M43		0		0	Treasure Hunter	1	1	4
+418	C10-037	10	M43		0		0	Treasure Hunter	1	1	4
+419	C10-038	10	M43		0		0	Treasure Hunter	1	1	3
+420	C10-039	10	M43		0		0	Treasure Hunter	1	1	4
+421	C10-040	10	M44		0		0	Treasure Hunter	1	1	4
+422	C10-041	10	M44		0		0	Treasure Hunter	1	1	3
+423	C10-042	10	M44		0	guaran-1f-C1	1	Treasure Hunter;More the Merrier	2	2	3
+424	C10-043	10	M44		0	guaran-1f-G3	1	Treasure Hunter;More the Merrier	2	2	3
+425	C10-044	10	M44		0	guaran-1f-I3	1	Treasure Hunter;More the Merrier	2	2	3
+426	C10-045	10	M44		0		0	Treasure Hunter;More the Merrier	2	2	3
+427	C10-046	10	M44		0	guaran-b1f-D1	1	Treasure Hunter;More the Merrier	2	2	3
+428	C10-047	10	M44		0		0	Treasure Hunter;More the Merrier	2	2	3
+429	C10-048	10	M44		0		0	Treasure Hunter;More the Merrier	2	2	3
+430	C10-049	10	M44		0	guaran-b1f-D9	1	Treasure Hunter;More the Merrier	2	2	4
+431	C10-050	10	M44		0		0	Treasure Hunter;More the Merrier	2	2	4
+432	C10-052	10	M44		0	guaran-1f-D10	1	Treasure Hunter;More the Merrier	2	2	4
+433	C10-053	10	M44		0		0	Treasure Hunter;More the Merrier	2	2	4
+434	C10-054	10	M44		0		0	Treasure Hunter;More the Merrier	2	2	4
+435	C10-055	10	M45		0		0	Treasure Hunter;More the Merrier	2	2	4
+436	C10-056	10	M46		0		0	Treasure Hunter;More the Merrier	2	2	3
+437	C10-057	10	M46		0		0	Treasure Hunter;More the Merrier	2	2	2
+438	C10-058	10	M46		0	iceberg-1f-B7	1	Treasure Hunter;More the Merrier	2	2	3
+439	C10-059	10	M46		0	iceberg-1f-G8	1	Treasure Hunter;More the Merrier	2	2	3
+440	C10-061	10	M46	RA-22;RA-23	2		0	Treasure Hunter;More the Merrier	2	2	4
+441	C10-062	10	M46		0		0	Treasure Hunter;More the Merrier	2	2	4
+442	C10-063	10	M47		0		0	Treasure Hunter;More the Merrier	2	2	4
+443	C10-064	10	M47		0		0	Treasure Hunter;More the Merrier	2	2	4
+444	C10-065	10	M47		0		0	Treasure Hunter;More the Merrier	2	2	4
+445	C10-066	10	M47		0		0	Treasure Hunter;More the Merrier	2	2	4
+446	C10-067	10	M47		0	corona-pass-1-F7	1	Treasure Hunter;More the Merrier	2	1	4
+447	C10-068	10	M47		0		0	More the Merrier	1	1	4
+448	C10-069	10	M47		0		0	More the Merrier	1	1	4
+449	C10-070	10	M48		0		0	More the Merrier	1	1	3
+450	C10-071	10	M48		0	corona-tower-1f-I7	1	More the Merrier	1	1	3
+451	C10-072	10	M48		0		0	More the Merrier	1	1	3
+452	C10-074	10	M48		0	corona-tower-2f-D4	1	More the Merrier	1	1	3
+453	C10-077	10	M48		0	corona-tower-2f-H4	1	More the Merrier	1	1	3
+454	C10-080	10	M48		0		0	More the Merrier	1	1	3
+455	C10-081	10	M48		0	corona-tower-2f-J14	1	More the Merrier	1	1	3
+456	C10-083	10	M48		0		0	More the Merrier	1	1	3
+457	C10-084	10	M48		0	corona-tower-3f-F1	1	More the Merrier	1	1	3
+458	C10-085	10	M48		0	corona-tower-3f-A8	1	More the Merrier	1	1	3
+459	C10-086	10	M48		0	corona-tower-3f-K10	1	More the Merrier	1	1	3
+460	C10-087	10	M48		0		0	More the Merrier	1	1	3
+461	C10-088	10	M48		0	corona-tower-3f-A10	1	More the Merrier	1	1	3
+462	C10-089	10	M48		0	corona-tower-3f-A14	1	More the Merrier	1	1	3
+463	C10-090	10	M48		0		0	More the Merrier	1	1	3
+464	C10-091	10	M48		0		0	More the Merrier	1	1	3
+465	C10-092	10	M48		0		0	More the Merrier	1	1	4
+466	C10-093	10	M48		0		0	More the Merrier	1	1	4
+467	C10-094	10	M48		0		0	More the Merrier	1	1	5
+468	C10-095	10	M48		0		0	More the Merrier	1	1	5
+469	C10-096	10	M49		0		0	More the Merrier	1	1	5
+470	C10-097	10	M49		0		0	More the Merrier	1	1	4
+471	C10-098	10	M49		0		0	More the Merrier	1	1	4
+472	C10-099	10	M49		0		0	More the Merrier	1	1	4
+473	C10-100	10	M49		0	dezorian-b6-A1	1	More the Merrier	1	0	4
+474	C10-101	10	M49		0		0		0	0	4
+475	C10-102	10	M49		0		0		0	0	4
+476	C10-103	10	M50		0		0		0	0	4
+477	C10-104	10	M50		0		0		0	0	3
+478	C10-105	10	M50	RA-24	1		0		0	0	2
+479	C10-106	10	M51		0		0		0	0	2
+480	C10-107	10	M51		0		0		0	0	2
+481	C12-001	12	M51		0		0		0	0	2
+482	C12-002	12	M51		0		0		0	0	2
+483	C12-003	12	M51		0		0		0	0	2
+484	C12-004	12	M52		0		0		0	0	2
+485	C12-005	12	M52		0		0		0	0	2
+486	C12-006	12	M52		0		0		0	0	2
+487	C12-007	12	M52		0		0		0	0	2
+488	C12-008	12	M52		0		0		0	0	2
+489	C12-009	12	M52		0		0		0	0	2
+490	C12-010	12	M53		0		0		0	0	2
+491	C12-011	12	M53		0	baya-cave-1-H1	1	Hard Work Always Pay Off	1	1	2
+492	C12-012	12	M53		0		0	Hard Work Always Pay Off	1	1	2
+493	C12-013	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+494	C12-014	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+495	C12-015	12	M54		0	baya-tower-1f-A7	1	Hard Work Always Pay Off	1	1	2
+496	C12-016	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+497	C12-017	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+498	C12-018	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+499	C12-019	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+500	C12-020	12	M54		0	baya-tower-4f-I14	1	Hard Work Always Pay Off	1	1	2
+501	C12-021	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+502	C12-022	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+503	C12-023	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+504	C12-024	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+505	C12-026	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+506	C12-027	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+507	C12-028	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+508	C12-029	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+509	C12-030	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+510	C12-031	12	M54		0	baya-tower-1f-L2	1	Hard Work Always Pay Off	1	1	2
+511	C12-032	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+512	C12-033	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+513	C12-034	12	M54		0	baya-tower-b1-G1	1	Hard Work Always Pay Off	1	1	2
+514	C12-035	12	M54		0	baya-tower-b1-K10	1	Hard Work Always Pay Off	1	1	2
+515	C12-036	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+516	C12-037	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+517	C12-038	12	M54		0	baya-tower-b3-C12	1	Hard Work Always Pay Off	1	1	2
+518	C12-039	12	M54		0	baya-tower-b3-E12	1	Hard Work Always Pay Off	1	1	2
+519	C12-040	12	M54		0	baya-tower-b3-M14	1	Hard Work Always Pay Off	1	1	2
+520	C12-043	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+521	C12-044	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+522	C12-045	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+523	C12-046	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+524	C12-047	12	M54		0	baya-tower-2f-E10	1	Hard Work Always Pay Off	1	1	2
+525	C12-048	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+526	C12-049	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+527	C12-050	12	M54		0	baya-tower-3f-H6	1	Hard Work Always Pay Off	1	1	2
+528	C12-051	12	M54		0	baya-tower-3f-K14	1	Hard Work Always Pay Off	1	1	2
+529	C12-052	12	M54		0	baya-tower-3f-H14	1	Hard Work Always Pay Off	1	1	2
+530	C12-053	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+531	C12-054	12	M54		0	baya-tower-2f-A1	1	Hard Work Always Pay Off	1	1	2
+532	C12-055	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+533	C12-056	12	M54		0	baya-tower-1f-C6	1	Hard Work Always Pay Off	1	1	2
+534	C12-057	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+535	C12-058	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+536	C12-059	12	M54		0	baya-tower-b2-A10	1	Hard Work Always Pay Off	1	1	2
+537	C12-060	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+538	C12-061	12	M54		0	baya-tower-b1-I10	1	Hard Work Always Pay Off	1	1	2
+539	C12-062	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+540	C12-063	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+541	C12-064	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+542	C12-065	12	M54		0	baya-tower-b2-M14	1	Hard Work Always Pay Off	1	1	2
+543	C12-066	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+544	C12-067	12	M54		0	baya-tower-b1-C14	1	Hard Work Always Pay Off	1	1	2
+545	C12-068	12	M54		0	baya-tower-b1-N14	1	Hard Work Always Pay Off	1	1	2
+546	C12-069	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+547	C12-070	12	M54		0	baya-tower-1f-M14	1	Hard Work Always Pay Off	1	1	2
+548	C12-071	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+549	C12-072	12	M54		0	baya-tower-2f-L2	1	Hard Work Always Pay Off	1	1	2
+550	C12-073	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+551	C12-074	12	M54		0	baya-tower-3f-N13	1	Hard Work Always Pay Off	1	1	2
+552	C12-075	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+553	C12-076	12	M54		0	baya-tower-4f-A1	1	Hard Work Always Pay Off	1	1	2
+554	C12-077	12	M54		0	baya-tower-4f-A4	1	Hard Work Always Pay Off	1	1	2
+555	C12-078	12	M54		0	baya-tower-4f-K10	1	Hard Work Always Pay Off	1	1	2
+556	C12-079	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+557	C12-080	12	M54		0	baya-tower-5f-N14	1	Hard Work Always Pay Off	1	1	2
+558	C12-081	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+559	C12-082	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+560	C12-083	12	M54		0		0	Hard Work Always Pay Off	1	1	2
+561	C12-084	12	M54	RA-26	1		0	Hard Work Always Pay Off	1	1	2
+562	C12-085	12	M55		0		0	Hard Work Always Pay Off	1	1	1
+563	C12-086	12	M55		0		0	Hard Work Always Pay Off	1	1	0
+564	C12-088	12	M56	RA-27	1		0	Hard Work Always Pay Off	1	1	0
+565	C12-089	12	M56		0		0	Hard Work Always Pay Off	1	1	0
+566	C12-090	12	M56		0		0	Hard Work Always Pay Off	1	1	0
+567	C12-091	12	M57		0	air-castle-1f-F12	1	Hard Work Always Pay Off	1	1	0
+568	C12-092	12	M57		0	air-castle-1f-C12	1	Hard Work Always Pay Off	1	1	0
+569	C12-093	12	M57		0	air-castle-1f-A11	1	Hard Work Always Pay Off	1	1	0
+570	C12-094	12	M57		0	air-castle-1f-A8	1	Hard Work Always Pay Off	1	1	0
+571	C12-095	12	M57		0	air-castle-1f-A5	1	Hard Work Always Pay Off	1	1	0
+572	C12-096	12	M57		0	air-castle-1f-A2	1	Hard Work Always Pay Off	1	1	0
+573	C12-097	12	M57		0	air-castle-1f-C1	1	Hard Work Always Pay Off	1	1	0
+574	C12-098	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+575	C12-099	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+576	C12-100	12	M57	RA-28	1		0	Hard Work Always Pay Off	1	1	0
+577	C12-101	12	M57		0	air-castle-2f-F7	1	Hard Work Always Pay Off	1	1	0
+578	C12-102	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+579	C12-103	12	M57		0	air-castle-3f-E10	1	Hard Work Always Pay Off	1	1	0
+580	C12-104	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+581	C12-105	12	M57		0	air-castle-4f-A6	1	Hard Work Always Pay Off	1	1	0
+582	C12-106	12	M57		0	air-castle-4f-A8	1	Hard Work Always Pay Off	1	1	0
+583	C12-107	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+584	C12-108	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+585	C12-109	12	M57		0	air-castle-4f-H6	1	Hard Work Always Pay Off	1	1	0
+586	C12-110	12	M57		0	air-castle-4f-H8	1	Hard Work Always Pay Off	1	1	0
+587	C12-111	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+588	C12-112	12	M57		0	air-castle-3f-L10	1	Hard Work Always Pay Off	1	1	0
+589	C12-113	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+590	C12-114	12	M57		0	air-castle-2f-M7	1	Hard Work Always Pay Off	1	1	0
+591	C12-115	12	M57		0		0	Hard Work Always Pay Off	1	1	0
+592	C12-116	12	M57		0	air-castle-1f-H12	1	Hard Work Always Pay Off	1	0	0
+593	C12-117	12	M57		0		0		0	0	0
+594	C12-118	12	M57		0		0		0	0	0
+595	C12-120	12	M57	RA-29;RA-30	2		0		0	0	0
+596	C12-121	12	M58		0		0		0	0	0
+597	C12-122	12	M58		0		0		0	0	0
+598	C13-001	13	M58		0		0		0	0	0
+599	C13-002	13	M58		0		0		0	0	1
+600	C13-003	13	M58		0		0		0	0	1
+601	C13-004	13	M58		0		0		0	0	1
+602	C13-005	13	M58		0		0		0	0	1
+603	C13-006	13	M59		0		0		0	0	1
+604	C13-007	13	M59		0		0		0	0	1
+605	C13-008	13	M59		0		0		0	0	1
+606	C13-009	13	M59		0		0		0	0	1
+607	C13-010	13	M59		0		0		0	0	1
+608	C13-011	13	M59		0		0		0	0	1
+609	C13-012	13	M59		0		0		0	0	1
+610	C13-013	13	M59		0		0		0	0	1
+611	C13-014	13	M59	RA-31	1		0		0	0	0
+612	C13-015	13	M60		0		0		0	0	0
+613	C13-016	13	M60		0		0		0	0	0
+614	C13-017	13	M60	RA-32	1		0		0	0	0
+615	C13-018	13	M60	RA-32	1		0		0	0	0

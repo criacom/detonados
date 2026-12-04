@@ -1,0 +1,17 @@
+﻿pair	a	b	segment	anchor_kind	anchor_point	anchor_floor	anchor_coord	arrival_floor	arrival_coord	a_moves	b_moves	delta_b_a	a_chests	b_chests	a_doors	b_doors	a_steps	b_steps
+P01	torua-100	torua-direct	1	boss	torua-1f-A4	torua-1f	A4			72	44	-28	0	0	15	1	torua-100-01;torua-100-02;torua-100-03;torua-100-04;torua-100-05;torua-100-06;torua-100-07;torua-100-08;torua-100-09;torua-100-10	torua-direct-01;torua-direct-02;torua-direct-03
+P01	torua-100	torua-direct	2	exit	torua-1f-A1	torua-1f	A1			3	3	0	0	0	0	0	torua-100-11	torua-direct-04
+P02	baya-cave-100	baya-cave-direct	1	exit	baya-cave-1-B1	baya-cave-1	B1			17	11	-6	1	0	0	0	baya-cave-100-01;baya-cave-100-02	baya-cave-direct-01
+P03	baya-cave-100	baya-cave-explore	1	chest	baya-cave-1-H1	baya-cave-1	H1			5	5	0	1	1	0	0	baya-cave-100-01	baya-cave-explore-01
+P03	baya-cave-100	baya-cave-explore	2	exit	baya-cave-1-B1	baya-cave-1	B1			12	34	22	0	0	0	0	baya-cave-100-02	baya-cave-explore-02;baya-cave-explore-03;baya-cave-explore-04;baya-cave-explore-05;baya-cave-explore-06;baya-cave-explore-07
+P04	baya-cave-direct	baya-cave-explore	1	exit	baya-cave-1-B1	baya-cave-1	B1			11	39	28	0	1	0	0	baya-cave-direct-01	baya-cave-explore-01;baya-cave-explore-02;baya-cave-explore-03;baya-cave-explore-04;baya-cave-explore-05;baya-cave-explore-06;baya-cave-explore-07
+P05	air-castle-100	air-castle-direct	1	stairs	air-castle-1f-D4	air-castle-1f	D4	air-castle-2f	D4	24	18	-6	7	0	1	1	air-castle-100-01;air-castle-100-02;air-castle-100-03;air-castle-100-04;air-castle-100-05;air-castle-100-06;air-castle-100-07;air-castle-100-08;air-castle-100-09	air-castle-direct-01;air-castle-direct-02
+P05	air-castle-100	air-castle-direct	2	boss	air-castle-2f-C7-black-dragon	air-castle-2f	C7			4	4	0	0	0	1	1	air-castle-100-10;air-castle-100-black-dragon-v108	air-castle-direct-03;air-castle-direct-black-dragon-v108
+P05	air-castle-100	air-castle-direct	3	stairs	air-castle-2f-D9	air-castle-2f	D9	air-castle-3f	D8	27	13	-14	1	0	1	1	air-castle-100-11;air-castle-100-12	air-castle-direct-04
+P05	air-castle-100	air-castle-direct	4	stairs	air-castle-3f-C10	air-castle-3f	C10	air-castle-4f	B9	45	21	-24	1	0	2	2	air-castle-100-13;air-castle-100-14	air-castle-direct-05
+P05	air-castle-100	air-castle-direct	5	stairs	air-castle-4f-D6	air-castle-4f	D6	air-castle-5f	D6	39	19	-20	2	0	2	2	air-castle-100-15;air-castle-100-16;air-castle-100-17	air-castle-direct-06
+P05	air-castle-100	air-castle-direct	6	stairs	air-castle-5f-J5	air-castle-5f	J5	air-castle-4f	K5	57	57	0	0	0	3	3	air-castle-100-18	air-castle-direct-07
+P05	air-castle-100	air-castle-direct	7	stairs	air-castle-4f-I9	air-castle-4f	I9	air-castle-3f	J10	38	18	-20	2	0	2	2	air-castle-100-19;air-castle-100-20;air-castle-100-21	air-castle-direct-08
+P05	air-castle-100	air-castle-direct	8	stairs	air-castle-3f-K8	air-castle-3f	K8	air-castle-2f	K9	45	21	-24	1	0	2	2	air-castle-100-22;air-castle-100-23	air-castle-direct-09
+P05	air-castle-100	air-castle-direct	9	stairs	air-castle-2f-K4	air-castle-2f	K4	air-castle-1f	K4	31	17	-14	1	0	2	2	air-castle-100-24;air-castle-100-25	air-castle-direct-10
+P05	air-castle-100	air-castle-direct	10	boss	air-castle-1f-K12	air-castle-1f	K12			28	18	-10	1	0	2	2	air-castle-100-26;air-castle-100-27;air-castle-100-28	air-castle-direct-11;air-castle-direct-12

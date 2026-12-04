@@ -1,0 +1,173 @@
+{
+  "manifestos": 12,
+  "hashes": 349,
+  "n_ref": 615,
+  "REP": 4,
+  "concordancia": [
+    {
+      "camada": "A",
+      "pares": 603,
+      "v30": 0.75889994,
+      "v31": 0.75889994,
+      "v33": 0.758899945,
+      "recalculado": 0.7588999447208402,
+      "amplitude": 4.999999969612645e-09
+    },
+    {
+      "camada": "R",
+      "pares": 603,
+      "v30": 0.43007186,
+      "v31": 0.43007186,
+      "v33": 0.430071863,
+      "recalculado": 0.43007186290768384,
+      "amplitude": 3.000000026176508e-09
+    },
+    {
+      "camada": "C",
+      "pares": 603,
+      "v30": 0.30956329,
+      "v31": 0.30956329,
+      "v33": 0.309563295,
+      "recalculado": 0.3095632946379215,
+      "amplitude": 5.000000025123796e-09
+    }
+  ],
+  "fixo_K10": [
+    {
+      "K": 10,
+      "lag": 1,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6354166666666666,
+      "media_subfases": 0.6528591109183215
+    },
+    {
+      "K": 10,
+      "lag": 2,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6708333333333333,
+      "media_subfases": 0.6863729837414048
+    },
+    {
+      "K": 10,
+      "lag": 3,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6875,
+      "media_subfases": 0.7316355793329479
+    },
+    {
+      "K": 10,
+      "lag": 4,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6645833333333333,
+      "media_subfases": 0.6993113794100636
+    },
+    {
+      "K": 10,
+      "lag": 5,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6729166666666666,
+      "media_subfases": 0.657505040646488
+    },
+    {
+      "K": 10,
+      "lag": 6,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6708333333333333,
+      "media_subfases": 0.6424204541803226
+    },
+    {
+      "K": 10,
+      "lag": 7,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6854166666666666,
+      "media_subfases": 0.6924493726302936
+    },
+    {
+      "K": 10,
+      "lag": 8,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.6375,
+      "media_subfases": 0.6947555186042029
+    },
+    {
+      "K": 10,
+      "lag": 9,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.7625,
+      "media_subfases": 0.8017721587622904
+    },
+    {
+      "K": 10,
+      "lag": 10,
+      "camada": "R",
+      "subfases": 8,
+      "origens": 80,
+      "media_pares": 0.70625,
+      "media_subfases": 0.727782497108155
+    }
+  ],
+  "sensibilidade_REP": [
+    {
+      "controle": "capitulo",
+      "versao_codigo": "historico",
+      "n_pares": 603,
+      "observado": 0.43007186290768384,
+      "media_nulo": 0.3566336926478717,
+      "delta": 0.07343817025981214,
+      "q025": 0.3362064676616916,
+      "q975": 0.3787783305693753,
+      "cauda_superior": 0.0004997501249375312
+    },
+    {
+      "controle": "capitulo",
+      "versao_codigo": "REP_separado",
+      "n_pares": 603,
+      "observado": 0.43007186290768384,
+      "media_nulo": 0.3566336926478717,
+      "delta": 0.07343817025981214,
+      "q025": 0.3362064676616916,
+      "q975": 0.3787783305693753,
+      "cauda_superior": 0.0004997501249375312
+    },
+    {
+      "controle": "estrito",
+      "versao_codigo": "historico",
+      "n_pares": 603,
+      "observado": 0.43007186290768384,
+      "media_nulo": 0.39234951630735215,
+      "delta": 0.03772234660033169,
+      "q025": 0.37755458817025983,
+      "q975": 0.40768518518518526,
+      "cauda_superior": 0.0004997501249375312
+    },
+    {
+      "controle": "estrito",
+      "versao_codigo": "REP_separado",
+      "n_pares": 603,
+      "observado": 0.43007186290768384,
+      "media_nulo": 0.39234951630735215,
+      "delta": 0.03772234660033169,
+      "q025": 0.37755458817025983,
+      "q975": 0.40768518518518526,
+      "cauda_superior": 0.0004997501249375312
+    }
+  ]
+}

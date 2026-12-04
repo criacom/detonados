@@ -1,0 +1,37 @@
+﻿ra	nome	id_historico	id_canonico	camada	ord	bloco	R	C	produto	limite
+RA-01	Faithful Friend	C01-035	C01-035	ref	35.0	M06	TRO	RE;AL;AP	Pote entregue; Myau integra grupo; apresentação de informação sobre Tyrone petrificado e disponibilização de Alsulin.	âncora de critério; não instante de unlock
+RA-02	Steady as a Rock	C02-013	C02-013	ref	46.0	M07	OPC;ITE	AP;AL	Opções de uso apresentadas; remoção da petrificação; Tyrone integra o grupo; pista sobre Hashim e Compass apresentada.	âncora de critério; não instante de unlock
+RA-03	Absolute Cakewalk	C03-022	C03-022	ref	69.0	M09	TRO	AP;DE	Shortcake disponibilizado; débito de 280 mesetas.	âncora de critério; não instante de unlock
+RA-04	Stern Wizard	C04-018	C04-018	ref	95.0	M11	MOV;DIA	AL;AP	Recrutamento de Lutz e apresentação de orientação para Gothic/Luveno.	âncora de critério; não instante de unlock
+RA-05	Law and Disorder	C05-028	C05-028	branch			OPC;CON;COM	AL	Vitória e passagem; conquista externa em camada separada.	âncora de critério; não instante de unlock
+RA-06	Knowledge Is Freedom	C05-020	C05-020	ref	118.0	M13	MOV	TX	Retorno à cidade.	âncora de critério; não instante de unlock
+RA-07	A Cure for Madness	C06-037	C06-037	ref	156.0	M17	COM	AP;AL	Vitória; recuperação do Laconian Pot, retorno de Myau e reabertura comercial.	âncora de critério; não instante de unlock
+RA-08	Dose of Reality	C06-037	C06-037	ref	156.0	M17	COM	AP;AL	Vitória; recuperação do Laconian Pot, retorno de Myau e reabertura comercial.	âncora de critério; não instante de unlock
+RA-09	Ticket to the Stars	C06-043	C06-043	ref	162.0	M18	DIA	AL	Nave liberada para utilização.	âncora de critério; não instante de unlock
+RA-10	Mind over Strenght	C07-035	C07-035	ref	198.0	M22	MOV;COM	AP;AL	Vitória sobre Wise Dragon e olho catalogado (Amber/Carbuncle Eye).	âncora de critério; não instante de unlock
+RA-11	Not a Single Thought Behind My Eyes	C07-035	C07-035	ref	198.0	M22	MOV;COM	AP;AL	Vitória sobre Wise Dragon e olho catalogado (Amber/Carbuncle Eye).	âncora de critério; não instante de unlock
+RA-12	A Breath of Fresh Air	C08-021	C08-021	ref	257.0	M27	OPC;TRO	AP;DE	Gas Masks disponibilizadas; débito nominal de 7.200 M.	âncora de critério; não instante de unlock
+RA-13	Averting the Curse	C08-037	C08-037	ref	273.0	M30	EXA	AP	Perseus Shield disponibilizado.	âncora de critério; não instante de unlock
+RA-14	Graduation Ceremony	C09-029	C09-029	ref	300.0	M31	COM	AP;AL	Vitória e Frad Mantle.	âncora de critério; não instante de unlock
+RA-15	The Sapling Outgrows the Tree	C09-029	C09-029	ref	300.0	M31	COM	AP;AL	Vitória e Frad Mantle.	âncora de critério; não instante de unlock
+RA-16	Dragon Slayer	C09-067	C09-067	ref	334.0	M33	MOV;CON;COM	AP;AL	Vitória e Laconian Sword disponibilizada segundo registro; início de combate como produto intermediário.	âncora de critério; não instante de unlock
+RA-17	When in Doubt, Use Brute Force	C09-067	C09-067	ref	334.0	M33	MOV;CON;COM	AP;AL	Vitória e Laconian Sword disponibilizada segundo registro; início de combate como produto intermediário.	âncora de critério; não instante de unlock
+RA-18	Deadly Glare	C09-111	C09-111	ref	377.0	M35	COM	AP;AL	Vitória relatada e Laconian Axe catalogado como produto de vitória.	âncora de critério; não instante de unlock
+RA-19	Fateful Redemption	C09-111	C09-111	ref	377.0	M35	COM	AP;AL	Vitória relatada e Laconian Axe catalogado como produto de vitória.	âncora de critério; não instante de unlock
+RA-21	A Matter of Trust	C10-035	C10-035	ref	416.0	M42	MOV	TX	Transição contextual: Saída — vila de Aukbar.	âncora de critério; não instante de unlock
+RA-22	Dead of Winter	C10-061	C10-061	ref	440.0	M46	MOV;CON;COM	AP;AL	Vitória e Aeroprism disponibilizado.	âncora de critério; não instante de unlock
+RA-23	Clipped Wings	C10-061	C10-061	ref	440.0	M46	MOV;CON;COM	AP;AL	Vitória e Aeroprism disponibilizado.	âncora de critério; não instante de unlock
+RA-24	Gift of Nature	C10-105	C10-105	ref	478.0	M50	EXA	AP;AL	Fruto obtido e armazenado segundo roteiro (Laerma Nut/Berries).	âncora de critério; não instante de unlock
+RA-25	Count on the Family	C12-041	C12-041	opt			MOV;DIA	AP	Recompensa condicional; Trimates ou PelorieMates segundo instrução.	âncora de critério; não instante de unlock
+RA-26	Touching the Sky	C12-084	C12-084	ref	561.0	M54	MOV	TX;PR	Chegada ao topo; prevenção condicional da queda.	âncora de critério; não instante de unlock
+RA-27	Refurbished Cat	C12-088	C12-088	ref	564.0	M56	MOV;CON;COM	AP;AL;TX	Encontro e vitória; acesso ao setor dos guardiões na descrição do guia.	âncora de critério; não instante de unlock
+RA-28	Warm-Up Before the Real Fight	C12-100	C12-100	ref	576.0	M57	COM	AL	Vitória e continuidade da expedição, segundo guia.	âncora de critério; não instante de unlock
+RA-29	Love Never Dies	C12-120	C12-120	ref	595.0	M57	MOV;CON;COM	AP;AL	Encontro e derrota de LaShiec; vitória relatada no Diário v107.	âncora de critério; não instante de unlock
+RA-30	Blood for Blood	C12-120	C12-120	ref	595.0	M57	MOV;CON;COM	AP;AL	Encontro e derrota de LaShiec; vitória relatada no Diário v107.	âncora de critério; não instante de unlock
+RA-31	The Nightmare Is Over	C13-014	C13-014	ref	611.0	M59	COM	AL	Derrota do chefe final, produto documental previsto.	âncora de critério; não instante de unlock
+RA-32	This Is Only the Beginning	C13-017	C13-017	ref	614.0	M60	OPC	TX;AP	Início da sequência final e créditos.	âncora de critério; não instante de unlock
+RA-32	This Is Only the Beginning	C13-018	C13-018	ref	615.0	M60	SAL;OPC	AL	Arquivo de conclusão persistido, conforme roteiro.	âncora de critério; não instante de unlock
+RA-33	Fool's Gold	C07-075	C07-075	opt			TRO;OPC	AP;DE	LandMaster disponibilizado; débito nominal de 21500 M.	âncora de critério; não instante de unlock
+RA-34	Live to Fight Another Day	C07-042	C07-042	ref	205.0	M23	EXA	AP	Soothing Flute disponibilizada.	âncora de critério; não instante de unlock
+RA-35	Eternal Light	C09-119	C09-119	opt			TRO;OPC	AP;DE	Light Pendant e débito nominal de 46.800 M segundo guia citado no Diário.	âncora de critério; não instante de unlock
+RA-36	Medicine for the Soul	C13-022	C13-022	opt			TRO;OPC	AP;DE	Item disponibilizado; débito nominal de 98.000 M.	âncora de critério; não instante de unlock

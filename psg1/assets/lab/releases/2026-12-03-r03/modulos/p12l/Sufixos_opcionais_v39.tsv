@@ -1,0 +1,5 @@
+﻿route	full_moves	prefix_moves	walking_suffix_moves	walking_share	doors_suffix	vertical_suffix	steps	ecps	limite
+triada-100	64	47	17	0.265625	2	0	triada-100-06	C05-029	remoção de sufixo; não rota completa; custo de magia/item, destino e viabilidade não igualados
+iala-100	438	333	105	0.23972602739726026	10	3	iala-100-25;iala-100-26;iala-100-27;iala-100-28	C07-074	remoção de sufixo; não rota completa; custo de magia/item, destino e viabilidade não igualados
+drasgow-100	66	38	28	0.42424242424242425	1	0	drasgow-100-06	C08-022;C08-039	remoção de sufixo; não rota completa; custo de magia/item, destino e viabilidade não igualados
+tajim-100	386	280	106	0.27461139896373055	7	2	tajim-100-20;tajim-100-21;tajim-100-22	C09-036;C09-030;C09-031;C09-032	remoção de sufixo; não rota completa; custo de magia/item, destino e viabilidade não igualados

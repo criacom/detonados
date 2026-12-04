@@ -1,0 +1,5 @@
+﻿id	ord	codigo_historico	proposta	resposta	produto	limite
+C09-027	298	REP	REP_REC	Recuperar HP de Lutz; Diário recomenda cura por Myau.	Reserva de HP recuperada, magnitude ND.	Comando, quantidade de HP e custo não individualizados; Diário coloca preparação em N6, ECP em E2.
+C09-071	338	REP	REP_REC	Acionar recuperação do grupo no hospital.	HP/MP recuperados segundo guia.	Quantidade, pagamento, ações de interface e execução na campanha ND; não presumir reforçamento negativo.
+C12-024	504	REP	REP_DIA	Acionar diálogos adicionais.	Diálogos adicionais até repetição.	Número, conteúdo e requisito de progressão ND.
+C13-002	599	REP	REP_REC	Acionar recuperação do grupo no hospital.	Recuperação candidata de atributos do grupo.	Atributos, valores, custo e comandos ND; não inferir fuga ou necessidade narrativa.

@@ -1,0 +1,6 @@
+﻿pair	dungeon	a	b	a_moves	b_moves	delta_moves	a_doors	b_doors	a_vertical	b_vertical	a_chests	b_chests	shared_chests	a_only_chests	b_only_chests	a_unique_edges	b_unique_edges	shared_edges	union_edges	jaccard_edges	weighted_jaccard	a_unique_cells	b_unique_cells	shared_cells	jaccard_cells	a_repeat	b_repeat	shared_event_anchors	same_chest_set	a_NPC	b_NPC	a_boss	b_boss	a_static_valid	b_static_valid
+P01	torua	torua-100	torua-direct	75	47	-28	15	1	0	0	0	0	0	0	0	61	47	47	61	0.7704918032786885	0.6266666666666667	62	48	48	0.7741935483870968	14	0	2	True	7	0	1	1	True	True
+P02	baya-cave	baya-cave-100	baya-cave-direct	17	11	-6	0	0	0	0	1	0	0	1	0	14	11	11	14	0.7857142857142857	0.6470588235294118	15	12	12	0.8	3	0	1	False	0	0	0	0	True	True
+P03	baya-cave	baya-cave-100	baya-cave-explore	17	39	22	0	0	0	0	1	1	1	0	0	14	31	14	31	0.45161290322580644	0.4358974358974359	15	31	15	0.4838709677419355	3	8	2	True	0	0	0	0	True	True
+P04	baya-cave	baya-cave-direct	baya-cave-explore	11	39	28	0	0	0	0	0	1	0	0	1	11	31	11	31	0.3548387096774194	0.28205128205128205	12	31	12	0.3870967741935484	0	8	1	False	0	0	0	0	True	True
+P05	air-castle	air-castle-100	air-castle-direct	338	206	-132	18	18	8	8	16	0	0	16	0	278	206	182	302	0.6026490066225165	0.5027624309392266	287	215	193	0.6245954692556634	60	0	10	False	0	0	2	2	True	True

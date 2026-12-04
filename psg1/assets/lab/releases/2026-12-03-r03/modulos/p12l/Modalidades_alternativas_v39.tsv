@@ -1,0 +1,20 @@
+﻿route	id	camada	R	C	limite
+triada-100	C05-029	branch	Selecionar Exit.	Saída produzida; débito nominal de 4 MP.	Alternativa recomendada, não execução confirmada; conjurador e custo da versão a testar.
+iala-100	C07-074	ref	Selecionar Soothing Flute.	Saída da dungeon.	Modalidade editorial não aferida; consumo do item ND.
+drasgow-100	C08-022	ref	Selecionar Soothing Flute.	Saída da mina.	Modalidade efetiva não aferida; saída não demonstra RN.
+drasgow-100	C08-039	branch	Percorrer retorno a pé.	Saída da mina.	28 deslocamentos previstos; execução não aferida.
+tajim-100	C09-036	ref	Selecionar Soothing Flute.	Saída da caverna.	Modalidade efetiva ND; Exit e retorno a pé são alternativas documentais.
+tajim-100	C09-030	branch	Percorrer rota até L11 e usar escada.	Escada — B2F.	20 deslocamentos previstos; não telemetria; pareamento vertical inferido.
+tajim-100	C09-031	branch	Percorrer rota até F12 e usar escada.	Escada — B1F.	43 deslocamentos previstos; não telemetria; pareamento vertical inferido.
+tajim-100	C09-032	branch	Percorrer rota até I14 e sair a pé.	Retorno opcional a pé.	43 deslocamentos previstos; não telemetria; modalidade alternativa, execução ND.
+alternativa instrumental sem distância equivalente	C05-010	ref	Selecionar resposta afirmativa.	Passagem sem confronto com o guarda, segundo guia.	Via editorial contrafactual à jogatina relatada C05-028; não demonstrar reforçamento negativo; texto literal, chave antes/depois e contraste sem chave pendentes.
+alternativa instrumental sem distância equivalente	C05-028	branch	Selecionar alternativa de combate e emitir respostas de combate até vitória.	Vitória e passagem; conquista externa em camada separada.	Vitória e conquista relatadas; comandos, dano, XP e função ND; não incluir pontos RA na consequência intrínseca.
+alternativa instrumental sem distância equivalente	C12-124	branch	Selecionar recusa de confronto.	Prisão e interrupção da travessia.	Guia divergente; não observado; não inferir punição.
+alternativa instrumental sem distância equivalente	C12-125	branch	Explorar e atravessar passagem secreta.	Saída candidata.	D5 não é chegada comprovada; I5 saída provável; 11 deslocamentos condicionais.
+alternativa instrumental sem distância equivalente	C12-129	opt	Utilizar Miracle Key na modalidade documentada.	Porta aberta sem consumo de MP de Open.	PR restrita ao consumo de MP de Open; não inferir custo nulo, consumo da chave ou equivalência global.
+alternativa instrumental sem distância equivalente	C12-134	opt	Selecionar transporte para Camineet.	Acesso a recuperação e comércio.	Ramo não observado; disponibilidade, mecanismo, MP e comandos a testar.
+alternativa instrumental sem distância equivalente	C12-135	opt	Selecionar modalidade de recuperação do grupo.	Restauração de HP/MP, segundo guia.	Modalidade específica e custo não individualizados.
+alternativa instrumental sem distância equivalente	C12-136	opt	Selecionar transporte de retorno.	Retorno à região; guardiões novamente disponíveis segundo guia.	Não demonstrar que Teleport seja condição necessária; comparar reentrada e estados equivalentes.
+alternativa instrumental sem distância equivalente	C12-137	opt	Emitir respostas de combate contra guardiões novamente.	Oportunidades recorrentes de produção de XP e mesetas; quantidades ND.	Não inferir vitória, crédito específico, taxa, razão ou probabilidade; repetição não observada.
+alternativa instrumental sem distância equivalente	C12-138	branch	Selecionar Soothing Flute.	Saída antes de LaShiec, segundo guia.	Alternativa; eficácia, consumo e disponibilidade não aferidos; vitória anterior não é requisito comprovado da flauta.
+alternativa instrumental sem distância equivalente	C12-139	branch	Retornar e emitir respostas de combate contra guardiões.	Reentrada após preparação, segundo guia.	Modalidade de retorno, percurso, número de combates e produto de vitória ND.
