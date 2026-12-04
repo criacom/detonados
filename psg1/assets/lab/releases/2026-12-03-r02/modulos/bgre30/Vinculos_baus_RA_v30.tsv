@@ -1,0 +1,177 @@
+﻿grupo	point_id	dungeon	label	id_historico	id_canonico	posicao_ref	status	evidencia
+Rich Pickings	camineet-1-A1	camineet	2.000 mesetas	C01-005	C01-005	5	referência ativa	historical_map
+Rich Pickings	camineet-1-B6	camineet	Hashim’s Key	C03-006	C03-006	54	referência ativa	historical_map
+Rich Pickings	medusa-cave-1-F1	medusa-cave	Compass	C02-014	C02-014	47	referência ativa	historical_map
+Rich Pickings	medusa-cave-1-L6	medusa-cave	3.000 mesetas	C02-009	C02-009	43	referência ativa	historical_map
+Rich Pickings	medusa-cave-1-H13	medusa-cave	Leather Loincloth	C02-010	C02-010	44	referência ativa	field_report
+Rich Pickings	triada-1-F1	triada	Light Cape	C05-012	C05-012	110	referência ativa	historical_map
+Rich Pickings	triada-1-K4	triada	4.000 mesetas	C05-014	C05-014	112	referência ativa	historical_map
+Rich Pickings	triada-1-I8	triada	Silver Tusk	C05-011	C05-011	109	referência ativa	historical_map
+Rich Pickings	naula-sheet1-A11	naula	4.000 mesetas	C03-017	C03-017	64	referência ativa	historical_map
+Rich Pickings	naula-sheet1-O10	naula	Ruoginin	C03-019	C03-019	66	referência ativa	historical_map
+Rich Pickings	naula-final-C1	naula	Wood Shield	C03-021	C03-021	68	referência ativa	historical_map
+Rich Pickings	mahal-1-A1	mahal	1.000 mesetas	C04-007	C04-007	84	referência ativa	historical_map
+Rich Pickings	mahal-1-A14	mahal	Laser Gun	C04-006	C04-006	83	referência ativa	historical_map
+Rich Pickings	mahal-2-H3	mahal	Search Light	C04-013	C04-013	90	referência ativa	historical_map
+Rich Pickings	mahal-2-A4	mahal	Perolimate (guia)	C04-015	C04-015	92	referência ativa	historical_map
+Rich Pickings	mahal-2-L5	mahal	2.000 mesetas	C04-014	C04-014	91	referência ativa	historical_map
+Rich Pickings	mahal-2-B14	mahal	Perolimate (guia)	C04-016	C04-016	93	referência ativa	historical_map
+Rich Pickings	mahal-2-D14	mahal	Perolimate (guia)	C04-017	C04-017	94	referência ativa	historical_map
+Rich Pickings	mahal-3-G7	mahal	5.000 mesetas	C04-011	C04-011	88	referência ativa	historical_map
+Rich Pickings	mahal-3-B14	mahal	2.000 mesetas	C04-010	C04-010	87	referência ativa	historical_map
+Loot Hoarder	bartevo-1-N3	bartevo	4.000 mesetas	C06-021	C06-021	140	referência ativa	historical_map
+Loot Hoarder	bartevo-1-A8	bartevo	Magnun (Rifle nos guias)	C06-020	C06-020	139	referência ativa	field_report
+Loot Hoarder	bartevo-1-H12	bartevo	Ceramic Sword	C06-022	C06-022	141	referência ativa	historical_map
+Loot Hoarder	bartevo-1-N5	bartevo	3.000 mesetas (adicional)	C06-023	C06-023	142	referência ativa	field_screenshot
+Loot Hoarder	abion-pass-1-C5	abion-pass	15.000 mesetas — Trap	C06-031	C06-031	150	referência ativa	historical_map
+Loot Hoarder	abion-pass-1-F11	abion-pass	10.000 mesetas — Trap	C06-033	C06-033	152	referência ativa	historical_map
+Loot Hoarder	abion-pass-1-N9	abion-pass	5.000 mesetas	C06-034	C06-034	153	referência ativa	historical_map
+Loot Hoarder	casba-1-A7	casba	1.000 mesetas	C07-007	C07-007	171	referência ativa	field_report
+Loot Hoarder	casba-2-J7	casba	5.000 mesetas	C07-015	C07-015	179	referência ativa	historical_map
+Loot Hoarder	casba-3-N3	casba	9.000 mesetas	C07-010	C07-010	174	referência ativa	field_screenshot
+Loot Hoarder	casba-3-F8	casba	10.000 mesetas	C07-013	C07-013	177	referência ativa	historical_map
+Loot Hoarder	casba-3-J8	casba	5.000 mesetas — Trap	C07-012	C07-012	176	referência ativa	historical_map
+Loot Hoarder	iala-1-N1	iala	500 mesetas	C07-046	C07-046	209	referência ativa	historical_map
+Loot Hoarder	iala-1-C3	iala	Perolimate	C07-047	C07-047	210	referência ativa	historical_map
+Loot Hoarder	iala-1-E10	iala	500 mesetas	C07-048	C07-048	211	referência ativa	historical_map
+Loot Hoarder	iala-1-L14	iala	1.000 mesetas	C07-045	C07-045	208	referência ativa	historical_map
+Loot Hoarder	iala-2-I1	iala	10.000 mesetas — Trap	C07-057	C07-057	220	referência ativa	historical_map
+Loot Hoarder	iala-2-N1	iala	3.000 mesetas	C07-060	C07-060	223	referência ativa	historical_map
+Loot Hoarder	iala-2-D9	iala	Long Mace — Trap	C07-053	C07-053	216	referência ativa	historical_map
+Loot Hoarder	iala-2-B10	iala	2.500 mesetas	C07-050	C07-050	213	referência ativa	historical_map
+Loot Hoarder	iala-2-K12	iala	Perolimate	C07-051	C07-051	214	referência ativa	historical_map
+Loot Hoarder	iala-3-M5	iala	5.000 mesetas	C07-063	C07-063	226	referência ativa	historical_map
+Loot Hoarder	iala-3-K7	iala	10.000 mesetas	C07-062	C07-062	225	referência ativa	historical_map
+Loot Hoarder	iala-3-A8	iala	2.500 mesetas	C07-064	C07-064	227	referência ativa	historical_map
+Loot Hoarder	iala-4-O1	iala	Roginine	C07-069	C07-069	232	referência ativa	field_report
+Loot Hoarder	iala-4-L9	iala	Search Light	C07-068	C07-068	231	referência ativa	historical_map
+Loot Hoarder	iala-4-M10	iala	Perolimate	C07-070	C07-070	233	referência ativa	historical_map
+Loot Hoarder	iala-4-A14	iala	5.000 mesetas — baú com armadilha	C07-067	C07-067	230	referência ativa	historical_map
+Loot Hoarder	drasgow-1-C5	drasgow	5.000 mesetas	C08-014	C08-014	250	referência ativa	historical_map
+Loot Hoarder	drasgow-1-J4	drasgow	20.000 mesetas	C08-015	C08-015	251	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-1f-B1	medusa-temple	Perolimate	C09-082	C09-082	348	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-1f-M1	medusa-temple	10 mesetas — Trap	C09-091	C09-091	357	referência ativa	field_confirmed
+More than Meets the Eye	medusa-temple-1f-E14	medusa-temple	2.000 mesetas (pode não aparecer)	C09-073			sem referência ativa	field_divergence
+More than Meets the Eye	medusa-temple-b1f-F5	medusa-temple	1.000 mesetas	C09-078	C09-078	344	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-b1f-H5	medusa-temple	Escaper	C09-079	C09-079	345	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-b1f-L8	medusa-temple	500 mesetas	C09-076	C09-076	342	referência ativa	field_confirmed
+More than Meets the Eye	medusa-temple-b1f-O8	medusa-temple	1.000 mesetas	C09-077	C09-077	343	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-b1f-A13	medusa-temple	Roginine	C09-080	C09-080	346	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-b1f-H13	medusa-temple	Searchlight	C09-075	C09-075	341	referência ativa	field_confirmed
+More than Meets the Eye	medusa-temple-2f-O5	medusa-temple	1.000 mesetas	C09-084	C09-084	350	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-2f-A10	medusa-temple	Roginine	C09-085	C09-085	351	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-2f-C10	medusa-temple	500 mesetas	C09-093	C09-093	359	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-2f-L13	medusa-temple	1.000 mesetas	C09-094	C09-094	360	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-3f-I2	medusa-temple	2.000 mesetas (posição provável)	C09-097	C09-097	363	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-3f-E5	medusa-temple	3.000 mesetas	C09-087	C09-087	353	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-3f-C9	medusa-temple	3.000 mesetas	C09-096	C09-096	362	referência ativa	field_confirmed
+More than Meets the Eye	medusa-temple-4f-E5	medusa-temple	5.000 mesetas	C09-101	C09-101	367	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-4f-H7	medusa-temple	10.000 mesetas	C09-100	C09-100	366	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-4f-L10	medusa-temple	Roginine	C09-099	C09-099	365	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-5f-E4	medusa-temple	10 mesetas (previstas) — Trap: combate	C09-103	C09-103	369	referência ativa	historical_map
+More than Meets the Eye	medusa-temple-6f-D5	medusa-temple	Perolimate	C09-105	C09-105	371	referência ativa	field_confirmed_content
+More than Meets the Eye	medusa-temple-7f-A4	medusa-temple	10 mesetas	C09-107	C09-107	373	referência ativa	historical_map
+More than Meets the Eye	abion-tower-1-I10	abion-tower	1.000 mesetas	C09-043	C09-043	311	referência ativa	historical_map
+More than Meets the Eye	abion-tower-2-E1	abion-tower	500 mesetas (possível armadilha)	C09-045	C09-045	313	referência ativa	historical_map
+More than Meets the Eye	abion-tower-3-J1	abion-tower	500 mesetas (possível armadilha)	C09-060	C09-060	328	referência ativa	historical_map
+More than Meets the Eye	abion-tower-3-E3	abion-tower	1 meseta (possível armadilha)	C09-047	C09-047	315	referência ativa	historical_map
+More than Meets the Eye	abion-tower-3-D7	abion-tower	1.000 mesetas	C09-052	C09-052	320	referência ativa	historical_map
+More than Meets the Eye	abion-tower-3-C10	abion-tower	Roginine	C09-053	C09-053	321	referência ativa	historical_map
+More than Meets the Eye	abion-tower-3-I11	abion-tower	1.000 mesetas	C09-059	C09-059	327	referência ativa	historical_map
+More than Meets the Eye	abion-tower-3-C12	abion-tower	1.000 mesetas	C09-054	C09-054	322	referência ativa	field_report
+More than Meets the Eye	abion-tower-4-N1	abion-tower	1.000 mesetas	C09-062	C09-062	330	referência ativa	historical_map
+More than Meets the Eye	abion-tower-4-C3	abion-tower	Roginine	C09-049	C09-049	317	referência ativa	historical_map
+More than Meets the Eye	abion-tower-4-A5	abion-tower	Roginine	C09-050	C09-050	318	referência ativa	historical_map
+More than Meets the Eye	abion-tower-4-K12	abion-tower	2.000 mesetas	C09-063	C09-063	331	referência ativa	historical_map
+More than Meets the Eye	abion-tower-5-B14	abion-tower	3.000 mesetas	C09-065	C09-065	333	referência ativa	field_report
+Hard Work Always Pay Off	baya-cave-1-H1	baya-cave	Difluid	C12-011	C12-011	491	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b3-C12	baya-tower	500 mesetas	C12-038	C12-038	517	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b3-E12	baya-tower	Monofluid	C12-039	C12-039	518	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b3-M14	baya-tower	Crystal Mail	C12-040	C12-040	519	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b2-A10	baya-tower	Monofluid	C12-059	C12-059	536	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b2-M14	baya-tower	Difluid	C12-065	C12-065	542	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b1-G1	baya-tower	Difluid	C12-034	C12-034	513	referência ativa	field_confirmed
+Hard Work Always Pay Off	baya-tower-b1-I10	baya-tower	Miracle Key	C12-061	C12-061	538	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b1-K10	baya-tower	5000 mesetas	C12-035	C12-035	514	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b1-C14	baya-tower	Monofluid	C12-067	C12-067	544	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-b1-N14	baya-tower	Monofluid	C12-068	C12-068	545	referência ativa	historical_map
+Hard Work Always Pay Off	baya-tower-1f-C6	baya-tower	Monofluid	C12-056	C12-056	533	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-1f-A7	baya-tower	Iron Gloves	C12-015	C12-015	495	referência ativa	field_confirmed
+Hard Work Always Pay Off	baya-tower-1f-M14	baya-tower	Monofluid	C12-070	C12-070	547	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-1f-L2	baya-tower	1.000 mesetas — Trap	C12-031	C12-031	510	referência ativa	field_report_confirmed
+Hard Work Always Pay Off	baya-tower-2f-A1	baya-tower	Ruoginin	C12-054	C12-054	531	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-2f-L2	baya-tower	Atlas	C12-072	C12-072	549	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-2f-E10	baya-tower	Ruoginin	C12-047	C12-047	524	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-3f-H6	baya-tower	1000 mesetas	C12-050	C12-050	527	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-3f-N13	baya-tower	Atlas	C12-074	C12-074	551	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-3f-H14	baya-tower	Crystal Claw	C12-052	C12-052	529	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-3f-K14	baya-tower	Ruoginin	C12-051	C12-051	528	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-4f-A1	baya-tower	Ruoginin	C12-076	C12-076	553	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-4f-A4	baya-tower	2000 mesetas	C12-077	C12-077	554	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-4f-K10	baya-tower	Difluid	C12-078	C12-078	555	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-4f-I14	baya-tower	Atlas	C12-020	C12-020	500	referência ativa	player_supplied_map
+Hard Work Always Pay Off	baya-tower-5f-N14	baya-tower	Psycho Wand	C12-080	C12-080	557	referência ativa	player_supplied_map
+Hard Work Always Pay Off	air-castle-1f-C1	air-castle	Trifluid	C12-097	C12-097	573	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-1f-A2	air-castle	Trifluid	C12-096	C12-096	572	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-1f-A5	air-castle	Trifluid	C12-095	C12-095	571	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-1f-A8	air-castle	Trifluid	C12-094	C12-094	570	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-1f-A11	air-castle	Trifluid	C12-093	C12-093	569	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-1f-C12	air-castle	Trifluid	C12-092	C12-092	568	referência ativa	field_screenshot
+Hard Work Always Pay Off	air-castle-1f-F12	air-castle	Trifluid — sem armadilha	C12-091	C12-091	567	referência ativa	field_confirmed_position_compatible
+Hard Work Always Pay Off	air-castle-1f-H12	air-castle	Trifluid	C12-116	C12-116	592	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-2f-F7	air-castle	Trifluid	C12-101	C12-101	577	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-2f-M7	air-castle	Trifluid	C12-114	C12-114	590	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-3f-E10	air-castle	Trifluid	C12-103	C12-103	579	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-3f-L10	air-castle	Trifluid	C12-112	C12-112	588	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-4f-A6	air-castle	Trifluid	C12-105	C12-105	581	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-4f-A8	air-castle	Trifluid	C12-106	C12-106	582	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-4f-H6	air-castle	Trifluid	C12-109	C12-109	585	referência ativa	historical_map
+Hard Work Always Pay Off	air-castle-4f-H8	air-castle	Trifluid	C12-110	C12-110	586	referência ativa	historical_map
+More than Meets the Eye	tajim-1-A1	tajim	Perolimate	C09-010	C09-010	281	referência ativa	historical_map
+More than Meets the Eye	tajim-1-N1	tajim	Frozhe Crystal	C09-009	C09-009	280	referência ativa	historical_map
+More than Meets the Eye	tajim-1-G5	tajim	Heal Crystal	C09-011	C09-011	282	referência ativa	historical_map
+More than Meets the Eye	tajim-1-N14	tajim	Roginine	C09-008	C09-008	279	referência ativa	historical_map
+More than Meets the Eye	tajim-2-I7	tajim	Searchlight	C09-014	C09-014	285	referência ativa	historical_map
+More than Meets the Eye	tajim-2-A9	tajim	1.000 mesetas — Trap	C09-016	C09-016	287	referência ativa	historical_map
+More than Meets the Eye	tajim-2-A12	tajim	Roginine	C09-013	C09-013	284	referência ativa	historical_map
+More than Meets the Eye	tajim-3-A1	tajim	5.000 mesetas	C09-020	C09-020	291	referência ativa	historical_map
+More than Meets the Eye	tajim-3-N6	tajim	1.000 mesetas — Trap	C09-026	C09-026	297	referência ativa	historical_map
+More than Meets the Eye	tajim-3-A9	tajim	1.000 mesetas	C09-021	C09-021	292	referência ativa	historical_map
+More than Meets the Eye	tajim-3-C14	tajim	1.000 mesetas — Trap	C09-023	C09-023	294	referência ativa	historical_map
+More than Meets the Eye	tajim-3-J14	tajim	Crystal Rod	C09-024	C09-024	295	referência ativa	historical_map
+More than Meets the Eye	tajim-3-N14	tajim	1.000 mesetas — Trap	C09-019	C09-019	290	referência ativa	historical_map
+Treasure Hunter	caucus-1-A6	caucus	5.000 mesetas	C10-012	C10-012	393	referência ativa	historical_map
+Treasure Hunter	caucus-1-L10	caucus	Vulcan Ring — Odin	C10-011	C10-011	392	referência ativa	historical_map
+Treasure Hunter	tino-1-A1	tino	5.000 mesetas	C10-016	C10-016	397	referência ativa	historical_map
+Treasure Hunter	tino-1-I13	tino	Europa’s Earrings — Alis	C10-018	C10-018	399	referência ativa	historical_map
+Treasure Hunter	troia-1-C1	troia	Helen’s Necklace — Myau	C10-023	C10-023	404	referência ativa	historical_map
+Treasure Hunter	raquel-1-B1	raquel	5.000 mesetas	C10-030	C10-030	411	referência ativa	historical_map
+Treasure Hunter	raquel-1-G7	raquel	Lucia’s Mirror — Lutz	C10-029	C10-029	410	referência ativa	historical_map
+Treasure Hunter	raquel-1-I7	raquel	5.000 mesetas	C10-027	C10-027	408	referência ativa	historical_map
+Treasure Hunter	raquel-1-E13	raquel	5.000 mesetas	C10-028	C10-028	409	referência ativa	historical_map
+Treasure Hunter	corona-pass-1-F7	corona-pass	Monofluid	C10-067	C10-067	446	referência ativa	historical_map
+fora dos grupos descritos	skure-1-K1	skure	20.000 mesetas — passagem secreta	C10-004	C10-004	385	referência ativa	historical_map
+Treasure Hunter	aukbar-1-F1	aukbar	10.000 mesetas	C10-034	C10-034	415	referência ativa	historical_map
+More the Merrier	corona-tower-1f-I7	corona-tower	Escaper	C10-071	C10-071	450	referência ativa	historical_map
+More the Merrier	corona-tower-2f-D4	corona-tower	10 mesetas	C10-074	C10-074	452	referência ativa	historical_map
+More the Merrier	corona-tower-2f-J14	corona-tower	5.000 mesetas — Trap	C10-081	C10-081	455	referência ativa	historical_map
+More the Merrier	corona-tower-2f-H4	corona-tower	Ruoginin	C10-077	C10-077	453	referência ativa	historical_map
+More the Merrier	corona-tower-3f-F1	corona-tower	Monofluid	C10-084	C10-084	457	referência ativa	historical_map
+More the Merrier	corona-tower-3f-A8	corona-tower	Perolimate	C10-085	C10-085	458	referência ativa	historical_map
+More the Merrier	corona-tower-3f-A10	corona-tower	10 mesetas — Trap	C10-088	C10-088	461	referência ativa	historical_map
+More the Merrier	corona-tower-3f-K10	corona-tower	Thick Fur / Toglis Claw (nome a conferir)	C10-086	C10-086	459	referência ativa	historical_map
+More the Merrier	corona-tower-3f-A14	corona-tower	Golden Tusk	C10-089	C10-089	462	referência ativa	historical_map
+More the Merrier	guaran-1f-C1	guaran	10.000 mesetas (valor pode variar)	C10-042	C10-042	423	referência ativa	historical_map
+More the Merrier	guaran-1f-G3	guaran	Ripper	C10-043	C10-043	424	referência ativa	historical_map
+More the Merrier	guaran-1f-I3	guaran	5.000 mesetas	C10-044	C10-044	425	referência ativa	historical_map
+More the Merrier	guaran-1f-D10	guaran	Laconian Armor — Odin	C10-052	C10-052	432	referência ativa	historical_map
+More the Merrier	guaran-b1f-D1	guaran	10.000 mesetas	C10-046	C10-046	427	referência ativa	historical_map
+More the Merrier	guaran-b1f-D9	guaran	Pale Divinity Key	C10-049	C10-049	430	referência ativa	historical_map
+More the Merrier	dezorian-b1-F3	dezorian	Ruoginin				sem referência ativa	historical_map
+More the Merrier	dezorian-b1-N3	dezorian	Psychic Barrier				sem referência ativa	historical_map
+More the Merrier	dezorian-b1-N16	dezorian	1.000 mesetas				sem referência ativa	historical_map
+More the Merrier	dezorian-b2-I2	dezorian	2.000 mesetas				sem referência ativa	historical_map
+More the Merrier	dezorian-b6-A1	dezorian	Laconian Shield	C10-100	C10-100	473	referência ativa	historical_map
+More the Merrier	dezorian-b6-C6	dezorian	Monofluid				sem referência ativa	historical_map
+More the Merrier	iceberg-1f-B7	iceberg	Corona Key	C10-058	C10-058	438	referência ativa	historical_map
+More the Merrier	iceberg-1f-G8	iceberg	Sawcer — Lutz	C10-059	C10-059	439	referência ativa	historical_map

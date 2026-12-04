@@ -1,0 +1,6 @@
+﻿scenario	nodes	ids	edges_inside
+D_nao_sequencial	2	C09-028 C09-116	2
+D_nao_sequencial	4	C12-134 C12-135 C12-136 C12-137	4
+E_rede_integral	2	C09-028 C09-116	2
+E_rede_integral	5	C12-004 C12-005 C12-006 C12-124 C12-125	5
+E_rede_integral	4	C12-134 C12-135 C12-136 C12-137	4

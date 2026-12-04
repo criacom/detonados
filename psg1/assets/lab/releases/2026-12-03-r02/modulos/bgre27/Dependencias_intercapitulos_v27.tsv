@@ -1,0 +1,131 @@
+﻿scenario	source	target	type	justification	evidence	status	source_chapter	target_chapter	span	source_response	target_response
+A_nucleo	C01-035	C02-013	habilitação	Myau torna-se personagem jogável	P2 113; G5 162; etapa 03	proposta documental; projeção por agregação, não nova evidência	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+A_nucleo	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+A_nucleo	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	1	2	1	Aceitar troca pelo pote	Selecionar Trap antes de abrir um baú
+A_nucleo	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	2	3	1	Percorrer 19 quadrados previstos e abrir baú	Atravessar floresta com Compass
+A_nucleo	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	1	3	2	Confirmar pagamento	Embarcar
+A_nucleo	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Falar com governador	Apresentar Letter a Lutz
+A_nucleo	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	7	8	1	Examinar árvore seca	Usar Soothing Flute
+A_nucleo	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Aproximar-se e iniciar confronto
+A_nucleo	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+A_nucleo	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+A_nucleo	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+A_nucleo	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	6	10	4	Vencer Dr. Mad	Interagir com árvore portando Eclipse Torch e Laconian Pot
+A_nucleo	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	7	12	5	Comprar LandMaster	Usar LandMaster para atravessar lava
+A_nucleo	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	10	12	2	Iniciar confronto → Vencer Frost Dragon	Evento automático: utilização do Aeroprism
+A_nucleo	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	10	12	2	Interagir com árvore portando Eclipse Torch e Laconian Pot	Evento automático: consumo do fruto e transformação de Myau
+B_nucleo_orientacao	C01-035	C02-001	orientação	Informação de Myau direciona retorno a Palma	D cap.02; P2 §Paseo, retorno	proposta documental	1	2	1	Aceitar troca pelo pote	Retornar ao espaçoporto
+B_nucleo_orientacao	C01-035	C02-013	habilitação	Myau torna-se personagem jogável	P2 113; G5 162; etapa 03	proposta documental; projeção por agregação, não nova evidência	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+B_nucleo_orientacao	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+B_nucleo_orientacao	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	1	2	1	Aceitar troca pelo pote	Selecionar Trap antes de abrir um baú
+B_nucleo_orientacao	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	2	3	1	Percorrer 19 quadrados previstos e abrir baú	Atravessar floresta com Compass
+B_nucleo_orientacao	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	1	3	2	Confirmar pagamento	Embarcar
+B_nucleo_orientacao	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Falar com governador	Apresentar Letter a Lutz
+B_nucleo_orientacao	C04-018	C05-001	orientação	Lutz indica Gothic no recrutamento	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Deslocar-se ao espaçoporto
+B_nucleo_orientacao	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	7	8	1	Examinar árvore seca	Usar Soothing Flute
+B_nucleo_orientacao	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Aproximar-se e iniciar confronto
+B_nucleo_orientacao	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+B_nucleo_orientacao	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+B_nucleo_orientacao	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+B_nucleo_orientacao	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	6	10	4	Vencer Dr. Mad	Interagir com árvore portando Eclipse Torch e Laconian Pot
+B_nucleo_orientacao	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	7	12	5	Comprar LandMaster	Usar LandMaster para atravessar lava
+B_nucleo_orientacao	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	10	12	2	Iniciar confronto → Vencer Frost Dragon	Evento automático: utilização do Aeroprism
+B_nucleo_orientacao	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	10	12	2	Interagir com árvore portando Eclipse Torch e Laconian Pot	Evento automático: consumo do fruto e transformação de Myau
+C_ampliado	C01-035	C02-001	orientação	Informação de Myau direciona retorno a Palma	D cap.02; P2 §Paseo, retorno	proposta documental	1	2	1	Aceitar troca pelo pote	Retornar ao espaçoporto
+C_ampliado	C01-005	C02-004	recurso possível	Capital do baú anterior pode financiar compra, sem rastrear a moeda	P2 linha 101; P1 loja; L Flash	proposta documental	1	2	1	Buscar e abrir baú A1	Comprar Searchlight
+C_ampliado	C01-035	C02-013	habilitação	Myau torna-se personagem jogável	P2 113; G5 162; etapa 03	proposta documental; projeção por agregação, não nova evidência	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+C_ampliado	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+C_ampliado	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	1	2	1	Aceitar troca pelo pote	Selecionar Trap antes de abrir um baú
+C_ampliado	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	2	3	1	Percorrer 19 quadrados previstos e abrir baú	Atravessar floresta com Compass
+C_ampliado	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	1	3	2	Confirmar pagamento	Embarcar
+C_ampliado	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Falar com governador	Apresentar Letter a Lutz
+C_ampliado	C03-035	C04-023	recurso possível	Atlas adquirido anteriormente, se ainda disponível	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Comprar Atlas	Utilizar Atlas
+C_ampliado	C04-018	C05-001	orientação	Lutz indica Gothic no recrutamento	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Deslocar-se ao espaçoporto
+C_ampliado	C04-018	C05-029	habilitação candidata	Lutz pode disponibilizar Exit; Myau alternativa anterior	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Usar Exit
+C_ampliado	C05-014	C06-006	recurso possível	4000 mesetas: contribuição possível, não saldo observado	C06 localizadores E/I/A	proposta documental	5	6	1	Abrir baú	Aceitar pagamento
+C_ampliado	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	7	8	1	Examinar árvore seca	Usar Soothing Flute
+C_ampliado	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Aproximar-se e iniciar confronto
+C_ampliado	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+C_ampliado	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+C_ampliado	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+C_ampliado	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	6	10	4	Vencer Dr. Mad	Interagir com árvore portando Eclipse Torch e Laconian Pot
+C_ampliado	C07-035	C10-092	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	7	10	3	Aproximar-se do encontro → Vencer chefe	Aceitar troca do olho pela tocha
+C_ampliado	C07-035	C10-033	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	7	10	3	Aproximar-se do encontro → Vencer chefe	Apresentar-se ao guardião
+C_ampliado	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	7	12	5	Comprar LandMaster	Usar LandMaster para atravessar lava
+C_ampliado	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	10	12	2	Iniciar confronto → Vencer Frost Dragon	Evento automático: utilização do Aeroprism
+C_ampliado	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	10	12	2	Interagir com árvore portando Eclipse Torch e Laconian Pot	Evento automático: consumo do fruto e transformação de Myau
+D_nao_sequencial	C01-035	C02-001	orientação	Informação de Myau direciona retorno a Palma	D cap.02; P2 §Paseo, retorno	proposta documental	1	2	1	Aceitar troca pelo pote	Retornar ao espaçoporto
+D_nao_sequencial	C01-005	C02-004	recurso possível	Capital do baú anterior pode financiar compra, sem rastrear a moeda	P2 linha 101; P1 loja; L Flash	proposta documental	1	2	1	Buscar e abrir baú A1	Comprar Searchlight
+D_nao_sequencial	C01-035	C02-013	habilitação	Myau torna-se personagem jogável	P2 113; G5 162; etapa 03	proposta documental; projeção por agregação, não nova evidência	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+D_nao_sequencial	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+D_nao_sequencial	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	1	2	1	Aceitar troca pelo pote	Selecionar Trap antes de abrir um baú
+D_nao_sequencial	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	2	3	1	Percorrer 19 quadrados previstos e abrir baú	Atravessar floresta com Compass
+D_nao_sequencial	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	1	3	2	Confirmar pagamento	Embarcar
+D_nao_sequencial	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Falar com governador	Apresentar Letter a Lutz
+D_nao_sequencial	C03-035	C04-023	recurso possível	Atlas adquirido anteriormente, se ainda disponível	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Comprar Atlas	Utilizar Atlas
+D_nao_sequencial	C04-018	C05-001	orientação	Lutz indica Gothic no recrutamento	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Deslocar-se ao espaçoporto
+D_nao_sequencial	C04-018	C05-029	habilitação candidata	Lutz pode disponibilizar Exit; Myau alternativa anterior	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Usar Exit
+D_nao_sequencial	C05-014	C06-006	recurso possível	4000 mesetas: contribuição possível, não saldo observado	C06 localizadores E/I/A	proposta documental	5	6	1	Abrir baú	Aceitar pagamento
+D_nao_sequencial	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	7	8	1	Examinar árvore seca	Usar Soothing Flute
+D_nao_sequencial	C08-037	C09-004	contexto documentado	Após obter escudo	C09 localizadores	proposta documental; projeção por agregação, não nova evidência	8	9	1	Examinar cacto	Acionar Consult até diálogo de preocupação → Prosseguir Consult → Prosseguir Consult → Prosseguir Consult até entrega
+D_nao_sequencial	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Aproximar-se e iniciar confronto
+D_nao_sequencial	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+D_nao_sequencial	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+D_nao_sequencial	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+D_nao_sequencial	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	6	10	4	Vencer Dr. Mad	Interagir com árvore portando Eclipse Torch e Laconian Pot
+D_nao_sequencial	C07-035	C10-092	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	7	10	3	Aproximar-se do encontro → Vencer chefe	Aceitar troca do olho pela tocha
+D_nao_sequencial	C07-035	C10-033	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	7	10	3	Aproximar-se do encontro → Vencer chefe	Apresentar-se ao guardião
+D_nao_sequencial	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	7	12	5	Comprar LandMaster	Usar LandMaster para atravessar lava
+D_nao_sequencial	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	10	12	2	Iniciar confronto → Vencer Frost Dragon	Evento automático: utilização do Aeroprism
+D_nao_sequencial	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	10	12	2	Interagir com árvore portando Eclipse Torch e Laconian Pot	Evento automático: consumo do fruto e transformação de Myau
+D_nao_sequencial	C12-120	C13-031	contexto	Mudança de estado comercial; escopo exato desconhecido	C13 localizadores	proposta documental	12	13	1	Avançar novamente → Vencer LaShiec	Tentar comprar em loja fechada
+E_rede_integral	C01-035	C02-001	orientação	Informação de Myau direciona retorno a Palma	D cap.02; P2 §Paseo, retorno	proposta documental	1	2	1	Aceitar troca pelo pote	Retornar ao espaçoporto
+E_rede_integral	C01-005	C02-004	recurso possível	Capital do baú anterior pode financiar compra, sem rastrear a moeda	P2 linha 101; P1 loja; L Flash	proposta documental	1	2	1	Buscar e abrir baú A1	Comprar Searchlight
+E_rede_integral	C01-035	C02-013	habilitação	Myau torna-se personagem jogável	P2 113; G5 162; etapa 03	proposta documental; projeção por agregação, não nova evidência	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+E_rede_integral	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+E_rede_integral	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	1	2	1	Aceitar troca pelo pote	Selecionar Trap antes de abrir um baú
+E_rede_integral	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	2	3	1	Percorrer 19 quadrados previstos e abrir baú	Atravessar floresta com Compass
+E_rede_integral	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	1	3	2	Confirmar pagamento	Embarcar
+E_rede_integral	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Falar com governador	Apresentar Letter a Lutz
+E_rede_integral	C03-035	C04-023	recurso possível	Atlas adquirido anteriormente, se ainda disponível	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Comprar Atlas	Utilizar Atlas
+E_rede_integral	C04-018	C05-001	orientação	Lutz indica Gothic no recrutamento	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Deslocar-se ao espaçoporto
+E_rede_integral	C04-018	C05-029	habilitação candidata	Lutz pode disponibilizar Exit; Myau alternativa anterior	Atlas v109; Diário v108 C05; guias C05	proposta documental	4	5	1	Apresentar Letter a Lutz	Usar Exit
+E_rede_integral	C05-014	C06-006	recurso possível	4000 mesetas: contribuição possível, não saldo observado	C06 localizadores E/I/A	proposta documental	5	6	1	Abrir baú	Aceitar pagamento
+E_rede_integral	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	7	8	1	Examinar árvore seca	Usar Soothing Flute
+E_rede_integral	C08-037	C09-004	contexto documentado	Após obter escudo	C09 localizadores	proposta documental; projeção por agregação, não nova evidência	8	9	1	Examinar cacto	Acionar Consult até diálogo de preocupação → Prosseguir Consult → Prosseguir Consult → Prosseguir Consult até entrega
+E_rede_integral	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Aproximar-se e iniciar confronto
+E_rede_integral	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+E_rede_integral	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+E_rede_integral	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+E_rede_integral	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	6	10	4	Vencer Dr. Mad	Interagir com árvore portando Eclipse Torch e Laconian Pot
+E_rede_integral	C07-035	C10-092	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	7	10	3	Aproximar-se do encontro → Vencer chefe	Aceitar troca do olho pela tocha
+E_rede_integral	C07-035	C10-033	recurso candidato	Olho; equivalência nominal a verificar	C10 localizadores	proposta documental	7	10	3	Aproximar-se do encontro → Vencer chefe	Apresentar-se ao guardião
+E_rede_integral	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	7	12	5	Comprar LandMaster	Usar LandMaster para atravessar lava
+E_rede_integral	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	10	12	2	Iniciar confronto → Vencer Frost Dragon	Evento automático: utilização do Aeroprism
+E_rede_integral	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	10	12	2	Interagir com árvore portando Eclipse Torch e Laconian Pot	Evento automático: consumo do fruto e transformação de Myau
+E_rede_integral	C12-120	C13-031	contexto	Mudança de estado comercial; escopo exato desconhecido	C13 localizadores	proposta documental	12	13	1	Avançar novamente → Vencer LaShiec	Tentar comprar em loja fechada
+E_rede_integral	C01-035	C02-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	1	2	1	Aceitar troca pelo pote	Retornar ao espaçoporto
+E_rede_integral	C02-015	C03-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	2	3	1	Retornar por 28 quadrados previstos e sair por L13	Atravessar floresta com Compass
+E_rede_integral	C03-032	C04-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	3	4	1	Retornar a Paseo	Adquirir Searchlight
+E_rede_integral	C04-021	C05-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	4	5	1	Salvar	Deslocar-se ao espaçoporto
+E_rede_integral	C05-021	C06-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	5	6	1	Salvar	Conversar com Luveno
+E_rede_integral	C06-045	C07-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	6	7	1	Acessar nave	Selecionar Uzo
+E_rede_integral	C07-074	C08-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	7	8	1	Usar Soothing Flute	Retornar a Gothic e viajar a Uzo; Teleport a Casba
+E_rede_integral	C08-038	C09-004	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Acionar Consult até diálogo de preocupação → Prosseguir Consult → Prosseguir Consult → Prosseguir Consult até entrega
+E_rede_integral	C09-115	C10-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	9	10	1	Usar Consult	Selecionar Skure na nave
+E_rede_integral	C10-107	C12-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	10	12	2	Teleport a Skure e viajar a Gothic	Teleport de Gothic a Eppi
+E_rede_integral	C12-122	C13-001	ordem de referência	Adjacência na projeção v0.25, não requisito lógico	IDs e ledger v0.25	proposta documental	12	13	1	Acionar Consult	Entrar em Camineet
+A_sem_projecao	C01-035	C02-013	recurso	Alsulin disponibilizado no capítulo anterior	cap.02; etapa 03; P2 113–115; G5 162–165	proposta documental	1	2	1	Aceitar troca pelo pote	Abrir menu e acessar inventário de Myau → Usar Alsulin e concluir diálogo
+A_sem_projecao	C01-035	C02-020	habilitação	Recrutamento torna opção disponível	P2 109–112; G5 160–161	proposta documental	1	2	1	Aceitar troca pelo pote	Selecionar Trap antes de abrir um baú
+A_sem_projecao	C02-014	C03-001	habilitação	Compass permite travessia da floresta de Eppi; nó de fronteira ainda não codificado	P2 116; G5 166	proposta documental	2	3	1	Percorrer 19 quadrados previstos e abrir baú	Atravessar floresta com Compass
+A_sem_projecao	C01-031	C03-025	recurso	Passport previamente obtido; condição da viagem, sem nova aquisição	PS Cave parte 2	proposta documental	1	3	2	Confirmar pagamento	Embarcar
+A_sem_projecao	C03-029	C04-018	recurso	Letter permite recrutamento	Atlas v109; guia 148–170; Diário cap.04	proposta documental	3	4	1	Falar com governador	Apresentar Letter a Lutz
+A_sem_projecao	C07-042	C08-022	recurso	Flauta	C08 localizadores	proposta documental	7	8	1	Examinar árvore seca	Usar Soothing Flute
+A_sem_projecao	C08-038	C09-110	proteção	Escudo protege Odin contra petrificação	C09 localizadores	proposta documental	8	9	1	Equipar Perseus Shield em Odin	Aproximar-se e iniciar confronto
+A_sem_projecao	C07-042	C09-036	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+A_sem_projecao	C07-042	C09-069	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+A_sem_projecao	C07-042	C09-113	recurso	Flauta disponível	C09 localizadores	proposta documental	7	9	2	Examinar árvore seca	Usar Soothing Flute
+A_sem_projecao	C06-037	C10-105	recurso	Laconian Pot	C10 localizadores	proposta documental	6	10	4	Vencer Dr. Mad	Interagir com árvore portando Eclipse Torch e Laconian Pot
+A_sem_projecao	C07-075	C12-128	recurso	LandMaster	C12 localizadores	proposta documental	7	12	5	Comprar LandMaster	Usar LandMaster para atravessar lava
+A_sem_projecao	C10-061	C12-085	recurso	Aeroprism	C12 localizadores	proposta documental	10	12	2	Iniciar confronto → Vencer Frost Dragon	Evento automático: utilização do Aeroprism
+A_sem_projecao	C10-105	C12-086	recurso	Laerma Berries	C12 localizadores	proposta documental	10	12	2	Interagir com árvore portando Eclipse Torch e Laconian Pot	Evento automático: consumo do fruto e transformação de Myau

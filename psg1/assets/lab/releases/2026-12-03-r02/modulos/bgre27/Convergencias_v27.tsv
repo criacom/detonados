@@ -1,0 +1,66 @@
+﻿target	target_response	distinct_predecessors	source	source_response	type	justification	logic
+C01-026	Confirmar compra do Roadpass	2	C01-025	Insistir no diálogo	habilitação	Oferta do passe	não adjudicada
+C01-026	Confirmar compra do Roadpass	2	C01-005	Buscar e abrir baú A1	recurso possível	Baú pode financiar passe	não adjudicada
+C01-031	Confirmar pagamento	2	C01-030	Solicitar passaporte e responder questionário	habilitação	Elegibilidade à compra	não adjudicada
+C01-031	Confirmar pagamento	2	C01-005	Buscar e abrir baú A1	recurso possível	Baú pode financiar passaporte	não adjudicada
+C01-035	Aceitar troca pelo pote	2	C01-003	Falar com Nick/Nekise	recurso	Pote usado na troca	não adjudicada
+C01-035	Aceitar troca pelo pote	2	C01-034	Recusar preço inicial do animal	habilitação	Recusa abre oferta de troca	não adjudicada
+C02-008	Abrir menu e acessar itens → Usar Searchlight	2	C02-006	Entrar pela L13	contexto	Escuridão estabelece contexto da intervenção	não adjudicada
+C02-008	Abrir menu e acessar itens → Usar Searchlight	2	C02-004	Comprar Searchlight	recurso	Lanterna adquirida	não adjudicada
+C03-016	Abrir porta e descer ao setor 2	2	C03-011	Conversar com Mary	recurso	Naula Key permite porta	não adjudicada
+C03-016	Abrir porta e descer ao setor 2	2	C03-015	Abrir menu de itens → Usar Searchlight	habilitação	Iluminação habilita navegação	não adjudicada
+C03-028	Entregar Shortcake ao Robotcop	2	C03-022	Comprar Shortcake	recurso	Bolo entregue ao guarda	não adjudicada
+C03-028	Entregar Shortcake ao Robotcop	2	C03-027	Abrir acesso com Hashim’s Key	habilitação	Passagem dá acesso ao guarda	não adjudicada
+C04-009	Atravessar parede secreta N12–M12 e descer J12	2	C04-008	Descer escada L6	contexto	Acesso ao B2F	não adjudicada
+C04-009	Atravessar parede secreta N12–M12 e descer J12	2	C04-023	Utilizar Atlas	orientação	Minimapa pode auxiliar passagem	não adjudicada
+C04-024	Comprar White Mantle para Lutz	3	C04-018	Apresentar Letter a Lutz	contexto	Novo integrante pode demandar equipamento	não adjudicada
+C04-024	Comprar White Mantle para Lutz	3	C04-007	Abrir baú A1	recurso possível	Tesouro pode financiar proteção	não adjudicada
+C04-024	Comprar White Mantle para Lutz	3	C04-011	Abrir baú G7	recurso possível	Tesouro pode financiar proteção	não adjudicada
+C05-010	Responder afirmativamente com Prison Key	2	C05-006	Examinar chave no chão	recurso	Chave permite alternativa sem combate	não adjudicada
+C05-010	Responder afirmativamente com Prison Key	2	C05-009	Entrar na prisão	contexto	Guarda na entrada	não adjudicada
+C05-011	Abrir baú Silver Tusk	3	C05-010	Responder afirmativamente com Prison Key	habilitação	Acesso ao corredor pela via sem luta	não adjudicada
+C05-011	Abrir baú Silver Tusk	3	C05-028	Escolher alternativa que inicia combate e vencer	habilitação	Via alternativa por vitória	não adjudicada
+C05-011	Abrir baú Silver Tusk	3	C05-024	Usar Atlas	orientação	Atlas pode auxiliar coleta	não adjudicada
+C05-017	Conversar pela terceira vez	2	C05-015	Conversar com Luveno pela primeira vez	habilitação	Primeiro diálogo na sequência de três	não adjudicada
+C05-017	Conversar pela terceira vez	2	C05-016	Conversar com Luveno pela segunda vez	habilitação	Segundo diálogo na sequência de três	não adjudicada
+C05-028	Escolher alternativa que inicia combate e vencer	2	C05-010	Responder afirmativamente com Prison Key	contexto	Alternativas mutuamente exclusivas na primeira escolha; não sequência	não adjudicada
+C05-028	Escolher alternativa que inicia combate e vencer	2	C05-006	Examinar chave no chão	contexto	Chave disponível mesmo ao escolher luta	não adjudicada
+C05-029	Usar Exit	2	C05-018	Aceitar proposta de Luveno	contexto	Exposição modificada pode favorecer Exit	não adjudicada
+C05-029	Usar Exit	2	C04-018	Apresentar Letter a Lutz	habilitação candidata	Lutz pode disponibilizar Exit; Myau alternativa anterior	não adjudicada
+C06-010	Retornar e conversar com Luveno	3	C06-006	Aceitar pagamento	recurso	Financiamento	não adjudicada
+C06-010	Retornar e conversar com Luveno	3	C06-009	Conversar com Naz	habilitação candidata	Diálogo intermediário	não adjudicada
+C06-010	Retornar e conversar com Luveno	3	C06-053	Repetir conversa sem visitar Naz	contexto	Repetição sem progresso não garante conclusão	não adjudicada
+C06-014	Examinar pilha pertinente	2	C06-010	Retornar e conversar com Luveno	orientação	Busca de Hapsby	não adjudicada
+C06-014	Examinar pilha pertinente	2	C06-051	Usar Fly para Bartevo já visitada	contexto	Alternativa de transporte	não adjudicada
+C06-036	Entrar e conversar com Dr. Mad	2	C06-048	Curar grupo com Myau antes de entrar	contexto	Cura antes da indisponibilidade	não adjudicada
+C06-036	Entrar e conversar com Dr. Mad	2	C06-049	Transferir itens de cura de Myau	contexto	Transferência antes da indisponibilidade	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-037	Vencer Dr. Mad	habilitação	Reabertura comercial	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-052	Retornar pelo esgoto após chefe	contexto	Alternativa de retorno	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-021	Abrir baú	recurso possível	4000 mesetas: recurso possível	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-023	Abrir baú	recurso possível	3000 mesetas: recurso possível	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-031	Abrir baú desarmado	recurso possível	15000 mesetas: recurso possível	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-033	Abrir baú desarmado	recurso possível	10000 mesetas: recurso possível	não adjudicada
+C06-039	Comprar Polymetryl	7	C06-034	Abrir baú	recurso possível	5000 mesetas: recurso possível	não adjudicada
+C07-075	Comprar LandMaster	5	C07-007	Abrir baú	recurso possível	Contribuição monetária potencial	não adjudicada
+C07-075	Comprar LandMaster	5	C07-010	Abrir baú	recurso possível	Contribuição monetária potencial	não adjudicada
+C07-075	Comprar LandMaster	5	C07-012	Abrir baú	recurso possível	Contribuição monetária potencial	não adjudicada
+C07-075	Comprar LandMaster	5	C07-013	Abrir baú	recurso possível	Contribuição monetária potencial	não adjudicada
+C07-075	Comprar LandMaster	5	C07-015	Abrir baú	recurso possível	Contribuição monetária potencial	não adjudicada
+C08-019	Entregar Roginine	2	C08-012	Comprar Roginine se não disponível	recurso	Consumível	não adjudicada
+C08-019	Entregar Roginine	2	C08-041	Usar Roginine previamente adquirido	recurso alternativo	Estoque prévio	não adjudicada
+C08-021	Aceitar oferta	3	C08-020	Conversar novamente	contexto	Oferta modificada	não adjudicada
+C08-021	Aceitar oferta	3	C08-014	Abrir baú	recurso possível	Mesetas; saldo não observado	não adjudicada
+C08-021	Aceitar oferta	3	C08-015	Abrir baú	recurso possível	Mesetas; saldo não observado	não adjudicada
+C09-028	Aproximar-se e iniciar confronto	2	C09-116	Perder duelo	repetição possível	Nova expedição após recuperação	não adjudicada
+C09-028	Aproximar-se e iniciar confronto	2	C09-027	Recuperar HP de Lutz antes do duelo	preparação	HP de Lutz	não adjudicada
+C10-105	Interagir com árvore portando Eclipse Torch e Laconian Pot	2	C06-037	Vencer Dr. Mad	recurso	Laconian Pot	não adjudicada
+C10-105	Interagir com árvore portando Eclipse Torch e Laconian Pot	2	C10-092	Aceitar troca do olho pela tocha	recurso	Tocha	não adjudicada
+C12-085	Evento automático: utilização do Aeroprism	3	C12-023	Responder ao bloco de perguntas de Damoah	recurso candidato	Crystal; necessidade não testada	não adjudicada
+C12-085	Evento automático: utilização do Aeroprism	3	C10-061	Iniciar confronto → Vencer Frost Dragon	recurso	Aeroprism	não adjudicada
+C12-085	Evento automático: utilização do Aeroprism	3	C12-133	Retornar a Damoah sem sair e voltar ao topo	habilitação candidata	Associação, não teste	não adjudicada
+C12-086	Evento automático: consumo do fruto e transformação de Myau	2	C10-105	Interagir com árvore portando Eclipse Torch e Laconian Pot	recurso	Laerma Berries	não adjudicada
+C12-086	Evento automático: consumo do fruto e transformação de Myau	2	C12-085	Evento automático: utilização do Aeroprism	ordem narrativa	Localização do castelo	não adjudicada
+C12-134	Teleport para Camineet	2	C12-089	Derrotar guardiões	alternativa	Saída	não adjudicada
+C12-134	Teleport para Camineet	2	C12-137	Combater guardiões novamente	ciclo opcional	Nova recuperação	não adjudicada
+C13-014	Vencer Dark Walz	2	C13-020	Equipar cristais	recurso possível	Collabos opcionais	não adjudicada
+C13-014	Vencer Dark Walz	2	C13-002	Usar hospital	recurso possível	HP/MP disponíveis	não adjudicada
