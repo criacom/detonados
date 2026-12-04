@@ -1,0 +1,48 @@
+{
+  "total": 781,
+  "V_total": 54,
+  "V_ativos": 54,
+  "V_ref": 36,
+  "adjudicados": 117,
+  "contrastes_sem_V": 63,
+  "adjudicados_ref": 73,
+  "contrastes_sem_V_ref": 37,
+  "triagem_textual_pendente": 104,
+  "sem_marcador": 560,
+  "grupos_V_ref": {
+    "PRE_OUTRA": 2,
+    "PRE_BAU": 16,
+    "SAIDA": 10,
+    "PRE_QUEDA": 4,
+    "REC": 4
+  },
+  "grupos_ref_adjudicados": {
+    "LUZ": 4,
+    "SAIDA_PE": 2,
+    "SALVA": 4,
+    "PRE_OUTRA": 3,
+    "DANO": 1,
+    "PRE_BAU": 16,
+    "TRANSP": 17,
+    "SAIDA": 10,
+    "PRE_QUEDA": 4,
+    "INC": 2,
+    "PREP": 3,
+    "REC": 4,
+    "ACESSO": 1,
+    "QUEDA_ACESSO": 2
+  },
+  "grupos_V_total": {
+    "PRE_BAU": 17,
+    "REC": 10,
+    "PRE_QUEDA": 4,
+    "SAIDA": 14,
+    "PRE_OUTRA": 3,
+    "TRANSP": 2,
+    "INC": 1,
+    "ACESSO": 1,
+    "CUSTO": 1,
+    "TER_EST": 1
+  },
+  "contrastes": 9
+}

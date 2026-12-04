@@ -1,0 +1,28 @@
+{
+  "historicos_R": 292,
+  "ativos_R": 284,
+  "ref_R": 246,
+  "ref_nao_R": 369,
+  "contrastes_nao_R": 24,
+  "ref_total": 615,
+  "grupos_ref": {
+    "ITEM": 25,
+    "MOEDA": 78,
+    "INF": 20,
+    "ACESSO": 3,
+    "EST": 8,
+    "VIS": 5,
+    "BAU_ITEM": 92,
+    "COMB": 14,
+    "REG": 1
+  },
+  "ref_R_com_aresta_instrumental": 48,
+  "ref_R_com_aresta_possivel": 23,
+  "ref_R_com_orientacao": 10,
+  "ref_R_sem_saida_na_rede": 159,
+  "ref_R_arestas_instrumentais": 60,
+  "ref_R_arestas_possiveis": 26,
+  "ref_R_arestas_orientacao": 10,
+  "monetario_nominal": 298551,
+  "ref_R_com_armadilha_texto": 16
+}

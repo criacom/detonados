@@ -1,0 +1,32 @@
+﻿classe_P17	rotulo_P17	familia_R_candidata	criterio	estatuto
+01.1	Usar item de iluminação	ITE	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+01.2	Acionar veículo ou comando contextual	VEI	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+01.3	Equipar item	EQP	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+01.4	Selecionar opção de interface	OPC	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+02.1	Interagir com NPC	DIA	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+02.2	Acionar Consult	CNS	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+02.3	Verificar disponibilidade de ação	VER	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+02.5	Confrontar informação com contingência		Sem âncora direta; não inferir verificação de correspondência.	triagem; não equivalência funcional demonstrada
+02.4	Responder ou transmitir informação	OPC	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+03.1	Acessar passagem secreta	MOV	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+03.2	Transpor restrição mediante recurso		Recurso e produto não identificam a operação: usar item, magia ou deslocar-se.	triagem; não equivalência funcional demonstrada
+03.3	Empregar saída ou transporte rápido		Pode envolver magia, item ou seleção de transporte.	triagem; não equivalência funcional demonstrada
+03.4	Deslocar-se entre locais/setores	MOV	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+03.5	Abrir baú não monetário	BAU	Mesma modalidade de abrir baú; produto em coluna C.	triagem; não equivalência funcional demonstrada
+03.6	Examinar objeto no ambiente	EXA	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+04.1	Abrir baú monetário	BAU	Mesma modalidade de abrir baú; produto em coluna C.	triagem; não equivalência funcional demonstrada
+04.2	Comprar, pagar ou trocar	TRO	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+04.3	Interagir sob oferta modificável	DIA	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+05.1	Iniciar ou escolher confronto	CON	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+05.2	Concluir confronto com vitória	COM	Vitória é produto; COM registra apenas atividade não decomposta.	triagem; não equivalência funcional demonstrada
+05.3	Configurar combinação de combate	EQP	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+06.1	Recuperar HP/MP		Recuperação é produto; operação de cura deve ser identificada.	triagem; não equivalência funcional demonstrada
+06.2	Salvar estado convencional	SAL	Separar finalidade e produto do salvamento.	triagem; não equivalência funcional demonstrada
+06.3	Retomar ou repetir atividade produtiva	REP	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+06.4	Desarmar armadilha de baú	DES	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+06.5	Prevenir queda com Trap	MAG	Prevenção é efeito; resposta documentada é selecionar magia.	triagem; não equivalência funcional demonstrada
+06.6	Salvar registro de conclusão	SAL	Separar finalidade e produto do salvamento.	triagem; não equivalência funcional demonstrada
+07.1	Revisitar após mudança documentada	MOV	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada
+07.2	Articular recursos em contexto		Articulação não identifica a resposta individual.	triagem; não equivalência funcional demonstrada
+07.3	Atravessar por queda necessária	MOV	Queda é produto da entrada na célula, não resposta muscular do jogador.	triagem; não equivalência funcional demonstrada
+01.5	Aplicar item a alvo	ITE	Correspondência semântica preliminar; verificar o episódio e a operação.	triagem; não equivalência funcional demonstrada

@@ -1,0 +1,44 @@
+{
+  "registros": 781,
+  "referencia": 615,
+  "piloto": 56,
+  "piloto_ref": 46,
+  "resolucao_total": {
+    "A": 3,
+    "D": 36,
+    "S": 12,
+    "U": 3,
+    "H": 1,
+    "T": 1
+  },
+  "resolucao_ref": {
+    "A": 3,
+    "D": 29,
+    "S": 12,
+    "U": 2
+  },
+  "familias_piloto_ref": {
+    "DIA": 9,
+    "MOV": 10,
+    "BAU": 2,
+    "TRO": 10,
+    "ITE": 3,
+    "COM": 2,
+    "OPC": 1,
+    "DES": 1,
+    "EXA": 3,
+    "MAG": 2,
+    "ENT": 1,
+    "CNS": 2,
+    "CON": 1,
+    "VEI": 1,
+    "SAL": 1
+  },
+  "P17_ref_com_classes": 606,
+  "P17_ref_com_familia_sugerida": 574,
+  "P17_ref_com_classe_sem_mapeamento": 48,
+  "baus_monetarios": 78,
+  "baus_nao_monetarios": 92,
+  "intersecao_baus": 0,
+  "uniao_baus": 170
+}

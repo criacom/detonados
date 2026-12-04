@@ -1,0 +1,21 @@
+# BGRE A–R–C v0.3 — Antecedentes e controle de estímulos
+
+Complemento da v0.2; não altera a base ou sua taxonomia histórica. O organismo é o jogador. O eixo é a tríplice contingência, com descrição de condições ambientais e história de interação, sem operações motivadoras como categoria.
+
+## Critérios
+1. Delimitar R como classe de respostas do jogador, e C-alvo como evento ambiental especificado. Separar produtos, eventos automáticos e blocos de ações. Se R não estiver individualizada, não atribuir controle de estímulos.
+2. Descrever A antes da oportunidade de R. Usar categorias paralelas multirrótulo: LOC (local, objeto ou NPC), IF (interface ou comando), INV (presença/ausência de item/recurso discreto), Q (quantidade/atributo), VER (oferta ou estímulo verbal explícito), EST (estado/histórico ambiental documentado), TEM (condição temporal). Não classificar como VER toda interação com NPC: é necessário identificar texto/oferta antecedente. Quantidade só se for condição explícita, não apenas preço no consequente. TEM não implica esquema temporal operante. Não confundir descrição de A com estímulo efetivamente acessível ao jogador.
+3. Registrar a condição contrastante. Comparar a mesma classe R e o mesmo C-alvo em A1/A2. Especificar se há diferença de ocorrência, magnitude, custo ou disponibilidade da própria R. Se a interface impede R, não descrever como extinção. Se os dois registros representam respostas distintas (por exemplo, usar Trap e atravessar), a comparação ainda não constitui contraste R–C; formular teste com a mesma R.
+4. Distinguir condição de programação e estímulo potencialmente acessível (ícone, texto, aparência etc.). Registrar observabilidade e fonte; sem inspeção direta, manter a verificar. SD/Sdelta candidatos exigem contraste pertinente e hipótese de função reforçadora de C; não atribuir automaticamente a estados do inventário. A demonstração de controle diferencial exige medida do responder do jogador em condições comparáveis. O estímulo que controla R pode não corresponder ao estado interno do jogo.
+5. Para relações condicionais envolvendo múltiplos estímulos, registrar fatores e níveis separadamente. A combinação de requisitos programados não demonstra discriminação condicional no sentido comportamental. Testar combinações cruzadas. Não assumir que os fatores são independentes.
+6. Produto C1 como condição A2: identificar relação e fonte, preservar orientação, contexto, recursos possíveis e necessários em escopo delimitado. Arestas herdadas são pistas de investigação, não prova de encadeamento, visibilidade ou função discriminativa. Não copiar as adjacências editoriais como dependências.
+7. Estatuto: descrição de fonte; reconstrução candidata; contraste proposto/hipotético; teste no software; demonstração comportamental (últimos dois não realizados nesta rodada). Ausência de informação é pendência, não ausência de antecedente.
+
+## Aplicação
+56 registros piloto (46 referência), intencionalmente selecionados na v0.1. Sete rótulos descritivos podem coexistir. 12 contrastes exemplares, não todos contrastes completos. A tabela de 217 relações é triagem derivada dos rótulos P14, não nova adjudicação de fonte. Não usar as curvas piloto para inferir ritmo na campanha inteira. Nos 725 registros pendentes não imputar zeros; preservar os campos da v0.2. C11 sem referências na base editorial, não ausência de contingências.
+
+## Medidas futuras
+Teste ambiental: manipular condição A, manter R e medir ocorrência/magnitude de C, com controles de estado, versão e repetição. Teste comportamental: oportunidades equivalentes de R, proporção de R em cada A, latência, erros e generalização. Índice de discriminação candidato p(R|A1)/(p(R|A1)+p(R|A2)) somente se ambos denominadores forem válidos, e soma positiva; não estimar com frequência de episódios documentais. Para contraste de magnitude, usar medida de magnitude e escolha, não Sdelta por definição. Para grafos, contar C→A por tipo e estatuto de evidência, sem confundir com causalidade. A ausência de telemetria impede medidas de controle comportamental.
+
+## Próximo módulo
+Classes de respostas: distinguir topografia de classe funcional, operação de interface, sequência composta e produto; usar verbos de ação e preservar resolução documental. Continuam pendentes a recodificação integral, avaliação independente e teste em jogo.
