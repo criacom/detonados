@@ -1,0 +1,51 @@
+﻿nome	grupo	pontos	criterio_parafraseado	ancora	escopo	id_local	fonte	posicoes_ref	capitulos	tipo_vinculo
+Faithful Friend	História	3	Recrutar Myau na loja	C01-035	marco	RA-01	RA oficial + espelho	35	1	direto referência
+Steady as a Rock	História	4	Recrutar Tyrone após Alsulin	C02-013	marco	RA-02	RA oficial + espelho	46	2	direto referência
+Absolute Cakewalk	História	5	Comprar bolo na Naula Cave	C03-022	marco	RA-03	RA oficial + espelho	69	3	direto referência
+Stern Wizard	História	5	Recrutar Lutz no local de treinamento	C04-018	marco	RA-04	RA oficial + espelho	95	4	direto referência
+Law and Disorder	Desafio	5	Vencer Robotcop antes do resgate de Luveno	C05-028	alternativa	RA-05	RA oficial + espelho		5	fora da referência
+Knowledge Is Freedom	História	3	Acompanhar Luveno até o laboratório	C05-020	marco	RA-06	RA oficial + espelho	118	5	direto referência
+A Cure for Madness	História	10	Vencer Dr. Mad	C06-037	marco	RA-07	RA oficial + espelho	156	6	direto referência
+Dose of Reality	Desafio	10	Vencer Dr. Mad sem Collabos e sem mortes de aliados	C06-037	restrição	RA-08	RA oficial + espelho	156	6	direto referência
+Ticket to the Stars	História	2	Levar Hapsby a Luveno	C06-043	marco	RA-09	RA oficial + espelho	162	6	direto referência
+Mind over Strenght	História	10	Vencer Wise Dragon e adquirir o olho	C07-035	marco; equivalência Amber/Carbuncle pendente	RA-10	RA oficial + espelho	198	7	direto referência
+Not a Single Thought Behind My Eyes	Desafio	10	Vencer Wise Dragon sem dano de magia ou Collabos	C07-035	restrição	RA-11	RA oficial + espelho	198	7	direto referência
+A Breath of Fresh Air	História	5	Comprar máscaras de Gasman	C08-021	marco	RA-12	RA oficial + espelho	257	8	direto referência
+Averting the Curse	História	5	Investigar localização e obter Perseus Shield	C08-037	marco de obtenção	RA-13	RA oficial + espelho	273	8	direto referência
+Graduation Ceremony	História	10	Vencer Majim e obter Frad Mantle	C09-029	marco	RA-14	RA oficial + espelho	300	9	direto referência
+The Sapling Outgrows the Tree	Desafio	5	Vencer Majim em uma ação	C09-029	restrição	RA-15	RA oficial + espelho	300	9	direto referência
+Dragon Slayer	História	10	Vencer Red Dragon e obter espada Laconian	C09-067	marco	RA-16	RA oficial + espelho	334	9	direto referência
+When in Doubt, Use Brute Force	Desafio	10	Vencer Red Dragon somente com Collabos	C09-067	restrição	RA-17	RA oficial + espelho	334	9	direto referência
+Deadly Glare	História	10	Vencer Medusa e obter machado Laconian	C09-111	marco	RA-18	RA oficial + espelho	377	9	direto referência
+Fateful Redemption	Desafio	10	Vencer Medusa com dano apenas de Tyrone, que deve sobreviver	C09-111	restrição	RA-19	RA oficial + espelho	377	9	direto referência
+Medusa Syndrome	Itens e quests	2	Completar Lady Traveler após vencer Medusa		quest sem âncora de conclusão	RA-20	RA oficial + espelho			sem âncora individual
+A Matter of Trust	História	3	Acessar Aukbar	C10-035	marco	RA-21	espelho Trophies Hunter; confirmação oficial individual pendente	416	10	direto referência
+Dead of Winter	História	10	Vencer Frost Dragon e obter Aeroprism	C10-061	marco	RA-22	espelho Trophies Hunter; confirmação oficial individual pendente	440	10	direto referência
+Clipped Wings	Desafio	10	Finalizar Frost Dragon paralisado e sem mortes de aliados	C10-061	restrição	RA-23	espelho Trophies Hunter; confirmação oficial individual pendente	440	10	direto referência
+Gift of Nature	História	5	Obter Laerma Berries	C10-105	marco	RA-24	espelho Trophies Hunter; confirmação oficial individual pendente	478	10	direto referência
+Count on the Family	Itens e quests	10	Finalizar Numeros e receber Trimates de Cero	C12-041	quest opcional	RA-25	espelho Trophies Hunter; confirmação oficial individual pendente		12	fora da referência
+Touching the Sky	História	10	Alcançar topo da torre Baya Malay	C12-084	marco	RA-26	espelho Trophies Hunter; confirmação oficial individual pendente	561	12	direto referência
+Refurbished Cat	Desafio	10	Golpe final de Myau em Gold Drake e Myau sobrevivente	C12-088	restrição	RA-27	espelho Trophies Hunter; confirmação oficial individual pendente	564	12	direto referência
+Warm-Up Before the Real Fight	Desafio	10	Vencer Black Dragon sem mortes de aliados	C12-100	restrição	RA-28	espelho Trophies Hunter; confirmação oficial individual pendente	576	12	direto referência
+Love Never Dies	História	10	Vencer LaShiec	C12-120	marco	RA-29	espelho Trophies Hunter; confirmação oficial individual pendente	595	12	direto referência
+Blood for Blood	Desafio	10	Golpe final de Alisa em LaShiec e Alisa sobrevivente	C12-120	restrição	RA-30	espelho Trophies Hunter; confirmação oficial individual pendente	595	12	direto referência
+The Nightmare Is Over	Desafio	10	Vencer Dark Walz sem mortes de aliados	C13-014	restrição	RA-31	espelho Trophies Hunter; confirmação oficial individual pendente	611	13	direto referência
+This Is Only the Beginning	História	25	Restaurar paz no sistema Algo	C13-017;C13-018	janela final; gatilho exato não demonstrado	RA-32	espelho Trophies Hunter; confirmação oficial individual pendente	614;615	13	direto referência
+Fool's Gold	Itens e quests	3	Comprar LandMaster	C07-075	aquisição opcional	RA-33	espelho Trophies Hunter; confirmação oficial individual pendente		7	fora da referência
+Live to Fight Another Day	Itens e quests	3	Encontrar Soothing Flute	C07-042	aquisição	RA-34	espelho Trophies Hunter; confirmação oficial individual pendente	205	7	direto referência
+Eternal Light	Itens e quests	5	Comprar Light Pendant	C09-119	aquisição opcional	RA-35	espelho Trophies Hunter; confirmação oficial individual pendente		9	fora da referência
+Medicine for the Soul	Itens e quests	5	Comprar Soundtrack Player	C13-022	aquisição opcional	RA-36	espelho Trophies Hunter; confirmação oficial individual pendente		13	fora da referência
+Rich Pickings	Exploração	10	Abrir todos os baús das cinco áreas do grupo		conjunto	RA-37	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Loot Hoarder	Exploração	10	Abrir todos os baús das cinco áreas do grupo		conjunto	RA-38	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+More than Meets the Eye	Exploração	10	Abrir todos os baús das três áreas do grupo		conjunto	RA-39	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Treasure Hunter	Exploração	5	Abrir todos os baús das seis áreas do grupo		conjunto	RA-40	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+More the Merrier	Exploração	10	Abrir todos os baús das quatro áreas do grupo		conjunto	RA-41	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Hard Work Always Pay Off	Exploração	25	Abrir todos os baús das três áreas do grupo		conjunto	RA-42	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+This Sword Fears No One	Collabos	4	Três harmonias de espada de Alisa sem voltar ao título		classe de arma; ordem não individualizada	RA-43	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+A Knife Is Enough to Survive	Collabos	4	Três harmonias de lâmina curta de Alisa sem voltar ao título		classe de arma; ordem não individualizada	RA-44	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Sharpened Fangs	Collabos	4	Três harmonias de presas de Myau sem voltar ao título		classe de arma; ordem não individualizada	RA-45	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Time to Show the Claws	Collabos	4	Três harmonias de garras de Myau sem voltar ao título		classe de arma; ordem não individualizada	RA-46	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Burying the Hatchet	Collabos	4	Três harmonias de lâmina pesada de Tyrone sem voltar ao título		classe de arma; ordem não individualizada	RA-47	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Biting the Bullet	Collabos	4	Três harmonias de arma de fogo de Tyrone sem voltar ao título		classe de arma; ordem não individualizada	RA-48	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Genius in Motion	Collabos	4	Três harmonias de cajado de Lutz sem voltar ao título		classe de arma; ordem não individualizada	RA-49	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual
+Razor Edge	Collabos	4	Três harmonias de slicer de Lutz sem voltar ao título		classe de arma; ordem não individualizada	RA-50	espelho Trophies Hunter; confirmação oficial individual pendente			sem âncora individual

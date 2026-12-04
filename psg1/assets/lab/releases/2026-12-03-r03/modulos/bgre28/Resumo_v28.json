@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "F": 67,
+    "FORA": 46,
+    "N": 65,
+    "U": 37,
+    "AUTO": 2
+  },
+  "P15_cadeias": 10,
+  "P15_elos": 28,
+  "P16_janelas": 11,
+  "logicas": 6,
+  "PC_intercapitulos": {
+    "F": 6,
+    "U": 7,
+    "N": 10,
+    "AUTO": 2
+  },
+  "base": {
+    "registros": 781,
+    "ativos": 736,
+    "referencia": 615
+  }
+}

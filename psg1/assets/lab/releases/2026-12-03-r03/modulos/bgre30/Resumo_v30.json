@@ -1,0 +1,111 @@
+{
+  "total": 50,
+  "pontos": 375,
+  "fonte_oficial_individual": 20,
+  "grupos": [
+    {
+      "grupo": "História",
+      "n": 19,
+      "pontos": 145,
+      "referencia": 19,
+      "fora_ref": 0,
+      "sem_ancora": 0
+    },
+    {
+      "grupo": "Desafio",
+      "n": 11,
+      "pontos": 100,
+      "referencia": 10,
+      "fora_ref": 1,
+      "sem_ancora": 0
+    },
+    {
+      "grupo": "Itens e quests",
+      "n": 6,
+      "pontos": 28,
+      "referencia": 1,
+      "fora_ref": 4,
+      "sem_ancora": 1
+    },
+    {
+      "grupo": "Exploração",
+      "n": 6,
+      "pontos": 70,
+      "referencia": 0,
+      "fora_ref": 0,
+      "sem_ancora": 6
+    },
+    {
+      "grupo": "Collabos",
+      "n": 8,
+      "pontos": 32,
+      "referencia": 0,
+      "fora_ref": 0,
+      "sem_ancora": 8
+    }
+  ],
+  "baus": [
+    {
+      "grupo": "Rich Pickings",
+      "baus_atlas": 20,
+      "referencia": 20,
+      "pendentes": 0,
+      "inicio": 5,
+      "fim": 112
+    },
+    {
+      "grupo": "Loot Hoarder",
+      "baus_atlas": 30,
+      "referencia": 30,
+      "pendentes": 0,
+      "inicio": 139,
+      "fim": 251
+    },
+    {
+      "grupo": "More than Meets the Eye",
+      "baus_atlas": 48,
+      "referencia": 47,
+      "pendentes": 1,
+      "inicio": 279,
+      "fim": 373
+    },
+    {
+      "grupo": "Treasure Hunter",
+      "baus_atlas": 11,
+      "referencia": 11,
+      "pendentes": 0,
+      "inicio": 392,
+      "fim": 446
+    },
+    {
+      "grupo": "More the Merrier",
+      "baus_atlas": 23,
+      "referencia": 18,
+      "pendentes": 5,
+      "inicio": 423,
+      "fim": 473
+    },
+    {
+      "grupo": "Hard Work Always Pay Off",
+      "baus_atlas": 43,
+      "referencia": 43,
+      "pendentes": 0,
+      "inicio": 491,
+      "fim": 592
+    },
+    {
+      "grupo": "fora dos grupos descritos",
+      "baus_atlas": 1,
+      "referencia": 1,
+      "pendentes": 0,
+      "inicio": 385,
+      "fim": 385
+    }
+  ],
+  "pares": 7,
+  "pontos_pares_base": 70,
+  "pontos_pares_extra": 65,
+  "ancoras_diretas": 30,
+  "ancoras_fora_ref": 5,
+  "sem_ancora": 15
+}

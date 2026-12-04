@@ -1,0 +1,109 @@
+{
+  "N": 615,
+  "codes": {
+    "X": 274,
+    "R": 246,
+    "G": 112,
+    "I": 76,
+    "C": 40,
+    "V": 36,
+    "B": 7,
+    "P": 1,
+    "E": 0
+  },
+  "adjacencias": 614,
+  "mudanca_conjunto_codigos": 451,
+  "jaccard_dissimilaridade_media": 0.6599619978284474,
+  "X_puro": 222,
+  "runs_X_puro": 148,
+  "max_run_X_puro": 7,
+  "N_F_ref": 103,
+  "N_ref": 55,
+  "F_ref": 48,
+  "distancia_max_abs": 322,
+  "etapas_indexadas": 329,
+  "etapas_validas": 327,
+  "max_movimentos_etapa": 87,
+  "janelas_P16": 11,
+  "picos_31": [
+    {
+      "janela": 31,
+      "codigo": "X",
+      "max_pct": 67.74193548387096,
+      "primeiro_centro": 595,
+      "ultimo_centro": 599,
+      "n_centros_empate": 4
+    },
+    {
+      "janela": 31,
+      "codigo": "R",
+      "max_pct": 64.51612903225806,
+      "primeiro_centro": 356,
+      "ultimo_centro": 356,
+      "n_centros_empate": 1
+    },
+    {
+      "janela": 31,
+      "codigo": "G",
+      "max_pct": 41.935483870967744,
+      "primeiro_centro": 61,
+      "ultimo_centro": 61,
+      "n_centros_empate": 1
+    },
+    {
+      "janela": 31,
+      "codigo": "I",
+      "max_pct": 35.483870967741936,
+      "primeiro_centro": 253,
+      "ultimo_centro": 268,
+      "n_centros_empate": 13
+    },
+    {
+      "janela": 31,
+      "codigo": "C",
+      "max_pct": 32.25806451612903,
+      "primeiro_centro": 256,
+      "ultimo_centro": 257,
+      "n_centros_empate": 2
+    },
+    {
+      "janela": 31,
+      "codigo": "V",
+      "max_pct": 19.35483870967742,
+      "primeiro_centro": 214,
+      "ultimo_centro": 301,
+      "n_centros_empate": 24
+    },
+    {
+      "janela": 31,
+      "codigo": "B",
+      "max_pct": 12.903225806451612,
+      "primeiro_centro": 118,
+      "ultimo_centro": 128,
+      "n_centros_empate": 11
+    },
+    {
+      "janela": 31,
+      "codigo": "P",
+      "max_pct": 3.225806451612903,
+      "primeiro_centro": 116,
+      "ultimo_centro": 146,
+      "n_centros_empate": 31
+    },
+    {
+      "janela": 31,
+      "codigo": "E",
+      "max_pct": 0.0,
+      "primeiro_centro": 16,
+      "ultimo_centro": 600,
+      "n_centros_empate": 585
+    }
+  ],
+  "I_intracapitulo": {
+    "pares": 603,
+    "origens_I": 73,
+    "I_para_I": 32,
+    "proporcao": 0.4383561643835616,
+    "marginal_ponderada": 0.20901648887667829
+  }
+}

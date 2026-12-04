@@ -1,0 +1,25 @@
+# BGRE v0.28 — Integração P14, P15 e P16
+
+## Objetivo e proveniência
+Módulo complementar à v0.27 (rede) e v0.25 (dataset). O ZIP anterior está incluído integralmente. O script lê os arquivos diretamente dos ZIPs aninhados, verifica o manifesto v0.27 e reproduz as tabelas. Não altera os 781 registros (736 ativos, 615 de referência), nem as 831 arestas. A triagem incide nas 217 relações tipadas não sequenciais, não nos 216 pares distintos; não é um censo das relações possíveis do jogo. A classificação foi proposta pelo assistente com base nas descrições, produtos e justificativas já documentados; não constitui nova observação em jogo nem adjudicação humana independente.
+
+## P14: protocolo operacional
+Referência: Belo da Fonseca, T., Lewon, M., & Laurenti, C. (2025). Precurrent behavior in B. F. Skinner’s writings: A contextual analysis. The Psychological Record, 75, 183–196. https://doi.org/10.1007/s40732-025-00641-4. Continuidade do P14 v0.8 e codebook v0.9.
+
+A unidade é a relação entre resposta antecedente, produto ambiental, resposta terminal delimitada e consequência terminal. N: produto candidato a necessário na modalidade de ação explicitada (p. ex., possuir flauta para usar flauta); não implica que a via de obtenção ou a modalidade sejam necessárias à conclusão do jogo. F: facilitação candidata (redução de custos, proteção, informação, disponibilidade fungível); não significa aumento demonstrado da probabilidade de resposta humana. U: relação indeterminada, inclusive flags incertas e segmentação inadequada. AUTO: produto associado a evento automático, não relação entre duas respostas do jogador. FORA: relação meramente contextual, alternativa ou sequencial sem evidência de relação precorrente. N e F são dimensões conceituais potencialmente sobrepostas; neste inventário, o rótulo principal é exclusivo para evitar dupla contagem, priorizando N quando a necessidade local parece documentada. A identificação de uma ação necessária por definição não demonstra que sua função comportamental seja precorrente. Não se classifica o item em si como comportamento. Atores mistos ('jogador/episodio composto') requerem eventual segmentação adicional.
+
+A tabela contém ambas as respostas, produtos, consequências, fonte, justificativa histórica e limite inferencial. As escolhas manuais no script são indexadas à ordem da tabela v0.27 cuja integridade é verificada pelo manifesto. 65 N; 67 F; 37 U; 2 AUTO; 46 FORA. 10 N e 6 F atravessam capítulos; 7 U e 2 AUTO também. São relações tipadas, não quantidades de respostas ou de recursos distintos.
+
+## P15: encadeamento
+Dez segmentos selecionados intencionalmente, total de 28 elos, todos verificados contra arestas v0.27. Um segmento pode ser parte de uma cadeia mais ampla; as relações podem se sobrepor. A relação de encadeamento funcional requer que o produto intermediário exerça funções de consequência reforçadora condicionada e estímulo discriminativo para a próxima resposta. Não há teste dessas funções. O dataset descreve apenas condições estruturais candidatas, com dependências adicionais, alternativas e incertezas. Não interpretar a sequência de Hashim como cadeia causal demonstrada; a janela também requer Shortcake, entre outros recursos. A cadeia Casba contém relações U. A cadeia de proteção contra Medusa não implica que o escudo seja necessário para iniciar a luta. Nenhum índice de extensão representa duração, quantidade de respostas ou dificuldade psicológica.
+
+## P16: situações-problema
+Onze janelas intencionalmente selecionadas, não exaustivas, com âncora, condições, atividades intervenientes, desfecho e produtos documentados. Janelas podem atravessar capítulos e conter ECPs compostos, ramos alternativos ou eventos automáticos. A âncora é índice documental, não início temporal observado do problema. Não inferir que a resposta terminal esteja ausente do repertório do jogador, nem insight, recombinação, extinção, erro ou descoberta. O P16b v0.24 permanece como módulo específico de Consult.
+
+## Lógica condicional
+Seis casos exemplares: conjunção de recursos específicos, disjunção de modalidades, limiar monetário fungível, condições de contexto e tempo, indeterminação. Não converter toda convergência em AND. Hipóteses de lógica do programa devem ser contrastadas com versões e observações controladas.
+
+## Limites e próxima etapa
+A análise é documental, não mede efeito sobre probabilidade de respostas, reforçamento, SD, experiência estética ou dificuldade. Não foi realizada nova conferência integral dos guias, nem teste causal, nem inferência de flags. A codificação continua candidata. A próxima etapa é a análise molar e o ritmo de contingências (Dewey), com sensibilidade a critérios de segmentação e sem equiparar extensão editorial a tempo de jogo. RetroAchievements permanece em camada separada.
+
+Reprodução: `python integrar_v28.py` (biblioteca padrão Python; ZIP v0.27 na mesma pasta). Arquivos TSV UTF-8 com BOM. O manifesto v0.28 documenta os artefatos finais; regenerar após alterações.
