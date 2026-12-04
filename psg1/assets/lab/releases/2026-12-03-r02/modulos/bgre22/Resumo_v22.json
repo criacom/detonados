@@ -1,0 +1,31 @@
+{
+  "records": 776,
+  "edges": 864,
+  "flagged": 174,
+  "catalogue": 176,
+  "linked": 171,
+  "not_linked": 5,
+  "unlocated": 1,
+  "linked_except_unlocated": 170,
+  "atlas_evidence": {
+    "historical_map": 143,
+    "field_report": 6,
+    "field_screenshot": 3,
+    "field_confirmed": 6,
+    "field_divergence": 1,
+    "field_confirmed_content": 1,
+    "player_supplied_map": 14,
+    "field_report_confirmed": 1,
+    "field_confirmed_position_compatible": 1
+  },
+  "link_status": {
+    "vinculo manual por contexto e produto": 2,
+    "vinculo por etapa": 169,
+    "nao e abertura individual": 2,
+    "alternativa generica sem identidade": 1
+  },
+  "ref_N": 637,
+  "ref_R": 247,
+  "ref_without_E14": 636,
+  "ref_R_without_E14": 246
+}

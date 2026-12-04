@@ -1,0 +1,34 @@
+{
+  "base": 781,
+  "ref": 615,
+  "verbal_total": 116,
+  "camadas": {
+    "ref": 98,
+    "opt": 9,
+    "branch": 9
+  },
+  "flags_ref": {
+    "consult": 7,
+    "orientacao": 48,
+    "narrativo": 8,
+    "oferta_preco": 17,
+    "alteracao_estado": 35,
+    "bloqueio_recusa": 4,
+    "conteudo_nao_individualizado": 15,
+    "metainformacao_confiabilidade": 1
+  },
+  "I_ref": 76,
+  "I_e_verbal_ref": 73,
+  "triagem": {
+    "sem marcador; não equivale a ausência": 625,
+    "canônico v32; revisar": 116,
+    "histórico v24 fora do recorte canônico": 25,
+    "marcador textual; revisar": 15
+  },
+  "orientacoes": 23,
+  "orientacoes_origem_verbal": 20,
+  "orientacoes_ambos_ref_origem_verbal": 18,
+  "contrastes": 9,
+  "campos_antigos": 74,
+  "campos_novos": 15
+}

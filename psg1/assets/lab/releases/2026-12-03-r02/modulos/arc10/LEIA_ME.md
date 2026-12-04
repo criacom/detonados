@@ -1,0 +1,2 @@
+# BGRE A–R–C v0.10
+Revisão relacional, não alteração de códigos históricos. 781 episódios e 89 campos anteriores preservados; 12 campos novos. O script lê as seis tabelas congeladas em inputs/ mais a base A–R–C v0.9, confere as 217 relações contra a rede, verifica os 28 elos e gera as tabelas e figuras. Execute `python construir_v10.py` na pasta (Python, pandas, numpy, matplotlib). A base anterior está arquivada no ZIP aninhado. Os zeros de grau representam ausência de aresta catalogada. Não interpretar contagens como funções demonstradas. Ver Protocolo_molar_v10.md.

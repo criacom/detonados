@@ -1,0 +1,11 @@
+﻿cadeia	nome	elos	nos	N	F	U	todos_ref	amplitude_ref	ids	limite
+P15-01	Passe e portão	2	3	2	0	0	True	4	C01-025;C01-026;C01-029	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-02	Passaporte e embarque	2	3	2	0	0	True	2	C01-030;C01-031;C01-032	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-03	Chave de Hashim e governador	5	6	4	0	1	True	44	C03-003;C03-006;C03-027;C03-028;C03-029;C04-018	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-04	Prison Key	2	3	2	0	0	True	5	C05-006;C05-010;C05-011	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-05	Polymetryl e nave	4	5	4	0	0	True	8	C06-037;C06-039;C06-041;C06-043;C06-045	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-06	Casba e Iala	4	5	1	0	3	True	15	C07-028;C07-030;C07-035;C07-039;C07-044	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-07	Roginine e máscaras	4	5	1	1	2	True	15	C08-012;C08-019;C08-020;C08-021;C08-027	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-08	Perseus Shield	2	3	1	1	0	True	103	C08-037;C08-038;C09-110	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-09	Permissão de Guaran	1	2	1	0	0	True	2	C10-039;C10-041	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos
+P15-10	Cristais e Collabo	2	3	1	1	0	False		C13-019;C13-020;C13-014	segmento documental selecionado; sem demonstração de encadeamento; requisitos externos e alternativas não excluídos

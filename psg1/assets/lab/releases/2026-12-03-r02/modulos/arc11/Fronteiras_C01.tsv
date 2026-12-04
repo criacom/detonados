@@ -1,0 +1,13 @@
+id	proposta	criterio_de_separacao	decisao_v11	verificacao
+C01-002	Distinguir cenas automáticas de avanço manual	Uma seleção produz alteração própria	Manter agregado; sem nova resposta documentada	Vídeo integral do prólogo
+C01-005	Deslocamento até A1 e abertura	Mudança de posição e crédito monetário são produtos distintos	Manter ECP; duas modalidades de resposta	Localizar fim do trajeto e confirmação de abertura; 12 passos previstos
+C01-006	Percurso de retorno e saída	Movimento e transição de mapa	Manter agregado	Vídeo ou log de deslocamentos
+C01-010	Interações sucessivas com Faith	Uma fala por acionamento se produto próprio	Manter agregado	Contar acionamentos e transcrever texto
+C01-021	Retorno a Keith e diálogo	Deslocamento e apresentação verbal	Manter ECP; duas modalidades	Localizar mudança contextual
+C01-025	Recusas intermediárias e oferta	Cada interação com produto verbal próprio	Manter agregado; contagem ND	Testar versões da sequência; verificar divergência de guias
+C01-030	Solicitação e respostas ao questionário	Separar escolhas com produtos próprios	Manter agregado; pagamento já separado em 031	Transcrever todas as opções e resultados
+C01-032	Solicitação, embarque, transição automática	Separar respostas de eventos automáticos sem nova seleção	Manter agregado	Vídeo; identificar controles e tempos
+C01-035;C01-036	Troca e diálogo pós-recrutamento	Reativar 036 apenas se nova seleção com produto próprio	Manter 035 ativo, 036 inativo; sem duplicação	Verificar se apresentação de Alsulin e informação é automática ou depende de nova interação
+C01-040	Equipar via diálogo ou menu	Duas modalidades alternativas com produto comum	Manter alternativa não individualizada	Testar ambas as vias
+C01-051	Tentativa de reabertura	Distinguir resposta disponível sem crédito de oportunidade indisponível	Manter hipótese alternativa	Testar reentrada e estado persistente
+C01-052	Respostas incompatíveis	Separar opções e efeitos programados	Manter hipótese alternativa	Testar cada opção em estado equivalente
