@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secret of Mana · Detonados CRIACOM Nº 03</title>
+<meta name="description" content="Detonados CRIACOM Vol. 03: detonado interativo de Secret of Mana (remake 2018, PC/Steam) com o Laboratório das Contingências BGRE. Corpus documental em auditoria.">
+<meta name="theme-color" content="#1F6B3C">
+<meta property="og:title" content="Secret of Mana · Detonados CRIACOM Nº 03">
+<meta property="og:description" content="Detonado interativo e Laboratório das Contingências (BGRE) de Secret of Mana, remake 2018. Edição em auditoria.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='13' fill='%234FAE5C'/%3E%3Cpath d='M16 8c-2-5-8-5-9-2 3 2 6 2 9 2zm0 0c2-5 8-5 9-2-3 2-6 2-9 2z' fill='%237CC46B' stroke='%23175030'/%3E%3Ccircle cx='12' cy='18' r='2' fill='%23173020'/%3E%3Ccircle cx='20' cy='18' r='2' fill='%23173020'/%3E%3Cellipse cx='9' cy='22' rx='2.4' ry='1.4' fill='%23F6A6B7'/%3E%3Cellipse cx='23' cy='22' rx='2.4' ry='1.4' fill='%23F6A6B7'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#screen">Pular para o conteúdo</a>
+
+<header class="hero" id="topo">
+  <div class="sky" aria-hidden="true">
+    <span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span>
+    <div class="motes" id="motes"></div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-hill1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9BD77A"/><stop offset="1" stop-color="#5DB063"/></linearGradient>
+      <linearGradient id="g-hill2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5DB063"/><stop offset="1" stop-color="#2E8B4A"/></linearGradient>
+      <linearGradient id="g-hill3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3E9B55"/><stop offset="1" stop-color="#1F6B3C"/></linearGradient>
+      <linearGradient id="g-fall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E9F8FF"/><stop offset="1" stop-color="#8FD3EE"/></linearGradient>
+      <radialGradient id="g-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6C8" stop-opacity=".95"/><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"/></radialGradient>
+    </defs>
+    <!-- colinas distantes -->
+    <path d="M0 330 C180 250 330 290 470 270 S760 210 900 250 1180 230 1440 260 V520 H0Z" fill="url(#g-hill1)" opacity=".75"/>
+    <!-- cachoeira à esquerda -->
+    <g class="fall">
+      <path d="M150 210 h70 v190 h-70z" fill="url(#g-fall)"/>
+      <path class="fall-lines" d="M162 214 v180 M182 214 v180 M202 214 v180" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 22" opacity=".8"/>
+      <path d="M118 205 q38 -40 136 0 v14 q-68 -18 -136 0z" fill="#3E7D45"/>
+      <ellipse cx="185" cy="404" rx="80" ry="16" fill="#CDEFFB" opacity=".9"/>
+    </g>
+    <!-- árvore gigante (desenho próprio) -->
+    <g class="bigtree">
+      <circle cx="1170" cy="170" r="190" fill="url(#g-glow)"/>
+      <path d="M1140 470 C1150 380 1130 320 1150 250 L1195 250 C1210 320 1195 390 1215 470Z" fill="#8A5A3B"/>
+      <path d="M1150 300 C1110 280 1080 290 1050 270 M1195 290 C1240 270 1270 280 1300 255" stroke="#8A5A3B" stroke-width="16" stroke-linecap="round" fill="none"/>
+      <g fill="#3E9B55">
+        <circle cx="1060" cy="215" r="70"/><circle cx="1160" cy="160" r="95"/><circle cx="1270" cy="205" r="75"/>
+        <circle cx="1110" cy="105" r="60"/><circle cx="1220" cy="95" r="62"/>
+      </g>
+      <g fill="#5DB063">
+        <circle cx="1080" cy="190" r="44"/><circle cx="1165" cy="125" r="60"/><circle cx="1255" cy="180" r="46"/><circle cx="1215" cy="80" r="36"/>
+      </g>
+      <g fill="#9BD77A" opacity=".9"><circle cx="1150" cy="100" r="22"/><circle cx="1240" cy="150" r="16"/><circle cx="1085" cy="170" r="14"/></g>
+      <g class="tree-sparks" fill="#FFF3B0">
+        <circle cx="1105" cy="140" r="4"/><circle cx="1200" cy="60" r="3"/><circle cx="1290" cy="230" r="4"/><circle cx="1040" cy="250" r="3"/><circle cx="1175" cy="215" r="3"/>
+      </g>
+    </g>
+    <!-- colinas médias -->
+    <path d="M0 410 C140 360 300 390 420 370 S690 330 820 365 1010 350 1120 380 1330 360 1440 375 V520 H0Z" fill="url(#g-hill2)"/>
+    <!-- espada na pedra (motivo genérico) -->
+    <g class="stone-sword" transform="translate(640 330) scale(.8)">
+      <ellipse cx="40" cy="92" rx="62" ry="12" fill="#1F6B3C" opacity=".35"/>
+      <path d="M-8 92 C-6 60 10 48 40 46 C70 48 88 62 88 92Z" fill="#A7B4A0" stroke="#5E6E5A" stroke-width="3"/>
+      <path d="M36 50 V-20 L40 -34 L44 -20 V50Z" fill="#F4F1E6" stroke="#5E6E5A" stroke-width="2"/>
+      <rect x="22" y="-24" width="36" height="7" rx="3.5" fill="#E9B949" stroke="#8A6A1F" stroke-width="2"/>
+      <rect x="36" y="-46" width="8" height="22" rx="3" fill="#8A5A3B"/>
+      <circle cx="40" cy="-50" r="6" fill="#6CC3E0" stroke="#2E6F86" stroke-width="2"/>
+    </g>
+    <!-- colinas próximas -->
+    <path d="M0 470 C200 430 360 455 520 445 S860 420 1000 448 1280 430 1440 445 V520 H0Z" fill="url(#g-hill3)"/>
+    <g fill="#2E8B4A"><path d="M60 470 l10-24 10 24z"/><path d="M300 462 l8-20 8 20z"/><path d="M900 452 l9-22 9 22z"/><path d="M1350 455 l10-24 10 24z"/></g>
+    <g fill="#F6A6B7"><circle cx="340" cy="458" r="5"/><circle cx="352" cy="462" r="4"/><circle cx="960" cy="448" r="5"/><circle cx="1010" cy="452" r="4" fill="#FFF3B0"/><circle cx="700" cy="440" r="4" fill="#FFF3B0"/></g>
+  </svg>
+
+  <div class="wrap hero-in">
+    <div class="topline">
+      <a class="back" id="back-hub" href="../index.html">← Detonados CRIACOM</a>
+      <span class="badge audit" title="Corpus documental preliminar: não é inventário 100% validado">Edição Nº 03 · em auditoria</span>
+      <a class="back" href="../metodologia/index.html">Metodologia BGRE ↗</a>
+    </div>
+    <p class="lang-note" id="lang-note" hidden>This issue is currently available in Portuguese only. <a href="../index.html?lang=en">Back to the hub (EN)</a></p>
+
+    <div class="hero-grid">
+      <div class="title-block">
+        <p class="kicker">DETONADOS CRIACOM <span class="dot">✦</span> Nº 03 <span class="ver" id="corpus-version">CORPUS —</span></p>
+        <h1 class="logo"><span class="l1">Secret</span> <span class="l2">of</span> <span class="l3">Mana</span></h1>
+        <p class="sub">Remake 2018 · PC / Steam · detonado + Laboratório das Contingências (BGRE)</p>
+        <p class="intro">Um action RPG leve e colorido, lido passo a passo: o que fazer em cada área e quais contingências o jogo programa para quem joga. Tudo aqui ainda está em auditoria, e o próprio site diz o que é documental, o que é relato e o que é hipótese.</p>
+      </div>
+
+      <div class="side">
+      <aside class="savecard" aria-labelledby="save-h">
+        <div class="save-top"><span class="save-slot">SAVE 001</span><span class="save-tag">campanha de referência</span></div>
+        <p class="save-loc" id="save-h"><span id="ref-title">—</span></p>
+        <p class="save-party">Grupo: <b id="ref-party">—</b></p>
+        <div class="save-bars" aria-hidden="true"><span class="hp"><i></i></span><span class="mp"><i></i></span></div>
+        <button class="btn gold" id="ref-go" data-go="C04" type="button">Abrir ponto de referência ▶</button>
+        <p class="save-local">Seu capítulo aberto: <b id="local-chapter">—</b></p>
+        <p class="save-note">A campanha de referência é a trajetória pública do laboratório, não o seu progresso.</p>
+      </aside>
+    <!-- Menu-anel: navegação principal decorativa e funcional (há também a barra de abas abaixo) -->
+    <div class="ring-zone">
+      <div class="ring" id="ring" role="group" aria-label="Menu-anel das seções. Use as setas para girar e Enter para abrir.">
+        <div class="ring-core" aria-hidden="true"><span></span></div>
+        <div class="ring-items" id="ring-items"></div>
+        <p class="ring-label" id="ring-label" aria-live="polite"></p>
+        <div class="ring-ctrls">
+          <button class="ring-arrow" id="ring-prev" type="button" aria-label="Girar o anel para a esquerda">◀</button>
+          <button class="ring-arrow" id="ring-next" type="button" aria-label="Girar o anel para a direita">▶</button>
+        </div>
+      </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="meadow" id="meadow" aria-label="Bichinhos do prado: clique para interagir (decorativo)"></div>
+</header>
+
+<nav class="tabbar" aria-label="Seções do volume">
+  <div class="wrap tabs" id="tabs">
+    <button type="button" data-tab="guide"><i class="ti ti-guide" aria-hidden="true"></i>Detonado</button>
+    <button type="button" data-tab="atlas"><i class="ti ti-atlas" aria-hidden="true"></i>Atlas / rotas</button>
+    <button type="button" data-tab="lab"><i class="ti ti-lab" aria-hidden="true"></i>Laboratório</button>
+    <button type="button" data-tab="collection"><i class="ti ti-chest" aria-hidden="true"></i>Rota 100%</button>
+    <button type="button" data-tab="log"><i class="ti ti-log" aria-hidden="true"></i>Coleta de dados</button>
+    <button type="button" data-tab="sources"><i class="ti ti-src" aria-hidden="true"></i>Método e fontes</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="screen" tabindex="-1" aria-live="polite"></section>
+  <noscript><div class="panel"><p>Ative o JavaScript para usar o guia interativo. O conteúdo vem de <code>data.js</code>.</p></div></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p id="footer-version">CRIACOM · BGRE-SOM</p>
+    <p>Este volume guarda o seu progresso, checklists e registros <b>apenas no seu navegador</b> (localStorage). Nada é enviado a servidor, não há conta, cookies de rastreamento nem telemetria. Exporte o backup JSON se quiser guardar uma cópia.</p>
+    <p>Fã-guia acadêmico sem afiliação com a Square Enix. <i>Secret of Mana</i> é marca de seus detentores. Ilustrações, bichinhos e diagramas são desenhos próprios; não reproduzimos mapas nem textos de terceiros. Os diagramas do Atlas são topológicos, não cartografia.</p>
+    <p><a href="../index.html">Detonados CRIACOM</a> · <a href="../metodologia/index.html">Metodologia BGRE</a> · CRIACOM: CRIAtividade &amp; COMportamento · UEL</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
