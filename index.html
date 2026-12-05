@@ -1436,9 +1436,9 @@ trilha.addEventListener('mouseover', mostraCap); trilha.addEventListener('focusi
 trilha.addEventListener('mouseleave', visorPadrao); trilha.addEventListener('focusout', visorPadrao);
 
 /* ---------------------------------------------------------------- volumes: pastas, capas e resumos */
-// Pastas dos volumes 02 e 03: preencha quando os sites estiverem no repositório, por exemplo gaw: 'gaw/index.html'.
+// Pastas dos volumes 02 e 03 (o GitHub Pages diferencia maiúsculas: a pasta do Vol. 02 é GAW, a do Vol. 03 é som).
 // Enquanto ficarem vazias, os botões aparecem desativados e a capa abre o resumo.
-var PASTAS_VOLUMES = { gaw: '', som: '' };
+var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html' };
 function atualizaVolumes(){
   $$('[data-volpasta]').forEach(function(a){
     var p = PASTAS_VOLUMES[a.dataset.volpasta], capa = a.classList.contains('vcard-capa');
