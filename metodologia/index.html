@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodologia BGRE · Detonados CRIACOM</title>
+<meta name="titulo-en" content="BGRE methodology · CRIACOM Walkthroughs">
+<meta name="description" content="Behavioral Game Reverse Engineering (BGRE): como um detonado se torna um instrumento de coleta de dados. Protocolo em desenvolvimento no CRIACOM/UEL.">
+<meta name="theme-color" content="#F3EEE4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23F3EEE4'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2316130E'/%3E%3Crect x='4' y='4' width='5' height='8' fill='%23F3EEE4'/%3E%3Crect x='5' y='5' width='3' height='6' fill='%2316130E'/%3E%3Crect x='10' y='4' width='3' height='3' fill='%23D8261C'/%3E%3C/svg%3E">
+<link rel="preload" href="../hub/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../hub/css/bgre-pagina.css">
+<link rel="stylesheet" href="../hub/css/bgre-metodologia.css">
+<!-- Página de leitura da metodologia BGRE. Estática: sem rede, cookies, armazenamento, contas ou formulários de envio.
+     A demonstração (Figura B) roda só em memória. Idioma pelo endereço: ?lang=en -->
+</head>
+<body class="bgrem-page">
+<a class="pular" href="#conteudo" data-en="Skip to content">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" data-metodo-link="../index.html" href="../index.html" aria-label="Detonados CRIACOM, voltar ao hub" data-en-aria="Detonados CRIACOM, back to the hub"><b>Detonados</b><i>CRIACOM</i></a>
+    <nav aria-label="Navegação" data-en-aria="Navigation">
+      <a class="hub" href="#protocolo" data-en="Protocol">Protocolo</a>
+      <a class="hub kit-topo" href="#tente" data-en="★ Try it!">★ Tente você!</a>
+      <a class="volta" data-metodo-link="../index.html#edicoes" href="../index.html#edicoes" data-en="← Back to volumes">← Voltar aos volumes</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+<div class="mp-hero">
+  <span class="bgrem-marca" aria-hidden="true">BGRE</span>
+  <div class="wrap">
+    <div class="folio"><span>Detonados CRIACOM</span><span data-en="Method · BGRE">Método · BGRE</span><span data-en="Protocol v1.0 (conceptual)">Protocolo v1.0 (conceitual)</span></div>
+    <div class="mp-hero-grid">
+      <div>
+        <p class="kicker" data-en="Special feature · BGRE methodology">Especial · Metodologia BGRE</p>
+        <h1 class="mp-tit">Behavioral Game<span>Reverse Engineering</span></h1>
+        <p class="mp-sub" data-en="How a walkthrough becomes a data collection instrument.">Como um detonado se torna um instrumento de coleta de dados.</p>
+        <p class="lead" data-en="The walkthrough is also a data collection instrument. We reconstruct the game with AI assistance and documentation produced by the community; then we play, record and audit what was reconstructed. Each playthrough can contribute to a cumulative scientific repository.">O detonado é também um instrumento de coleta de dados. Reconstruímos o jogo com assistência de IA e documentação produzida pela comunidade; depois, jogamos, registramos e auditamos o que foi reconstruído. Cada campanha pode contribuir para um acervo científico cumulativo.</p>
+        <div class="acoes">
+          <a class="btn pri" href="#protocolo" data-en="See the eight phases ↓">Ver as oito fases ↓</a>
+          <a class="btn" href="#instrumento" data-en="Try the interactive example ↓">Testar o exemplo interativo ↓</a>
+        </div>
+      </div>
+      <aside class="mp-ficha" aria-label="Ficha do protocolo" data-en-aria="Protocol sheet">
+        <p data-en="Protocol sheet">Ficha do protocolo</p>
+        <dl>
+          <dt data-en="Status">Status</dt><dd class="em" data-en="Protocol under development">Protocolo em desenvolvimento</dd>
+          <dt data-en="Version">Versão</dt><dd data-en="v1.0, conceptual">v1.0 conceitual</dd>
+          <dt data-en="Where">Onde</dt><dd>CRIACOM · UEL</dd>
+          <dt data-en="Basis">Base</dt><dd>de Oliveira, Mazza &amp; Neves Filho (2026)</dd>
+          <dt data-en="Pilots">Pilotos</dt><dd data-en="Internal, under development">Internos, em desenvolvimento</dd>
+          <dt data-en="Shared database">Acervo</dt><dd data-en="Future stage · submissions not open">Etapa futura · submissão fechada</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<div class="wrap mp-corpo">
+  <nav class="bgrem-sum" aria-label="Sumário" data-en-aria="Contents">
+    <p data-en="Contents">Sumário</p>
+    <ol>
+      <li><a href="#fundamentos"><b>01</b><span data-en="Foundations">Fundamentos</span></a></li>
+      <li><a href="#protocolo"><b>02</b><span data-en="Protocol">Protocolo</span></a></li><li><a href="#tente" class="kit-link"><b>★</b><span data-en="Try making your guide!">Tente fazer seu guia!</span></a></li>
+      <li><a href="#instrumento"><b>03</b><span data-en="The instrument">O instrumento</span></a></li>
+      <li><a href="#dados"><b>04</b><span data-en="What we collect">O que coletamos</span></a></li>
+      <li><a href="#database"><b>05</b><span>BGRE Database</span></a></li>
+      <li><a href="#qualidade"><b>06</b><span data-en="Quality and AI">Qualidade e IA</span></a></li>
+      <li><a href="#etica"><b>07</b><span data-en="Participation and ethics">Participação e ética</span></a></li>
+      <li><a href="#referencias"><b>08</b><span data-en="References">Referências</span></a></li>
+    </ol>
+  </nav>
+
+  <div>
+    <details class="bgrem-sum-mob">
+      <summary data-en="Contents">Sumário</summary>
+      <ol>
+        <li><a href="#fundamentos"><b>01</b><span data-en="Foundations">Fundamentos</span></a></li>
+        <li><a href="#protocolo"><b>02</b><span data-en="Protocol">Protocolo</span></a></li><li><a href="#tente" class="kit-link"><b>★</b><span data-en="Try making your guide!">Tente fazer seu guia!</span></a></li>
+        <li><a href="#instrumento"><b>03</b><span data-en="The instrument">O instrumento</span></a></li>
+        <li><a href="#dados"><b>04</b><span data-en="What we collect">O que coletamos</span></a></li>
+        <li><a href="#database"><b>05</b><span>BGRE Database</span></a></li>
+        <li><a href="#qualidade"><b>06</b><span data-en="Quality and AI">Qualidade e IA</span></a></li>
+        <li><a href="#etica"><b>07</b><span data-en="Participation and ethics">Participação e ética</span></a></li>
+        <li><a href="#referencias"><b>08</b><span data-en="References">Referências</span></a></li>
+      </ol>
+    </details>
+
+<!-- ======================================== 01 FUNDAMENTOS -->
+<section class="mp-sec" id="fundamentos" aria-labelledby="t-fund">
+  <div class="mp-sec-cab"><span class="n">01</span><p class="k" data-en="Foundations">Fundamentos</p><h2 id="t-fund" data-en="What are we investigating?">O que estamos investigando?</h2></div>
+  <div class="mp-txt">
+    <p data-en="A commercial video game is a programmed environment. In different situations, actions produce consequences: opening a door, losing resources, gaining access to an area, defeating an enemy, or changing the game's state. The organization of these relations across a playthrough is an object of inquiry for behavior analysis.">Um videogame comercial é um ambiente programado. Em diferentes situações, determinadas ações produzem consequências: abrir uma porta, perder recursos, ganhar acesso a uma região, derrotar um inimigo ou modificar o estado do jogo. A organização dessas relações ao longo de uma campanha constitui um objeto de investigação para a análise do comportamento.</p>
+    <p data-en="Behavioral Game Reverse Engineering (BGRE) is our proposal for reconstructing this architecture from observable possibilities for interaction. We do not need to start from the source code. We can draw on existing documentation and on what happens when players interact with the game, while making the limitations of the available evidence explicit.">O Behavioral Game Reverse Engineering (BGRE) é nossa proposta de reconstruir essa arquitetura a partir das possibilidades observáveis de interação. Não precisamos começar pelo código-fonte. Podemos recorrer à documentação existente e ao que acontece quando jogadores interagem com o jogo, sempre explicitando as limitações das evidências disponíveis.</p>
+    <p data-en="We distinguish the architecture of programmed possibilities, the contingencies actually contacted, and the player's behavior. Game design does not determine a single trajectory: different learning histories, choices, and forms of assistance can produce different trajectories and rhythms of interaction.">Distinguimos a arquitetura de possibilidades programadas, as contingências efetivamente contatadas e o comportamento do jogador. O game design não determina uma trajetória única: diferentes histórias de aprendizagem, escolhas e formas de assistência podem produzir diferentes trajetórias e ritmos de interação.</p>
+  </div>
+
+  <!-- Figura C · arquitetura possível × trajetória realizada (duas orientações: larga e alta) -->
+  <figure class="bgrem-fig mp-fig" data-rede aria-labelledby="leg-rede">
+    <div class="bgrem-fig-ctl">
+      <span class="kicker" style="margin:0" data-en="Figure C">Figura C</span>
+      <span class="bgrem-seg" role="group" aria-label="Modo de leitura da figura" data-en-aria="Figure reading mode">
+        <button type="button" data-rede-modo="arquitetura" aria-pressed="true" data-en="Architecture">Arquitetura</button>
+        <button type="button" data-rede-modo="trajetoria" aria-pressed="false" data-en="Playthrough">Trajetória</button>
+      </span>
+      <span class="bgrem-esq" data-en="schematic example">exemplo esquemático</span>
+    </div>
+    <div class="bgrem-rede" data-modo="arquitetura">
+      <svg class="rede-larga" viewBox="0 0 900 370" role="img" aria-labelledby="rede-t1 rede-d1">
+        <title id="rede-t1" data-en="Network of states and actions">Rede de estados e ações</title>
+        <desc id="rede-d1" data-en="From the initial state the player reaches an obstacle. In the game, two actions are possible: look for a tool or try another route; both lead to a new state. Consulting the guide happens outside the programmed environment and only informs a later game response. In Playthrough mode, one hypothetical path is highlighted: obstacle, consult the guide, look for the tool, new state.">Do estado inicial, o jogador chega a um obstáculo. No jogo, duas ações são possíveis: buscar uma ferramenta ou tentar outra rota; ambas levam a um novo estado. Consultar o guia acontece fora do ambiente programado e só informa uma resposta de jogo posterior. No modo Trajetória, um caminho hipotético fica em destaque: obstáculo, consulta ao guia, busca da ferramenta, novo estado.</desc>
+        <defs>
+          <marker id="pL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16130E"/></marker>
+          <marker id="pLr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D8261C"/></marker>
+        </defs>
+        <rect class="zona" x="14" y="252" width="350" height="104" rx="8"/>
+        <text class="peq" x="28" y="274" font-size="13" data-en="outside the programmed environment">fora do ambiente programado</text>
+        <path class="ar traj" d="M150,178 L196,178" marker-end="url(#pL)"/>
+        <path class="ar" d="M340,168 C385,168 380,85 416,85" marker-end="url(#pL)"/>
+        <path class="ar traj" d="M340,188 C385,188 380,287 416,287" marker-end="url(#pL)"/>
+        <path class="ar" d="M620,85 C690,85 690,170 736,170" marker-end="url(#pL)"/>
+        <path class="ar traj" d="M620,287 C690,287 690,188 736,188" marker-end="url(#pL)"/>
+        <path class="ar info traj" d="M300,318 C380,346 430,346 452,316" marker-end="url(#pL)"/>
+        <g class="no-est traj"><rect x="10" y="150" width="140" height="56" rx="6"/><text x="80" y="184" font-size="18" text-anchor="middle" data-en="Initial state">Estado inicial</text></g>
+        <g class="no-est traj"><rect x="200" y="150" width="140" height="56" rx="6"/><text x="270" y="184" font-size="18" text-anchor="middle" data-en="Obstacle">Obstáculo</text></g>
+        <g class="no-acao"><rect x="420" y="60" width="200" height="50" rx="25"/><text x="520" y="91" font-size="17" text-anchor="middle" data-en="B · try another route">B · tentar outra rota</text></g>
+        <g class="no-acao traj"><rect x="420" y="262" width="200" height="50" rx="25"/><text x="520" y="293" font-size="17" text-anchor="middle" data-en="A · look for a tool">A · buscar ferramenta</text></g>
+        <g class="no-fora traj"><rect x="100" y="288" width="200" height="50" rx="25"/><text x="200" y="319" font-size="17" text-anchor="middle" data-en="C · consult the guide">C · consultar o guia</text></g>
+        <g class="no-est traj"><rect x="740" y="150" width="150" height="56" rx="6"/><text x="815" y="184" font-size="18" text-anchor="middle" data-en="New state">Novo estado</text></g>
+        <text class="peq" x="380" y="350" font-size="12.5" data-en="informs">informa</text>
+        <text class="peq" x="660" y="22" font-size="13" data-en="▭ state · ⬭ action">▭ estado · ⬭ ação</text>
+        <g class="passo" font-size="13"><circle cx="270" cy="140" r="11" fill="#D8261C"/><text x="270" y="145" text-anchor="middle" style="fill:#fff">1</text>
+          <circle cx="110" cy="290" r="11" fill="#D8261C"/><text x="110" y="295" text-anchor="middle" style="fill:#fff">2</text>
+          <circle cx="430" cy="262" r="11" fill="#D8261C"/><text x="430" y="267" text-anchor="middle" style="fill:#fff">3</text>
+          <circle cx="815" cy="140" r="11" fill="#D8261C"/><text x="815" y="145" text-anchor="middle" style="fill:#fff">4</text></g>
+      </svg>
+      <svg class="rede-alta" viewBox="0 0 380 600" role="img" aria-labelledby="rede-t2">
+        <title id="rede-t2" data-en="Network of states and actions (vertical version)">Rede de estados e ações (versão vertical)</title>
+        <defs>
+          <marker id="pA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16130E"/></marker>
+          <marker id="pAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D8261C"/></marker>
+        </defs>
+        <rect class="zona" x="150" y="410" width="222" height="120" rx="8"/>
+        <text class="peq" x="160" y="430" font-size="12.5" data-en="outside the game">fora do jogo</text>
+        <path class="ar traj" d="M190,60 L190,96" marker-end="url(#pA)"/>
+        <path class="ar" d="M170,150 C170,176 95,174 95,196" marker-end="url(#pA)"/>
+        <path class="ar traj" d="M210,150 C210,176 285,174 285,196" marker-end="url(#pA)"/>
+        <path class="ar" d="M95,250 C95,292 170,290 170,316" marker-end="url(#pA)"/>
+        <path class="ar traj" d="M285,250 C285,292 210,290 210,316" marker-end="url(#pA)"/>
+        <path class="ar info traj" d="M330,450 C356,400 352,300 330,254" marker-end="url(#pA)"/>
+        <g class="no-est traj"><rect x="110" y="10" width="160" height="50" rx="6"/><text x="190" y="41" font-size="17" text-anchor="middle" data-en="Initial state">Estado inicial</text></g>
+        <g class="no-est traj"><rect x="110" y="100" width="160" height="50" rx="6"/><text x="190" y="131" font-size="17" text-anchor="middle" data-en="Obstacle">Obstáculo</text></g>
+        <g class="no-acao"><rect x="10" y="200" width="170" height="50" rx="25"/><text x="95" y="230" font-size="15" text-anchor="middle" data-en="B · another route">B · outra rota</text></g>
+        <g class="no-acao traj"><rect x="200" y="200" width="170" height="50" rx="25"/><text x="285" y="230" font-size="15" text-anchor="middle" data-en="A · find a tool">A · buscar ferramenta</text></g>
+        <g class="no-est traj"><rect x="110" y="320" width="160" height="50" rx="6"/><text x="190" y="351" font-size="17" text-anchor="middle" data-en="New state">Novo estado</text></g>
+        <g class="no-fora traj"><rect x="166" y="454" width="190" height="50" rx="25"/><text x="261" y="484" font-size="15" text-anchor="middle" data-en="C · consult the guide">C · consultar o guia</text></g>
+        <text class="peq" x="300" y="396" font-size="12.5" text-anchor="middle" data-en="informs A">informa A</text>
+        <g class="passo" font-size="13"><circle cx="100" cy="112" r="11" fill="#D8261C"/><text x="100" y="117" text-anchor="middle" style="fill:#fff">1</text>
+          <circle cx="176" cy="466" r="11" fill="#D8261C"/><text x="176" y="471" text-anchor="middle" style="fill:#fff">2</text>
+          <circle cx="360" cy="212" r="11" fill="#D8261C"/><text x="360" y="217" text-anchor="middle" style="fill:#fff">3</text>
+          <circle cx="100" cy="332" r="11" fill="#D8261C"/><text x="100" y="337" text-anchor="middle" style="fill:#fff">4</text></g>
+      </svg>
+    </div>
+    <figcaption id="leg-rede" data-en="The game provides a network of possibilities. A playthrough traverses only part of that network. In Playthrough mode, the hypothetical path stands out without hiding the architecture.">O jogo disponibiliza uma rede de possibilidades. Uma campanha percorre apenas parte dessa rede. No modo Trajetória, o caminho hipotético fica em destaque, sem esconder a arquitetura.</figcaption>
+  </figure>
+
+  <div class="mp-txt">
+    <p data-en="Our theoretical starting point is <i>Behavior Analysis and Game Design: The Contingencies of Video Game Genres</i> (de Oliveira, Mazza &amp; Neves Filho, 2026), which grounds the study of contingency arrangements characteristic of video game genres. BGRE and the walkthrough as a data collection instrument are methodological developments currently being pursued at CRIACOM.">Nosso referencial é o artigo <i>Behavior Analysis and Game Design: The Contingencies of Video Game Genres</i> (de Oliveira, Mazza &amp; Neves Filho, 2026), que fundamenta a investigação dos arranjos de contingências característicos de diferentes gêneros de videogames. O BGRE e o detonado como instrumento de coleta são desdobramentos metodológicos em desenvolvimento no CRIACOM.</p>
+  </div>
+  <div class="acoes" style="margin-top:6px">
+    <a class="btn" data-metodo-link="../index.html#artigo" href="../index.html#artigo" data-en="The base article on the hub →">O artigo-base no hub →</a>
+    <a class="btn" href="https://doi.org/10.1007/s40614-026-00528-x" target="_blank" rel="noopener" data-en="Read it in the journal ↗">Ler na revista ↗</a>
+  </div>
+</section>
+
+<!-- ======================================== 02 PROTOCOLO -->
+<section class="mp-sec" id="protocolo" aria-labelledby="t-prot">
+  <div class="mp-sec-cab"><span class="n">02</span><p class="k" data-en="Protocol">Protocolo</p><h2 id="t-prot" data-en="From documentation to audit">Da documentação à auditoria</h2></div>
+  <p class="lead" data-en="Eight phases. For each one: what we do and what it produces. The phases form a cycle: auditing (07) returns to reconstruction, coding and the guide (02–04).">Oito fases. Para cada uma: o que fazemos e o que ela produz. As fases formam um ciclo: a auditoria (07) volta à reconstrução, à codificação e ao guia (02–04).</p>
+
+  <nav class="bgrem-trilha-fases" aria-label="Fases do protocolo" data-en-aria="Protocol phases">
+    <a href="#fase-01">01</a><a href="#fase-02">02</a><a href="#fase-03">03</a><a href="#fase-04">04</a><a href="#fase-05">05</a><a href="#fase-06">06</a><a href="#fase-07">07</a><a class="f08" href="#fase-08">08</a>
+  </nav>
+
+  <article class="bgrem-fase s01" id="fase-01"><span class="num">01</span><div>
+    <h3 data-en="Source selection and cataloguing">Seleção e catalogação das fontes</h3>
+    <p data-en="We identify the game, edition, platform, update, modes, and analytical boundaries. We look for manuals, FAQs, community guides, maps, official documentation, and relevant audiovisual records. Sources are selected for version compatibility, coverage, clarity, authorship, evidence, and agreement with other sources. Community ratings help with selection but do not replace verification. Each source receives a reference recording its author (including a pseudonym), title, URL, section, version, and access date. The output is a traceable source catalogue.">Identificamos o jogo, sua edição, plataforma, atualização, modos e limites da análise. Buscamos manuais, FAQs, guias comunitários, mapas, documentação oficial e registros audiovisuais relevantes. Selecionamos as fontes pela compatibilidade com a versão, abrangência, clareza, autoria, evidências e concordância com outras fontes. Avaliações comunitárias ajudam na seleção, mas não substituem a verificação. Cada fonte recebe uma referência com autoria, inclusive pseudônimo, título, URL, seção, versão e data de acesso. O produto desta fase é um catálogo rastreável de fontes.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="traceable source catalogue">catálogo rastreável de fontes</span></p>
+  </div></article>
+
+  <article class="bgrem-fase s02" id="fase-02"><span class="num">02</span><div>
+    <h3 data-en="Documentary reconstruction">Reconstrução documental</h3>
+    <p data-en="AI assists with extracting, organizing, and comparing documentary information. We reconstruct main progression, branches, optional paths, game states, available tools, barriers, combat and economic systems, and dependencies between events. For open-ended or procedural games, we map rules and classes of situations, not every possible match. The output is a preliminary architecture model with gaps and discrepancies identified.">A inteligência artificial auxilia na extração, organização e comparação das informações documentais. Reconstruímos a progressão principal, as bifurcações, os caminhos opcionais, os estados do jogo, os instrumentos disponíveis, as barreiras, os sistemas de combate e economia e as dependências entre eventos. Em jogos abertos ou procedurais, mapeamos regras e classes de situações, não todas as partidas possíveis. O produto é um modelo preliminar de arquitetura, com lacunas e divergências identificadas.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="preliminary architecture model, gaps flagged">modelo preliminar de arquitetura, com lacunas marcadas</span></p>
+  </div></article>
+
+  <article class="bgrem-fase s03" id="fase-03"><span class="num">03</span><div>
+    <h3 data-en="Behavioral coding">Codificação comportamental</h3>
+    <p data-en="We identify relations between antecedent conditions, response classes, and programmed consequences (A–R–C). We also map chains, precurrent behavior, problem situations, possible repertoires, choices, historical dependencies, and contingency cycles across time scales. Behavioral function is not automatically inferred from a description of a mechanic. The output is a structured corpus, accompanied by a codebook, sources, and hypotheses kept separate from documented facts.">Identificamos relações entre condições antecedentes, classes de respostas e consequências programadas (A–R–C). Mapeamos também encadeamentos, respostas precorrentes, situações-problema, repertórios possíveis, escolhas, dependências históricas e ciclos de contingências em diferentes escalas temporais. A função comportamental não é automaticamente deduzida da descrição de uma mecânica. O produto é um corpus estruturado, acompanhado de um manual de codificação, fontes e hipóteses separadas dos fatos documentados.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="structured corpus + codebook">corpus estruturado + manual de codificação</span></p>
+  </div></article>
+
+  <article class="bgrem-fase s04" id="fase-04"><span class="num">04</span><div>
+    <h3 data-en="Building the behavioral walkthrough">Construção do detonado comportamental</h3>
+    <p data-en="The corpus becomes a navigable website with maps, checklists, routes, alerts, inventories, and a contingency lab. The guide provides player assistance and recording points for research. Before a prospective data collection stage begins, we preserve the reference versions of the corpus and walkthrough so that we can identify what information was available to the player. The output is a versioned data collection instrument.">O corpus é convertido em um site navegável com mapas, checklists, rotas, alertas, inventários e laboratório de contingências. O guia oferece orientação ao jogador e pontos de registro para a investigação. Antes de começar uma etapa de coleta prospectiva, preservamos a versão de referência do corpus e do guia, de modo que seja possível saber quais informações estavam disponíveis ao jogador. O produto é um instrumento de coleta versionado.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="versioned data collection instrument">instrumento de coleta versionado</span></p>
+  </div></article>
+
+  <article class="bgrem-fase s05" id="fase-05"><span class="num">05</span><div>
+    <h3 data-en="Playing and traversing the architecture">Jogar e percorrer a arquitetura</h3>
+    <p data-en="During play, we document actual paths and the context of interaction. Where relevant, we identify the controlled avatar, distinguishing player actions from automated actions or actions by other participants. We record familiarity with the game, version, playthrough goals, and assistance received. Players can take different paths without being required to follow the conventional walkthrough route. The output is a contextualized individual trajectory.">Durante a campanha, registramos os caminhos efetivamente percorridos e o contexto da interação. Identificamos o avatar controlado, quando pertinente, distinguindo ações do jogador de ações automatizadas ou de outros participantes. Registramos familiaridade com o jogo, versão, objetivos da campanha e assistência recebida. Jogadores podem percorrer diferentes rotas sem serem obrigados a seguir a rota convencional do detonado. O produto é uma trajetória individual contextualizada.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="contextualized individual trajectory">trajetória individual contextualizada</span></p>
+  </div></article>
+
+  <article class="bgrem-fase s06" id="fase-06"><span class="num">06</span><div>
+    <h3 data-en="Recording episodes and evidence">Registrar episódios e evidências</h3>
+    <p data-en="Players can mark objectives, describe choices, report outcomes, or provide audiovisual records when authorized. AI can organize an account into structured fields, but the player or a researcher must check the transcription. Retrospective records are distinguished from records made during play. The walkthrough may itself guide responses, so we document when guidance was received, what it contained, and whether it preceded the solution. The output is a collection of interaction episodes with provenance.">O jogador pode marcar objetivos, descrever escolhas, informar resultados ou fornecer registros audiovisuais quando autorizado. A IA pode organizar um relato em campos estruturados, mas o jogador ou um pesquisador deve conferir a transcrição. Registros retrospectivos são distinguidos de registros feitos durante a campanha. O guia também pode ser consultado para produzir respostas: por isso registramos quando a orientação foi recebida, qual era seu conteúdo e se antecedeu a solução. O produto é um conjunto de episódios de interação com proveniência.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="interaction episodes with provenance">episódios de interação com proveniência</span></p>
+  </div></article>
+
+  <article class="bgrem-fase s07" id="fase-07"><span class="num">07</span><div>
+    <h3 data-en="Auditing and validation">Auditoria e validação</h3>
+    <p data-en="We compare playthrough records with walkthrough descriptions. Agreement provides additional evidence; discrepancies may reveal errors or unknown variables. We do not discard conflicting data or mistake repeated documentary information for independent observations. Corrections are reviewed, justified, and versioned. The output is a progressively audited corpus that preserves the history of earlier versions.">Comparamos os registros da campanha às descrições do guia. A concordância fornece evidência adicional; as divergências podem revelar erros ou variáveis desconhecidas. Não descartamos dados discordantes nem confundimos a repetição de uma informação documental com observações independentes. As correções são revisadas, justificadas e versionadas. O produto é um corpus progressivamente auditado, preservando o histórico das versões anteriores.</p>
+    <p class="bgrem-produto"><b data-en="Output">Produto</b><span data-en="audited corpus with version history">corpus auditado, com histórico de versões</span></p>
+    <span class="volta" data-en="↺ back to 02 · 03 · 04">↺ volta a 02 · 03 · 04</span>
+  </div></article>
+
+  <article class="bgrem-fase s08" id="fase-08"><span class="num">08</span><div>
+    <h3 data-en="Collaborative repository">Acervo colaborativo</h3>
+    <p data-en="The proposal is to allow players and researchers to contribute voluntarily to a shared database. Reviewed records could be linked to the same contingency architecture or to architectures of different games, allowing comparisons across playthroughs and genres. Submission, processing, and release of data will depend on appropriate infrastructure and research ethics requirements. The intended output is a cumulative, documented, reusable research database.">A proposta é permitir que jogadores e pesquisadores contribuam voluntariamente para uma base de dados compartilhada. Registros revisados poderão ser relacionados à mesma arquitetura de contingências ou a arquiteturas de jogos diferentes, permitindo comparações entre trajetórias e gêneros. A submissão, o tratamento e a disponibilização de dados dependerão de infraestrutura apropriada e das condições éticas da pesquisa. O produto previsto é uma base científica cumulativa, documentada e reutilizável.</p>
+    <p class="bgrem-produto"><b data-en="Intended output">Produto previsto</b><span data-en="cumulative research database (future stage)">base científica cumulativa (etapa futura)</span></p>
+  </div></article>
+
+  <div class="mp-fig">
+    <!-- Figura A expandida (página) -->
+    <figure class="bgrem-cycle" data-ciclo data-ordem="fontes jogo ia corpus guia jogar auditoria versionado laco corpus acervo" aria-labelledby="leg-cicloP">
+      <p class="bgrem-fig-k"><span data-en="Figure A · the full BGRE cycle">Figura A · o ciclo BGRE completo</span><span data-en="click a stage">clique numa etapa</span></p>
+      <div class="bgrem-ciclo">
+        <div class="bgrem-ciclo-topo">
+          <button type="button" class="bgrem-no fonte" data-no="fontes"><b data-en="FAQs, maps and community documentation">FAQs, mapas e documentação comunitária</b><small data-en="credited, versioned">com crédito e versão</small></button>
+          <button type="button" class="bgrem-no fonte" data-no="jogo"><b data-en="Commercial video game">Videogame comercial</b><small data-en="edition and platform identified">edição e plataforma identificadas</small></button>
+        </div>
+        <span class="bgrem-seta junta" aria-hidden="true"></span>
+        <button type="button" class="bgrem-no ia" data-no="ia"><b data-en="AI-assisted reconstruction">Reconstrução assistida por IA</b><small data-en="processes the sources; it is not a source of facts">processa as fontes; não é fonte de fatos</small></button>
+        <span class="bgrem-seta" aria-hidden="true"></span>
+        <div class="bgrem-laco-wrap">
+          <button type="button" class="bgrem-no" data-no="corpus"><b data-en="Preliminary contingency corpus">Corpus preliminar de contingências</b><small data-en="A–R–C, dependencies, rhythms">A–R–C, dependências, ritmos</small></button>
+          <span class="bgrem-seta" aria-hidden="true"></span>
+          <button type="button" class="bgrem-no" data-no="guia"><b data-en="Interactive walkthrough">Detonado interativo</b><small data-en="reference version preserved">versão de referência preservada</small></button>
+          <span class="bgrem-seta" aria-hidden="true"></span>
+          <button type="button" class="bgrem-no forte" data-no="jogar"><b data-en="Play and record">Jogar e registrar</b><small data-en="trajectory, episodes, guide use">trajetória, episódios, consultas</small></button>
+          <span class="bgrem-seta" aria-hidden="true"></span>
+          <button type="button" class="bgrem-no" data-no="auditoria"><b data-en="Human audit">Auditoria humana</b><small data-en="agreement and discrepancies">concordâncias e divergências</small></button>
+          <span class="bgrem-seta" aria-hidden="true"></span>
+          <button type="button" class="bgrem-no" data-no="versionado"><b data-en="Versioned corpus">Corpus versionado</b><small data-en="history preserved">histórico preservado</small></button>
+          <button type="button" class="bgrem-laco" data-no="laco"><span data-en="guide update">atualização do guia</span></button>
+        </div>
+        <span class="bgrem-seta trac" aria-hidden="true"></span>
+        <button type="button" class="bgrem-no futuro" data-no="acervo"><b>BGRE Database</b><small data-en="future voluntary contribution · not open yet">futura contribuição voluntária · ainda não aberta</small></button>
+      </div>
+      <p class="bgrem-ciclo-info" data-ciclo-info aria-live="polite"></p>
+      <div class="bgrem-ciclo-ctl"><button type="button" class="bgrem-percorrer" data-percorrer>▶ Percorrer o ciclo</button></div>
+      <figcaption id="leg-cicloP" data-en="Reconstruction, play, and auditing form a cycle. The walkthrough is revised as new evidence is produced.">Reconstrução, jogo e auditoria formam um ciclo. O guia é revisado à medida que novas evidências são produzidas.</figcaption>
+    </figure>
+  </div>
+  <p class="mp-nota"><b data-en="Cycle">Ciclo</b><span data-en="The steps form a cycle, not a one-off sequence.">As etapas formam um ciclo, não uma sequência que termina definitivamente.</span></p>
+</section>
+
+<!-- ======================================== ★ TENTE FAZER SEU GUIA! (kit gerado de hub/docs/*.md por tools/md_kit.py) -->
+<section class="mp-sec kit" id="tente" aria-labelledby="t-kit">
+  <div class="kit-caixa">
+    <div class="kit-cab">
+      <a class="kit-selo" href="#kit-pt-0" data-kit-ir aria-hidden="true" tabindex="-1">
+        <svg viewBox="-100 -100 200 200"><polygon fill="#D8261C" stroke="#16130E" stroke-width="5" stroke-linejoin="round" points="96.0,0.0 72.9,10.5 92.2,26.9 67.8,30.8 79.8,53.3 55.7,48.2 58.7,73.6 40.0,62.5 34.1,89.8 20.8,68.4 7.2,95.7 0.0,73.5 -20.3,93.8 -20.8,68.4 -45.2,84.7 -40.0,62.5 -69.2,66.5 -55.7,48.2 -86.1,42.5 -67.8,30.8 -95.0,13.3 -72.9,10.5 -95.0,-13.3 -72.9,-10.5 -86.1,-42.5 -67.8,-30.8 -69.2,-66.5 -55.7,-48.2 -45.2,-84.7 -40.0,-62.5 -20.3,-93.8 -20.8,-68.4 7.2,-95.7 0.0,-73.5 34.1,-89.8 20.8,-68.4 58.7,-73.6 40.0,-62.5 79.8,-53.3 55.7,-48.2 92.2,-26.9 67.8,-30.8"/></svg>
+        <span><b data-en="DIY!">Faça você!</b><i data-en="8 steps">8 passos</i></span>
+      </a>
+      <p class="kicker" data-en="Building kit · step by step">Kit de construção · passo a passo</p>
+      <h2 class="kit-tit" id="t-kit" data-en="Try making your guide!">Tente fazer seu guia!</h2>
+      <p class="kit-lead" data-en="The protocol above, turned into practice: what to do at each step, ready-to-copy prompts, image and text measures, file templates and a final checklist. It works for any game.">O protocolo acima, transformado em prática: o que fazer em cada passo, prompts prontos para copiar, medidas de imagem e texto, modelos de arquivo e um checklist final. Serve para qualquer jogo.</p>
+      <div class="acoes">
+        <a class="btn pri" data-kit-md="principal" href="../hub/docs/tente-fazer-seu-guia.md" download data-en="Download the kit (.md) ↓">Baixar o kit (.md) ↓</a>
+        <a class="btn" data-kit-md="outro" href="../hub/docs/try-making-your-guide.md" download data-en="Portuguese version (.md)">English version (.md)</a>
+        <button type="button" class="btn" data-kit-copia-tudo data-en="Copy the whole kit">Copiar o kit inteiro</button>
+      </div>
+      <p class="kit-aviso" data-en="The checkboxes below are for you only: nothing is saved or sent.">As caixas de marcar abaixo são só para você: nada é salvo nem enviado.</p>
+    </div>
+    <div class="kit-corpo-lang" data-kit="pt" lang="pt-BR">
+<div class="kit-intro"><p>Kit de construção de um detonado comportamental, no método BGRE dos Detonados CRIACOM (UEL). Versão 1.0, dezembro de 2026.</p><p>Este roteiro serve para montar o detonado de qualquer jogo, do jeito que fazemos no CRIACOM. Use o assistente de IA que preferir, mas confira tudo: a IA organiza e compara; quem afirma um fato sobre o jogo é a fonte citada ou a sua própria campanha. Os prompts abaixo são modelos. Troque o que está entre colchetes e cole sempre o material de base junto com o pedido.</p><p>Os exemplos usam um action RPG fictício, a "Lenda do Machado", para não confundir modelo com dado de jogo real.</p></div>
+<ol class="kit-nav"><li><a href="#kit-pt-0" title="Ficha do projeto">0</a></li><li><a href="#kit-pt-1" title="Catálogo de fontes">1</a></li><li><a href="#kit-pt-2" title="Esqueleto da rota">2</a></li><li><a href="#kit-pt-3" title="Codificação comportamental (A–R–C)">3</a></li><li><a href="#kit-pt-4" title="Construir o site">4</a></li><li><a href="#kit-pt-5" title="Jogar">5</a></li><li><a href="#kit-pt-6" title="Registrar episódios">6</a></li><li><a href="#kit-pt-7" title="Auditar">7</a></li><li><a href="#kit-pt-8" title="Compartilhar">8</a></li><li><a href="#kit-pt-9" title="Checklist final">✓</a></li></ol>
+<details class="kit-passo" id="kit-pt-0" open><summary><span class="kit-n">0</span><span class="kit-t">Ficha do projeto</span></summary><div class="kit-corpo"><p>Antes de abrir qualquer guia, defina o que você vai detonar. Escopo indefinido é a causa mais comum de detonado que não termina.</p><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>jogo:            Lenda do Machado (exemplo fictício)
+plataforma:      Master System
+edição:          cartucho, versão brasileira, revisão 1
+idioma do jogo:  inglês
+modo:            campanha principal, um jogador
+escopo:          do início aos créditos + itens opcionais
+fora do escopo:  speedrun, glitches
+conquistas:      [nenhuma | set do RetroAchievements: nome e versão]
+horas previstas: [estimativa]</code></pre></div><h5 class="kit-rot">Medidas</h5><ul class="kit-lista"><li>1 jogo, 1 edição, 1 plataforma por detonado. Versões diferentes (remake, relançamento, patch) são jogos diferentes até prova em contrário.</li><li>Anote a versão exata: região, revisão do cartucho, número do patch ou da build.</li></ul></div></details>
+<details class="kit-passo" id="kit-pt-1"><summary><span class="kit-n">1</span><span class="kit-t">Catálogo de fontes</span></summary><div class="kit-corpo"><p>Reúna a documentação da comunidade: FAQs, guias, mapas, manuais, wikis e vídeos de referência.</p><h5 class="kit-rot">Medidas</h5><ul class="kit-lista"><li>No mínimo 3 fontes independentes; o ideal é de 4 a 6.</li><li>Pelo menos 1 fonte de mapas e 1 fonte que cubra o jogo inteiro.</li><li>Uma fonte que copia outra não conta como independente. Anote quando isso acontecer.</li></ul><h5 class="kit-rot">Modelo de referência (uma por fonte)</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>[F1]
+autor/pseudônimo:  [como aparece na fonte]
+título:            [título do guia]
+site e URL:        [endereço]
+seção usada:       [capítulo ou seção]
+versão do guia:    [se houver]
+versão do jogo:    [edição/plataforma que o guia cobre]
+consultado em:     [data]
+licença/permissão: [o que o autor permite]</code></pre></div><h5 class="kit-rot">Prompt 1 · organizar as fontes</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>Vou colar abaixo os cabeçalhos e alguns trechos de [N] guias sobre [jogo], [plataforma], [edição].
+Para cada fonte, preencha o modelo de referência: autor/pseudônimo, título, URL, seção, versão do guia,
+versão do jogo coberta e data de consulta.
+Regras:
+- Use apenas o que está no material colado. Se um campo não aparecer, escreva &quot;não informado&quot;.
+- Não invente URLs, autores ou datas.
+- Aponte fontes que parecem copiar outra fonte.
+- Aponte fontes que cobrem outra versão do jogo.
+[cole aqui o material]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-pt-2"><summary><span class="kit-n">2</span><span class="kit-t">Esqueleto da rota</span></summary><div class="kit-corpo"><p>Reconstrua a progressão: o que vem antes do quê, o que é obrigatório, o que é opcional e o que libera o quê.</p><h5 class="kit-rot">Medidas</h5><ul class="kit-lista"><li>Capítulos de 30 a 90 minutos de jogo, cada um terminando num marco claro (chefe, item-chave, área nova).</li><li>De 6 a 15 passos por capítulo.</li><li>IDs estáveis desde o início: <code>C01</code>, <code>C01-P03</code>. Nunca renumere; se precisar inserir, use <code>C01-P03a</code>.</li></ul><h5 class="kit-rot">Prompt 2 · esqueleto da progressão</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>Com base apenas nas fontes [F1] a [F4] coladas abaixo, monte o esqueleto da progressão de [jogo].
+Saída em tabela com as colunas:
+id | capítulo | área | objetivo | pré-requisitos | libera | obrigatório? | fontes | notas
+Regras:
+- Cada linha cita a(s) fonte(s) [F#] que sustentam a informação.
+- Quando as fontes discordarem, não escolha: escreva &quot;DIVERGÊNCIA&quot; e descreva o que cada uma diz.
+- Se faltar informação para um trecho, escreva &quot;LACUNA&quot;.
+- Não acrescente nada que não esteja nas fontes.
+[cole aqui as fontes]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-pt-3"><summary><span class="kit-n">3</span><span class="kit-t">Codificação comportamental (A–R–C)</span></summary><div class="kit-corpo"><p>Para cada passo, descreva a contingência programada pelo jogo. Aqui é onde o detonado vira instrumento de pesquisa.</p><h5 class="kit-rot">Codebook mínimo</h5><div class="kit-tab"><table><thead><tr><th scope="col">Campo</th><th scope="col">O que registrar</th><th scope="col">Exemplo</th></tr></thead><tbody><tr><td><code>antecedente</code></td><td>o que o jogo apresenta</td><td>barreira de madeira na trilha; machado no inventário</td></tr><tr><td><code>resposta</code></td><td>classe de ações do jogador</td><td>golpear a barreira com o machado</td></tr><tr><td><code>consequencia_programada</code></td><td>o que o jogo faz em seguida</td><td>a barreira some; o caminho abre</td></tr><tr><td><code>escala</code></td><td>molecular, intermediária ou molar</td><td>intermediária</td></tr><tr><td><code>dependencias</code></td><td>o que precisa ter acontecido antes</td><td>ter obtido o machado (C02-P02)</td></tr><tr><td><code>hipotese_funcional</code></td><td>interpretação, separada do fato</td><td>hipótese: reforço por acesso a área nova</td></tr><tr><td><code>fontes</code></td><td>de onde vem cada fato</td><td>[F2], [F3]</td></tr><tr><td><code>estado</code></td><td>documental, verificada em campanha ou contestada</td><td>documental</td></tr></tbody></table></div><h5 class="kit-rot">Prompt 3 · codificar as contingências</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>Para cada passo da tabela abaixo, descreva a contingência programada nos campos:
+antecedente, resposta, consequencia_programada, escala, dependencias, hipotese_funcional, fontes, estado.
+Regras:
+- &quot;consequencia_programada&quot; é o que o jogo faz. Não chame isso de reforço ou punição.
+- Escreva qualquer leitura funcional só em &quot;hipotese_funcional&quot;, começando por &quot;hipótese:&quot;.
+- &quot;escala&quot;: molecular (segundos: golpe, esquiva), intermediária (minutos: um combate, uma sala)
+  ou molar (horas: obter um item e voltar a uma área).
+- &quot;estado&quot; começa sempre como &quot;documental&quot;.
+- Mantenha os IDs da tabela.
+[cole aqui a tabela do passo 2]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-pt-4"><summary><span class="kit-n">4</span><span class="kit-t">Construir o site</span></summary><div class="kit-corpo"><p>Transforme o corpus num site navegável: em cada passo, o guia aparece primeiro e o laboratório (A–R–C, fontes, hipóteses) fica num botão recolhível.</p><h5 class="kit-rot">Estrutura de pastas</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>meu-jogo/
+  index.html
+  assets/css/estilo.css
+  assets/js/app.js
+  assets/data/guia.json          o corpus, separado do layout
+  assets/img/capa.webp           capa do volume
+  assets/img/prints/c01-p03.webp uma captura por passo, nomeada pelo ID
+  FONTES.md                      catálogo completo de fontes
+  CHANGELOG.md                   o que mudou em cada versão</code></pre></div><h5 class="kit-rot">Medidas de imagem</h5><div class="kit-tab"><table><thead><tr><th scope="col">Item</th><th scope="col">Medida</th><th scope="col">Formato</th><th scope="col">Peso máximo</th></tr></thead><tbody><tr><td>Capa</td><td>900 × 1200 px (3:4)</td><td>WebP ou JPG, qualidade 80 a 85</td><td>400 KB</td></tr><tr><td>Captura de jogo 2D antigo</td><td>resolução nativa ampliada 3× ou 4×, sem suavização (vizinho mais próximo). Master System: 256 × 192 → 768 × 576 ou 1024 × 768</td><td>PNG ou WebP sem perdas</td><td>300 KB</td></tr><tr><td>Captura de jogo 3D ou HD</td><td>1280 × 720 (16:9)</td><td>WebP, qualidade 80</td><td>150 KB</td></tr><tr><td>Mapa</td><td>largura de 1600 a 2400 px</td><td>PNG ou WebP</td><td>800 KB</td></tr></tbody></table></div><h5 class="kit-rot">Medidas de texto</h5><ul class="kit-lista"><li>Guia de cada passo: de 40 a 120 palavras. Laboratório: de 60 a 200 palavras.</li><li>Corpo do texto com no mínimo 16 px; o site precisa funcionar numa tela de 360 px.</li></ul><h5 class="kit-rot">Exemplo de um passo em `guia.json`</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>{
+  &quot;id&quot;: &quot;C02-P05&quot;,
+  &quot;capitulo&quot;: &quot;C02&quot;,
+  &quot;titulo&quot;: {&quot;pt&quot;: &quot;A barreira da floresta&quot;, &quot;en&quot;: &quot;The forest barrier&quot;},
+  &quot;guia&quot;: {&quot;pt&quot;: &quot;Use o machado na barreira de madeira ao norte do vilarejo.&quot;, &quot;en&quot;: &quot;Use the axe on the wooden barrier north of the village.&quot;},
+  &quot;arc&quot;: {
+    &quot;antecedente&quot;: &quot;barreira de madeira; machado no inventário&quot;,
+    &quot;resposta&quot;: &quot;golpear a barreira com o machado&quot;,
+    &quot;consequencia_programada&quot;: &quot;a barreira some e a trilha norte abre&quot;,
+    &quot;escala&quot;: &quot;intermediaria&quot;,
+    &quot;dependencias&quot;: [&quot;C02-P02&quot;],
+    &quot;hipotese_funcional&quot;: &quot;hipótese: reforço por acesso a área nova&quot;,
+    &quot;estado&quot;: &quot;documental&quot;
+  },
+  &quot;fontes&quot;: [&quot;F2&quot;, &quot;F3&quot;],
+  &quot;print&quot;: &quot;assets/img/prints/c02-p05.webp&quot;
+}</code></pre></div><h5 class="kit-rot">Prompt 4 · gerar o site</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>Crie um site estático (HTML, CSS e JavaScript, sem bibliotecas externas nem CDN) que leia assets/data/guia.json
+e mostre:
+- capítulos em abas; em cada capítulo, a lista de passos;
+- em cada passo: título, captura, texto do guia e um botão recolhível &quot;Laboratório&quot; com antecedente, resposta,
+  consequência programada, hipótese funcional e fontes;
+- uma página de fontes gerada a partir de FONTES.md;
+- português e inglês, com a escolha de idioma na URL (?lang=en);
+- legível em telas de 360 px a 1440 px, com foco visível e navegação por teclado.
+Restrições: nada de cookies, localStorage, contas, formulários de envio, analytics ou chamadas de rede.</code></pre></div><p><strong>Antes de jogar:</strong> congele a versão de referência do guia (por exemplo, <code>v1.0</code> no GitHub). É ela que diz o que o jogador tinha disponível durante a campanha.</p></div></details>
+<details class="kit-passo" id="kit-pt-5"><summary><span class="kit-n">5</span><span class="kit-t">Jogar</span></summary><div class="kit-corpo"><p>Jogue de verdade. Você não precisa seguir a rota do guia: a trajetória que você fizer é o dado.</p><h5 class="kit-rot">Ficha de sessão (uma por sessão)</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>sessao:            S03
+data:              [aaaa-mm-dd]
+inicio/fim:        [hh:mm] / [hh:mm]
+versao do jogo:    [edição/plataforma]
+versao do guia:    v1.0
+familiaridade:     [nunca jogou | já jogou | já terminou]
+objetivo:          [o que pretende fazer nesta sessão]
+gravacao:          [sim: arquivo e trecho | não]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-pt-6"><summary><span class="kit-n">6</span><span class="kit-t">Registrar episódios</span></summary><div class="kit-corpo"><p>Um episódio é uma situação do jogo com o que você fez e o que aconteceu. Registre durante a sessão ou logo depois, e marque qual dos dois.</p><h5 class="kit-rot">Medidas que valem a pena</h5><ul class="kit-lista"><li><strong>Frequência:</strong> número de tentativas até resolver (por exemplo, 4 golpes sem o machado).</li><li><strong>Latência:</strong> tempo entre o primeiro contato com a situação e a solução (mm:ss).</li><li><strong>Duração:</strong> tempo gasto numa área ou num combate.</li><li><strong>Marca de tempo:</strong> posição no vídeo (hh:mm:ss), se houver gravação.</li><li><strong>Assistência:</strong> nenhuma, mapa, pista, solução ou IA adaptativa, na ordem em que você usou.</li></ul><h5 class="kit-rot">Estados de observação (não misture)</h5><div class="kit-tab"><table><thead><tr><th scope="col">Código</th><th scope="col">Quando usar</th></tr></thead><tbody><tr><td><code>observed</code></td><td>aconteceu e você viu</td></tr><tr><td><code>did_not_occur</code></td><td>a situação foi testada e a resposta não aconteceu</td></tr><tr><td><code>not_tested</code></td><td>você não chegou a enfrentar ou tentar</td></tr><tr><td><code>unknown</code></td><td>algo aconteceu, mas não dá para dizer o quê</td></tr><tr><td><code>not_recorded</code></td><td>pode ter acontecido, mas não foi anotado</td></tr></tbody></table></div><h5 class="kit-rot">Prompt 5 · transformar o relato em episódios</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>Vou descrever o que aconteceu na sessão [S03] de [jogo]. Organize em episódios, um por linha, com os campos:
+episodio | passo_do_guia (ID ou &quot;fora do guia&quot;) | antecedente | resposta | resultado | tentativas | latencia
+| assistencia (em ordem) | observation_status | marca_de_tempo | registro (durante | retrospectivo)
+Regras:
+- Não preencha nenhum campo que eu não informei: escreva &quot;not_recorded&quot;.
+- Não deduza resultados. Se eu não disse o que aconteceu, o resultado fica &quot;unknown&quot;.
+- Não confunda &quot;não testei&quot; (not_tested) com &quot;não aconteceu&quot; (did_not_occur).
+- Ao final, liste o que ficou ambíguo para eu confirmar.
+Mostre a tabela para eu conferir antes de qualquer outra coisa.
+[relato da sessão]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-pt-7"><summary><span class="kit-n">7</span><span class="kit-t">Auditar</span></summary><div class="kit-corpo"><p>Compare a campanha com o guia. A concordância é evidência; a divergência é informação valiosa, nunca erro a esconder.</p><h5 class="kit-rot">Prompt 6 · auditoria</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>Compare os episódios abaixo com os passos previstos no guia (versão [v1.0]), usando os IDs.
+Liste em três blocos:
+1. Concordâncias: passo, o que o guia previa, episódio que confirma.
+2. Divergências: passo, o que o guia previa, o que aconteceu, possíveis explicações (versão, ordem, assistência).
+3. Não testados: passos que a campanha não cobriu.
+Regras:
+- Não altere o guia. Proponha correções com justificativa e evidência (episódio, marca de tempo, fonte).
+- Uma repetição de informação documental não conta como observação independente.
+- Uma única tentativa não demonstra função comportamental.
+[cole aqui os episódios e os passos do guia]</code></pre></div><h5 class="kit-rot">Modelo de entrada no CHANGELOG</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copiar</button><pre><code>v1.1 · [data]
+C02-P05  corrigido  a barreira também abre com a magia de fogo
+         evidência: S03-E12 (00:41:10); [F4], seção 3
+         estado: documental → verificada em campanha</code></pre></div></div></details>
+<details class="kit-passo" id="kit-pt-8"><summary><span class="kit-n">8</span><span class="kit-t">Compartilhar</span></summary><div class="kit-corpo"><p>Publique o guia no GitHub Pages, com fontes e changelog. Guarde seus registros com você: o acervo colaborativo BGRE ainda não recebe dados.</p><h5 class="kit-rot">Antes de publicar</h5><ul class="kit-lista"><li>Crédito a cada autor de FAQ, guia e mapa, no passo em que a informação aparece e em <code>FONTES.md</code>.</li><li>Nenhum texto, mapa ou imagem de terceiros copiado por inteiro sem permissão.</li><li>Nenhum dado pessoal nos arquivos públicos: nada de nomes, e-mails ou perfis de jogadores.</li><li>A IA aparece no histórico de produção (modelo, data, procedimento), nunca no lugar do autor da FAQ.</li></ul></div></details>
+<details class="kit-passo" id="kit-pt-9"><summary><span class="kit-n">✓</span><span class="kit-t">Checklist final</span></summary><div class="kit-corpo"><ul class="kit-check"><li><label><input type="checkbox"><span>Ficha do projeto com versão exata do jogo</span></label></li><li><label><input type="checkbox"><span>Pelo menos 3 fontes independentes catalogadas, com crédito</span></label></li><li><label><input type="checkbox"><span>Rota com IDs estáveis; divergências e lacunas marcadas</span></label></li><li><label><input type="checkbox"><span>A–R–C em todos os passos; hipóteses separadas dos fatos</span></label></li><li><label><input type="checkbox"><span>Site legível em 360 px, sem coleta de dados</span></label></li><li><label><input type="checkbox"><span>Versão de referência do guia congelada antes de jogar</span></label></li><li><label><input type="checkbox"><span>Sessões e episódios registrados com estado de observação</span></label></li><li><label><input type="checkbox"><span>Auditoria feita; correções no CHANGELOG</span></label></li><li><label><input type="checkbox"><span>Fontes e créditos conferidos antes de publicar</span></label></li></ul></div></details>
+<p class="kit-rodape">Detonados CRIACOM · CRIAtividade &amp; COMportamento · Universidade Estadual de Londrina. Site do CRIACOM: <a href="https://criacom.github.io/lab/" target="_blank" rel="noopener">https://criacom.github.io/lab/</a> · Instagram @criacom.uel. Base teórica: de Oliveira, Mazza &amp; Neves Filho (2026), <em>Perspectives on Behavior Science</em>, <a href="https://doi.org/10.1007/s40614-026-00528-x" target="_blank" rel="noopener">https://doi.org/10.1007/s40614-026-00528-x</a></p>
+    </div>
+    <div class="kit-corpo-lang" data-kit="en" lang="en" hidden>
+<div class="kit-intro"><p>Building kit for a behavioral walkthrough, using the BGRE method of the CRIACOM Walkthroughs (Detonados CRIACOM, UEL). Version 1.0, December 2026.</p><p>This guide is for building the walkthrough of any game, the way we do it at CRIACOM. Use whichever AI assistant you like, but check everything: AI organizes and compares; whoever states a fact about the game is the cited source or your own playthrough. The prompts below are templates. Replace whatever is in brackets and always paste the source material along with the request.</p><p>The examples use a fictitious action RPG, "Legend of the Axe", so that templates are not mistaken for data from a real game.</p></div>
+<ol class="kit-nav"><li><a href="#kit-en-0" title="Project sheet">0</a></li><li><a href="#kit-en-1" title="Source catalogue">1</a></li><li><a href="#kit-en-2" title="Route skeleton">2</a></li><li><a href="#kit-en-3" title="Behavioral coding (A–R–C)">3</a></li><li><a href="#kit-en-4" title="Build the site">4</a></li><li><a href="#kit-en-5" title="Play">5</a></li><li><a href="#kit-en-6" title="Record episodes">6</a></li><li><a href="#kit-en-7" title="Audit">7</a></li><li><a href="#kit-en-8" title="Share">8</a></li><li><a href="#kit-en-9" title="Final checklist">✓</a></li></ol>
+<details class="kit-passo" id="kit-en-0" open><summary><span class="kit-n">0</span><span class="kit-t">Project sheet</span></summary><div class="kit-corpo"><p>Before opening any guide, decide what you will cover. An undefined scope is the most common reason a walkthrough never gets finished.</p><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>game:            Legend of the Axe (fictitious example)
+platform:        Master System
+edition:         cartridge, Brazilian release, revision 1
+game language:   English
+mode:            main campaign, single player
+scope:           from start to credits + optional items
+out of scope:    speedruns, glitches
+achievements:    [none | RetroAchievements set: name and version]
+expected hours:  [estimate]</code></pre></div><h5 class="kit-rot">Measures</h5><ul class="kit-lista"><li>1 game, 1 edition, 1 platform per walkthrough. Different versions (remake, re-release, patch) are different games until shown otherwise.</li><li>Note the exact version: region, cartridge revision, patch or build number.</li></ul></div></details>
+<details class="kit-passo" id="kit-en-1"><summary><span class="kit-n">1</span><span class="kit-t">Source catalogue</span></summary><div class="kit-corpo"><p>Gather community documentation: FAQs, guides, maps, manuals, wikis and reference videos.</p><h5 class="kit-rot">Measures</h5><ul class="kit-lista"><li>At least 3 independent sources; 4 to 6 is ideal.</li><li>At least 1 map source and 1 source covering the whole game.</li><li>A source that copies another does not count as independent. Note when that happens.</li></ul><h5 class="kit-rot">Reference template (one per source)</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>[S1]
+author/pseudonym:  [as shown in the source]
+title:             [guide title]
+site and URL:      [address]
+section used:      [chapter or section]
+guide version:     [if any]
+game version:      [edition/platform the guide covers]
+accessed on:       [date]
+licence/permission:[what the author allows]</code></pre></div><h5 class="kit-rot">Prompt 1 · organize the sources</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>Below I will paste the headers and some excerpts of [N] guides about [game], [platform], [edition].
+For each source, fill in the reference template: author/pseudonym, title, URL, section, guide version,
+game version covered and access date.
+Rules:
+- Use only what is in the pasted material. If a field is missing, write &quot;not stated&quot;.
+- Do not invent URLs, authors or dates.
+- Flag sources that seem to copy another source.
+- Flag sources that cover a different version of the game.
+[paste the material here]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-en-2"><summary><span class="kit-n">2</span><span class="kit-t">Route skeleton</span></summary><div class="kit-corpo"><p>Reconstruct the progression: what comes before what, what is required, what is optional and what unlocks what.</p><h5 class="kit-rot">Measures</h5><ul class="kit-lista"><li>Chapters of 30 to 90 minutes of play, each ending at a clear milestone (boss, key item, new area).</li><li>6 to 15 steps per chapter.</li><li>Stable IDs from the start: <code>C01</code>, <code>C01-P03</code>. Never renumber; to insert, use <code>C01-P03a</code>.</li></ul><h5 class="kit-rot">Prompt 2 · progression skeleton</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>Based only on sources [S1] to [S4] pasted below, build the progression skeleton of [game].
+Output a table with the columns:
+id | chapter | area | objective | prerequisites | unlocks | required? | sources | notes
+Rules:
+- Each row cites the source(s) [S#] supporting it.
+- When sources disagree, do not pick one: write &quot;DISCREPANCY&quot; and describe what each says.
+- If information is missing for a stretch, write &quot;GAP&quot;.
+- Add nothing that is not in the sources.
+[paste the sources here]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-en-3"><summary><span class="kit-n">3</span><span class="kit-t">Behavioral coding (A–R–C)</span></summary><div class="kit-corpo"><p>For each step, describe the contingency programmed by the game. This is where the walkthrough becomes a research instrument.</p><h5 class="kit-rot">Minimal codebook</h5><div class="kit-tab"><table><thead><tr><th scope="col">Field</th><th scope="col">What to record</th><th scope="col">Example</th></tr></thead><tbody><tr><td><code>antecedent</code></td><td>what the game presents</td><td>wooden barrier on the path; axe in the inventory</td></tr><tr><td><code>response</code></td><td>class of player actions</td><td>strike the barrier with the axe</td></tr><tr><td><code>programmed_consequence</code></td><td>what the game does next</td><td>the barrier vanishes; the path opens</td></tr><tr><td><code>scale</code></td><td>molecular, intermediate or molar</td><td>intermediate</td></tr><tr><td><code>dependencies</code></td><td>what must have happened before</td><td>having obtained the axe (C02-P02)</td></tr><tr><td><code>functional_hypothesis</code></td><td>interpretation, kept apart from fact</td><td>hypothesis: reinforcement by access to a new area</td></tr><tr><td><code>sources</code></td><td>where each fact comes from</td><td>[S2], [S3]</td></tr><tr><td><code>status</code></td><td>documentary, checked in a playthrough or disputed</td><td>documentary</td></tr></tbody></table></div><h5 class="kit-rot">Prompt 3 · code the contingencies</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>For each step in the table below, describe the programmed contingency in the fields:
+antecedent, response, programmed_consequence, scale, dependencies, functional_hypothesis, sources, status.
+Rules:
+- &quot;programmed_consequence&quot; is what the game does. Do not call it reinforcement or punishment.
+- Write any functional reading only in &quot;functional_hypothesis&quot;, starting with &quot;hypothesis:&quot;.
+- &quot;scale&quot;: molecular (seconds: a strike, a dodge), intermediate (minutes: one fight, one room)
+  or molar (hours: get an item and return to an area).
+- &quot;status&quot; always starts as &quot;documentary&quot;.
+- Keep the table&#x27;s IDs.
+[paste the table from step 2 here]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-en-4"><summary><span class="kit-n">4</span><span class="kit-t">Build the site</span></summary><div class="kit-corpo"><p>Turn the corpus into a navigable site: in each step, the guide comes first and the lab (A–R–C, sources, hypotheses) sits behind a collapsible button.</p><h5 class="kit-rot">Folder structure</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>my-game/
+  index.html
+  assets/css/style.css
+  assets/js/app.js
+  assets/data/guide.json         the corpus, kept apart from the layout
+  assets/img/cover.webp          volume cover
+  assets/img/shots/c01-p03.webp  one screenshot per step, named by ID
+  SOURCES.md                     full source catalogue
+  CHANGELOG.md                   what changed in each version</code></pre></div><h5 class="kit-rot">Image measures</h5><div class="kit-tab"><table><thead><tr><th scope="col">Item</th><th scope="col">Size</th><th scope="col">Format</th><th scope="col">Max weight</th></tr></thead><tbody><tr><td>Cover</td><td>900 × 1200 px (3:4)</td><td>WebP or JPG, quality 80 to 85</td><td>400 KB</td></tr><tr><td>Screenshot, classic 2D game</td><td>native resolution scaled 3× or 4× with no smoothing (nearest neighbour). Master System: 256 × 192 → 768 × 576 or 1024 × 768</td><td>PNG or lossless WebP</td><td>300 KB</td></tr><tr><td>Screenshot, 3D or HD game</td><td>1280 × 720 (16:9)</td><td>WebP, quality 80</td><td>150 KB</td></tr><tr><td>Map</td><td>1600 to 2400 px wide</td><td>PNG or WebP</td><td>800 KB</td></tr></tbody></table></div><h5 class="kit-rot">Text measures</h5><ul class="kit-lista"><li>Guide text per step: 40 to 120 words. Lab: 60 to 200 words.</li><li>Body text at least 16 px; the site must work on a 360 px screen.</li></ul><h5 class="kit-rot">Example of one step in `guide.json`</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>{
+  &quot;id&quot;: &quot;C02-P05&quot;,
+  &quot;chapter&quot;: &quot;C02&quot;,
+  &quot;title&quot;: {&quot;pt&quot;: &quot;A barreira da floresta&quot;, &quot;en&quot;: &quot;The forest barrier&quot;},
+  &quot;guide&quot;: {&quot;pt&quot;: &quot;Use o machado na barreira de madeira ao norte do vilarejo.&quot;, &quot;en&quot;: &quot;Use the axe on the wooden barrier north of the village.&quot;},
+  &quot;arc&quot;: {
+    &quot;antecedent&quot;: &quot;wooden barrier; axe in the inventory&quot;,
+    &quot;response&quot;: &quot;strike the barrier with the axe&quot;,
+    &quot;programmed_consequence&quot;: &quot;the barrier vanishes and the north path opens&quot;,
+    &quot;scale&quot;: &quot;intermediate&quot;,
+    &quot;dependencies&quot;: [&quot;C02-P02&quot;],
+    &quot;functional_hypothesis&quot;: &quot;hypothesis: reinforcement by access to a new area&quot;,
+    &quot;status&quot;: &quot;documentary&quot;
+  },
+  &quot;sources&quot;: [&quot;S2&quot;, &quot;S3&quot;],
+  &quot;shot&quot;: &quot;assets/img/shots/c02-p05.webp&quot;
+}</code></pre></div><h5 class="kit-rot">Prompt 4 · generate the site</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>Create a static website (HTML, CSS and JavaScript, no external libraries or CDN) that reads assets/data/guide.json
+and shows:
+- chapters as tabs; in each chapter, the list of steps;
+- in each step: title, screenshot, guide text and a collapsible &quot;Lab&quot; button with antecedent, response,
+  programmed consequence, functional hypothesis and sources;
+- a sources page generated from SOURCES.md;
+- Portuguese and English, with the language choice in the URL (?lang=en);
+- readable on 360 px to 1440 px screens, with visible focus and keyboard navigation.
+Constraints: no cookies, localStorage, accounts, submission forms, analytics or network calls.</code></pre></div><p><strong>Before playing:</strong> freeze the walkthrough's reference version (for example, <code>v1.0</code> on GitHub). It records what the player had available during the playthrough.</p></div></details>
+<details class="kit-passo" id="kit-en-5"><summary><span class="kit-n">5</span><span class="kit-t">Play</span></summary><div class="kit-corpo"><p>Play for real. You do not have to follow the guide's route: the trajectory you take is the data.</p><h5 class="kit-rot">Session sheet (one per session)</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>session:           S03
+date:              [yyyy-mm-dd]
+start/end:         [hh:mm] / [hh:mm]
+game version:      [edition/platform]
+guide version:     v1.0
+familiarity:       [never played | played before | finished before]
+goal:              [what you plan to do in this session]
+recording:         [yes: file and segment | no]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-en-6"><summary><span class="kit-n">6</span><span class="kit-t">Record episodes</span></summary><div class="kit-corpo"><p>An episode is a game situation plus what you did and what happened. Record it during the session or right after, and note which.</p><h5 class="kit-rot">Measures worth taking</h5><ul class="kit-lista"><li><strong>Frequency:</strong> number of attempts until solved (for example, 4 strikes without the axe).</li><li><strong>Latency:</strong> time from first contact with the situation to the solution (mm:ss).</li><li><strong>Duration:</strong> time spent in an area or a fight.</li><li><strong>Timestamp:</strong> position in the video (hh:mm:ss), if recorded.</li><li><strong>Assistance:</strong> none, map, hint, solution or adaptive AI, in the order used.</li></ul><h5 class="kit-rot">Observation states (do not mix them)</h5><div class="kit-tab"><table><thead><tr><th scope="col">Code</th><th scope="col">When to use</th></tr></thead><tbody><tr><td><code>observed</code></td><td>it happened and you saw it</td></tr><tr><td><code>did_not_occur</code></td><td>the situation was tested and the response did not happen</td></tr><tr><td><code>not_tested</code></td><td>you never faced or tried it</td></tr><tr><td><code>unknown</code></td><td>something happened, but you cannot tell what</td></tr><tr><td><code>not_recorded</code></td><td>it may have happened, but nobody wrote it down</td></tr></tbody></table></div><h5 class="kit-rot">Prompt 5 · turn an account into episodes</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>I will describe what happened in session [S03] of [game]. Organize it into episodes, one per row, with the fields:
+episode | guide_step (ID or &quot;outside the guide&quot;) | antecedent | response | outcome | attempts | latency
+| assistance (in order) | observation_status | timestamp | recorded (during | retrospective)
+Rules:
+- Do not fill in any field I did not report: write &quot;not_recorded&quot;.
+- Do not infer outcomes. If I did not say what happened, the outcome is &quot;unknown&quot;.
+- Do not confuse &quot;did not test&quot; (not_tested) with &quot;did not happen&quot; (did_not_occur).
+- At the end, list anything ambiguous for me to confirm.
+Show me the table to check before anything else.
+[session account]</code></pre></div></div></details>
+<details class="kit-passo" id="kit-en-7"><summary><span class="kit-n">7</span><span class="kit-t">Audit</span></summary><div class="kit-corpo"><p>Compare the playthrough with the guide. Agreement is evidence; a discrepancy is valuable information, never an error to hide.</p><h5 class="kit-rot">Prompt 6 · audit</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>Compare the episodes below with the steps predicted by the guide (version [v1.0]), using the IDs.
+List them in three blocks:
+1. Agreements: step, what the guide predicted, episode that confirms it.
+2. Discrepancies: step, what the guide predicted, what happened, possible explanations (version, order, assistance).
+3. Not tested: steps the playthrough did not cover.
+Rules:
+- Do not change the guide. Propose corrections with justification and evidence (episode, timestamp, source).
+- Repeated documentary information does not count as an independent observation.
+- A single attempt does not demonstrate a behavioral function.
+[paste the episodes and the guide steps here]</code></pre></div><h5 class="kit-rot">CHANGELOG entry template</h5><div class="kit-code"><button type="button" class="kit-copia" data-kit-copia>Copy</button><pre><code>v1.1 · [date]
+C02-P05  corrected  the barrier also opens with the fire spell
+         evidence: S03-E12 (00:41:10); [S4], section 3
+         status: documentary → checked in a playthrough</code></pre></div></div></details>
+<details class="kit-passo" id="kit-en-8"><summary><span class="kit-n">8</span><span class="kit-t">Share</span></summary><div class="kit-corpo"><p>Publish the guide on GitHub Pages, with sources and changelog. Keep your records yourself: the BGRE collaborative repository does not accept data yet.</p><h5 class="kit-rot">Before publishing</h5><ul class="kit-lista"><li>Credit every FAQ, guide and map author, in the step where the information appears and in <code>SOURCES.md</code>.</li><li>No third-party text, map or image copied in full without permission.</li><li>No personal data in public files: no names, e-mails or player profiles.</li><li>AI appears in the production history (model, date, procedure), never in place of the FAQ author.</li></ul></div></details>
+<details class="kit-passo" id="kit-en-9"><summary><span class="kit-n">✓</span><span class="kit-t">Final checklist</span></summary><div class="kit-corpo"><ul class="kit-check"><li><label><input type="checkbox"><span>Project sheet with the exact game version</span></label></li><li><label><input type="checkbox"><span>At least 3 independent sources catalogued and credited</span></label></li><li><label><input type="checkbox"><span>Route with stable IDs; discrepancies and gaps flagged</span></label></li><li><label><input type="checkbox"><span>A–R–C in every step; hypotheses kept apart from facts</span></label></li><li><label><input type="checkbox"><span>Site readable at 360 px, with no data collection</span></label></li><li><label><input type="checkbox"><span>Guide reference version frozen before playing</span></label></li><li><label><input type="checkbox"><span>Sessions and episodes recorded with an observation state</span></label></li><li><label><input type="checkbox"><span>Audit done; corrections in the CHANGELOG</span></label></li><li><label><input type="checkbox"><span>Sources and credits checked before publishing</span></label></li></ul></div></details>
+<p class="kit-rodape">CRIACOM Walkthroughs (Detonados CRIACOM) · CRIAtividade &amp; COMportamento · Universidade Estadual de Londrina. Lab: <a href="https://criacom.github.io/lab/" target="_blank" rel="noopener">https://criacom.github.io/lab/</a> · Instagram @criacom.uel. Theoretical basis: de Oliveira, Mazza &amp; Neves Filho (2026), <em>Perspectives on Behavior Science</em>, <a href="https://doi.org/10.1007/s40614-026-00528-x" target="_blank" rel="noopener">https://doi.org/10.1007/s40614-026-00528-x</a></p>
+    </div>
+  </div>
+</section>
+<!-- ======================================== 03 INSTRUMENTO -->
+<section class="mp-sec" id="instrumento" aria-labelledby="t-inst">
+  <div class="mp-sec-cab"><span class="n">03</span><p class="k" data-en="The instrument">O instrumento</p><h2 id="t-inst" data-en="Three ways to use the same guide">Três modos de usar o mesmo guia</h2></div>
+  <div class="mp-txt">
+    <p data-en="The behavioral walkthrough combines three interfaces drawing on the same corpus. In Walkthrough mode, players consult maps, objectives, and solutions. In Recording mode, they document what happened in their own playthrough. In Lab mode, they examine the contingency network, dependencies, and evidence behind the reconstruction. Research does not require players to use every feature or submit their data.">O detonado comportamental reúne três interfaces alimentadas pelo mesmo corpus. No modo Detonado, o jogador consulta mapas, objetivos e soluções. No modo Coleta, registra o que aconteceu em sua própria campanha. No modo Laboratório, pode examinar a rede de contingências, as dependências e as evidências que sustentam a reconstrução. A investigação não exige que o jogador utilize todas as funções ou envie seus dados.</p>
+  </div>
+
+    <!-- Figura B · demonstração. Sem JS, os três painéis aparecem em sequência. Nada é enviado nem guardado. -->
+    <div class="bgrem-demo" id="bgrem-demo">
+      <div class="bgrem-demo-cab">
+        <div>
+          <p class="kicker" data-en="Interactive example · Figure B">Exemplo interativo · Figura B</p>
+          <h3 class="bgrem-h3" data-en="One episode, three ways of looking">O mesmo episódio, três formas de olhar</h3>
+        </div>
+        <p class="bgrem-nota-ex" data-en="A teaching example from a generic action RPG. It describes no data from a real game.">Exemplo didático de um action RPG genérico. Não descreve dados de um jogo real.</p>
+      </div>
+
+      <div class="bgrem-demo-grid">
+        <figure class="bgrem-cena" aria-labelledby="bgrem-cena-leg">
+          <svg viewBox="0 0 160 96" role="img" aria-labelledby="bgrem-cena-t" shape-rendering="crispEdges" data-estado="inicio" id="bgrem-cena-svg">
+            <title id="bgrem-cena-t" data-en="Scene: a character facing a wooden barrier; an axe in the inventory.">Cena: um personagem diante de uma barreira de madeira; um machado no inventário.</title>
+            <rect width="160" height="96" fill="#FFF8E6"/>
+            <rect y="72" width="160" height="24" fill="#E9E2D4"/><rect y="72" width="160" height="2" fill="#16130E"/>
+            <g fill="#DDD3C1"><rect x="8" y="80" width="6" height="2"/><rect x="44" y="86" width="8" height="2"/><rect x="118" y="82" width="6" height="2"/><rect x="140" y="88" width="8" height="2"/></g>
+            <!-- inventário -->
+            <g class="c-inv"><rect x="6" y="6" width="22" height="18" fill="#16130E"/><rect x="8" y="8" width="18" height="14" fill="#F3EEE4"/>
+              <g class="c-inv-machado"><rect x="16" y="9" width="2" height="12" fill="#8A5A2B"/><rect x="11" y="10" width="5" height="5" fill="#FFC531"/><rect x="10" y="11" width="1" height="3" fill="#FFC531"/></g>
+              <rect class="c-inv-x" x="9" y="14" width="16" height="2" fill="#D8261C" transform="rotate(-35 17 15)"/></g>
+            <!-- barreira -->
+            <g class="c-barreira">
+              <rect x="100" y="34" width="8" height="38" fill="#B9762F"/><rect x="110" y="30" width="8" height="42" fill="#A0652A"/><rect x="120" y="36" width="8" height="36" fill="#B9762F"/>
+              <rect x="98" y="44" width="32" height="5" fill="#D8261C"/><rect x="98" y="58" width="32" height="5" fill="#D8261C"/>
+              <rect x="100" y="34" width="8" height="2" fill="#16130E"/><rect x="110" y="30" width="8" height="2" fill="#16130E"/><rect x="120" y="36" width="8" height="2" fill="#16130E"/>
+            </g>
+            <g class="c-aberta"><rect x="96" y="68" width="10" height="4" fill="#B9762F"/><rect x="108" y="69" width="12" height="3" fill="#A0652A"/><rect x="124" y="67" width="8" height="5" fill="#B9762F"/>
+              <rect x="134" y="46" width="2" height="2" fill="#FFC531"/><rect x="140" y="40" width="2" height="2" fill="#FFC531"/><rect x="146" y="50" width="2" height="2" fill="#FFC531"/></g>
+            <!-- personagem -->
+            <g class="c-heroi">
+              <rect x="44" y="38" width="12" height="10" fill="#F2C7A0"/><rect x="43" y="36" width="14" height="4" fill="#16130E"/><rect x="52" y="42" width="2" height="2" fill="#16130E"/>
+              <rect x="42" y="48" width="16" height="14" fill="#D8261C"/><rect x="42" y="56" width="16" height="2" fill="#FFC531"/>
+              <rect x="44" y="62" width="5" height="10" fill="#16130E"/><rect x="51" y="62" width="5" height="10" fill="#16130E"/>
+              <rect x="58" y="50" width="4" height="8" fill="#F2C7A0"/>
+            </g>
+            <g class="c-golpe"><rect x="62" y="34" width="2" height="18" fill="#8A5A2B"/><rect x="62" y="32" width="8" height="6" fill="#FFC531"/><rect x="70" y="33" width="2" height="4" fill="#FFC531"/>
+              <rect x="80" y="40" width="10" height="2" fill="#16130E"/><rect x="82" y="46" width="12" height="2" fill="#16130E"/></g>
+            <g class="c-tenta"><rect x="64" y="50" width="6" height="4" fill="#F2C7A0"/><rect x="86" y="42" width="2" height="8" fill="#D8261C"/><rect x="84" y="44" width="6" height="2" fill="#D8261C" transform="rotate(45 87 45)"/><rect x="84" y="44" width="6" height="2" fill="#D8261C" transform="rotate(-45 87 45)"/></g>
+            <g class="c-duvida"><rect x="62" y="16" width="22" height="16" fill="#16130E"/><text x="73" y="28" font-size="12" text-anchor="middle" fill="#FFC531" font-family="DotGothic, monospace">?</text><rect x="62" y="32" width="4" height="4" fill="#16130E"/></g>
+          </svg>
+          <figcaption id="bgrem-cena-leg" class="bgrem-cena-leg" aria-live="polite" data-bgrem-cena-leg>—</figcaption>
+        </figure>
+
+        <div class="bgrem-tabsbox">
+          <div class="bgrem-tabs" role="tablist" aria-label="Três modos do detonado" data-en-aria="Three walkthrough modes">
+            <button type="button" role="tab" id="bgrem-tab-det" aria-controls="bgrem-pan-det" aria-selected="true"><b>01</b><span data-en="Walkthrough">Detonado</span></button>
+            <button type="button" role="tab" id="bgrem-tab-col" aria-controls="bgrem-pan-col" aria-selected="false" tabindex="-1"><b>02</b><span data-en="Recording">Coleta</span></button>
+            <button type="button" role="tab" id="bgrem-tab-lab" aria-controls="bgrem-pan-lab" aria-selected="false" tabindex="-1"><b>03</b><span data-en="Lab">Laboratório</span></button>
+          </div>
+
+          <div class="bgrem-pan" role="tabpanel" id="bgrem-pan-det" aria-labelledby="bgrem-tab-det" tabindex="0">
+            <p class="bgrem-pan-k" data-en="Walkthrough mode · example step">Modo Detonado · passo de exemplo</p>
+            <p class="bgrem-guia" data-en="A barrier blocks the path. If the axe is available, use it to open the passage.">Uma barreira bloqueia o caminho. Se o machado estiver disponível, use-o para abrir a passagem.</p>
+            <p class="bgrem-pan-pe" data-en="Here the guide tells the player what to do. That is exactly why guide use must be recorded: it can change the behavior being studied.">Aqui o guia diz ao jogador o que fazer. É justamente por isso que a consulta precisa ser registrada: ela pode mudar o comportamento estudado.</p>
+          </div>
+
+          <div class="bgrem-pan" role="tabpanel" id="bgrem-pan-col" aria-labelledby="bgrem-tab-col" tabindex="0">
+            <p class="bgrem-pan-k" data-en="Recording mode">Modo Coleta</p>
+            <p class="bgrem-guia menor" data-en="What happened in your interaction? Did you try to cross, attack, look for a tool, or consult the guide? Record the outcome without guessing what you did not observe.">O que aconteceu na sua interação? Você tentou atravessar, atacou, procurou uma ferramenta ou consultou o guia? Registre o resultado, sem preencher por suposição o que não observou.</p>
+            <fieldset class="bgrem-campo">
+              <legend data-en="1 · What did you do?">1 · O que você fez?</legend>
+              <div class="bgrem-opcoes">
+                <label><input type="radio" name="bgrem-res" value="sem"><span data-en="Tried without the axe">Tentei sem o machado</span></label>
+                <label><input type="radio" name="bgrem-res" value="com"><span data-en="Used the axe">Usei o machado</span></label>
+                <label><input type="radio" name="bgrem-res" value="nao"><span data-en="Did not test">Não testei</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="bgrem-campo">
+              <legend data-en="2 · Assistance used (in order; more than one allowed)">2 · Assistência usada (em ordem; pode ser mais de uma)</legend>
+              <div class="bgrem-opcoes chips">
+                <label><input type="checkbox" name="bgrem-ass" value="none"><span data-en="Did not consult">Não consultei</span></label>
+                <label><input type="checkbox" name="bgrem-ass" value="map"><span data-en="Map">Mapa</span></label>
+                <label><input type="checkbox" name="bgrem-ass" value="hint"><span data-en="Hint">Pista</span></label>
+                <label><input type="checkbox" name="bgrem-ass" value="solution"><span data-en="Solution">Solução</span></label>
+                <label><input type="checkbox" name="bgrem-ass" value="adaptive_ai"><span data-en="Adaptive AI">IA adaptativa</span></label>
+                <label><input type="checkbox" name="bgrem-ass" value="unknown"><span data-en="Unknown">Indeterminado</span></label>
+              </div>
+            </fieldset>
+            <div class="bgrem-registro" data-bgrem-registro aria-live="polite">
+              <p class="bgrem-vazio" data-en="Choose what you did to see an example record.">Escolha o que você fez para ver um registro de exemplo.</p>
+            </div>
+            <div class="bgrem-acoes-demo">
+              <button type="button" class="btn" data-bgrem-reset data-en="Reset example">Limpar exemplo</button>
+              <button type="button" class="btn" data-bgrem-json disabled data-en="Download example record (JSON)">Baixar registro de exemplo (JSON)</button>
+              <button type="button" class="btn" data-bgrem-copia disabled data-en="Copy JSON">Copiar JSON</button>
+            </div>
+          </div>
+
+          <div class="bgrem-pan" role="tabpanel" id="bgrem-pan-lab" aria-labelledby="bgrem-tab-lab" tabindex="0">
+            <p class="bgrem-pan-k" data-en="Lab mode">Modo Laboratório</p>
+            <div class="bgrem-arc" role="table" aria-label="Relação antecedente, resposta e consequência" data-en-aria="Antecedent, response and consequence">
+              <div role="row" class="bgrem-arc-cab">
+                <span role="columnheader" data-en="Antecedent conditions">Condições antecedentes</span>
+                <span role="columnheader" data-en="Response">Resposta</span>
+                <span role="columnheader" data-en="Programmed consequence">Consequência programada</span>
+              </div>
+              <div role="row">
+                <span role="cell" data-en="Barrier + axe available">Barreira + machado disponível</span>
+                <span role="cell" data-en="Strike with the axe">Golpear com o machado</span>
+                <span role="cell" data-en="Path opens">Passagem liberada</span>
+              </div>
+            </div>
+            <p class="bgrem-pan-pe" data-en="Removing the barrier is a programmed consequence. Demonstrating a reinforcing function requires evidence concerning the player's behavior.">A remoção da barreira é uma consequência programada. Para demonstrar uma função reforçadora, precisamos de evidências relativas ao comportamento do jogador.</p>
+            <p class="bgrem-leitura" data-bgrem-leitura aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <p class="bgrem-aviso-demo" role="note"><b data-en="Teaching demo. No data is submitted.">Simulação didática. Nenhum dado é enviado.</b> <span data-en="Nothing is stored either: everything lives in this page's memory and disappears on reload. This is not a research form.">Nada é guardado: tudo fica na memória desta página e some ao recarregar. Não é um formulário de pesquisa.</span></p>
+    </div>
+
+  <h3 class="bgrem-h3" style="margin-top:44px" data-en="Three recording levels">Três níveis de coleta</h3>
+  <div class="mp-grade">
+    <div><p class="nv"><i class="c"></i><i></i><i></i></p><h4 data-en="Minimal recording">Coleta mínima</h4><p data-en="Mark paths, objectives, and outcomes.">Marcar caminhos, objetivos e resultados.</p></div>
+    <div><p class="nv"><i class="c"></i><i class="c"></i><i></i></p><h4 data-en="Assisted recording">Coleta assistida</h4><p data-en="Describe episodes to AI and check the proposed structured record.">Relatar episódios à IA e conferir a estruturação proposta.</p></div>
+    <div><p class="nv"><i class="c"></i><i class="c"></i><i class="c"></i></p><h4 data-en="Intensive recording">Coleta intensiva</h4><p data-en="Use video, timestamps, frequency and duration measures when available.">Utilizar vídeos, timestamps, medidas de frequência e duração quando disponíveis.</p></div>
+  </div>
+  <div class="mp-nota"><b data-en="Assistance is a variable">A assistência é uma variável</b><span data-en="Consulting a map is not equivalent to receiving an explicit solution. Guide use may change the interaction being studied, so it must be recorded. The protocol allows unassisted play, map consultation, hints, explicit solutions, and adaptive AI guidance. Modes may occur in sequence and are not necessarily mutually exclusive. A recorded consultation does not demonstrate that the player followed the instruction.">Consultar um mapa não equivale a receber uma solução explícita. A consulta pode modificar a interação investigada, e por isso precisa ser registrada. O protocolo permite jogar sem assistência, consultar mapas, receber pistas, receber soluções ou usar orientação adaptativa da IA. As modalidades podem ocorrer em sequência e não são necessariamente mutuamente exclusivas. A consulta registrada não demonstra que o jogador seguiu a instrução.</span></div>
+</section>
+
+<!-- ======================================== 04 DADOS -->
+<section class="mp-sec" id="dados" aria-labelledby="t-dados">
+  <div class="mp-sec-cab"><span class="n">04</span><p class="k" data-en="Data">Dados</p><h2 id="t-dados" data-en="What do we collect?">O que coletamos?</h2></div>
+  <div class="mp-txt">
+    <p data-en="We distinguish what the video game makes available, what happened in a particular playthrough, information about how records were produced, and proposed behavioral interpretations. This makes it possible to study relations between the programmed environment and gameplay without conflating data and hypotheses.">Separamos o que o videogame disponibiliza, o que aconteceu em determinada campanha, os dados sobre como os registros foram produzidos e as interpretações comportamentais propostas. Essa separação torna possível estudar a relação entre ambiente programado e atividade de jogar sem confundir dados com hipóteses.</p>
+  </div>
+  <table class="mp-tab">
+    <thead><tr><th scope="col" data-en="Category">Categoria</th><th scope="col" data-en="Example">Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td data-en="Programmed architecture">Arquitetura programada</td><td data-en="Barrier, access condition, and tool">Barreira, condição de acesso e ferramenta</td></tr>
+      <tr><td data-en="Interaction episode">Episódio de interação</td><td data-en="Choice, attempt, outcome, and context">Escolha, tentativa, resultado e contexto</td></tr>
+      <tr><td data-en="Playthrough trajectory">Trajetória</td><td data-en="Sequence of states actually traversed">Sequência de estados efetivamente percorridos</td></tr>
+      <tr><td data-en="Rhythms">Ritmos</td><td data-en="Intervals and alternations between action classes">Intervalos e alternâncias entre classes de ações</td></tr>
+      <tr><td>Paradata</td><td data-en="Source, walkthrough version, assistance, and recording procedure">Fonte, versão do guia, assistência e procedimento de registro</td></tr>
+      <tr class="interp"><td data-en="Interpretation">Interpretação</td><td data-en="Hypothesis about stimulus control, reinforcement, or chaining">Hipótese sobre controle de estímulos, reforçamento ou encadeamento</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Figura D · ritmos em diferentes escalas (ilustrativo, sem dados) -->
+  <figure class="bgrem-fig mp-fig" aria-labelledby="leg-ritmo">
+    <div class="bgrem-fig-ctl">
+      <span class="kicker" style="margin:0" data-en="Figure D · rhythms">Figura D · ritmos</span>
+      <span class="bgrem-esq" data-en="illustrative · not measured">ilustrativo · sem medidas</span>
+    </div>
+    <div class="bgrem-ritmo">
+      <div class="bgrem-ritmo-leg" role="group" aria-label="Destacar uma classe de eventos" data-en-aria="Highlight one class of events">
+        <button type="button" data-classe="ata" aria-pressed="false"><i class="c-ata"></i><span data-en="attack">ataque</span></button>
+        <button type="button" data-classe="rec" aria-pressed="false"><i class="c-rec"></i><span data-en="recovery">recuperação</span></button>
+        <button type="button" data-classe="exp" aria-pressed="false"><i class="c-exp"></i><span data-en="exploration">exploração</span></button>
+        <button type="button" data-classe="com" aria-pressed="false"><i class="c-com"></i><span data-en="combat">combate</span></button>
+        <button type="button" data-classe="mol" aria-pressed="false"><i class="c-mol"></i><span data-en="molar stage">etapa molar</span></button>
+      </div>
+      <div class="bgrem-trilho"><span data-en="Molecular scale">Escala molecular</span>
+        <div class="bgrem-segs"><i class="c-ata" style="flex:1" data-en="attack">ataque</i><i class="c-rec" style="flex:1.3" data-en="recovery">recuperação</i><i class="c-ata" style="flex:1" data-en="attack">ataque</i><i class="c-rec" style="flex:1.3" data-en="recovery">recuperação</i><i class="c-ata" style="flex:1" data-en="attack">ataque</i></div></div>
+      <div class="bgrem-trilho"><span data-en="Intermediate scale">Escala intermediária</span>
+        <div class="bgrem-segs"><i class="c-exp" style="flex:3" data-en="exploration">exploração</i><i class="c-com" style="flex:2" data-en="combat">combate</i><i class="c-rec" style="flex:1.4" data-en="recovery">recuperação</i><i class="c-exp" style="flex:2.6" data-en="exploration">exploração</i></div></div>
+      <div class="bgrem-trilho"><span data-en="Molar scale">Escala molar</span>
+        <div class="bgrem-segs molar"><i class="c-mol" style="flex:1" data-en="obstacle →">obstáculo →</i><i class="c-mol" style="flex:1.4" data-en="resource acquired →">aquisição do recurso →</i><i class="c-mol" style="flex:1" data-en="return →">retorno →</i><i class="c-mol" style="flex:1.1" data-en="progress">progressão</i></div></div>
+    </div>
+    <figcaption id="leg-ritmo" data-en="Cycles can overlap across time scales. Observed rhythms depend on programmed contingencies and the player's trajectory. Illustrative diagram, not measured data: segment widths mean nothing.">Ciclos podem ocorrer simultaneamente e em diferentes escalas. O ritmo observado depende das contingências programadas e da trajetória do jogador. Diagrama ilustrativo, sem dados mensurados: a largura dos segmentos não significa nada.</figcaption>
+  </figure>
+
+  <p class="mp-nota"><b data-en="Units of analysis">Unidades de análise</b><span data-en="Units of analysis are adapted to the game and research question. We do not invent unobserved or unreported frequencies, times, or behaviors.">A unidade de análise é adaptável ao jogo e à pergunta de pesquisa. Não inventamos frequências, tempos ou comportamentos que não foram observados ou relatados.</span></p>
+
+  <h3 class="bgrem-h3" style="margin-top:36px" data-en="Missing data do not mean absence of behavior">Dados ausentes não são ausência de comportamento</h3>
+  <div class="mp-ausentes">
+    <div><code>did_not_occur</code><b data-en="Did not occur">Não ocorreu</b><p data-en="The situation was tested and the response did not happen.">A situação foi testada e a resposta não aconteceu.</p></div>
+    <div><code>not_tested</code><b data-en="Not tested">Não testado</b><p data-en="The player never faced or tried the situation.">O jogador não chegou a enfrentar ou tentar a situação.</p></div>
+    <div><code>unknown</code><b data-en="Unknown">Indeterminado</b><p data-en="Something happened, but the record cannot tell what.">Algo aconteceu, mas o registro não permite dizer o quê.</p></div>
+    <div><code>not_recorded</code><b data-en="Not recorded">Não registrado</b><p data-en="It may have happened, but nobody wrote it down.">Pode ter acontecido, mas ninguém anotou.</p></div>
+    <p class="x" data-en="Four different states. A single true/false field would merge them.">Quatro estados diferentes. Um único campo verdadeiro/falso os misturaria.</p>
+  </div>
+</section>
+
+<!-- ======================================== 05 DATABASE -->
+<section class="mp-sec" id="database" aria-labelledby="t-db">
+  <div class="mp-sec-cab"><span class="n">05</span><p class="k" data-en="Repository under construction">Acervo em construção</p><h2 id="t-db">BGRE Database</h2></div>
+  <div class="mp-txt">
+    <p data-en="Our aim is to connect different players' playthroughs to the same model of a game's architecture, and later connect architectures across games. CRIACOM Walkthroughs can serve as public interfaces for this project. The future database could help us investigate which paths are more frequent, how guidance is associated with problem solving, and which contingency arrangements recur within a genre. Causal relations require appropriate research designs; an observational database alone does not demonstrate them.">A meta é conectar as campanhas de diferentes jogadores ao mesmo modelo de arquitetura do jogo e, posteriormente, conectar arquiteturas de diferentes jogos. Os Detonados CRIACOM podem funcionar como interfaces públicas desse projeto. A futura base permitirá investigar, por exemplo, quais trajetórias são mais frequentes, como a assistência está associada à resolução de situações-problema e quais arranjos de contingências são recorrentes em um gênero. Relações causais exigirão delineamentos adequados; a database observacional não as demonstra por si só.</p>
+  </div>
+  <figure class="mp-fig" style="margin:30px 0 10px" aria-labelledby="leg-db">
+    <div class="bgrem-acervo" role="img" aria-label="Diagrama: os jogos A, B e C têm cada um uma rede de contingências e várias campanhas pseudonimizadas; todos convergem para um corpus compartilhado e para comparações intra e intergêneros." data-en-aria="Diagram: games A, B and C each have a contingency network and several pseudonymized playthroughs; all converge on a shared corpus and on within- and across-genre comparisons.">
+      <span class="bgrem-acervo-tag" data-en="Future repository · schematic">Acervo futuro · esquema</span>
+      <div class="bgrem-jogos">
+        <div class="bgrem-jogo"><b data-en="Game A">Jogo A</b><span data-en="contingency network">rede de contingências</span><em><i>A1</i><i>A2</i><i>A3</i></em></div>
+        <div class="bgrem-jogo"><b data-en="Game B">Jogo B</b><span data-en="contingency network">rede de contingências</span><em><i>B1</i><i>B2</i></em></div>
+        <div class="bgrem-jogo"><b data-en="Game C">Jogo C</b><span data-en="contingency network">rede de contingências</span><em><i>C1</i><i>C2</i><i>C3</i></em></div>
+      </div>
+      <div class="bgrem-converge" aria-hidden="true"></div>
+      <div class="bgrem-final"><span data-en="Shared corpus">Corpus compartilhado</span><i aria-hidden="true">→</i><span data-en="Within- and across-genre comparisons">Comparações intra e intergêneros</span></div>
+    </div>
+    <figcaption id="leg-db" style="margin-top:10px;font-size:15px;color:var(--cinza)" data-en="Letters stand for games and pseudonymized playthroughs. No counts are shown: the repository does not exist yet.">Letras indicam jogos e campanhas pseudonimizadas. Não há contagens: o acervo ainda não existe.</figcaption>
+  </figure>
+
+  <h3 class="bgrem-h3" style="margin-top:34px" data-en="One method, different games">Um método, diferentes jogos</h3>
+  <div class="mp-txt" style="margin-top:12px">
+    <p data-en="The core of the method applies to turn-based RPGs, action RPGs, platformers, fighting, puzzle and other genres. In procedural games the object is rules and classes of situations, not an exhaustive list of matches. We do not claim the method has already been validated in every genre.">O núcleo do método se aplica a RPGs por turnos, action RPGs, plataforma, luta, puzzle e outros gêneros. Em jogos procedurais, o objeto são regras e classes de situações, não uma enumeração exaustiva de partidas. Não afirmamos que o método já tenha sido validado em todos os gêneros.</p>
+  </div>
+
+  <h3 class="bgrem-h3" style="margin-top:30px" data-en="Where we are">Onde estamos</h3>
+  <ol class="mp-fases">
+    <li class="atual" data-aqui="você está aqui" data-en-aqui="you are here"><b data-en="Current">Atual</b><p data-en="Static walkthroughs, documentary reconstruction and internal pilots; public communication of the method.">Detonados estáticos, reconstrução documental e pilotos internos; comunicação pública do método.</p></li>
+    <li><b data-en="Next">Próxima</b><p data-en="Harmonized schema and codebook; local record sheets, export/import and consistency checks.">Esquema e codebook harmonizados; fichas locais, exportação/importação e testes de consistência.</p></li>
+    <li><b data-en="Pilot">Piloto</b><p data-en="Prospective collection with defined procedures; human audit and agreement checks.">Coleta prospectiva com procedimentos definidos; auditoria humana e avaliação de concordância.</p></li>
+    <li><b data-en="Collaborative">Colaborativa</b><p data-en="Submission service with consent, security, review, access control and ethics review.">Serviço de submissão com consentimento, segurança, revisão, controle de acesso e avaliação ética.</p></li>
+    <li><b data-en="Publication">Publicação</b><p data-en="Reviewed datasets, de-identified where appropriate, with documentation, licences and persistent versions.">Datasets revisados, desidentificados quando apropriado, com documentação, licenças e versões persistentes.</p></li>
+  </ol>
+  <p class="mp-nota"><b>Status</b><span data-en="Documentary reconstruction and internal pilots are under development. Collaborative submissions are not open yet.">A reconstrução documental e os pilotos internos estão em desenvolvimento. A submissão coletiva ainda não está aberta.</span></p>
+</section>
+
+<!-- ======================================== 06 QUALIDADE -->
+<section class="mp-sec" id="qualidade" aria-labelledby="t-qual">
+  <div class="mp-sec-cab"><span class="n">06</span><p class="k" data-en="Quality and sources">Qualidade e fontes</p><h2 id="t-qual" data-en="Responsible use of AI">Uso responsável da IA</h2></div>
+  <div class="mp-txt">
+    <p data-en="AI assists with reconstruction, coding, and structuring player accounts. It is not a primary source of facts about the game, does not replace player observation, and does not automatically validate results. Each factual claim adopted into the corpus must identify its original source, credit its author, and point to the relevant passage. We do not copy protected texts, maps, or images in full. When sources disagree, we retain the discrepancy until it can be checked.">A IA auxilia a reconstrução, a codificação e a estruturação de relatos. Ela não é fonte primária de fatos sobre o jogo, não substitui a observação do jogador e não valida automaticamente os resultados. Cada informação utilizada em definitivo deve indicar sua fonte original, com crédito ao autor e vínculo ao trecho consultado. Não copiamos integralmente textos, mapas ou imagens protegidas. Em caso de desacordo entre fontes, mantemos a divergência até que ela possa ser verificada.</p>
+  </div>
+  <p class="kicker" style="margin-top:24px" data-en="Two independent axes · not one scale">Dois eixos independentes · não uma escala única</p>
+  <div class="mp-eixos">
+    <div class="mp-eixo a"><h4 data-en="Provenance">Proveniência</h4><ul>
+      <li data-en="Documentary">Documental</li><li data-en="Retrospective self-report">Autorrelato retrospectivo</li><li data-en="Prospective report">Relato prospectivo</li><li data-en="Audiovisual record or log">Registro audiovisual ou log</li><li data-en="Analytical interpretation">Interpretação analítica</li></ul></div>
+    <div class="mp-eixo b"><h4 data-en="Validation status">Estado de validação</h4><ul>
+      <li data-en="Candidate">Candidata</li><li data-en="Individual evidence">Evidência individual</li><li data-en="Independent replication">Replicação independente</li><li data-en="Audited conditions">Condições auditadas</li><li data-en="Disputed">Contestada</li></ul></div>
+  </div>
+  <p style="font-size:15.5px;color:var(--cinza);max-width:74ch" data-en="The columns are independent lists, not row-by-row matches. A documented relation can be disputed, and an audiovisual episode may not settle a version discrepancy.">As colunas são listas independentes, não correspondências linha a linha. Uma relação documentada pode estar contestada, e um episódio audiovisual pode não resolver uma divergência de versão.</p>
+  <p class="mp-nota"><b data-en="Conceptual note">Nota conceitual</b><span data-en="A consequence specified by a game is not necessarily a reinforcer or punisher for every player. Function must be supported by behavioral evidence and, where appropriate, experimental investigation.">Uma consequência prevista no jogo não é necessariamente um reforçador ou punidor para todos os jogadores. A função deve ser sustentada por dados sobre o comportamento e, quando pertinente, por investigação experimental.</span></p>
+  <details class="mp-mais">
+    <summary data-en="How a source appears in each volume">Como uma fonte aparece em cada volume</summary>
+    <div>
+      <p data-en="Every mechanic, route, dependency map or item used for good carries a traceable reference to its source, not only a bibliography at the end. The model is:">Cada mecânica, rota, mapa de dependências ou item usado em definitivo traz referência rastreável à fonte, e não só uma bibliografia no fim. O modelo é:</p>
+      <pre style="white-space:pre-wrap;font:14px/1.5 ui-monospace,Menlo,monospace;background:var(--papel-2);padding:12px;border:1px solid var(--papel-3)" data-en="Documentary source: [author or pseudonym] ([year/version, if known]).
+[Guide title], [section or chapter]. [Site]. [URL].
+Accessed on [date]. Game version: [edition/platform].
+Status: documentary description / checked in a playthrough / disputed.">Fonte documental: [autor ou pseudônimo] ([ano/versão, se conhecido]).
+[Título do guia], [seção ou capítulo]. [Site]. [URL].
+Consultado em [data]. Versão do jogo: [edição/plataforma].
+Estado: descrição documental / verificada em campanha / contestada.</pre>
+      <p data-en="AI appears in the production history (model, date, procedure), never in place of the FAQ author.">A IA aparece no histórico de produção (modelo, data, procedimento), nunca no lugar do autor da FAQ.</p>
+    </div>
+  </details>
+</section>
+
+<!-- ======================================== 07 ÉTICA -->
+<section class="mp-sec" id="etica" aria-labelledby="t-etica">
+  <div class="mp-sec-cab"><span class="n">07</span><p class="k" data-en="Participation and ethics">Participação e ética</p><h2 id="t-etica" data-en="Reading is free; contributing is voluntary">Ler é livre; contribuir é voluntário</h2></div>
+  <div class="mp-txt">
+    <p data-en="Anyone can use the walkthroughs regardless of research participation. Data contribution, once implemented, will be voluntary and subject to appropriate information and authorization. The future platform must minimize personal data collection, protect identifiable records, establish access, storage and withdrawal rules, and undergo applicable ethics review. The demonstration on this page does not submit data or constitute research data collection.">Qualquer visitante poderá consultar os detonados independentemente de participar da pesquisa. A contribuição de dados, quando implementada, será voluntária e condicionada às informações e autorizações pertinentes. A futura plataforma deverá minimizar a coleta de dados pessoais, proteger registros identificáveis, definir regras de acesso, armazenamento e retirada e passar pelas avaliações éticas aplicáveis. A demonstração apresentada nesta página não envia dados nem constitui coleta de pesquisa.</p>
+  </div>
+</section>
+
+<!-- ======================================== 08 REFERÊNCIAS -->
+<section class="mp-sec" id="referencias" aria-labelledby="t-refs">
+  <div class="mp-sec-cab"><span class="n">08</span><p class="k" data-en="References and credits">Referências e créditos</p><h2 id="t-refs" data-en="Where BGRE comes from">De onde vem o BGRE</h2></div>
+  <div class="mp-txt">
+    <p data-en="BGRE is a methodological development in progress. It draws on game analysis methods, video game paradata, and citizen-science data validation. The references below contextualize the proposal; they do not demonstrate that BGRE has already been validated or that all of its components are unprecedented.">O BGRE é um desdobramento metodológico em desenvolvimento. Dialogamos com metodologias de análise de jogos, paradata de videogames e validação de dados de ciência cidadã. As referências abaixo contextualizam a proposta; não demonstram que o protocolo BGRE já tenha sido validado ou que seja inédito em todos os seus componentes.</p>
+  </div>
+  <ul class="mp-refs">
+    <li>de Oliveira, M. A., Mazza, L. C., &amp; Neves Filho, H. B. (2026). Behavior analysis and game design: The contingencies of video game genres. <i>Perspectives on Behavior Science</i>. <a href="https://doi.org/10.1007/s40614-026-00528-x" target="_blank" rel="noopener">https://doi.org/10.1007/s40614-026-00528-x</a><span data-en="Base article of the series.">Artigo-base da série.</span></li>
+    <li>Consalvo, M., &amp; Dutton, N. (2006). Game analysis: Developing a methodological toolkit for the qualitative study of games. <i>Game Studies, 6</i>(1). <a href="https://gamestudies.org/0601/articles/consalvo_dutton" target="_blank" rel="noopener">https://gamestudies.org/0601/articles/consalvo_dutton</a><span data-en="Inventories, interfaces, interaction maps and gameplay logs.">Inventários, interfaces, mapas de interação e registros de gameplay.</span></li>
+    <li>Daneels, R., Denoo, M., Vandewalle, A., Dupont, B., &amp; Malliet, S. (2022). The Digital Game Analysis Protocol (DiGAP): Introducing a guide for reflexive and transparent game analyses. <i>Game Studies, 22</i>(2). <a href="https://gamestudies.org/2202/articles/gap_daneels_denoo_vandewalle_dupont_malliet" target="_blank" rel="noopener">https://gamestudies.org/2202/articles/gap_daneels_denoo_vandewalle_dupont_malliet</a><span data-en="Transparency and systematic game analysis procedures.">Transparência e sistematização de procedimentos de análise.</span></li>
+    <li>Sköld, O. (2026). Making sense of videogame paradata. <i>Games and Culture</i>. <a href="https://doi.org/10.1177/15554120261512409" target="_blank" rel="noopener">https://doi.org/10.1177/15554120261512409</a><span data-en="Paradata: data about how interaction data were produced.">Paradata: dados sobre como os dados de interação foram produzidos.</span></li>
+    <li>Kosmala, M., Wiggins, A., Swanson, A., &amp; Simmons, B. (2016). Assessing data quality in citizen science. <i>Frontiers in Ecology and the Environment, 14</i>(10), 551–560. <a href="https://doi.org/10.1002/fee.1436" target="_blank" rel="noopener">https://doi.org/10.1002/fee.1436</a><span data-en="Data quality in participatory projects.">Qualidade de dados em iniciativas participativas.</span></li>
+  </ul>
+  <p class="mp-nota"><b data-en="Credits">Créditos</b><span data-en="CRIACOM Walkthroughs · CRIAtividade &amp; COMportamento research group · Universidade Estadual de Londrina. AI-assisted reconstruction and analysis with human review. Contributions by FAQ, guide, and map authors are identified in the corresponding volumes.">Detonados CRIACOM · Grupo de pesquisa CRIAtividade &amp; COMportamento · Universidade Estadual de Londrina. Reconstrução e análise assistidas por IA, com revisão humana. As contribuições dos autores de FAQs, guias e mapas são identificadas nos respectivos volumes.</span></p>
+</section>
+  </div>
+</div>
+</main>
+
+<footer class="mp-rodape">
+  <div class="wrap">
+    <p data-en="Static page: no cookies, storage, accounts, submission forms or statistics. The example on this page runs only in memory and sends nothing. The language choice lives only in the address (?lang=en).">Página estática: sem cookies, armazenamento, contas, formulários de envio ou estatísticas. O exemplo desta página roda só na memória e não envia nada. A escolha de idioma fica só no endereço (?lang=en).</p>
+    <div class="acoes" style="margin:0 0 22px">
+      <a class="btn pri" data-metodo-link="../index.html#edicoes" href="../index.html#edicoes" data-en="← Back to volumes">← Voltar aos volumes</a>
+      <a class="btn" href="https://criacom.github.io/lab/" target="_blank" rel="noopener" data-en="CRIACOM site ↗">Site do CRIACOM ↗</a>
+      <a class="btn" href="https://www.instagram.com/criacom.uel/" target="_blank" rel="noopener">Instagram @criacom.uel ↗</a>
+    </div>
+    <div class="linha"><span>CRIACOM · UEL · 2026</span><a href="#conteudo" data-en="Back to top ↑">Voltar ao topo ↑</a></div>
+  </div>
+</footer>
+
+<script src="../hub/js/bgre-metodologia.js"></script>
+</body>
+</html>
+
