@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Death Duel · Detonados CRIACOM Vol. 04</title>
+<meta name="description" content="Detonados CRIACOM Vol. 04: Death Duel (Mega Drive / Genesis, 1992). Guia dos nove duelos, arsenal, RetroAchievements e laboratório de contingências BGRE.">
+<meta name="theme-color" content="#07050b">
+<link rel="icon" href="images/capa/death-duel-capa-genesis.webp">
+<link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/dd.css">
+</head>
+<body>
+<a class="pular" href="#principal">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="marca" href="../" title="Voltar ao hub Detonados CRIACOM"><b>Detonados</b><i>Vol.04</i><span>◂ hub</span></a>
+    <nav aria-label="Seções do volume">
+      <a href="#arquitetura">Circuito</a>
+      <a href="#duelos">Duelos</a>
+      <a href="#armas">Arsenal</a>
+      <a href="#evidencias">Evidências</a>
+      <a href="#atlas-analitico" class="lab">Atlas</a>
+      <a href="#laboratorio">Laboratório</a>
+      <a href="#ra">RA 100%</a>
+      <a href="#auditoria">Auditoria</a>
+      <a href="#coleta">Diário</a>
+      <a href="#metodo">Método</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="titulo">
+  <div class="hero-fundo" aria-hidden="true"></div>
+  <div class="sol" aria-hidden="true"></div>
+  <div class="laser-varre" aria-hidden="true"></div>
+  <div class="chao" aria-hidden="true"></div>
+  <div class="mira" aria-hidden="true"><svg viewBox="0 0 68 68"><circle cx="34" cy="34" r="20"/><circle cx="34" cy="34" r="3"/><line x1="34" y1="0" x2="34" y2="12"/><line x1="34" y1="56" x2="34" y2="68"/><line x1="0" y1="34" x2="12" y2="34"/><line x1="56" y1="34" x2="68" y2="34"/><text x="44" y="12" id="mira-txt">LOCK</text></svg></div>
+  <div class="wrap hero-grid">
+    <div>
+      <a class="capa" href="#duelos" aria-label="Capa de Death Duel: ir para os duelos">
+        <span class="caixa">
+          <img src="images/capa/death-duel-capa-genesis.webp" width="250" height="346" alt="Capa norte-americana de Death Duel para Sega Genesis: um robô de combate dispara um laser vermelho contra um alienígena verde de presas longas, sobre céu alaranjado.">
+          <span class="reflexo" aria-hidden="true"></span>
+          <span class="selo" aria-hidden="true">Detonado</span>
+          <span class="numero" aria-hidden="true">04</span>
+        </span>
+      </a>
+      <p class="capa-leg">Capa norte-americana · Sega Genesis · RazorSoft, 1992</p>
+    </div>
+    <div>
+      <p class="kicker"><span class="pino" aria-hidden="true"></span><span>Detonados CRIACOM · Vol. 04</span><span>Mega Drive / Genesis · 1992</span></p>
+      <h1 class="titulo" id="titulo"><span data-t="Death">Death</span><span data-t="Duel">Duel</span></h1>
+      <p class="deck">Um torneio, nove adversários e uma <em>economia de consequências</em>.</p>
+      <p class="meta">Corpus <b>v2.0</b> · 05 dez 2026 · Campanha concluída: <b>9/9 duelos</b>, <b>18/18 RA</b> · Release documental · Metodologia BGRE <b>v0.61</b></p>
+      <div class="acoes">
+        <a class="btn pri" href="#duelos">Entrar na arena ▸</a>
+        <a class="btn laser" href="laboratorio/dinamico.html">Entre na rede das contingências ▸</a>
+      </div>
+      <div class="hud" id="stats" aria-label="Números do volume"></div>
+    </div>
+  </div>
+  <a class="rolar" href="#arquitetura">▾ rolar</a>
+</section>
+
+<div class="letreiro" aria-hidden="true"><div>
+  <span>All intergalactic disputes must be settled by duel to the death</span><b>✕</b><i>Pheelae</i><b>✕</b><span>Duelo → Qualificação → Loja → Reparos</span><b>✕</b><i>Jogo com lojinha é jogo bom</i><b>✕</b><span>Shanox · Forsal · Krax · Darrius · Borb · Karl · Kuros · Yorgik · Simas</span><b>✕</b>
+  <span>All intergalactic disputes must be settled by duel to the death</span><b>✕</b><i>Pheelae</i><b>✕</b><span>Duelo → Qualificação → Loja → Reparos</span><b>✕</b><i>Jogo com lojinha é jogo bom</i><b>✕</b><span>Shanox · Forsal · Krax · Darrius · Borb · Karl · Kuros · Yorgik · Simas</span><b>✕</b>
+</div></div>
+
+<main id="principal">
+
+<!-- ================================================= 01 CIRCUITO -->
+<section class="sec" id="arquitetura">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">01 / MS1 · Atlas funcional</p><h2 class="sec-tit">O circuito<br>do <em>jogo</em></h2></div>
+      <p class="lead">Cada duelo produz créditos; a qualificação acrescenta ou retira pontos; a loja troca Pheelae por armas e reparos; e o que se compra muda o próximo duelo. Clique numa etapa do anel.</p>
+    </div>
+    <div class="circuito revela">
+      <div class="anel" id="anel">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trilho" cx="50" cy="50" r="38"/><circle class="pulso" id="pulso" r="1.6" cx="50" cy="12"/></svg>
+        <div class="anel-centro"><b>↻</b><span>Ciclo<br>predominante*</span></div>
+      </div>
+      <div>
+        <div class="painel anel-info" id="anel-info" aria-live="polite"></div>
+        <div class="controle" aria-label="Controles do duelo">
+          <span class="cruz" aria-hidden="true"></span>
+          <div class="pad" aria-hidden="true"><span class="start">START</span><span>A</span><span>B</span><span>C</span></div>
+          <p class="muted" style="margin:0;flex:1;min-width:220px;font-size:.9rem">D-pad movimenta robô/mira; Start alterna modo durante o duelo; A, B e C acionam os três slots.</p>
+        </div>
+      </div>
+    </div>
+    <p class="nota" style="margin-top:30px">* Ciclo predominante, não uma regra universal: o registro TAS (F04) menciona sete qualificações. A posição exata da transição sem galeria será auditada. O nono duelo encerra a campanha segundo as fontes documentais. Primeiro ciclo observado: vitória D01 → qualificação e resultado relatado → loja → confirmação de saída → reparos → combate D02. Ficha de Forsal observada; sua posição relativa à loja não especificada. Ordem da loja corrigida pelo jogador (DD-V012).</p>
+    <div class="grade" style="margin-top:26px">
+      <article class="painel"><span class="eti">Atividade 1</span><h3>Combate</h3><p>Controle de mira, locomoção, disparo, munição, dano localizado, relógio e transformação do adversário.</p></article>
+      <article class="painel"><span class="eti">Atividade 2</span><h3>Qualificação</h3><p>Discriminação entre alvos que acrescentam ou retiram pontos. Créditos e condições de acesso ao próximo duelo.</p></article>
+      <article class="painel"><span class="eti">Atividade 3</span><h3>Loja</h3><p>Troca de Pheelae por equipamento ou reparos. Produtos de um combate alteram as oportunidades no seguinte.</p></article>
+    </div>
+    <p class="nota" style="margin-top:22px">O guia F03 relata relógio inicial de 90 s. Verificar controles e relógio em cada modo. Fracassos podem levar a continue ou fim; o autor do set RA relata até cinco continues, sem restrição adicional no set. Configuração e contagem exatas a auditar.</p>
+    <details id="telas" style="margin-top:26px">
+      <summary>Inventário funcional de telas</summary>
+      <div class="rolagem"><table id="screen-table"></table></div>
+      <p class="muted" style="margin-top:10px">Categorias funcionais, não contagem literal de telas únicas. Variantes de transição serão confirmadas na campanha.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ================================================= 02 DUELOS -->
+<section class="sec" id="duelos">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">02 / MS1 · Campanha</p><h2 class="sec-tit">Nove<br><span class="oco">duelos</span></h2></div>
+      <p class="lead">Rota documental de referência; o primeiro duelo tem registro visual parcial. As recomendações não garantem a vitória. Escolha um adversário para ver a rota, o equipamento e o desafio RA; o laboratório de cada duelo fica no botão abaixo do guia.</p>
+    </div>
+    <div class="roster" id="roster" role="tablist" aria-label="Adversários"></div>
+    <div class="versus" id="versus" role="tabpanel" aria-live="polite"></div>
+    <p class="muted" style="margin-top:12px;font-size:.88rem">Use ← → para trocar de adversário quando a seleção estiver em foco.</p>
+  </div>
+</section>
+
+<!-- ================================================= 03 ARSENAL -->
+<section class="sec" id="armas">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">03 / Economia de armamentos</p><h2 class="sec-tit">Arse<em>nal</em></h2></div>
+      <p class="lead">Preços nominais por estoque, sem desconto. Até três estoques por slot, três slots (F02). A loja pode oferecer descontos; registrar valores efetivos.</p>
+    </div>
+    <div class="arsenal-ctl" role="group" aria-label="Ordenar armas">Ordenar
+      <button type="button" data-ord="cost" aria-pressed="true">Preço</button>
+      <button type="button" data-ord="costPerShot" aria-pressed="false">Custo por disparo</button>
+      <button type="button" data-ord="ammo" aria-pressed="false">Munição</button>
+    </div>
+    <div class="arsenal" id="arsenal"></div>
+    <div class="carga painel revela">
+      <span class="eti">Simulador de compra</span>
+      <h3 style="font:900 32px/1 var(--f-disp);text-transform:uppercase">Monte o seu loadout</h3>
+      <p class="muted">Estimativa nominal, não estado real do jogo. Selecione até três estoques por slot e a oferta de 50% (se houver). Não considera reparos nem munição remanescente.</p>
+      <div class="slots" id="budget-inputs"></div>
+      <p id="budget-total" aria-live="polite" class="mono" style="margin:14px 0 0"></p>
+    </div>
+    <details style="margin-top:20px">
+      <summary>Tabela completa do arsenal</summary>
+      <div class="rolagem"><table id="weapon-table"></table></div>
+    </details>
+  </div>
+</section>
+
+<!-- ================================================= MACACÔMETRO -->
+<section class="sec" id="macacometro">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">Nota editorial / não é uma medida científica</p><h2 class="sec-tit">Macacô<em>metro</em></h2></div>
+      <p class="lead">“Jogo com lojinha é jogo bom” — máxima atribuída a Pedro Cogu (Cogumelando; formulação não verificada) pelo jogador. Complemento do jogador: “Se tem macaco é melhor ainda, jogo com macaco é sucesso”. Cadê o macaco?</p>
+    </div>
+    <div class="macaco revela">
+      <figure><span class="sinal sim">● SINAL DO MACACO</span><img loading="lazy" src="images/armamentos/dd-shop-entre-d01-d02.webp" alt="Loja antes de Forsal com macaco"><figcaption><small class="mono">DD-V012</small>Macaco visível. SUCESSO!</figcaption></figure>
+      <figure><span class="sinal nao">○ SEM SINAL</span><img loading="lazy" src="images/armamentos/dd-shop-antes-d04.webp" alt="Loja antes de Darrius sem macaco visível"><figcaption><small class="mono">DD-V023</small>Macaco não visível. SADNESS :(</figcaption></figure>
+      <figure><span class="sinal sim">● SINAL RESTABELECIDO</span><img loading="lazy" src="images/armamentos/dd-shop-antes-d05.webp" alt="Macaco de volta na loja antes de Borb"><figcaption><small class="mono">DD-V027</small>THE RETURN OF THE MONKEY — HAPPINESS!</figcaption></figure>
+    </div>
+    <p class="nota" style="margin-top:18px">THE RETURN OF THE MONKEY! O macaco voltou antes de Borb. A ausência em um quadro não demonstra ausência durante toda a visita.</p>
+  </div>
+</section>
+
+<!-- ================================================= 04 EVIDÊNCIAS -->
+<section class="sec" id="evidencias">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">04 / Arquivo de capturas</p><h2 class="sec-tit">Evidên<em>cias</em></h2></div>
+      <p class="lead">Capturas originais catalogadas, com ID e hash no banco canônico. Vitória de Shanox confirmada; loja entre D01 e D02 relatada e documentada. Desbloqueios documentados em DD-V046. Clique numa captura para ampliar.</p>
+    </div>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar evidências"></div>
+    <div class="galeria" id="evidence-grid"></div>
+    <p style="margin-top:16px"><a href="DEATH_DUEL_BGRE.md">Corpus Markdown ilustrado →</a></p>
+
+    <h3 class="sub-tit"><small>Auditorias — abertura até o fim</small>Relatórios de campo</h3>
+    <div class="relatorios">
+      <details class="relatorio" id="auditoria-loja">
+        <summary>Loja entre D01 e D02 <span class="tag">DD-OBS-002 · DD-V012/013</span></summary>
+        <p>DD-OBS-002: Start 273325; Spent 0; Left 273325; Repairs Cost 7101; Machine Gun 1000; Cheap Shots Energy Ring. Compra descrita sem alarde; saldo posterior 264325 (DD-V013). Reparos em tela própria; pagamento e cura não documentados.</p>
+        <p>Nota editorial: “Jogo com lojinha é jogo bom”, máxima atribuída pelo jogador a Pedro Cogu (Cogumelando; formulação não verificada). Complemento do jogador: “Se tem macaco é melhor ainda, jogo com macaco é sucesso”.</p>
+      </details>
+      <details class="relatorio" id="auditoria-d03">
+        <summary>Auditoria D03 — Krax Xarkton <span class="tag">653943 · 653944</span></summary>
+        <p>Compra dos itens exigidos pelo RA, vitória e ambos os desbloqueios (653943 e 653944) relatados pelo jogador; sem log ou notificação. HUD da abertura: 90; 18 / 6 / 60. Partes destrutíveis e janelas de ataque relatadas. Combates observados sem música, não necessariamente sem efeitos sonoros.</p>
+        <p>Exemplo metodológico: regra externa conhecida → compra relatada → combate e unlocks relatados. O vínculo causal permanece candidato. Não preencher checklist pessoal automaticamente.</p>
+      </details>
+      <details class="relatorio" id="auditoria-q03">
+        <summary>Auditoria 08 — Qualificação 3 e Darrius Morb <span class="tag">DD-V020</span></summary>
+        <div class="fotos"><figure><img loading="lazy" src="images/qualificacoes/dd-q03-galeria.webp" alt="Qualificação após D03: meta 2000, bônus 600"><figcaption>DD-V020 · relógio 25, meta 2000, bônus 600. Valores diferentes por alvo, limite temporal e três tentativas relatados.</figcaption></figure></div>
+        <p>Metas observadas: 1250 → 1500 → 2000. Critério cumulativo de pontos, não razão fixa de respostas. D04: compra orientada pelo RA e chegada relatadas; combate e desbloqueios pendentes. Ficha e portrait recuperados (DD-V021/022); combate em andamento (DD-V024).</p>
+      </details>
+      <details class="relatorio" id="auditoria-d04">
+        <summary>DD-D04 — Darrius Morb <span class="tag">DD-V021–024</span></summary>
+        <div class="fotos">
+          <figure><img loading="lazy" src="images/inimigos/dd-d04-ficha.webp" alt="Ficha de Darrius"><figcaption>DD-V021 · 42 anos; Sorellium Cyborg; Strength 93; Agility 97; Victories 89.</figcaption></figure>
+          <figure><img loading="lazy" src="images/inimigos/dd-d04-portrait.webp" alt="Portrait de Darrius"><figcaption>DD-V022 · Portrait.</figcaption></figure>
+          <figure><img loading="lazy" src="images/duelos/dd-d04-combate.webp" alt="Darrius na arena"><figcaption>DD-V024 · Relógio 87; munição 18/9/60. Vitória ainda não documentada.</figcaption></figure>
+        </div>
+        <p>Loja: 876.650 Pheelae; reparos 676; oferta Grenades. Compra do trio RA relatada; gasto e resultado não confirmados.</p>
+      </details>
+      <details class="relatorio" id="auditoria-d05">
+        <summary>DD-D05 — Borb Eubistapcia <span class="tag">DD-V025–026</span></summary>
+        <div class="fotos">
+          <figure><img loading="lazy" src="images/inimigos/dd-d05-ficha.webp" alt="Ficha de Borb"><figcaption>DD-V025 · idade 698; The Slate; Strength 82; Agility 71; Victories 121.</figcaption></figure>
+          <figure><img loading="lazy" src="images/inimigos/dd-d05-portrait.webp" alt="Portrait de Borb"><figcaption>DD-V026 · portrait isolado.</figcaption></figure>
+        </div>
+        <p>Loja: saldo 861.425; reparos 7.776; Skimmers em oferta. D04 concluído por inferência de progressão; unlocks não relatados. Preservar membros para o desafio de D05; combate pendente.</p>
+      </details>
+      <details class="relatorio" id="auditoria-d07">
+        <summary>DD-D07 — Kuros Tizrak <span class="tag">DD-V033–034 · DD-E48</span></summary>
+        <div class="fotos">
+          <figure><img loading="lazy" src="images/inimigos/dd-d07-kuros-ficha.webp" alt="Ficha de Kuros Tizrak"><figcaption>DD-V033 · 38 anos · Ovinian Ogre · Strength 81 · Agility 91 · Victories 118</figcaption></figure>
+          <figure><img loading="lazy" src="images/inimigos/dd-d07-kuros-portrait.webp" alt="Portrait de Kuros"><figcaption>DD-V034</figcaption></figure>
+        </div>
+        <p>RA: Missile + SloMo Cloud + Skimmer. D05 e D06 concluídos; desbloqueios posteriormente documentados em DD-V046.</p>
+        <h4 style="font:600 15px var(--f-ui);margin:10px 0 6px">Qualificação: a mira não conta toda a história</h4>
+        <p>DD-E48 · Origem lateral ou central do disparo depende do botão A/B/C, segundo relato. Correspondência exata entre botão e lado, ângulo e efeito sobre acertos ainda a testar. O ciclo bônus → loja → luta é recorrente, segundo o jogador.</p>
+        <div class="fotos" style="max-width:240px"><figure><img src="images/qualificacoes/dd-q-penalizador-barril.webp" alt="Alvo que subtrai pontos" style="image-rendering:pixelated"><figcaption>DD-V028 · Cuidado com esse desgramado! Acerto retira pontos, segundo relato; magnitude desconhecida.</figcaption></figure></div>
+      </details>
+      <details class="relatorio" id="auditoria-d08">
+        <summary>DD-D08 — Yorgik Somtix <span class="tag">DD-V037–039</span></summary>
+        <p>21 anos · Silenian Ogre · Strength 68 · Agility 61 · Victories 76. RA: não usar Homin’ Rocket. Resultado pendente.</p>
+        <div class="fotos">
+          <figure><img loading="lazy" src="images/inimigos/dd-d08-yorgik-ficha.webp" alt="Ficha Yorgik Somtix: 21 anos; Silenian Ogre; Strength 68; Agility 61; Victories 76."><figcaption>DD-V037 · Ficha Yorgik Somtix: 21 anos; Silenian Ogre; Strength 68; Agility 61; Victories 76.</figcaption></figure>
+          <figure><img loading="lazy" src="images/inimigos/dd-d08-yorgik-portrait.webp" alt="Portrait isolado de Yorgik: base sobre esteiras."><figcaption>DD-V038 · Portrait isolado de Yorgik: base sobre esteiras.</figcaption></figure>
+          <figure><img loading="lazy" src="images/duelos/dd-d08-yorgik-abertura.webp" alt="Abertura D08: adversário sobre esteiras, personagem à esquerda, HUD com contadores 6/60/3; sem relógio visível nem resultado."><figcaption>DD-V039 · Abertura D08: adversário sobre esteiras, personagem à esquerda, HUD com contadores 6/60/3; sem relógio visível nem resultado.</figcaption></figure>
+        </div>
+        <p>Esteiras visíveis não demonstram vulnerabilidade ou efeito de locomoção. Contadores não comprovam uso de armas.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================= 05 ATLAS -->
+<section class="sec" id="atlas-analitico">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">05 / MS1 · MS3 · Atlas analítico v2.0</p><h2 class="sec-tit">Mapa das<br><em>contingências</em></h2></div>
+      <p class="lead">Três representações independentes: circuito molar, relações candidatas e ordem histórica. Nenhuma seta representa causalidade demonstrada.</p>
+    </div>
+
+    <div class="professor revela">
+      <div class="tela-prof"><img src="images/professor/professor-jogando.webp" width="1100" height="879" alt="O Professor, de jaleco, joga videogame diante de uma TV com um gato preto em cima; o gato pensa em S+, Sd e R." loading="lazy"></div>
+      <div>
+        <p class="sec-num" style="margin-bottom:10px">O Professor no laboratório</p>
+        <h3>Entre na rede<br>das contingências!</h3>
+        <p>O que acontece quando a compra de um duelo muda as chances do próximo? O laboratório dinâmico deixa você seguir cada nó, comparar matrizes e rodar modelos do ciclo. O atlas de repertórios mostra a anatomia dos nove adversários, as situações-problema e o que se transfere de um duelo para outro.</p>
+        <p class="assinatura">As animações são modelos e as matrizes vêm do catálogo: não são telemetria real nem demonstração de funções.</p>
+      </div>
+    </div>
+
+    <div class="portal">
+      <a href="laboratorio/dinamico.html"><span class="tag">Laboratório dinâmico</span><b>Rede, matrizes<br>e simulações</b><span>Rede interativa, matrizes exploráveis, ritmo e RA, modelos do ciclo, orçamento e replay.</span><i>Abrir o laboratório ▸</i></a>
+      <a href="laboratorio/fechamento.html"><span class="tag">Atlas de repertórios v2.0</span><b>Anatomia, problemas<br>e transferência</b><span>Repertórios, anatomia, situações-problema, transferência, jogo × RA, auditoria, fingerprint e galeria.</span><i>Abrir o atlas ▸</i></a>
+    </div>
+
+    <figure class="figura revela"><img src="laboratorio/circuito-molar.svg" alt="Circuito molar"><figcaption>O ciclo predominante e o encerramento; RA como camada externa.</figcaption></figure>
+    <p><a href="laboratorio/mapa-contingencias.svg" target="_blank" rel="noopener">Abrir mapa integral em SVG (zoom)</a> · <a href="laboratorio/ordem-campanha.svg" target="_blank" rel="noopener">Abrir ordem parcial em SVG</a></p>
+    <details><summary>Visualizar a rede integral</summary><div style="overflow:auto;background:#f4f2ee"><img src="laboratorio/mapa-contingencias.svg" style="width:1800px;max-width:none;display:block" alt="Rede de relações candidatas"></div></details>
+    <figure class="figura revela" style="margin-top:18px"><img src="laboratorio/convergencia-disparo.svg" alt="Rede de convergência do disparo"><figcaption>Convergência estrutural candidata: seleção de arma, trajetória, exposição e barreira.</figcaption></figure>
+
+    <h3 class="sub-tit"><small>Selecione uma relação</small>Explorador de nós</h3>
+    <label style="max-width:520px">Relação <select id="atlas-node"></select></label>
+    <div id="atlas-node-detail"></div>
+
+    <h3 class="sub-tit"><small>Inventários do catálogo</small>Medidas e hipóteses</h3>
+    <div id="atlas-measures" class="medidas"></div>
+    <h3 class="sub-tit"><small>Pares registrados</small>Ordem parcial: matriz de pares</h3>
+    <div id="atlas-matrix" class="rolagem" style="max-height:none"></div>
+    <h3 class="sub-tit"><small>Horários exibidos, não duração ativa</small>Trajetória RA</h3>
+    <div id="atlas-ra-chart"></div>
+    <div id="atlas-ra-time"></div>
+    <h3 class="sub-tit"><small>Seletores e testes</small>Insights</h3>
+    <div id="atlas-insights"></div>
+    <p style="margin-top:16px"><a href="laboratorio/LABORATORIO_DEATH_DUEL.md">Relatório Markdown</a> · <a href="laboratorio/analises.json">Dados analíticos</a> · <a href="laboratorio/codificacao-arquitetura.csv">Codificação CSV</a> · <a href="laboratorio/ordem-parcial.csv">Ordem CSV</a></p>
+  </div>
+</section>
+
+<!-- ================================================= 06 LABORATÓRIO -->
+<section class="sec" id="laboratorio">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">06 / MS3 · Banco de contingências</p><h2 class="sec-tit">Labora<em>tório</em></h2></div>
+      <p class="lead">Catálogo de relações programadas candidatas (IDs DD-E legados). Cada linha descreve uma possibilidade documentada, não uma ocorrência observada. A condição antecedente não é automaticamente um Sᴰ demonstrado.</p>
+    </div>
+    <div class="hipoteses" id="hypotheses"></div>
+    <h3 class="sub-tit"><small>48 tipos catalogados</small>Relações da arquitetura</h3>
+    <label style="max-width:320px">Filtrar nível <select id="level"><option value="">Todos</option><option>molecular</option><option>intermediário</option><option>molar</option></select></label>
+    <div class="rolagem"><table id="episode-table"></table></div>
+    <h3 class="sub-tit"><small>Ordem e dependência candidatas</small>Vínculos da arquitetura</h3>
+    <div class="rolagem"><table id="relation-table"></table></div>
+    <p class="nota" style="margin-top:18px">Os efeitos sobre a probabilidade futura de respostas precisam de medidas. Não classificamos automaticamente crédito como reforço ou dano como punição. As relações são modelos documentais/candidatos funcionais, não frequências.</p>
+  </div>
+</section>
+
+<!-- ================================================= 07 RA -->
+<section class="sec" id="ra">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">07 / Camada externa · RA 2202</p><h2 class="sec-tit">Rota <em>100%</em></h2></div>
+      <p class="lead">18 conquistas; 185 pontos. Em desafios de equipamento, preparar slots antes de entrar no duelo; a ordem e critérios internos de ativação não foram verificados.</p>
+    </div>
+    <div class="ra-topo">
+      <div class="anelzinho"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="f" cx="60" cy="60" r="52"/><circle class="p" id="ra-anel" cx="60" cy="60" r="52" stroke-dasharray="326.7" stroke-dashoffset="326.7"/></svg><div><b id="ra-num">0</b><span>de 18</span></div></div>
+      <div>
+        <p><strong>Campanha documentada: 18/18 · 185 pontos.</strong> O checklist abaixo é pessoal e independente: manual, armazenado só neste navegador e não sincronizado com a conta RA. Horários exibidos sem fuso confirmado; 17 badges completos, um parcial (substituído por um marcador; veja a conquista no site oficial).</p>
+        <div id="ra-progress" aria-live="polite" class="mono"></div>
+        <div class="barra"><span id="bar"></span></div>
+        <button id="reset" class="btn-sec" type="button">Limpar checklist</button>
+      </div>
+    </div>
+    <div id="ra-list"></div>
+  </div>
+</section>
+
+<!-- ================================================= 08 AUDITORIA -->
+<section class="sec" id="auditoria">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">08 / Auditoria empírica · checklist</p><h2 class="sec-tit">Auditar a<br><em>campanha</em></h2></div>
+      <p class="lead">Marque apenas itens conferidos; registre confirmação, divergência ou não observável e referência de evidência. As marcações ficam neste navegador e saem junto com o JSON.</p>
+    </div>
+    <div id="audit-progress" class="mono" style="color:var(--acid);margin-bottom:12px"></div>
+    <div id="audit-list"></div>
+    <h3 class="sub-tit"><small>Limites e evidências</small>Questões documentais em aberto</h3>
+    <div class="rolagem"><table id="issue-table"></table></div>
+    <h3 class="sub-tit"><small>Operacionalização</small>Medidas propostas</h3>
+    <div class="rolagem"><table id="metric-table"></table></div>
+  </div>
+</section>
+
+<!-- ================================================= 09 DIÁRIO -->
+<section class="sec" id="coleta">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">09 / MS2 · Instrumentação</p><h2 class="sec-tit">Diário de<br><em>campanha</em></h2></div>
+      <p class="lead">Diário pessoal de auditoria. Sem transmissão automática. Exporte o JSON para análise posterior.</p>
+    </div>
+    <div class="aviso-faixa"><b>Ferramenta pessoal</b><span>Não informe nomes ou dados identificáveis. Nada é enviado ao CRIACOM. Não é um instrumento de coleta autorizada com participantes; consentimento e aprovação ética devem preceder eventual pesquisa.</span></div>
+    <form id="form" class="painel">
+      <div class="grade">
+        <label>Duelo / fase<select name="phase" id="phase" required></select></label>
+        <label>Tentativa<input name="attempt" type="number" min="1" value="1" required></label>
+        <label>Modo<select name="mode"><option value="">Não informado</option><option>Hardcore</option><option>Casual</option><option>Sem RA</option></select></label>
+        <label>Assistência declarada<select name="assist"><option value="">Não informado</option><option>A0 — sem consulta externa</option><option>A1 — pista geral</option><option>A2 — consulta específica</option><option>A3 — roteiro explícito</option><option>A4 — assistência técnica / TAS</option></select></label>
+        <label>Emulador / versão / hash<input name="version" placeholder="Identificar versão e ambiente"></label>
+        <label>Resultado<select name="result"><option>Em andamento</option><option>Vitória / avanço</option><option>Fracasso / continue</option><option>Fim de jogo</option><option>Outro</option></select></label>
+        <label>Tempo real (segundos, se medido)<input name="seconds" type="number" min="0"></label>
+        <label>Relógio inicial / final<input name="clock" placeholder="Ex.: 90 / 43"></label>
+        <label>Vida e componentes antes / depois<input name="health"></label>
+        <label>Disparos e acertos por slot (se contados)<input name="shots"></label>
+        <label>RA: ID, modo, momento do unlock<input name="unlock"></label>
+        <label>Pheelae antes / depois<input name="credits" placeholder="Ex.: 12000 / 18000"></label>
+        <label>Armas e munição antes / depois<input name="loadout"></label>
+        <label>Continues e recursos externos<input name="tools" placeholder="Continues, cheats, save states etc."></label>
+      </div>
+      <label>Episódio de referência (opcional)<select name="episode" id="ep-select"></select></label>
+      <div class="grade">
+        <label>Campanha (código)<input name="campaign" placeholder="Código, sem nome"></label>
+        <label>Sessão (código)<input name="session" placeholder="Código"></label>
+        <label>Versão consultada do guia<input name="consultedGuideVersion" placeholder="Desconhecida se não informada"></label>
+        <label>Agente<select name="agent"><option value="">Não determinado</option><option>Jogador</option><option>Software</option><option>Plataforma RA</option><option>Jogador + software (agregado)</option></select></label>
+        <label>Alternativas disponíveis<textarea name="alternatives" rows="2"></textarea></label>
+        <label>Resolução<select name="resolution"><option value="">Não informada</option><option>Agregado</option><option>Instantâneo</option><option>Sequência observada</option></select></label>
+        <label>Orientação (ID/origem)<input name="orientation"></label>
+        <label>Momento da consulta<select name="consultationOrder"><option value="">Não informado</option><option>Antes da tentativa</option><option>Após erro</option><option>Na revisão</option><option>Não consultada (relato)</option></select></label>
+        <label>Orientação oferecida / consultada / seguida<textarea name="orientationUse" rows="2" placeholder="Distinguir os três eventos; não inferir uso"></textarea></label>
+      </div>
+      <label>Comportamento observado<textarea name="behavior" rows="3" required placeholder="Antecedente, resposta e consequência observada; evidência"></textarea></label>
+      <label>Interpretação / autorrelato (separado)<textarea name="interpretation" rows="2"></textarea></label>
+      <label>Referência de evidência<input name="evidence" placeholder="Arquivo, print, timestamp ou relato"></label>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button type="submit">Registrar localmente</button><button type="button" id="export" class="btn-sec">Exportar registros JSON</button></div>
+      <p id="feedback" role="status" style="margin-top:10px"></p>
+    </form>
+    <div id="log" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<!-- ================================================= 10 MÉTODO -->
+<section class="sec" id="metodo">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div><p class="sec-num">10 / MS2 · Protocolo v0.61 · aplicado</p><h2 class="sec-tit" style="font-size:clamp(42px,5.6vw,80px)">Abrir a caixa<br>de Skinner de<br><em>Death Duel</em></h2></div>
+      <p class="lead">O guia público descreve as possibilidades programadas; a campanha registra o que uma pessoa encontrou e fez; os paradados preservam decisões de produção, codificação e revisão. A arquitetura do jogar resulta da interação entre ambiente e história do jogador. Não inferimos reforço, punição ou controle discriminativo da mera existência de uma consequência.</p>
+    </div>
+    <p><a href="metodologia/METODOLOGIA_DEATH_DUEL.md">Metodologia aplicada em Markdown</a> · <a href="metodologia/BGRE_PROTOCOLO_v0_61.md">Protocolo integral v0.61</a> · <a href="data.js">Banco canônico</a> · <a href="tools/contagens.py">Consulta reproduzível</a></p>
+    <div class="hud" id="method-stats" style="max-width:none;margin:20px 0 30px"></div>
+
+    <details class="fold" open>
+      <summary>1. Unidade, recorte e evidências</summary>
+      <p>Campanha principal e camada RA, edição exata desconhecida. A referência TAS é documental e assistida, não uma campanha humana típica. Um episódio começa com oportunidade identificável ou mudança de condição e termina com produto, desaparecimento da oportunidade ou perda de observação. Sem sequência contínua, agregamos. A ação automática do software não conta como escolha humana. Os registros abaixo são recortes editoriais, não contagem de escolhas ou tentativas.</p>
+      <div class="rolagem"><table id="campaign-table"></table></div>
+    </details>
+
+    <details class="fold">
+      <summary>2. Exemplo completo: a lojinha</summary>
+      <div class="duas">
+        <figure style="margin:0"><img loading="lazy" src="images/armamentos/dd-shop-entre-d01-d02.webp" alt="Loja com saldo, preços e reparo" style="width:100%;display:block;border:1px solid var(--line)"><figcaption class="muted mono" style="font-size:12px;margin-top:6px">DD-V012 · evidência original. Macaco no balcão preservado.</figcaption></figure>
+        <article class="painel"><p><b>Possibilidade programada (DD-E14):</b> saldo e estoque elegíveis → escolher/comprar arma → custo e munição disponíveis. Alternativas candidatas: outra arma, sair; reparos em tela posterior.</p><p><b>Ocorrência (DD-C01-S01-EP08):</b> loja acessada; Start/Left 273.325, Spent 0, Repairs Cost 7.101, Machine Gun 1.000, Energy Ring em oferta. Compra descrita depois, com saldo posterior na tela de reparos.</p><p><b>Paradado (DD-P001):</b> antes atribuída ao pós-D02; jogador corrigiu para pós-D01/bônus, antes do combate D02. Foto sustenta conteúdo; relato sustenta ordem.</p><p><b>Teste seguinte:</b> individualizar transações, preço, munição e uso no duelo; conferir pagamento e cura efetivos. Não atribuir a diferença de 10.325 Pheelae ao bônus sem contas intermediárias.</p></article>
+      </div>
+      <div class="duas" style="margin-top:18px">
+        <article class="painel"><h3>DD-V013 — saída e reparos</h3><figure style="margin:0 0 10px"><img loading="lazy" src="images/reparos/dd-repair-entre-d01-d02.webp" alt="Tela de reparos, saldo e custos" style="width:100%;display:block"><figcaption class="muted mono" style="font-size:12px;margin-top:6px">DD-V013 · Pheelae 264325; Repairs Cost 7100; Part Costs 1350.</figcaption></figure><p>DD-OBS-003: compra sem alarde relatada; diferença entre saldos 9000, itens desconhecidos. Custo 7101 na loja e 7100 em reparos, causa indeterminada. Pagar e recuperar é a regra descrita, não pagamento ou cura documentados.</p><p>DD-E45: duas respostas para sair, segundo relato. FR 2 candidato versus encadeamento: se a primeira resposta muda a interface, verificar a oportunidade de confirmação. Sem demonstração de efeito reforçador. DD-E46: tela de reparos. Custo de resposta e saliência audiovisual são dimensões comparativas candidatas.</p></article>
+        <article class="painel"><h3>DD-V014/015 — Configuração A/B/C e barreiras</h3><div class="duas" style="gap:10px;margin-bottom:10px"><figure style="margin:0"><img loading="lazy" src="images/duelos/dd-d02-abertura-regra.webp" alt="Forsal e mensagem pré-duelo" style="width:100%;display:block"><figcaption class="muted mono" style="font-size:12px">DD-V014 · HUD 60/60/60; mensagem verbal.</figcaption></figure><figure style="margin:0"><img loading="lazy" src="images/duelos/dd-d02-barreira.webp" alt="Parede com aberturas na arena" style="width:100%;display:block"><figcaption class="muted mono" style="font-size:12px">DD-V015 · relógio 74; barreira com aberturas; adversário não visível.</figcaption></figure></div><p>F15: jogador relata escolher uma arma por botão na loja e descreve barreiras como principais entraves. DD-E36 → DD-E03: configuração de botão–arma relatada; disparo e arma individual não documentados. DD-E28 → DD-E03: abertura pode facilitar ataque; origem das aberturas e efeito não observados. DD-E47: mensagem verbal antecedente candidata; efeito não demonstrado. RA: combinação específica separada de consulta, uso, desbloqueio e vitória. EP13–14 são registros pontuais, não contagens de respostas. DD-P008 preserva limites da codificação.</p></article>
+      </div>
+    </details>
+
+    <details class="fold">
+      <summary>3. Ordem, dependência e alternativas</summary>
+      <p class="mono" style="color:var(--acid)">Vitória D01 → Resultado → Qualificação → Loja → Confirmação → Reparos</p>
+      <p>Ordem relatada do primeiro intervalo; ficha Forsal tem posição relativa indeterminada. A abertura e arena de D02 estão documentadas; desfecho e reparo efetivo desconhecidos. Dependência candidata: saldo elegível → compra → disponibilidade de munição; ganhar dinheiro naquele duelo específico pode não ser requisito necessário. Lore é ramo automático por ausência de botão, não uma etapa obrigatória. Vitória, unlock e avanço são eventos distintos.</p>
+      <div class="rolagem"><table id="order-table"></table></div>
+    </details>
+
+    <details class="fold">
+      <summary>4. Guia e exposição à assistência</summary>
+      <p>As estratégias da v1.3 estão identificadas por DD-G01–09, mas não sabemos se foram consultadas pelo jogador. A solução pode ser aberta voluntariamente abaixo; não há rastreamento de cliques. Registro de consulta futura exige versão, ocasião, origem, momento e uso relatado; oferecida ≠ consultada ≠ seguida.</p>
+      <div id="guide-method"></div>
+    </details>
+
+    <details class="fold">
+      <summary>5. Paradados e interpretações revisáveis</summary>
+      <div id="paradata-method"></div><div id="interpret-method"></div>
+    </details>
+
+    <details class="fold">
+      <summary>6. Ritmo e comparação entre gêneros</summary>
+      <div class="rolagem"><table id="profile-table"></table></div>
+      <p style="margin-top:14px">Molecular: disparar/esperar/mirar; intermediária: preparar, suprimir, comprar; molar: alternância entre duelo, galeria e loja. O produto de uma atividade que altera as possibilidades da outra é candidato a recombinação, não apenas coexistência. RA é sobreposição entre sistemas, não transmissão histórica demonstrada. Comparar topografia e função em oportunidades equivalentes antes de generalizar para gêneros.</p>
+      <p class="nota">Não há duração ativa, denominadores elegíveis ou saldos completos suficientes para calcular taxas de comportamento. Contagens do banco são inventários. Transição A→B: dividir mudanças elegíveis A→B pelas mudanças elegíveis saindo de A; taxa de produto: produto/minuto ativo ou tentativa elegível; retorno: voltas voluntárias/oportunidades; acúmulo: rastrear entradas, saídas, saldo e uso. Sem dados suficientes: indeterminado.</p>
+    </details>
+
+    <details class="fold">
+      <summary>7. TCLE e instrumentos</summary>
+      <article class="painel"><p><b>Coleta de pesquisa desativada.</b> Consultar o guia é livre. A eventual coleta depende de protocolo apreciado, termo definitivo e infraestrutura de proteção. O aceite deve ser expresso e versionado, antes da primeira pergunta ou rastreamento; permitir guardar o termo, recusar, adiar, sair, revisar e retirar conforme protocolo. Gravação e publicação requerem permissões específicas. Não há TCLE aprovado neste pacote.</p><p>Demonstrador apenas com respostas fictícias em memória, sem coleta, envio ou armazenamento. Instrumentos propostos inspirados na SGS, não validados; nenhum escore total, segundo instrumento ainda não identificado. Não preencher retrospectivamente os itens.</p><p id="sampling-method"></p><button type="button" id="demo-open" class="btn-acao">Abrir simulação fictícia dos formulários</button><div id="demo" hidden><p class="nota" style="margin-top:14px">Use somente dados inventados. Nenhuma resposta é salva. Em aplicação real: registrar item, versão, exibição, resposta, instante, omissão e motivo; sondar em pausa natural. Opções abaixo simulam categorias de omissão.</p><div id="demo-questions"></div><button id="demo-clear" type="button" class="btn-sec">Limpar e fechar demonstração</button></div></article>
+    </details>
+
+    <details class="fold">
+      <summary>8. Plano de revisão e critérios de aceite</summary>
+      <div class="rolagem"><table id="review-plan"></table></div>
+      <p style="margin-top:14px">Réplica: segundo analista delimita episódios de um trecho contínuo, depois codifica agente/ação/produto e por fim vincula dependências. Reportar separadamente fronteiras, códigos e vínculos; testar granularidade agregada, exclusão de episódios documentais e assistência. Preservar tentativas sem êxito, automáticos e contestados. Publicar somente material autorizado e revisado.</p>
+      <h3 style="margin-top:20px">Assistência adaptativa — DD-X003</h3><p>Durante D05, o jogador pediu ajuda para preservar os membros de Borb. A orientação foi entregue; uso e eficácia permanecem desconhecidos. DD-V036 é uma captura de combate, não do resultado. Em D07, DD-V035 documenta combate, não vitória ou conquista.</p>
+      <h3>Geometria dos disparos — exemplo DD-E48</h3><p>Na qualificação, segundo relato, a origem do tiro muda conforme o slot. Separar a posição da mira, a trajetória e o acerto. Medir acertos por disparos observados por slot e posição; controlar movimento do alvo. Não inferir ângulos nem função sem contraste.</p>
+    </details>
+
+    <details class="fold">
+      <summary>Fontes</summary>
+      <div id="sources"></div>
+    </details>
+  </div>
+</section>
+</main>
+
+<dialog class="caixa-luz" id="caixa-luz" aria-label="Evidência ampliada">
+  <img id="cl-img" alt="">
+  <div class="leg"><b id="cl-id"></b><span id="cl-txt"></span><div class="ctl"><button type="button" id="cl-ant" aria-label="Anterior">←</button><button type="button" id="cl-prox" aria-label="Próxima">→</button><button type="button" id="cl-fecha" aria-label="Fechar">✕</button></div></div>
+</dialog>
+
+<footer class="rodape">
+  <div class="wrap rodape-grid">
+    <div>
+      <b class="m">Death Duel</b>
+      <p>Detonados CRIACOM · Vol. 04 · CRIACOM: CRIAtividade &amp; COMportamento, UEL. BGRE v2.0 · Metodologia v0.61 · auditoria documental concluída; revisão independente pendente.</p>
+      <p><a href="../">◂ Voltar ao hub dos Detonados</a></p>
+    </div>
+    <div>
+      <h4>Créditos e procedência</h4>
+      <ul>
+        <li>Death Duel © 1992 RazorSoft; desenvolvimento Punk Development. Capa e capturas reproduzidas para identificação e análise.</li>
+        <li>Conquistas e badges: <a href="https://retroachievements.org/game/2202" target="_blank" rel="noopener">RetroAchievements</a> (set 2202), com crédito aos autores do set.</li>
+        <li>Guias da comunidade citados em <a href="#sources" data-abre="metodo">Fontes</a>.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Neste pacote</h4>
+      <ul>
+        <li><a href="laboratorio/dinamico.html">Laboratório dinâmico</a></li>
+        <li><a href="laboratorio/fechamento.html">Atlas de repertórios</a></li>
+        <li><a href="DEATH_DUEL_BGRE.md">Corpus Markdown</a> · <a href="CHANGELOG.md">Changelog</a></li>
+        <li>Guia estático: diário e checklist ficam só neste navegador.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="assets/dd.js"></script>
+</body>
+</html>
