@@ -1,0 +1,416 @@
+[
+  {
+    "id": "DD-V001",
+    "path": "images/menu/titulo-01.webp",
+    "original": "image(20261205-204647).webp",
+    "description": "Título: Hit any Button to Start; créditos de 1992.",
+    "reference": "DD-S01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "97517e4dbac482e4304a922aa1827f3e86811609aa1e744cde52d4f1a1d60751"
+  },
+  {
+    "id": "DD-V002",
+    "path": "images/menu/titulo-02.webp",
+    "original": "image(20261205-204729).webp",
+    "description": "Segunda imagem de título, com o piloto no robô.",
+    "reference": "DD-S01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "9933e17c10ffc031dd36f51615af0270c9a24b1945aac97751f3328ece859bce"
+  },
+  {
+    "id": "DD-V003",
+    "path": "images/menu/lore-demo.webp",
+    "original": "image(20261205-204806).webp",
+    "description": "Narrativa automática; disputas intergalácticas decididas em duelos.",
+    "reference": "DD-S01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "aa543828172f39c645add0aaf0826765d3d5fabfe41b0954d415503f1e67e782"
+  },
+  {
+    "id": "DD-V004",
+    "path": "images/menu/options.webp",
+    "original": "image(20261205-204923).webp",
+    "description": "Options: Qualifying Music On, Tries Left 3, Sound Test 0.",
+    "reference": "DD-S02",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "e80d6d224018012cb964792d481c46511678edf6db1949a7234a1790440da945"
+  },
+  {
+    "id": "DD-V005",
+    "path": "images/duelos/dd-d01-ficha.webp",
+    "original": "image(20261205-204957).webp",
+    "description": "Shanox Moisail: idade 529; The Krag; Strength 83; Agility 81; Victories 12.",
+    "reference": "DD-D01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "0c7a7e4e02f4040faaac87c95b9ad6c62157afe101ae4187efee98e332c85644"
+  },
+  {
+    "id": "DD-V006",
+    "path": "images/duelos/dd-d01-prepare.webp",
+    "original": "image(20261205-205011).webp",
+    "description": "Prepare to Duel: transição para a arena.",
+    "reference": "DD-D01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "fba75a3b9c4a618bf1f54087a9fe503aabb1d9227e4f66a89fe20b32d74b6a0b"
+  },
+  {
+    "id": "DD-V007",
+    "path": "images/duelos/dd-d01-combate.webp",
+    "original": "image(20261205-205130).webp",
+    "description": "Arena: relógio 71; contadores 12/40/40; slot central destacado; barras e dano visual.",
+    "reference": "DD-D01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "fe601ee9bc86ee45e90239e6d6de743ee3627d5b64bb57a0a3d98040fdab6a46"
+  },
+  {
+    "id": "DD-V008",
+    "path": "images/duelos/dd-d01-resultado.webp",
+    "original": "image(20261205-205148).webp",
+    "description": "Vitória; 27 secs × 100 = 0; Hit bonus = 0; Total Pheelae 263000; contabilização final não confirmada.",
+    "reference": "DD-D01",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "6241af12e7f1e05072dc03171995e72d2978987a6941cdc7166b90e4604e1773"
+  },
+  {
+    "id": "DD-V009",
+    "path": "images/qualificacoes/dd-q01-galeria.webp",
+    "original": "image(20261205-205231).webp",
+    "description": "Bonus Pheelae 0; relógio 57; Qualify 1250; dois tipos de alvo visíveis.",
+    "reference": "DD-S06",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "c7da571bd4b84688da67f024843bac85ff1e1ff1cc837a2f3afc7324238160c7"
+  },
+  {
+    "id": "DD-V010",
+    "path": "images/duelos/dd-d02-ficha.webp",
+    "original": "image(20261205-205243).webp",
+    "description": "Forsal Jeraba: idade 655; The Lairdin; Strength 48; Agility 61; Victories 26.",
+    "reference": "DD-D02",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "ac57beb95550185b0b2fa5839d70b8098a4f88e60eb33d86490770ef9f7d1733"
+  },
+  {
+    "id": "DD-V011",
+    "path": "images/duelos/dd-d02-retrato.webp",
+    "original": "image(20261205-205254).webp",
+    "description": "Retrato isolado de Forsal; derivação exata não informada.",
+    "reference": "DD-D02",
+    "source": "imagem fornecida pelo jogador",
+    "sha256": "94bd7bbc46a435f8c7b53b380e8ad2e386b20db52166b9dcf886eec258f94d9d"
+  },
+  {
+    "id": "DD-V012",
+    "path": "images/armamentos/dd-shop-entre-d01-d02.webp",
+    "original": "image(20261205-211316).webp",
+    "description": "Loja após D01 e a qualificação, antes de D02 (posição relatada): Repairs Cost 7101; Start 273325; Spent 0; Left 273325; Machine Gun 1000 em duas posições visíveis; Cheap Shots Energy Ring; placa No Credit; macaco no balcão.",
+    "reference": "DD-S07",
+    "source": "F12; imagem fornecida pelo jogador",
+    "sha256": "6de4b87610408756332058a1fac3dbed85b37850b7363134ce40bb878e786625"
+  },
+  {
+    "id": "DD-V013",
+    "path": "images/reparos/dd-repair-entre-d01-d02.webp",
+    "original": "image(20261205-213050).webp",
+    "description": "Tela de reparos após saída da loja segundo relato; Pheelae 264325, Repairs Cost 7100, Part Costs 1350, Hit Start to Exit; robô com dano visual. Não comprova pagamento nem cura.",
+    "reference": "DD-S08",
+    "source": "F14; imagem fornecida pelo jogador",
+    "sha256": "1ea0b7ca430e585168ede65993cff9e3236437c70bcf46d65fe48cd871ea3738"
+  },
+  {
+    "id": "DD-V014",
+    "path": "images/duelos/dd-d02-abertura-regra.webp",
+    "original": "image(20261205-213123).webp",
+    "description": "Abertura de Forsal: personagem e mensagem “If he bleeds, you can kill him!”; HUD com 60/60/60; tipos de armas não confirmados.",
+    "reference": "DD-S04",
+    "source": "F15; imagem fornecida pelo jogador",
+    "sha256": "8c47eccdcb6fd16e8de6c190846e5a469ca49ab3db4c4db8cdd6435e70253fb9"
+  },
+  {
+    "id": "DD-V015",
+    "path": "images/duelos/dd-d02-barreira.webp",
+    "original": "image(20261205-213446).webp",
+    "description": "Arena D02: barreira com aberturas, adversário não visível, relógio 74, contadores 60/60/60 e barra inferior parcialmente preenchida; sem sequência de disparos registrada.",
+    "reference": "DD-S04",
+    "source": "F15; imagem fornecida pelo jogador",
+    "sha256": "fb75ac0a4f0f5b9c305c2f2b94eef6ab02b332529528ebe0972078a5e7eb73df"
+  },
+  {
+    "id": "DD-V016",
+    "path": "images/qualificacoes/DD-V016_qualificacao_pos_D02_meta1500.webp",
+    "original": "image(20261205-213825).webp",
+    "description": "Qualificação após D02: meta 1500; bônus 0.",
+    "reference": "DD-S06",
+    "source": "F16; imagem fornecida pelo jogador",
+    "sha256": "384a37a9a096936ff0aef55440541adb3e98c81e1db56338f68d8c6296c437bc"
+  },
+  {
+    "id": "DD-V017",
+    "path": "images/inimigos/DD-V017_krax_ficha.webp",
+    "original": "image(20261205-213959).webp",
+    "description": "Ficha Krax Xarkton: idade 43, Xerian Ogre, força 64, agilidade 47, vitórias 21.",
+    "reference": "DD-S03",
+    "source": "F17; imagem fornecida pelo jogador",
+    "sha256": "3fc92ec4b663b91334c1eb4024ea2d29eebbb3435008445bb6d3ad93a0ad3cf9"
+  },
+  {
+    "id": "DD-V018",
+    "path": "images/inimigos/DD-V018_krax_portrait.webp",
+    "original": "image(20261205-214014).webp",
+    "description": "Portrait isolado de Krax.",
+    "reference": "DD-S03",
+    "source": "F17; imagem fornecida pelo jogador",
+    "sha256": "19fc1bb0772fa8723a064f25dc9f39b4e14d656ca0c0de8b59d175139085bac8"
+  },
+  {
+    "id": "DD-V019",
+    "path": "images/duelos/dd-d03-combate.webp",
+    "original": "image(20261205-214523).webp",
+    "description": "Krax em arena; relógio 90, HUD 18/6/60, primeiro slot destacado. Não documenta vitória nem unlock.",
+    "reference": "DD-S04",
+    "source": "F18; imagem fornecida pelo jogador",
+    "sha256": "dba20f52196915e5bc98a0da041ef9929aeddd9a9406dd9cd2511c359fab9526"
+  },
+  {
+    "id": "DD-V020",
+    "path": "images/qualificacoes/dd-q03-galeria.webp",
+    "original": "image(20261205-214941).webp",
+    "description": "Terceira qualificação em andamento: Bonus Pheelae 600, Qualify 2000, relógio 25; alvos e mira visíveis.",
+    "reference": "DD-S06",
+    "source": "F19; captura fornecida pelo jogador",
+    "sha256": "98bea70c64331669877343909391b99d2bc526b205883384ed66140ec4b275c2"
+  },
+  {
+    "id": "DD-V021",
+    "path": "images/inimigos/dd-d04-ficha.webp",
+    "original": "image(20261205-215028).webp",
+    "description": "Ficha de Darrius Morb: idade 42, Sorellium Cyborg, Strength 93, Agility 97, Victories 89.",
+    "reference": "DD-S03",
+    "source": "F21; captura fornecida pelo jogador",
+    "sha256": "5d40adfb5eaa796abec46c79a6569d393afb527d6a1bbc0cf13c0b2dea10f742"
+  },
+  {
+    "id": "DD-V022",
+    "path": "images/inimigos/dd-d04-portrait.webp",
+    "original": "image(20261205-215057).webp",
+    "description": "Portrait isolado de Darrius; configuração visual diferente da ficha.",
+    "reference": "DD-S03",
+    "source": "F21; captura fornecida pelo jogador",
+    "sha256": "b16c7929177ce4393538f46030cad27b02a1e9b7865c0b4eec25ec62f635cc69"
+  },
+  {
+    "id": "DD-V023",
+    "path": "images/armamentos/dd-shop-antes-d04.webp",
+    "original": "image(20261205-215129).webp",
+    "description": "Loja antes de D04: Start/Left 876650; Spent 0; Repairs Cost 676; Machine Gun 1000; Cheap Shots Grenades. Macaco não visível neste quadro.",
+    "reference": "DD-S07",
+    "source": "F21; captura fornecida pelo jogador",
+    "sha256": "151b2e635845693c3d5d4b2567bbfa4af86eff09d81f4c35e96ced8aca539f9b"
+  },
+  {
+    "id": "DD-V024",
+    "path": "images/duelos/dd-d04-combate.webp",
+    "original": "image(20261205-215817).webp",
+    "description": "Darrius na arena: relógio 87, contadores 18/9/60, primeiro slot destacado, mira abaixo do adversário.",
+    "reference": "DD-S04",
+    "source": "F21; captura fornecida pelo jogador",
+    "sha256": "d35cbda3f1b63707f08b00fe8895e10a995df9d99d8987491541045762d53a05"
+  },
+  {
+    "id": "DD-V025",
+    "path": "images/inimigos/dd-d05-ficha.webp",
+    "original": "image(20261205-220011).webp",
+    "description": "Ficha de Borb Eubistapcia: idade 698; The Slate; Strength 82; Agility 71; Victories 121.",
+    "reference": "DD-S03",
+    "source": "F22; captura fornecida pelo jogador",
+    "sha256": "f939f43f1d12d1c57ebacac7966c6802219f9dd8f67e35e49aad07dddd2a56f0"
+  },
+  {
+    "id": "DD-V026",
+    "path": "images/inimigos/dd-d05-portrait.webp",
+    "original": "image(20261205-220026).webp",
+    "description": "Portrait isolado de Borb Eubistapcia.",
+    "reference": "DD-S03",
+    "source": "F22; captura fornecida pelo jogador",
+    "sha256": "5ceaadef4a40645243ea5c0ec72e0500de84cf63627464c15fa88de8c87259fd"
+  },
+  {
+    "id": "DD-V027",
+    "path": "images/armamentos/dd-shop-antes-d05.webp",
+    "original": "image(20261205-220115).webp",
+    "description": "Loja antes de D05: Start/Left 861425; Spent 0; Repairs Cost 7776; Machine Gun 1000; Cheap Shots Skimmers. Macaco visível junto ao lojista.",
+    "reference": "DD-S07",
+    "source": "F22; captura fornecida pelo jogador",
+    "sha256": "e2130089fa0dd7f533df9a71796376586349d3a4f93fcfb83bf774961d785fee"
+  },
+  {
+    "id": "DD-V028",
+    "path": "images/qualificacoes/dd-q-penalizador-barril.webp",
+    "original": "image(20261205-222149).webp",
+    "description": "Alvo penalizador da fase bonus; segundo relato do jogador, ao acertá-lo há perda de pontos.",
+    "reference": "DD-E12",
+    "source": "F23; captura do jogador",
+    "sha256": "385664098dd10aadc604322ea44033423ff6183e45a57d0601fc424867392619"
+  },
+  {
+    "id": "DD-V029",
+    "path": "images/inimigos/dd-d06-karl-ficha.webp",
+    "original": "image(20261205-222217).webp",
+    "description": "Ficha do adversário Karl Borgas com atributos exibidos pelo jogo.",
+    "reference": "DD-D06",
+    "source": "F24; captura do jogador",
+    "sha256": "f647b32819a8f1d246eb1a30d5fcf698d6930f14037613be4f898aa302d07166"
+  },
+  {
+    "id": "DD-V030",
+    "path": "images/inimigos/dd-d06-karl-portrait.webp",
+    "original": "image(20261205-222227).webp",
+    "description": "Portrait isolado de Karl Borgas.",
+    "reference": "DD-D06",
+    "source": "F24; captura do jogador",
+    "sha256": "9a92812dc3283250f631f7d3659c38879795b2baed4113342f9ff547ea528daf"
+  },
+  {
+    "id": "DD-V031",
+    "path": "images/duelos/dd-d06-karl-fase1.webp",
+    "original": "image(20261205-222327).webp",
+    "description": "Karl Borgas em sua primeira fase de combate.",
+    "reference": "DD-D06",
+    "source": "F24; captura do jogador",
+    "sha256": "b0caac00745b1c7552cc9b4dd0fd74d06d6c4e6803c076797c9388d4dac3677d"
+  },
+  {
+    "id": "DD-V032",
+    "path": "images/duelos/dd-d06-karl-fase2.webp",
+    "original": "image(20261205-222606).webp",
+    "description": "Karl Borgas em sua segunda fase de combate.",
+    "reference": "DD-D06",
+    "source": "F24; captura do jogador",
+    "sha256": "0b375549f5c430412cb376966237b7f19526d4c76cbff567494ec6e3022b6b69"
+  },
+  {
+    "id": "DD-V033",
+    "path": "images/inimigos/dd-d07-kuros-ficha.webp",
+    "original": "image(20261205-222948).webp",
+    "description": "Ficha de Kuros Tizrak: idade 38; Ovinian Ogre; Strength 81; Agility 91; Victories 118.",
+    "reference": "DD-D07",
+    "source": "F25; captura do jogador",
+    "sha256": "fd3359a9a5c445dcdf43626a7c80fcc39c23548e137ad0a0b2630c5acd6a7685"
+  },
+  {
+    "id": "DD-V034",
+    "path": "images/inimigos/dd-d07-kuros-portrait.webp",
+    "original": "image(20261205-223053).webp",
+    "description": "Portrait isolado de Kuros Tizrak, fornecido pelo jogador.",
+    "reference": "DD-D07",
+    "source": "F25; captura do jogador",
+    "sha256": "3aaf0b9ae7c9644475dac8941d0297844127fc4c8090fd6bfe554c804a0dc56a"
+  },
+  {
+    "id": "DD-V035",
+    "path": "images/duelos/dd-d07-kuros-combate.webp",
+    "original": "image(20261205-223322).webp",
+    "description": "Kuros em combate; relógio 71; contadores 18/6/60; formas escuras circulares e criatura laranja na arena. Não mostra vitória.",
+    "reference": "DD-D07",
+    "source": "F26; captura do jogador",
+    "sha256": "0afe139f3e575754b2661a129a508fa8f54647516414493fa6fbe41519e63785"
+  },
+  {
+    "id": "DD-V036",
+    "path": "images/duelos/dd-d05-borb-combate.webp",
+    "original": "image(20261205-220539).webp",
+    "description": "Borb em combate durante dificuldade relatada com RA; relógio 70; contadores 6/72/180. Captura anterior recuperada nesta versão.",
+    "reference": "DD-D05",
+    "source": "F27; captura do jogador",
+    "sha256": "139f4227081b5437b335057dc7bd50575100aa7c6756e8a723e5dabfb1ddfc5d"
+  },
+  {
+    "id": "DD-V037",
+    "path": "images/inimigos/dd-d08-yorgik-ficha.webp",
+    "original": "image(20261205-223435).webp",
+    "description": "Ficha Yorgik Somtix: 21 anos; Silenian Ogre; Strength 68; Agility 61; Victories 76.",
+    "reference": "DD-D08",
+    "source": "F28; captura do jogador",
+    "sha256": "c57d40bf7d6dcc26d3df94aaac877319dbfa7daf11fd43f4039db3814b9ebfab"
+  },
+  {
+    "id": "DD-V038",
+    "path": "images/inimigos/dd-d08-yorgik-portrait.webp",
+    "original": "image(20261205-223451).webp",
+    "description": "Portrait isolado de Yorgik: base sobre esteiras.",
+    "reference": "DD-D08",
+    "source": "F28; captura do jogador",
+    "sha256": "62cfb11645e2e1868a2cc485b0381bb27c690ea7d3c8f383328f5b1bcbab10a0"
+  },
+  {
+    "id": "DD-V039",
+    "path": "images/duelos/dd-d08-yorgik-abertura.webp",
+    "original": "image(20261205-223801).webp",
+    "description": "Abertura D08: adversário sobre esteiras, personagem à esquerda, HUD com contadores 6/60/3; sem relógio visível nem resultado.",
+    "reference": "DD-D08",
+    "source": "F28; captura do jogador",
+    "sha256": "edb3671e3acd8dac5988969c329b983ad58a901950a889b6a32326cec4b6d68a"
+  },
+  {
+    "id": "DD-V040",
+    "path": "images/inimigos/dd-d09-simas-ficha.webp",
+    "original": "image(20261205-224117).webp",
+    "description": "Simas Julius: 48; Treesian Cyborg; Strength 100; Agility 100; Victories 99.",
+    "reference": "DD-D09",
+    "source": "F29",
+    "sha256": "e40ad254e717a6e27f4eed3cc1fedce82048a4338347f8b02fc02ea3f3699a0b"
+  },
+  {
+    "id": "DD-V041",
+    "path": "images/inimigos/dd-d09-simas-portrait.webp",
+    "original": "image(20261205-224123).webp",
+    "description": "Portrait isolado de Simas.",
+    "reference": "DD-D09",
+    "source": "F29",
+    "sha256": "3dc4ccfb7aac68584dc24ea10d87d902ca9827f7ea32c479bd830cf277f44ed8"
+  },
+  {
+    "id": "DD-V042",
+    "path": "images/duelos/dd-d09-simas-abertura.webp",
+    "original": "image(20261205-224249).webp",
+    "description": "Abertura D09; contadores 9/60/3; tipos e disparos não inferidos.",
+    "reference": "DD-D09",
+    "source": "F29",
+    "sha256": "f4789199c26a89cba99199cdad40140a19767bcc5fe0640006939e8bb1fc4cc0"
+  },
+  {
+    "id": "DD-V043",
+    "path": "images/duelos/dd-d09-simas-vitoria.webp",
+    "original": "image(20261205-224410).webp",
+    "description": "Victory is yours; notificação parcial de conquista de 25 pontos.",
+    "reference": "DD-D09",
+    "source": "F29",
+    "sha256": "6a29cdf8547533df3a2e551e3d34fc47869be3df7e50034bc88406abd5ed56e7"
+  },
+  {
+    "id": "DD-V044",
+    "path": "images/ending/dd-ending-npc.webp",
+    "original": "image(20261205-224427).webp",
+    "description": "Tela final com personagem sem nome informado; história e créditos relatados.",
+    "reference": "DD-S10",
+    "source": "F29",
+    "sha256": "2c62af19bdd8ea6ee632f7f77e06a26b809e2cb41200591dd5b6255019a5940c"
+  },
+  {
+    "id": "DD-V045",
+    "path": "images/ending/dd-ending-razorsoft.webp",
+    "original": "image(20261205-225108).webp",
+    "description": "Logo RazorSoft; retorno aos logos SEGA/RazorSoft relatado.",
+    "reference": "DD-S10",
+    "source": "F29",
+    "sha256": "38707e81dbf4993588dac59731ff84c993a09d326e8acf6ffd9673d584627dce"
+  },
+  {
+    "id": "DD-V046",
+    "path": "images/retroachievements/dd-ra-desbloqueios-original.webp",
+    "original": "image(20261205-230023).webp",
+    "description": "Lista de 18 desbloqueios; linha 17 parcialmente coberta pelo menu; corroborada pela captura da vitória D09.",
+    "reference": "RA",
+    "source": "F31",
+    "sha256": "3e928ff7f24af596fb54815c726b9cfc976432e47cddb5847dc00d8186c9ae57"
+  }
+]

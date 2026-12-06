@@ -1,0 +1,362 @@
+[
+  {
+    "id": 653939,
+    "title": "All Intergalactic Disputes Must Be Settled by Duel to the Death",
+    "requirement": "Vencer Shanox Moisail",
+    "points": 5,
+    "badge": "images/retroachievements/badges/ra-653939.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      16,
+      91,
+      93
+    ],
+    "sha256": "8dc4ba73b4d0e21b54c003af08180eca349194bf394d6e24faea08413eeb9603",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "20:51",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653940,
+    "title": "Kick His Asteroids!!",
+    "requirement": "Preservar pernas, braços e asas (não destruí-los completamente).",
+    "points": 5,
+    "badge": "images/retroachievements/badges/ra-653940.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      130,
+      91,
+      207
+    ],
+    "sha256": "03f47c88d270445ee080e4ff769340dd13e8720a1163815842c76cd503faf73f",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:54",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653941,
+    "title": "Gun 'Em Down Under!",
+    "requirement": "Vencer Forsal Jeraba",
+    "points": 5,
+    "badge": "images/retroachievements/badges/ra-653941.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      242,
+      91,
+      319
+    ],
+    "sha256": "071c8eff1efa17c6ce4c293fbaf0c60dacdf2edfb683c19032b892a086a9610c",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "21:36",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653942,
+    "title": "Turn Him into Maggot Fodder!",
+    "requirement": "Missile + Energy Ring + Machine Gun.",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653942.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      355,
+      91,
+      432
+    ],
+    "sha256": "f3ab4b842584d380744970e1bd27630cd765737ad8cd7d2b7ffd06a35836501c",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "21:36",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653943,
+    "title": "No Feathers, I Want the Whole Chicken!",
+    "requirement": "Vencer Krax Xarkton",
+    "points": 5,
+    "badge": "images/retroachievements/badges/ra-653943.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      467,
+      91,
+      544
+    ],
+    "sha256": "c5b77ea09bbfe954a217549ed769007fb2a382d0a9cbe6573e5ee0e53fa817c8",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "21:45",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653944,
+    "title": "If He Bleeds, You Can Kill Him!",
+    "requirement": "Missile + Energy Ring + Skimmer.",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653944.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      581,
+      91,
+      658
+    ],
+    "sha256": "31b852e8b9ff236d5d11a79044b9b21ac14eb35890bd3f9589328ed4f7396f7e",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "21:45",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653945,
+    "title": "Hit Him Below the Belt!",
+    "requirement": "Vencer Darrius Morb",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653945.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      693,
+      91,
+      770
+    ],
+    "sha256": "b81d32edbb875e3f5887bedb47404c45c093716d6253509de72aebf60ba37e32",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "21:58",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653946,
+    "title": "Rip 'Em Limb from Limb!",
+    "requirement": "Missile + Lob Grenade + Skimmer.",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653946.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      807,
+      91,
+      884
+    ],
+    "sha256": "3f2c1a613bf096724608e2cf98a7ebd4858465fb6ade02bd356779beda5fb531",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "21:58",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653947,
+    "title": "Let Him Eat Laser Lead!",
+    "requirement": "Vencer Borb Eubistapcia",
+    "points": 5,
+    "badge": "images/retroachievements/badges/ra-653947.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      918,
+      91,
+      995
+    ],
+    "sha256": "15c49cc3c6d42c98c8f2b4fced5505cd5316aa56613fbc36abee334330636bcd",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:07",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653948,
+    "title": "I'll Prepare His Tombstone!!",
+    "requirement": "Preservar pernas, braços e asas (não destruí-los completamente).",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653948.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1031,
+      91,
+      1108
+    ],
+    "sha256": "ce205c7c5a5a2835dd4d8977c1754429fcb977326b4695b05ca3ecaeab73607e",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:57",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653949,
+    "title": "Nothing Could Be Fina, than to Rip Out His Spina!",
+    "requirement": "Vencer Karl Borgas",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653949.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1144,
+      91,
+      1221
+    ],
+    "sha256": "098943a77e67042e48b2db61bb6453d7e6e65e48c4de90593749eaa08ea3903e",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:25",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653950,
+    "title": "Is That a Laser in Your Pocket, or Are You Just Glad to See Me?",
+    "requirement": "Missile + Lob Grenade + Machine Gun.",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653950.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1257,
+      91,
+      1334
+    ],
+    "sha256": "d045e36c4d5c5b7e6b7adb9a96ff4442b8bef92ba76480304b7a2cbfff2f2a6d",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:25",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653951,
+    "title": "Give Him a Hot Steel Injection!",
+    "requirement": "Vencer Kuros Tizrak",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653951.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1387,
+      91,
+      1464
+    ],
+    "sha256": "c81b3328687c6dcfbca57c949bf05a8f1d808ebeb8492e0d24db86e97df0a6e2",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:33",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653952,
+    "title": "Hit Him So Hard His Family Bleeds!",
+    "requirement": "Missile + SloMo Cloud + Skimmer.",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653952.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1501,
+      91,
+      1578
+    ],
+    "sha256": "cc2c5779b94aa0900b442a0292db95bc5c4ac9e7a25335e83209838d38fb8999",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:33",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653953,
+    "title": "Waste This Wimp!",
+    "requirement": "Vencer Yorgik Somtix",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653953.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1612,
+      91,
+      1689
+    ],
+    "sha256": "7fe6fe14bae02424788d30644fb6766891eb34904e0fbfd2e802cf83980762b7",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:37",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653954,
+    "title": "Put 'Em Six Feet Under!",
+    "requirement": "Não usar Homin’ Rocket.",
+    "points": 10,
+    "badge": "images/retroachievements/badges/ra-653954.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1725,
+      91,
+      1802
+    ],
+    "sha256": "0595bdc0ce0a86b7af1397b3fde9f8a16137d75173981eb5587bb9bdf0cdcce2",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:37",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  },
+  {
+    "id": 653955,
+    "title": "The Duels Have Ended",
+    "requirement": "Vencer Simas Julius e concluir o jogo",
+    "points": 25,
+    "badge": "images/retroachievements/badges/ra-653955-parcial.png",
+    "complete": false,
+    "cropXYXY": [
+      14,
+      1870,
+      91,
+      1909
+    ],
+    "sha256": "4cfd22e8c1c952497d4ad8b2938c092c7336e5f1e0c0aad2c809977f2c0cb65b",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:43",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": "https://media.retroachievements.org/Badge/745803_lock.png"
+  },
+  {
+    "id": 653956,
+    "title": "There Will Be No More Pain for You, Today.",
+    "requirement": "Não usar Homin’ Rocket.",
+    "points": 25,
+    "badge": "images/retroachievements/badges/ra-653956.png",
+    "complete": true,
+    "cropXYXY": [
+      14,
+      1946,
+      91,
+      2023
+    ],
+    "sha256": "90cfd788de308a5b2dd83d1e5e9f0a75f1de17b52b9192f4f407f78d4f21e35c",
+    "source": "DD-V046",
+    "unlockTimeDisplayed": "22:43",
+    "unlockDateDisplayed": "2026-12-05",
+    "unlockTimezone": null,
+    "officialBadgeUrl": null
+  }
+]
