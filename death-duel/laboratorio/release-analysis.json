@@ -1,0 +1,913 @@
+{
+  "version": "2.0",
+  "scope": "Catálogo editorial/documental; revisão independente pendente. Não é validação experimental.",
+  "repertoires": [
+    {
+      "id": "R01",
+      "name": "Orientar mira / disparar",
+      "parents": [],
+      "architecture": [
+        "DD-E01",
+        "DD-E02",
+        "DD-E03",
+        "DD-E04",
+        "DD-E48"
+      ],
+      "duels": [
+        "DD-D01",
+        "DD-D02",
+        "DD-D03",
+        "DD-D04",
+        "DD-D05",
+        "DD-D06",
+        "DD-D07",
+        "DD-D08",
+        "DD-D09"
+      ],
+      "note": "Comandos básicos; origem do projétil muda a situação."
+    },
+    {
+      "id": "R02",
+      "name": "Selecionar região de impacto",
+      "parents": [
+        "R01"
+      ],
+      "architecture": [
+        "DD-E05",
+        "DD-E18",
+        "DD-E22"
+      ],
+      "duels": [
+        "DD-D01",
+        "DD-D03",
+        "DD-D04",
+        "DD-D05",
+        "DD-D06",
+        "DD-D08"
+      ],
+      "note": "Dano localizado; não presumir função de toda parte."
+    },
+    {
+      "id": "R03",
+      "name": "Discriminar janela de exposição",
+      "parents": [
+        "R01"
+      ],
+      "architecture": [
+        "DD-E19",
+        "DD-E20",
+        "DD-E24"
+      ],
+      "duels": [
+        "DD-D02",
+        "DD-D03",
+        "DD-D09"
+      ],
+      "note": "Aguardar ou produzir exposição; temporização não medida."
+    },
+    {
+      "id": "R04",
+      "name": "Modificar acesso ao alvo",
+      "parents": [
+        "R01"
+      ],
+      "architecture": [
+        "DD-E06",
+        "DD-E28"
+      ],
+      "duels": [
+        "DD-D02"
+      ],
+      "note": "Barreira ou supressão como possíveis precorrentes."
+    },
+    {
+      "id": "R05",
+      "name": "Evitar dano / controlar movimento",
+      "parents": [
+        "R01"
+      ],
+      "architecture": [
+        "DD-E01",
+        "DD-E02",
+        "DD-E07",
+        "DD-E08"
+      ],
+      "duels": [
+        "DD-D07"
+      ],
+      "note": "Contraste movimento/estacionário descrito na documentação."
+    },
+    {
+      "id": "R06",
+      "name": "Discriminar alvos na qualificação",
+      "parents": [
+        "R01"
+      ],
+      "architecture": [
+        "DD-E11",
+        "DD-E12",
+        "DD-E13",
+        "DD-E44",
+        "DD-E48"
+      ],
+      "duels": [],
+      "note": "Acumular até critério, evitar alvo penalizador; magnitude desconhecida."
+    },
+    {
+      "id": "R07",
+      "name": "Preparar armamento e reparar",
+      "parents": [],
+      "architecture": [
+        "DD-E14",
+        "DD-E15",
+        "DD-E25",
+        "DD-E26",
+        "DD-E27",
+        "DD-E36",
+        "DD-E46"
+      ],
+      "duels": [
+        "DD-D02",
+        "DD-D03",
+        "DD-D04",
+        "DD-D06",
+        "DD-D07"
+      ],
+      "note": "Configuração prévia, efeito posterior a medir."
+    },
+    {
+      "id": "R08",
+      "name": "Reorganizar ação após mudança de estado",
+      "parents": [
+        "R02",
+        "R03"
+      ],
+      "architecture": [
+        "DD-E18",
+        "DD-E21",
+        "DD-E23",
+        "DD-E30"
+      ],
+      "duels": [
+        "DD-D03",
+        "DD-D04",
+        "DD-D05",
+        "DD-D06",
+        "DD-D09"
+      ],
+      "note": "Mudança de forma ou regeneração; não prova aprendizagem."
+    },
+    {
+      "id": "R09",
+      "name": "Selecionar dano sob regra externa",
+      "parents": [
+        "R02",
+        "R07"
+      ],
+      "architecture": [
+        "DD-E29",
+        "DD-E05",
+        "DD-E18"
+      ],
+      "duels": [
+        "DD-D01",
+        "DD-D05"
+      ],
+      "note": "Preservar membros; consulta de ajuda em D05, efeito desconhecido."
+    },
+    {
+      "id": "R10",
+      "name": "Discriminar término efetivo",
+      "parents": [
+        "R08"
+      ],
+      "architecture": [
+        "DD-E09",
+        "DD-E16",
+        "DD-E23",
+        "DD-E30",
+        "DD-E34"
+      ],
+      "duels": [
+        "DD-D06",
+        "DD-D09"
+      ],
+      "note": "Distinguir vitória, notificação e fim; falsa rendição documental."
+    },
+    {
+      "id": "R11",
+      "name": "Recombinar repertórios",
+      "parents": [
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "architecture": [
+        "DD-E03",
+        "DD-E09",
+        "DD-E13",
+        "DD-E36",
+        "DD-E48"
+      ],
+      "duels": [
+        "DD-D01",
+        "DD-D02",
+        "DD-D03",
+        "DD-D04",
+        "DD-D05",
+        "DD-D06",
+        "DD-D07",
+        "DD-D08",
+        "DD-D09"
+      ],
+      "note": "Hipótese de dependência; não demonstra hierarquia necessária nem learning set adquirido."
+    }
+  ],
+  "anatomy": [
+    {
+      "duel": "DD-D01",
+      "image": "DD-V007",
+      "parts": [
+        {
+          "name": "Cabeça e pescoço",
+          "note": "Região terminal candidata; cabeça não regenerável na documentação.",
+          "architecture": [
+            "DD-E05",
+            "DD-E18"
+          ],
+          "support": "documental"
+        },
+        {
+          "name": "Asas, braços e pernas",
+          "note": "Dano parcial visível; preservar na camada RA. Função de cada membro não demonstrada.",
+          "architecture": [
+            "DD-E05",
+            "DD-E29"
+          ],
+          "support": "captura + regra RA"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D02",
+      "image": "DD-V014",
+      "parts": [
+        {
+          "name": "Cauda e cabeça",
+          "note": "Alternância de proteção/exposição descrita em guias.",
+          "architecture": [
+            "DD-E19",
+            "DD-E20"
+          ],
+          "support": "documental"
+        },
+        {
+          "name": "Barreira da arena",
+          "note": "Aberturas visíveis em DD-V015; efeito causal da remoção pendente.",
+          "architecture": [
+            "DD-E28"
+          ],
+          "support": "captura + relato"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D03",
+      "image": "DD-V019",
+      "parts": [
+        {
+          "name": "Cabeça / carapaça",
+          "note": "Segunda cabeça e proteção descritas; transição não capturada.",
+          "architecture": [
+            "DD-E19",
+            "DD-E21"
+          ],
+          "support": "documental"
+        },
+        {
+          "name": "Membros / locomoção",
+          "note": "Possível mudança de movimento após perda de pernas.",
+          "architecture": [
+            "DD-E05",
+            "DD-E22"
+          ],
+          "support": "documental"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D04",
+      "image": "DD-V024",
+      "parts": [
+        {
+          "name": "Armas nos braços",
+          "note": "Desativação de ataque e transformação descritas.",
+          "architecture": [
+            "DD-E22",
+            "DD-E21"
+          ],
+          "support": "documental"
+        },
+        {
+          "name": "Segunda forma",
+          "note": "Não registrada em imagem; não extrapolar critério de transição.",
+          "architecture": [
+            "DD-E21"
+          ],
+          "support": "documental"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D05",
+      "image": "DD-V036",
+      "parts": [
+        {
+          "name": "Cabeça e pescoço",
+          "note": "Regeneração de cabeça descrita; estratégia de ajuda não validada.",
+          "architecture": [
+            "DD-E18",
+            "DD-E05"
+          ],
+          "support": "documental + consulta"
+        },
+        {
+          "name": "Asas, pernas, braços",
+          "note": "Desafio de preservar membros; unlock tardio, sem registro da sequência de disparos.",
+          "architecture": [
+            "DD-E29",
+            "DD-E05"
+          ],
+          "support": "regra RA + captura"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D06",
+      "image": "DD-V031",
+      "parts": [
+        {
+          "name": "Mech / armas",
+          "note": "Forma grande visível; cockpit e remoção de armamentos descritos.",
+          "architecture": [
+            "DD-E22",
+            "DD-E23"
+          ],
+          "support": "captura + documentação"
+        },
+        {
+          "name": "Forma menor / piloto",
+          "note": "Segunda forma visível em DD-V032; critério da ejeção não demonstrado.",
+          "architecture": [
+            "DD-E23",
+            "DD-E21"
+          ],
+          "support": "duas capturas + relato"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D07",
+      "image": "DD-V035",
+      "parts": [
+        {
+          "name": "Corpo e cabeças",
+          "note": "Duas cabeças descritas; ataque sensível ao movimento do jogador.",
+          "architecture": [
+            "DD-E08",
+            "DD-E21"
+          ],
+          "support": "documental"
+        },
+        {
+          "name": "Locomoção do jogador",
+          "note": "Comparação móvel/estacionário ainda não realizada.",
+          "architecture": [
+            "DD-E01",
+            "DD-E02",
+            "DD-E08"
+          ],
+          "support": "hipótese de teste"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D08",
+      "image": "DD-V039",
+      "parts": [
+        {
+          "name": "Esteiras",
+          "note": "Base de locomoção visível; efeito de dano ainda a testar.",
+          "architecture": [
+            "DD-E05",
+            "DD-E04"
+          ],
+          "support": "captura"
+        },
+        {
+          "name": "Armas / cintura / cabeça",
+          "note": "Vulnerabilidades e desativação descritas nos guias.",
+          "architecture": [
+            "DD-E05",
+            "DD-E22"
+          ],
+          "support": "documental"
+        }
+      ]
+    },
+    {
+      "duel": "DD-D09",
+      "image": "DD-V042",
+      "parts": [
+        {
+          "name": "Armas de ombro / cockpit",
+          "note": "Vulnerabilidades descritas; nenhuma hitbox medida.",
+          "architecture": [
+            "DD-E05",
+            "DD-E22"
+          ],
+          "support": "documental"
+        },
+        {
+          "name": "Camuflagem e falsa rendição",
+          "note": "Estados descritos, não capturados; vitória final em DD-V043.",
+          "architecture": [
+            "DD-E16",
+            "DD-E24",
+            "DD-E30",
+            "DD-E34"
+          ],
+          "support": "documental + vitória capturada"
+        }
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "SP01",
+      "name": "Alvo obstruído",
+      "obstacle": "Barreira / alvo não exposto",
+      "alternatives": "Aguardar, reposicionar, atacar barreira",
+      "product": "Abertura ou nova exposição",
+      "test": "Comparar ataque direto e via precorrente; não presumir que atravessa.",
+      "architecture": [
+        "DD-E01",
+        "DD-E03",
+        "DD-E19",
+        "DD-E28"
+      ],
+      "evidence": [
+        "DD-V015"
+      ]
+    },
+    {
+      "id": "SP02",
+      "name": "Janela temporal",
+      "obstacle": "Proteção ou regeneração",
+      "alternatives": "Esperar, suprimir, atacar região exposta",
+      "product": "Dano seletivo",
+      "test": "Registrar estado imediatamente antes e depois.",
+      "architecture": [
+        "DD-E05",
+        "DD-E06",
+        "DD-E18",
+        "DD-E19",
+        "DD-E20"
+      ],
+      "evidence": [
+        "DD-V036"
+      ]
+    },
+    {
+      "id": "SP03",
+      "name": "Trajetória desalinhada",
+      "obstacle": "Mira não garante impacto",
+      "alternatives": "Alternar slot/origem e posição da mira",
+      "product": "Acerto ou erro",
+      "test": "Manipular origem mantendo alvo e mira constantes.",
+      "architecture": [
+        "DD-E03",
+        "DD-E04",
+        "DD-E48"
+      ],
+      "evidence": [
+        "DD-V020"
+      ]
+    },
+    {
+      "id": "SP04",
+      "name": "Pontos sob prazo",
+      "obstacle": "Alvos de magnitudes distintas e penalizador",
+      "alternatives": "Selecionar alvos, evitar o desgramado",
+      "product": "Ganho ou perda de pontos; critério",
+      "test": "Medir oportunidade por classe de alvo, não só acertos.",
+      "architecture": [
+        "DD-E11",
+        "DD-E12",
+        "DD-E13",
+        "DD-E33",
+        "DD-E44"
+      ],
+      "evidence": [
+        "DD-V009",
+        "DD-V016",
+        "DD-V020",
+        "DD-V028"
+      ]
+    },
+    {
+      "id": "SP05",
+      "name": "Preparar o próximo duelo",
+      "obstacle": "Armas, preços e danos",
+      "alternatives": "Comprar, reparar, configurar A/B/C",
+      "product": "Novas alternativas de combate",
+      "test": "Transação antes/depois + uso subsequente.",
+      "architecture": [
+        "DD-E14",
+        "DD-E15",
+        "DD-E26",
+        "DD-E27",
+        "DD-E36",
+        "DD-E46"
+      ],
+      "evidence": [
+        "DD-V012",
+        "DD-V013",
+        "DD-V023",
+        "DD-V027"
+      ]
+    },
+    {
+      "id": "SP06",
+      "name": "Vencer sem destruir membros",
+      "obstacle": "Regra externa conflita com remoção de partes",
+      "alternatives": "Ataque seletivo, tentar novamente",
+      "product": "Vitória e eventual conquista",
+      "test": "Distinguir RA e vitória; efeito da orientação não conhecido.",
+      "architecture": [
+        "DD-E05",
+        "DD-E18",
+        "DD-E29"
+      ],
+      "evidence": [
+        "DD-V036",
+        "DD-V046"
+      ]
+    },
+    {
+      "id": "SP07",
+      "name": "O inimigo mudou",
+      "obstacle": "Forma anterior deixa de estar presente",
+      "alternatives": "Redirecionar ataque, discriminar novo alvo",
+      "product": "Continuação do duelo",
+      "test": "Duas formas de Karl capturadas; mecanismo de transição pendente.",
+      "architecture": [
+        "DD-E21",
+        "DD-E23",
+        "DD-E30"
+      ],
+      "evidence": [
+        "DD-V031",
+        "DD-V032"
+      ]
+    },
+    {
+      "id": "SP08",
+      "name": "O combate realmente acabou?",
+      "obstacle": "Sinal de término / falsa rendição documental",
+      "alternatives": "Continuar sob exposição ou aguardar resultado",
+      "product": "Vitória real e acesso ao final",
+      "test": "Não equiparar unlock, rendição e fim.",
+      "architecture": [
+        "DD-E09",
+        "DD-E16",
+        "DD-E29",
+        "DD-E30",
+        "DD-E34"
+      ],
+      "evidence": [
+        "DD-V043",
+        "DD-V044",
+        "DD-V045",
+        "DD-V046"
+      ]
+    }
+  ],
+  "transfer": [
+    {
+      "name": "Ataque localizado",
+      "origin": "DD-D01",
+      "target": "DD-D05",
+      "hypothesis": "Regeneração da cabeça pode alterar a eficácia da estratégia anterior.",
+      "refs": "DD-E05 / DD-E18"
+    },
+    {
+      "name": "Esperar exposição",
+      "origin": "DD-D02",
+      "target": "DD-D03",
+      "hypothesis": "Mudanças de proteção podem compartilhar requisitos temporais.",
+      "refs": "DD-E19 / DD-E20"
+    },
+    {
+      "name": "Mudança de forma",
+      "origin": "DD-D04",
+      "target": "DD-D06",
+      "hypothesis": "Duas formas documentadas em Karl; transformação de Darrius documental.",
+      "refs": "DD-E21 / DD-E23"
+    },
+    {
+      "name": "Movimento",
+      "origin": "DD-D01",
+      "target": "DD-D07",
+      "hypothesis": "Possível interferência da estratégia de deslocamento em Kuros.",
+      "refs": "DD-E01 / DD-E08"
+    },
+    {
+      "name": "Preservar membros",
+      "origin": "DD-D01",
+      "target": "DD-D05",
+      "hypothesis": "Desafios tardios em ambos; não sabemos sequência de tentativas.",
+      "refs": "DD-E29"
+    },
+    {
+      "name": "Término efetivo",
+      "origin": "DD-D06",
+      "target": "DD-D09",
+      "hypothesis": "Notificação e término podem ser distintos; falsa rendição documental.",
+      "refs": "DD-E23 / DD-E30"
+    }
+  ],
+  "fingerprint": [
+    {
+      "id": "progressao",
+      "label": "Progressão",
+      "value": "serial",
+      "source": "F25/F29; nove duelos",
+      "support": "relato + captura"
+    },
+    {
+      "id": "espaco",
+      "label": "Espaço",
+      "value": "arena",
+      "source": "DD-V007/015/039",
+      "support": "captura"
+    },
+    {
+      "id": "exploracao",
+      "label": "Exploração focal",
+      "value": "não identificada",
+      "source": "catálogo de 48 relações; não implica inexistência",
+      "support": "codificação candidata"
+    },
+    {
+      "id": "economia",
+      "label": "Economia",
+      "value": "interepisódica",
+      "source": "DD-V012/013/023/027",
+      "support": "captura + relato"
+    },
+    {
+      "id": "equipamento",
+      "label": "Configuração",
+      "value": "três slots A/B/C",
+      "source": "F15/F25",
+      "support": "relato"
+    },
+    {
+      "id": "desenvolvimento",
+      "label": "Fortalecimento",
+      "value": "equipamento / recuperação",
+      "source": "F14/F15; efeito não medido",
+      "support": "documental + relato"
+    },
+    {
+      "id": "obstaculos",
+      "label": "Obstáculos",
+      "value": "barreiras e estados",
+      "source": "DD-V015/031/032",
+      "support": "captura + documentação"
+    },
+    {
+      "id": "tempo",
+      "label": "Temporalidade",
+      "value": "limites temporais",
+      "source": "DD-V009/020/035",
+      "support": "captura + relato"
+    },
+    {
+      "id": "ritmo",
+      "label": "Ritmo",
+      "value": "ciclo recorrente",
+      "source": "F25; durações desconhecidas",
+      "support": "relato"
+    },
+    {
+      "id": "narrativa",
+      "label": "Narrativa",
+      "value": "abertura, anúncio e epílogo",
+      "source": "DD-V003/044",
+      "support": "captura"
+    },
+    {
+      "id": "posjogo",
+      "label": "Pós-jogo intrínseco",
+      "value": "não observado",
+      "source": "F29; reinício",
+      "support": "relato"
+    },
+    {
+      "id": "externo",
+      "label": "Extensão externa",
+      "value": "RA",
+      "source": "DD-V046; desbloqueios posteriores",
+      "support": "captura"
+    },
+    {
+      "id": "audio",
+      "label": "Áudio",
+      "value": "temas por adversário; combate sem música",
+      "source": "F30; sem arquivo sonoro",
+      "support": "relato"
+    }
+  ],
+  "raOverlay": [
+    {
+      "duel": "DD-D01",
+      "achievement": 653940,
+      "category": "preservação",
+      "rule": "Preservar pernas, braços e asas (não destruí-los completamente).",
+      "win": "20:51",
+      "challenge": "22:54",
+      "gap": 123
+    },
+    {
+      "duel": "DD-D02",
+      "achievement": 653942,
+      "category": "combinação",
+      "rule": "Missile + Energy Ring + Machine Gun.",
+      "win": "21:36",
+      "challenge": "21:36",
+      "gap": 0
+    },
+    {
+      "duel": "DD-D03",
+      "achievement": 653944,
+      "category": "combinação",
+      "rule": "Missile + Energy Ring + Skimmer.",
+      "win": "21:45",
+      "challenge": "21:45",
+      "gap": 0
+    },
+    {
+      "duel": "DD-D04",
+      "achievement": 653946,
+      "category": "combinação",
+      "rule": "Missile + Lob Grenade + Skimmer.",
+      "win": "21:58",
+      "challenge": "21:58",
+      "gap": 0
+    },
+    {
+      "duel": "DD-D05",
+      "achievement": 653948,
+      "category": "preservação",
+      "rule": "Preservar pernas, braços e asas (não destruí-los completamente).",
+      "win": "22:07",
+      "challenge": "22:57",
+      "gap": 50
+    },
+    {
+      "duel": "DD-D06",
+      "achievement": 653950,
+      "category": "combinação",
+      "rule": "Missile + Lob Grenade + Machine Gun.",
+      "win": "22:25",
+      "challenge": "22:25",
+      "gap": 0
+    },
+    {
+      "duel": "DD-D07",
+      "achievement": 653952,
+      "category": "combinação",
+      "rule": "Missile + SloMo Cloud + Skimmer.",
+      "win": "22:33",
+      "challenge": "22:33",
+      "gap": 0
+    },
+    {
+      "duel": "DD-D08",
+      "achievement": 653954,
+      "category": "proibição",
+      "rule": "Não usar Homin’ Rocket.",
+      "win": "22:37",
+      "challenge": "22:37",
+      "gap": 0
+    },
+    {
+      "duel": "DD-D09",
+      "achievement": 653956,
+      "category": "proibição",
+      "rule": "Não usar Homin’ Rocket.",
+      "win": "22:43",
+      "challenge": "22:43",
+      "gap": 0
+    }
+  ],
+  "gallery": [
+    {
+      "duel": "DD-D01",
+      "profile": "DD-V005",
+      "portrait": null,
+      "combat": [
+        "DD-V007",
+        "DD-V008"
+      ]
+    },
+    {
+      "duel": "DD-D02",
+      "profile": "DD-V010",
+      "portrait": "DD-V011",
+      "combat": [
+        "DD-V014",
+        "DD-V015"
+      ]
+    },
+    {
+      "duel": "DD-D03",
+      "profile": "DD-V017",
+      "portrait": "DD-V018",
+      "combat": [
+        "DD-V019"
+      ]
+    },
+    {
+      "duel": "DD-D04",
+      "profile": "DD-V021",
+      "portrait": "DD-V022",
+      "combat": [
+        "DD-V024"
+      ]
+    },
+    {
+      "duel": "DD-D05",
+      "profile": "DD-V025",
+      "portrait": "DD-V026",
+      "combat": [
+        "DD-V036"
+      ]
+    },
+    {
+      "duel": "DD-D06",
+      "profile": "DD-V029",
+      "portrait": "DD-V030",
+      "combat": [
+        "DD-V031",
+        "DD-V032"
+      ]
+    },
+    {
+      "duel": "DD-D07",
+      "profile": "DD-V033",
+      "portrait": "DD-V034",
+      "combat": [
+        "DD-V035"
+      ]
+    },
+    {
+      "duel": "DD-D08",
+      "profile": "DD-V037",
+      "portrait": "DD-V038",
+      "combat": [
+        "DD-V039"
+      ]
+    },
+    {
+      "duel": "DD-D09",
+      "profile": "DD-V040",
+      "portrait": "DD-V041",
+      "combat": [
+        "DD-V042",
+        "DD-V043"
+      ]
+    }
+  ],
+  "unknowns": {
+    "ROM/hash": null,
+    "Emulador/core": null,
+    "Modo RA": null,
+    "Familiaridade anterior": null,
+    "Tempo ativo/tentativas": null,
+    "Autorização de publicação pública": null,
+    "Meta RA": "18/18 confirmados por DD-V046 e DD-V043",
+    "Assistência": "DD-X001–003; exposição à ajuda não implica uso"
+  },
+  "comparisonRules": {
+    "unit": "Topografia + ocasião/requisito + ação + produto + persistência + vínculo posterior",
+    "absent": "Usar não observado/indeterminado, não zero, sem oportunidade e cobertura equivalente.",
+    "sampling": "Estratificar rota 100% e sessão livre; título e campanha são unidades de comparação; sem escore agregado."
+  }
+}

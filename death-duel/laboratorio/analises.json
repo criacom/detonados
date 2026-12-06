@@ -1,0 +1,673 @@
+{
+  "version": "1.19",
+  "scope": "codificação analítica proposta; frequências documentais e não comportamento observado",
+  "activityCoding": {
+    "DD-E01": "Combater",
+    "DD-E02": "Combater",
+    "DD-E03": "Combater",
+    "DD-E04": "Combater",
+    "DD-E05": "Combater",
+    "DD-E06": "Combater",
+    "DD-E07": "Combater",
+    "DD-E08": "Combater",
+    "DD-E16": "Combater",
+    "DD-E18": "Combater",
+    "DD-E19": "Combater",
+    "DD-E20": "Combater",
+    "DD-E21": "Combater",
+    "DD-E22": "Combater",
+    "DD-E23": "Combater",
+    "DD-E24": "Combater",
+    "DD-E25": "Combater",
+    "DD-E28": "Combater",
+    "DD-E30": "Combater",
+    "DD-E37": "Combater",
+    "DD-E38": "Combater",
+    "DD-E48": "Combater",
+    "DD-E10": "Acumular",
+    "DD-E11": "Acumular",
+    "DD-E12": "Acumular",
+    "DD-E44": "Acumular",
+    "DD-E14": "Preparar",
+    "DD-E15": "Preparar",
+    "DD-E26": "Preparar",
+    "DD-E27": "Preparar",
+    "DD-E31": "Preparar",
+    "DD-E36": "Preparar",
+    "DD-E39": "Preparar",
+    "DD-E41": "Preparar",
+    "DD-E43": "Preparar",
+    "DD-E45": "Preparar",
+    "DD-E46": "Preparar",
+    "DD-E47": "Preparar",
+    "DD-E09": "Avançar",
+    "DD-E13": "Avançar",
+    "DD-E17": "Avançar",
+    "DD-E32": "Avançar",
+    "DD-E33": "Avançar",
+    "DD-E34": "Avançar",
+    "DD-E35": "Avançar",
+    "DD-E40": "Avançar",
+    "DD-E42": "Avançar",
+    "DD-E29": "RA externo"
+  },
+  "productCoding": {
+    "DD-E01": "Alteração de estado/possibilidade",
+    "DD-E02": "Alteração de estado/possibilidade",
+    "DD-E03": "Alteração de estado/possibilidade",
+    "DD-E05": "Alteração de estado/possibilidade",
+    "DD-E06": "Alteração de estado/possibilidade",
+    "DD-E07": "Alteração de estado/possibilidade",
+    "DD-E08": "Alteração de estado/possibilidade",
+    "DD-E14": "Alteração de estado/possibilidade",
+    "DD-E15": "Alteração de estado/possibilidade",
+    "DD-E18": "Alteração de estado/possibilidade",
+    "DD-E19": "Alteração de estado/possibilidade",
+    "DD-E20": "Alteração de estado/possibilidade",
+    "DD-E21": "Alteração de estado/possibilidade",
+    "DD-E22": "Alteração de estado/possibilidade",
+    "DD-E23": "Alteração de estado/possibilidade",
+    "DD-E24": "Alteração de estado/possibilidade",
+    "DD-E25": "Alteração de estado/possibilidade",
+    "DD-E26": "Alteração de estado/possibilidade",
+    "DD-E27": "Alteração de estado/possibilidade",
+    "DD-E28": "Alteração de estado/possibilidade",
+    "DD-E31": "Alteração de estado/possibilidade",
+    "DD-E36": "Alteração de estado/possibilidade",
+    "DD-E37": "Alteração de estado/possibilidade",
+    "DD-E38": "Alteração de estado/possibilidade",
+    "DD-E48": "Alteração de estado/possibilidade",
+    "DD-E10": "Incremento de recurso",
+    "DD-E11": "Incremento de recurso",
+    "DD-E04": "Perda de recurso",
+    "DD-E12": "Perda de recurso",
+    "DD-E09": "Acesso/transição",
+    "DD-E13": "Acesso/transição",
+    "DD-E16": "Acesso/transição",
+    "DD-E17": "Acesso/transição",
+    "DD-E30": "Acesso/transição",
+    "DD-E32": "Acesso/transição",
+    "DD-E33": "Acesso/transição",
+    "DD-E34": "Acesso/transição",
+    "DD-E39": "Acesso/transição",
+    "DD-E43": "Acesso/transição",
+    "DD-E45": "Acesso/transição",
+    "DD-E35": "Apresentação de estímulo",
+    "DD-E40": "Apresentação de estímulo",
+    "DD-E41": "Apresentação de estímulo",
+    "DD-E42": "Apresentação de estímulo",
+    "DD-E44": "Apresentação de estímulo",
+    "DD-E46": "Apresentação de estímulo",
+    "DD-E47": "Apresentação de estímulo",
+    "DD-E29": "Desbloqueio externo"
+  },
+  "historicalCoding": {
+    "DD-C01-S01-EP01": "Apresentação/transição",
+    "DD-C01-S01-EP02": "Apresentação/transição",
+    "DD-C01-S01-EP03": "Apresentação/transição",
+    "DD-C01-S01-EP09": "Apresentação/transição",
+    "DD-C01-S01-EP13": "Apresentação/transição",
+    "DD-C01-S01-EP16": "Apresentação/transição",
+    "DD-C01-S01-EP21": "Apresentação/transição",
+    "DD-C01-S01-EP23": "Apresentação/transição",
+    "DD-C01-S01-EP24": "Apresentação/transição",
+    "DD-C01-S01-EP27": "Apresentação/transição",
+    "DD-C01-S01-EP31": "Apresentação/transição",
+    "DD-C01-S01-EP34": "Apresentação/transição",
+    "DD-C01-S01-EP36": "Apresentação/transição",
+    "DD-C01-S01-EP38": "Apresentação/transição",
+    "DD-C01-S01-EP04": "Combate",
+    "DD-C01-S01-EP14": "Combate",
+    "DD-C01-S01-EP18": "Combate",
+    "DD-C01-S01-EP22": "Combate",
+    "DD-C01-S01-EP28": "Combate",
+    "DD-C01-S01-EP29": "Combate",
+    "DD-C01-S01-EP32": "Combate",
+    "DD-C01-S01-EP35": "Combate",
+    "DD-C01-S01-EP37": "Combate",
+    "DD-C01-S01-EP05": "Resultado/qualificação",
+    "DD-C01-S01-EP06": "Resultado/qualificação",
+    "DD-C01-S01-EP07": "Resultado/qualificação",
+    "DD-C01-S01-EP15": "Resultado/qualificação",
+    "DD-C01-S01-EP19": "Resultado/qualificação",
+    "DD-C01-S01-EP26": "Resultado/qualificação",
+    "DD-C01-S01-EP30": "Resultado/qualificação",
+    "DD-C01-S01-EP08": "Preparação",
+    "DD-C01-S01-EP10": "Preparação",
+    "DD-C01-S01-EP11": "Preparação",
+    "DD-C01-S01-EP12": "Preparação",
+    "DD-C01-S01-EP17": "Preparação",
+    "DD-C01-S01-EP20": "Preparação",
+    "DD-C01-S01-EP25": "Preparação",
+    "DD-C01-S01-EP33": "Assistência",
+    "DD-C01-S01-EP39": "Registro transversal",
+    "DD-C01-S01-EP40": "Registro transversal"
+  },
+  "supplementalLinks": [
+    {
+      "id": "DD-XL01",
+      "origin": "DD-E48",
+      "target": "DD-E03",
+      "classification": "trajetória e alvo: hipótese baseada em F25"
+    },
+    {
+      "id": "DD-XL02",
+      "origin": "DD-E48",
+      "target": "DD-E11",
+      "classification": "trajetória na qualificação, F25"
+    },
+    {
+      "id": "DD-XL03",
+      "origin": "DD-E48",
+      "target": "DD-E12",
+      "classification": "trajetória pode alterar acerto penalizador, hipótese F23/F25"
+    },
+    {
+      "id": "DD-XL04",
+      "origin": "DD-E34",
+      "target": "DD-E39",
+      "classification": "reinício relatado em F29; nova pressão de botão necessária para opções, não adjacência"
+    }
+  ],
+  "facts": {
+    "levels": {
+      "molecular": 10,
+      "intermediário": 27,
+      "molar": 11
+    },
+    "activity": {
+      "Combater": 22,
+      "Acumular": 4,
+      "Preparar": 12,
+      "Avançar": 9,
+      "RA externo": 1
+    },
+    "products": {
+      "Alteração de estado/possibilidade": 25,
+      "Incremento de recurso": 2,
+      "Perda de recurso": 2,
+      "Acesso/transição": 11,
+      "Apresentação de estímulo": 7,
+      "Desbloqueio externo": 1
+    },
+    "historicalGroups": {
+      "Apresentação/transição": 14,
+      "Combate": 9,
+      "Resultado/qualificação": 7,
+      "Preparação": 7,
+      "Assistência": 1,
+      "Registro transversal": 2
+    },
+    "orderPairs": {
+      "Apresentação/transição → Combate": 8,
+      "Combate → Resultado/qualificação": 4,
+      "Resultado/qualificação → Resultado/qualificação": 2,
+      "Resultado/qualificação → Preparação": 2,
+      "Preparação → Preparação": 3,
+      "Preparação → Apresentação/transição": 2,
+      "Resultado/qualificação → Apresentação/transição": 3,
+      "Preparação → Combate": 1,
+      "Combate → Apresentação/transição": 4,
+      "Apresentação/transição → Apresentação/transição": 1,
+      "Apresentação/transição → Preparação": 1,
+      "Preparação → Resultado/qualificação": 1,
+      "Combate → Combate": 1,
+      "Preparação → Assistência": 1,
+      "Assistência → Resultado/qualificação": 1
+    },
+    "indegree": {
+      "DD-E03": 10,
+      "DD-E14": 4,
+      "DD-E07": 3,
+      "DD-E09": 3,
+      "DD-E36": 3,
+      "DD-E05": 2,
+      "DD-E13": 2,
+      "DD-E10": 1,
+      "DD-E15": 1,
+      "DD-E17": 1,
+      "DD-E32": 1,
+      "DD-E34": 1,
+      "DD-E35": 1,
+      "DD-E43": 1,
+      "DD-E44": 1,
+      "DD-E45": 1,
+      "DD-E46": 1,
+      "DD-E01": 0,
+      "DD-E02": 0,
+      "DD-E04": 0,
+      "DD-E06": 0,
+      "DD-E08": 0,
+      "DD-E11": 0,
+      "DD-E12": 0,
+      "DD-E16": 0,
+      "DD-E18": 0,
+      "DD-E19": 0,
+      "DD-E20": 0,
+      "DD-E21": 0,
+      "DD-E22": 0,
+      "DD-E23": 0,
+      "DD-E24": 0,
+      "DD-E25": 0,
+      "DD-E26": 0,
+      "DD-E27": 0,
+      "DD-E28": 0,
+      "DD-E29": 0,
+      "DD-E30": 0,
+      "DD-E31": 0,
+      "DD-E33": 0,
+      "DD-E37": 0,
+      "DD-E38": 0,
+      "DD-E39": 0,
+      "DD-E40": 0,
+      "DD-E41": 0,
+      "DD-E42": 0,
+      "DD-E47": 0,
+      "DD-E48": 0
+    },
+    "components": [
+      34,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "isolated": [
+      "DD-E01",
+      "DD-E04",
+      "DD-E08",
+      "DD-E39",
+      "DD-E40",
+      "DD-E41",
+      "DD-E47",
+      "DD-E48"
+    ],
+    "raPoints": {
+      "progressão": 85,
+      "restrição": 100
+    },
+    "raTimes": [
+      {
+        "id": 653939,
+        "duel": "DD-D01",
+        "type": "progressão",
+        "time": "20:51",
+        "points": 5
+      },
+      {
+        "id": 653941,
+        "duel": "DD-D02",
+        "type": "progressão",
+        "time": "21:36",
+        "points": 5
+      },
+      {
+        "id": 653942,
+        "duel": "DD-D02",
+        "type": "restrição",
+        "time": "21:36",
+        "points": 10
+      },
+      {
+        "id": 653943,
+        "duel": "DD-D03",
+        "type": "progressão",
+        "time": "21:45",
+        "points": 5
+      },
+      {
+        "id": 653944,
+        "duel": "DD-D03",
+        "type": "restrição",
+        "time": "21:45",
+        "points": 10
+      },
+      {
+        "id": 653945,
+        "duel": "DD-D04",
+        "type": "progressão",
+        "time": "21:58",
+        "points": 10
+      },
+      {
+        "id": 653946,
+        "duel": "DD-D04",
+        "type": "restrição",
+        "time": "21:58",
+        "points": 10
+      },
+      {
+        "id": 653947,
+        "duel": "DD-D05",
+        "type": "progressão",
+        "time": "22:07",
+        "points": 5
+      },
+      {
+        "id": 653949,
+        "duel": "DD-D06",
+        "type": "progressão",
+        "time": "22:25",
+        "points": 10
+      },
+      {
+        "id": 653950,
+        "duel": "DD-D06",
+        "type": "restrição",
+        "time": "22:25",
+        "points": 10
+      },
+      {
+        "id": 653951,
+        "duel": "DD-D07",
+        "type": "progressão",
+        "time": "22:33",
+        "points": 10
+      },
+      {
+        "id": 653952,
+        "duel": "DD-D07",
+        "type": "restrição",
+        "time": "22:33",
+        "points": 10
+      },
+      {
+        "id": 653953,
+        "duel": "DD-D08",
+        "type": "progressão",
+        "time": "22:37",
+        "points": 10
+      },
+      {
+        "id": 653954,
+        "duel": "DD-D08",
+        "type": "restrição",
+        "time": "22:37",
+        "points": 10
+      },
+      {
+        "id": 653955,
+        "duel": "DD-D09",
+        "type": "progressão",
+        "time": "22:43",
+        "points": 25
+      },
+      {
+        "id": 653956,
+        "duel": "DD-D09",
+        "type": "restrição",
+        "time": "22:43",
+        "points": 25
+      },
+      {
+        "id": 653940,
+        "duel": "DD-D01",
+        "type": "restrição",
+        "time": "22:54",
+        "points": 5
+      },
+      {
+        "id": 653948,
+        "duel": "DD-D05",
+        "type": "restrição",
+        "time": "22:57",
+        "points": 10
+      }
+    ],
+    "qualification": [
+      1250,
+      1500,
+      2000
+    ],
+    "shops": [
+      {
+        "duel": "D02",
+        "saldo": 273325,
+        "reparo": 7101
+      },
+      {
+        "duel": "D04",
+        "saldo": 876650,
+        "reparo": 676
+      },
+      {
+        "duel": "D05",
+        "saldo": 861425,
+        "reparo": 7776
+      }
+    ],
+    "counts": {
+      "architecture": 48,
+      "links": 37,
+      "episodes": 40,
+      "order": 35,
+      "evidence": 46,
+      "paradata": 17,
+      "ra": 18
+    },
+    "raCumulative": [
+      {
+        "time": "20:51",
+        "unlocks": 1,
+        "points": 5,
+        "delta": 1
+      },
+      {
+        "time": "21:36",
+        "unlocks": 3,
+        "points": 20,
+        "delta": 2
+      },
+      {
+        "time": "21:45",
+        "unlocks": 5,
+        "points": 35,
+        "delta": 2
+      },
+      {
+        "time": "21:58",
+        "unlocks": 7,
+        "points": 55,
+        "delta": 2
+      },
+      {
+        "time": "22:07",
+        "unlocks": 8,
+        "points": 60,
+        "delta": 1
+      },
+      {
+        "time": "22:25",
+        "unlocks": 10,
+        "points": 80,
+        "delta": 2
+      },
+      {
+        "time": "22:33",
+        "unlocks": 12,
+        "points": 100,
+        "delta": 2
+      },
+      {
+        "time": "22:37",
+        "unlocks": 14,
+        "points": 120,
+        "delta": 2
+      },
+      {
+        "time": "22:43",
+        "unlocks": 16,
+        "points": 170,
+        "delta": 2
+      },
+      {
+        "time": "22:54",
+        "unlocks": 17,
+        "points": 175,
+        "delta": 1
+      },
+      {
+        "time": "22:57",
+        "unlocks": 18,
+        "points": 185,
+        "delta": 1
+      }
+    ],
+    "raAtEnding": {
+      "unlocks": 16,
+      "points": 170,
+      "intervalFromFirstDisplayedMinutes": 112,
+      "intervalFromEndingToLastDisplayedMinutes": 14
+    },
+    "restrictionTypes": {
+      "Trio de armas": 5,
+      "Preservar membros": 2,
+      "Sem Homin’ Rocket": 2
+    },
+    "raSameMinutePairs": 7,
+    "coverage": {
+      "fichas": 9,
+      "registrosElegibilidadeConhecida": 0,
+      "registrosTempoConhecido": 0
+    },
+    "orderMatrix": {
+      "categories": [
+        "Apresentação/transição",
+        "Combate",
+        "Resultado/qualificação",
+        "Preparação",
+        "Assistência",
+        "Registro transversal"
+      ],
+      "values": [
+        [
+          1,
+          8,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "insights": [
+    {
+      "id": "DD-I01",
+      "title": "Gargalo de eficácia",
+      "claim": "DD-E03 recebe 10/37 vínculos do catálogo; convergem modo de mira, exposição, compras, supressão e barreira. Centralidade de codificação, não importância causal.",
+      "selectors": "DD-E03, DD-E06, DD-E19, DD-E28, DD-E36; DD-V015; F25",
+      "test": "Comparar acertos por disparo elegível sob mesma arma, alvo, posição e slot."
+    },
+    {
+      "id": "DD-I02",
+      "title": "O disparo começa na loja",
+      "claim": "O produto da escolha muda a função programada de pressionar A/B/C; a trajetória ainda depende da origem. Duas precorrências candidatas: equipar e produzir exposição.",
+      "selectors": "DD-E14/36/48/28; EP17/20/30",
+      "test": "Registrar escolha, estoque, comando, trajetória e efeito em vídeo; comparar configurações."
+    },
+    {
+      "id": "DD-I03",
+      "title": "Qualificação como discriminação concorrente",
+      "claim": "Metas 1250→1500→2000; alvo que retira pontos, magnitudes diferentes e tempo limitado. Não é FR: critério em pontos, não número de disparos.",
+      "selectors": "DD-V009/016/020/028; EP19/26/30; DD-E11/12/13",
+      "test": "Medir acertos e disparos por classe de alvo e oportunidade; comparar perda versus sem perda. Punição só se responder diminui."
+    },
+    {
+      "id": "DD-I04",
+      "title": "O RA cria outro final",
+      "claim": "Desafios de Shanox e Borb ocorreram às 22:54 e 22:57, após os desbloqueios finais às 22:43. São dois desbloqueios tardios, não prova de rota, tentativas ou mecanismo de replay.",
+      "selectors": "DD-V043/046; DD-E29; EP40",
+      "test": "Contrastar campanha livre e com RA; medir retornos voluntários, classes de arma e partes preservadas."
+    },
+    {
+      "id": "DD-I05",
+      "title": "Economia pode perder força restritiva",
+      "claim": "Saldo de entrada D02=273325, D04=876650, D05=861425; preço Machine Gun 1000. Valores de loja são instantâneos, não ganhos. Hipótese de relaxamento da restrição orçamentária, não demonstrada.",
+      "selectors": "DD-V012/023/027; DD-E14/26/27",
+      "test": "Variar saldo ou preço mantendo estoque e objetivo; medir conjunto elegível e compras."
+    },
+    {
+      "id": "DD-I06",
+      "title": "Ritmo sonoro segmenta a atividade",
+      "claim": "Música específica na ficha, ausência de música de fundo no combate (relato); qualificação tem opção musical. O ritmo do jogo não equivale ao ritmo musical.",
+      "selectors": "F30; DD-V004; EP39",
+      "test": "Comparar latência e relatos com/sem sinal musical, mantendo as contingências; registrar áudio."
+    },
+    {
+      "id": "DD-I07",
+      "title": "Mudança de estado não é um novo duelo",
+      "claim": "Karl apresenta duas formas; destruir componente pode alterar as contingências posteriores, não apenas decrementar uma barra.",
+      "selectors": "DD-V031/032; DD-E21/23; EP28/29",
+      "test": "Codificar evento de mudança, janela de exposição, arma, resultado e critério de término."
+    },
+    {
+      "id": "DD-I08",
+      "title": "Simplicidade molar, diversidade molecular",
+      "claim": "O circuito curto se repete, mas cada encontro altera disponibilidade do alvo, condições temporais e produtos do disparo. Comparação com PSG1 deve usar unidades equivalentes, não total bruto de nós.",
+      "selectors": "DD-E03–08/18–24/48; F25/F29",
+      "test": "Amostrar primeira oportunidade comparável de combate/preparação em jogos e campanhas diferentes."
+    },
+    {
+      "id": "DD-I09",
+      "title": "O macaco é um estímulo, não uma função",
+      "claim": "Presente em D02 e D05, não visível em D04; relato espontâneo de tristeza e alegria. Ausência num quadro não implica ausência durante toda visita.",
+      "selectors": "DD-V012/023/027; F12/F22",
+      "test": "Manipular presença visual mantendo preços e medir permanência/escolhas; não converter comentário em escore."
+    },
+    {
+      "id": "DD-I10",
+      "title": "Assistência integra a história",
+      "claim": "Pedido de ajuda em Borb precede progresso; aquisição tardia do desafio registrada, mas uso da orientação desconhecido. A ajuda ofertada não é uma manipulação experimental.",
+      "selectors": "DD-V036/046; DD-X003; F27",
+      "test": "Registrar momento de consulta, tentativa anterior e próxima ação; separar regra, execução e consequência."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿id,nome,nivel,atividade,produto,fontes
+DD-E01,Modo móvel,molecular,Combater,Alteração de estado/possibilidade,F03
+DD-E02,Modo estacionário,molecular,Combater,Alteração de estado/possibilidade,F03
+DD-E03,Disparo eficaz,molecular,Combater,Alteração de estado/possibilidade,F02;F03;F15
+DD-E04,Disparo ineficaz,molecular,Combater,Perda de recurso,F02;F03
+DD-E05,Dano localizado,intermediário,Combater,Alteração de estado/possibilidade,F03;F04;F18
+DD-E06,Supressão,intermediário,Combater,Alteração de estado/possibilidade,F02
+DD-E07,Evitar dano,intermediário,Combater,Alteração de estado/possibilidade,F03;F04
+DD-E08,Kuros,intermediário,Combater,Alteração de estado/possibilidade,F03;F04
+DD-E09,Vitória,molar,Avançar,Acesso/transição,F03;F04
+DD-E10,Bônus de tempo,molar,Acumular,Incremento de recurso,F04
+DD-E11,Qualificação positiva,molecular,Acumular,Incremento de recurso,F03;F04;F19
+DD-E12,Qualificação negativa,molecular,Acumular,Perda de recurso,F03;F23
+DD-E13,Qualificação,molar,Avançar,Acesso/transição,F03;F04;F16;F19
+DD-E14,Compra,intermediário,Preparar,Alteração de estado/possibilidade,F02;F03;F12;F14
+DD-E15,Reparo,intermediário,Preparar,Alteração de estado/possibilidade,F03;F04;F12;F14
+DD-E16,Falsa rendição,intermediário,Combater,Acesso/transição,F04
+DD-E17,Fracasso,molar,Avançar,Acesso/transição,F01;F03;F04
+DD-E18,Regeneração,intermediário,Combater,Alteração de estado/possibilidade,F03;F07
+DD-E19,Proteção e exposição,molecular,Combater,Alteração de estado/possibilidade,F03;F07;F15;F18
+DD-E20,Janela da cauda,intermediário,Combater,Alteração de estado/possibilidade,F03
+DD-E21,Segunda forma,intermediário,Combater,Alteração de estado/possibilidade,F03;F04
+DD-E22,Arma inimiga removida,intermediário,Combater,Alteração de estado/possibilidade,F03;F07
+DD-E23,Ejeção,intermediário,Combater,Alteração de estado/possibilidade,F03;F04;F24
+DD-E24,Camuflagem,molecular,Combater,Alteração de estado/possibilidade,F03
+DD-E25,Recuperação de vida,intermediário,Combater,Alteração de estado/possibilidade,F03
+DD-E26,Desconto,intermediário,Preparar,Alteração de estado/possibilidade,F06;F12
+DD-E27,Limite de estoque,molecular,Preparar,Alteração de estado/possibilidade,F02;F06
+DD-E28,Parede destrutível,intermediário,Combater,Alteração de estado/possibilidade,F04;F15
+DD-E29,Desafio externo,molar,RA externo,Desbloqueio externo,F01;F15;F18
+DD-E30,Retaliação final,molar,Combater,Acesso/transição,F04;F08
+DD-E31,Configuração de tentativas,molar,Preparar,Alteração de estado/possibilidade,F06
+DD-E32,Repetição,molar,Avançar,Acesso/transição,F06;F01
+DD-E33,Qualificação insuficiente,molar,Avançar,Acesso/transição,F03;F04;F19
+DD-E34,Final real,molar,Avançar,Acesso/transição,F08;F04
+DD-E35,Feedback narrativo de fracasso,molar,Avançar,Apresentação de estímulo,F08
+DD-E36,Compra precorrente,intermediário,Preparar,Alteração de estado/possibilidade,F02;F06;F15;F18
+DD-E37,Foguete e bônus,intermediário,Combater,Alteração de estado/possibilidade,F02;F04
+DD-E38,Disparo de slot vazio,molecular,Combater,Alteração de estado/possibilidade,F02;F03
+DD-E39,Acesso às opções,intermediário,Preparar,Acesso/transição,F11
+DD-E40,Narrativa automática,intermediário,Avançar,Apresentação de estímulo,F11
+DD-E41,Apresentação do adversário,intermediário,Preparar,Apresentação de estímulo,F11
+DD-E42,Contabilização de vitória,intermediário,Avançar,Apresentação de estímulo,F11
+DD-E43,Acesso à loja,intermediário,Preparar,Acesso/transição,F12;F14
+DD-E44,Exibição da meta de qualificação,intermediário,Acumular,Apresentação de estímulo,F11;F19
+DD-E45,Saída da loja / confirmação,intermediário,Preparar,Acesso/transição,F14
+DD-E46,Acesso à tela de reparos,intermediário,Preparar,Apresentação de estímulo,F14
+DD-E47,Mensagem verbal pré-duelo,intermediário,Preparar,Apresentação de estímulo,F15
+DD-E48,Geometria de disparo por slot,intermediário,Combater,Alteração de estado/possibilidade,F25

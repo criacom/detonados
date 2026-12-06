@@ -1,0 +1,12 @@
+digraph Macro {
+graph [rankdir=LR,bgcolor="white",pad=.25,ranksep=.65,nodesep=.35,fontname="DejaVu Sans",labelloc=t,label="Circuito molar de Death Duel — esquema funcional",fontsize=18];
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#64748b",fillcolor="#edf2f7"];
+edge [fontname="DejaVu Sans",fontsize=10,color="#64748b"];
+titulo [label="Título / opções"]; ficha [label="Ficha + música própria"]; duelo [label="Duelo
+sem música de fundo",fillcolor="#f1b7a9"]; resultado [label="Resultado / créditos"]; q [label="Qualificação
+critério + tempo",fillcolor="#f6d493"]; loja [label="Loja
+A / B / C",fillcolor="#b9d6ed"]; reparo [label="Confirmação / reparos",fillcolor="#b9d6ed"]; fim [label="Vitória final / epílogo
+créditos / reset",fillcolor="#c4e6ca"]; ra [label="Metas externas RA
+restrição e desbloqueio",fillcolor="#d9c5ef"];
+titulo -> ficha -> duelo -> resultado [label="D01–D08 (esquema)"]; resultado -> q -> loja -> reparo; reparo -> ficha [label="próximo encontro; ordem local a conferir",constraint=false]; duelo -> fim [label="D09"]; fim -> titulo [label="retorno aos logos (relato)",constraint=false]; ra -> loja [style=dashed,label="regra candidata"]; duelo -> ra [style=dashed,label="desbloqueio"]; ra -> titulo [style=dotted,label="metas pendentes podem motivar retorno",constraint=false];
+}
