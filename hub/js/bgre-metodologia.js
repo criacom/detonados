@@ -112,7 +112,7 @@ function renderDemo(){
   if(!o){
     box.appendChild(el('p', 'bgrem-vazio', lang === 'en' ? 'Choose what you did to see an example record.' : 'Escolha o que você fez para ver um registro de exemplo.'));
   } else {
-    var L = lang === 'en' ? ['Situation','Response','Outcome','Assistance','Observation'] : ['Situação','Resposta','Resultado','Assistência','Observação'];
+    var L = lang === 'en' ? ['Situation','Action','Outcome','Assistance source','Resolution'] : ['Situação','Ação','Resultado','Fonte de assistência','Resolução'];
     var dl = el('dl', 'bgrem-reg-dl');
     var nulo = lang === 'en' ? 'null (not tested)' : 'nulo (não testado)';
     var assTxt = o.assistance_status === 'reported' ? R.ass.map(function(a){ return T(D.ass[a]); }).join(' → ') : T(D.st[o.assistance_status]);

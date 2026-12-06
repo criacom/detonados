@@ -186,15 +186,17 @@
 .bgrem-trilho>span{font:13.5px/1.25 var(--f-pix);text-transform:uppercase}
 .bgrem-segs{display:flex;gap:4px;min-height:44px}
 .bgrem-segs i{display:flex;align-items:center;justify-content:center;font:12.5px/1.15 var(--f-pix);font-style:normal;text-align:center;padding:4px 3px;border:2px solid var(--tinta);transition:opacity .25s,transform .25s;min-width:0;overflow-wrap:anywhere}
-.c-ata{background:var(--tinta);color:#fff}
-.c-rec{background:var(--amar)}
 .c-exp{background:repeating-linear-gradient(45deg,#fff 0 5px,var(--papel-3) 5px 9px)}
 .c-com{background:var(--verm);color:#fff}
+.c-acu{background:var(--amar)}
+.c-for{background:var(--tinta);color:#fff}
+.c-pre{background:repeating-linear-gradient(135deg,#fff 0 5px,var(--papel-3) 5px 9px)}
+.c-ava{background:repeating-linear-gradient(90deg,#fff 0 6px,var(--verm-2) 6px 8px);color:var(--tinta)}
 .c-mol{background:#fff}
 .bgrem-segs .c-mol+.c-mol{position:relative}
 .bgrem-segs.molar i{border-radius:20px}
 .bgrem-ritmo[data-foco] .bgrem-segs i{opacity:.22}
-.bgrem-ritmo[data-foco="ata"] .c-ata,.bgrem-ritmo[data-foco="rec"] .c-rec,.bgrem-ritmo[data-foco="exp"] .c-exp,.bgrem-ritmo[data-foco="com"] .c-com,.bgrem-ritmo[data-foco="mol"] .c-mol{opacity:1;transform:translateY(-3px)}
+.bgrem-ritmo[data-foco="exp"] .c-exp,.bgrem-ritmo[data-foco="com"] .c-com,.bgrem-ritmo[data-foco="acu"] .c-acu,.bgrem-ritmo[data-foco="for"] .c-for,.bgrem-ritmo[data-foco="pre"] .c-pre,.bgrem-ritmo[data-foco="ava"] .c-ava{opacity:1;transform:translateY(-3px)}
 
 /* ------------------------------------------------ acervo (database) */
 .bgrem-acervo{display:grid;gap:10px;border:2px dashed var(--tinta);padding:clamp(14px,2vw,22px);background:#fff;position:relative}

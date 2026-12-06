@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Metodologia BGRE · Detonados CRIACOM</title>
-<meta name="titulo-en" content="BGRE methodology · CRIACOM Walkthroughs">
-<meta name="description" content="Behavioral Game Reverse Engineering (BGRE): como um detonado se torna um instrumento de coleta de dados. Protocolo em desenvolvimento no CRIACOM/UEL.">
+<title>Metodologia BGRE · o guia jogável · Detonados CRIACOM</title>
+<meta name="titulo-en" content="BGRE methodology · the playable guide · CRIACOM Walkthroughs">
+<meta name="description" content="BGRE: o guia jogável. Como um detonado vira instrumento de orientação, registro e consulta ao mesmo tempo — e gera paradados, uma nova camada de dados. Protocolo v0.61, CRIACOM/UEL.">
 <meta name="theme-color" content="#F3EEE4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23F3EEE4'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2316130E'/%3E%3Crect x='4' y='4' width='5' height='8' fill='%23F3EEE4'/%3E%3Crect x='5' y='5' width='3' height='6' fill='%2316130E'/%3E%3Crect x='10' y='4' width='3' height='3' fill='%23D8261C'/%3E%3C/svg%3E">
 <link rel="preload" href="../hub/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,15 +36,15 @@
 <div class="mp-hero">
   <span class="bgrem-marca" aria-hidden="true">BGRE</span>
   <div class="wrap">
-    <div class="folio"><span>Detonados CRIACOM</span><span data-en="Method · BGRE">Método · BGRE</span><span data-en="Protocol v1.0 (conceptual)">Protocolo v1.0 (conceitual)</span></div>
+    <div class="folio"><span>Detonados CRIACOM</span><span data-en="Method · BGRE">Método · BGRE</span><span data-en="Protocol v0.61 · 5 Dec 2026">Protocolo v0.61 · 5 dez 2026</span></div>
     <div class="mp-hero-grid">
       <div>
         <p class="kicker" data-en="Special feature · BGRE methodology">Especial · Metodologia BGRE</p>
         <h1 class="mp-tit">Behavioral Game<span>Reverse Engineering</span></h1>
-        <p class="mp-sub" data-en="How a walkthrough becomes a data collection instrument.">Como um detonado se torna um instrumento de coleta de dados.</p>
-        <p class="lead" data-en="The walkthrough is also a data collection instrument. We reconstruct the game with AI assistance and documentation produced by the community; then we play, record and audit what was reconstructed. Each playthrough can contribute to a cumulative scientific repository.">O detonado é também um instrumento de coleta de dados. Reconstruímos o jogo com assistência de IA e documentação produzida pela comunidade; depois, jogamos, registramos e auditamos o que foi reconstruído. Cada campanha pode contribuir para um acervo científico cumulativo.</p>
+        <p class="mp-sub" data-en="Our methodology is the playable guide: opening the Skinner box of every game.">Nossa metodologia é o guia jogável: abrir a caixa de Skinner de cada jogo.</p>
+        <p class="lead" data-en="A walkthrough reconstructed from documentation gives us a map of what a game allows. Playing it ourselves, with that map in hand, gives us a second material: an actual trajectory, made of choices taken and opportunities left aside. Documenting how we built and compared the two gives us a third: paradata, the record of how our records were made. One playable guide, three materials — and a game design read as an architecture of consequences.">Um detonado reconstruído a partir de documentação nos dá um mapa do que o jogo permite. Jogar esse mesmo jogo, mapa em mãos, produz um segundo material: uma trajetória real, feita de escolhas tomadas e oportunidades deixadas de lado. Documentar como construímos e comparamos os dois produz um terceiro: o paradado, o registro de como os registros foram feitos. Um guia jogável, três materiais — e um game design lido como arquitetura de consequências.</p>
         <div class="acoes">
-          <a class="btn pri" href="#protocolo" data-en="See the eight phases ↓">Ver as oito fases ↓</a>
+          <a class="btn pri" href="#protocolo" data-en="See the eight steps ↓">Ver os oito passos ↓</a>
           <a class="btn" href="#instrumento" data-en="Try the interactive example ↓">Testar o exemplo interativo ↓</a>
         </div>
       </div>
@@ -52,10 +52,10 @@
         <p data-en="Protocol sheet">Ficha do protocolo</p>
         <dl>
           <dt data-en="Status">Status</dt><dd class="em" data-en="Protocol under development">Protocolo em desenvolvimento</dd>
-          <dt data-en="Version">Versão</dt><dd data-en="v1.0, conceptual">v1.0 conceitual</dd>
+          <dt data-en="Version">Versão</dt><dd data-en="v0.61 · playable guide">v0.61 · guia jogável</dd>
           <dt data-en="Where">Onde</dt><dd>CRIACOM · UEL</dd>
           <dt data-en="Basis">Base</dt><dd>de Oliveira, Mazza &amp; Neves Filho (2026)</dd>
-          <dt data-en="Pilots">Pilotos</dt><dd data-en="Internal, under development">Internos, em desenvolvimento</dd>
+          <dt data-en="Reference corpus">Corpus de referência</dt><dd data-en="PSG1, v0.60 — first real indicators">PSG1, v0.60 — primeiros indicadores reais</dd>
           <dt data-en="Shared database">Acervo</dt><dd data-en="Future stage · submissions not open">Etapa futura · submissão fechada</dd>
         </dl>
       </aside>
@@ -72,9 +72,10 @@
       <li><a href="#instrumento"><b>03</b><span data-en="The instrument">O instrumento</span></a></li>
       <li><a href="#dados"><b>04</b><span data-en="What we collect">O que coletamos</span></a></li>
       <li><a href="#database"><b>05</b><span>BGRE Database</span></a></li>
-      <li><a href="#qualidade"><b>06</b><span data-en="Quality and AI">Qualidade e IA</span></a></li>
-      <li><a href="#etica"><b>07</b><span data-en="Participation and ethics">Participação e ética</span></a></li>
-      <li><a href="#referencias"><b>08</b><span data-en="References">Referências</span></a></li>
+      <li><a href="#genero"><b>06</b><span data-en="Comparing genres">Comparar gêneros</span></a></li>
+      <li><a href="#qualidade"><b>07</b><span data-en="Quality and AI">Qualidade e IA</span></a></li>
+      <li><a href="#etica"><b>08</b><span data-en="Participation and ethics">Participação e ética</span></a></li>
+      <li><a href="#referencias"><b>09</b><span data-en="References">Referências</span></a></li>
     </ol>
   </nav>
 
@@ -87,9 +88,10 @@
         <li><a href="#instrumento"><b>03</b><span data-en="The instrument">O instrumento</span></a></li>
         <li><a href="#dados"><b>04</b><span data-en="What we collect">O que coletamos</span></a></li>
         <li><a href="#database"><b>05</b><span>BGRE Database</span></a></li>
-        <li><a href="#qualidade"><b>06</b><span data-en="Quality and AI">Qualidade e IA</span></a></li>
-        <li><a href="#etica"><b>07</b><span data-en="Participation and ethics">Participação e ética</span></a></li>
-        <li><a href="#referencias"><b>08</b><span data-en="References">Referências</span></a></li>
+        <li><a href="#genero"><b>06</b><span data-en="Comparing genres">Comparar gêneros</span></a></li>
+        <li><a href="#qualidade"><b>07</b><span data-en="Quality and AI">Qualidade e IA</span></a></li>
+        <li><a href="#etica"><b>08</b><span data-en="Participation and ethics">Participação e ética</span></a></li>
+        <li><a href="#referencias"><b>09</b><span data-en="References">Referências</span></a></li>
       </ol>
     </details>
 
@@ -101,6 +103,8 @@
     <p data-en="Behavioral Game Reverse Engineering (BGRE) is our proposal for reconstructing this architecture from observable possibilities for interaction. We do not need to start from the source code. We can draw on existing documentation and on what happens when players interact with the game, while making the limitations of the available evidence explicit.">O Behavioral Game Reverse Engineering (BGRE) é nossa proposta de reconstruir essa arquitetura a partir das possibilidades observáveis de interação. Não precisamos começar pelo código-fonte. Podemos recorrer à documentação existente e ao que acontece quando jogadores interagem com o jogo, sempre explicitando as limitações das evidências disponíveis.</p>
     <p data-en="We distinguish the architecture of programmed possibilities, the contingencies actually contacted, and the player's behavior. Game design does not determine a single trajectory: different learning histories, choices, and forms of assistance can produce different trajectories and rhythms of interaction.">Distinguimos a arquitetura de possibilidades programadas, as contingências efetivamente contatadas e o comportamento do jogador. O game design não determina uma trajetória única: diferentes histórias de aprendizagem, escolhas e formas de assistência podem produzir diferentes trajetórias e ritmos de interação.</p>
   </div>
+
+  <div class="mp-nota" style="margin-top:4px"><b data-en="One guide, three materials">Um guia, três materiais</b><span data-en="Take a guard in Triada. A guide says you can sneak past him or fight him for an item. That single sentence is already the architecture: two actions, two branches. When someone actually plays it, we gain a second material — which branch they took, whether they tried the other one first, how long they hesitated. And documenting how we built and checked that guide — which source it came from, who played it, how a disagreement between two accounts was resolved — gives us a third: paradata, data about how the first two were produced.">Pense num guarda de Triada. O guia diz que dá para passar sem lutar ou enfrentá-lo por um item. Essa única frase já é a arquitetura: duas ações, dois ramos. Quando alguém de fato joga, ganhamos um segundo material — qual ramo essa pessoa seguiu, se tentou o outro antes, quanto tempo hesitou. E documentar como construímos e conferimos esse guia — de qual fonte veio, quem jogou, como se resolveu um desacordo entre dois relatos — nos dá um terceiro: o paradado, dado sobre como os dois primeiros foram produzidos.</span></div>
 
   <!-- Figura C · arquitetura possível × trajetória realizada (duas orientações: larga e alta) -->
   <figure class="bgrem-fig mp-fig" data-rede aria-labelledby="leg-rede">
@@ -237,6 +241,27 @@
     <p data-en="The proposal is to allow players and researchers to contribute voluntarily to a shared database. Reviewed records could be linked to the same contingency architecture or to architectures of different games, allowing comparisons across playthroughs and genres. Submission, processing, and release of data will depend on appropriate infrastructure and research ethics requirements. The intended output is a cumulative, documented, reusable research database.">A proposta é permitir que jogadores e pesquisadores contribuam voluntariamente para uma base de dados compartilhada. Registros revisados poderão ser relacionados à mesma arquitetura de contingências ou a arquiteturas de jogos diferentes, permitindo comparações entre trajetórias e gêneros. A submissão, o tratamento e a disponibilização de dados dependerão de infraestrutura apropriada e das condições éticas da pesquisa. O produto previsto é uma base científica cumulativa, documentada e reutilizável.</p>
     <p class="bgrem-produto"><b data-en="Intended output">Produto previsto</b><span data-en="cumulative research database (future stage)">base científica cumulativa (etapa futura)</span></p>
   </div></article>
+
+  <details class="mp-mais" style="margin-top:28px">
+    <summary data-en="Doing this with a language model: six prompts for the protocol">Fazer isso com um modelo de linguagem: seis prompts do protocolo</summary>
+    <div>
+      <p data-en="We keep the sources handed to the model, the instruction, the raw answer, the human correction, and a pointer to the decision. Reviewing a transcript improves fidelity to a report; checking a mechanic requires its own evidence.">Guardamos as fontes entregues ao modelo, a instrução, a resposta bruta, a correção humana e o localizador da decisão. Conferir a transcrição melhora a fidelidade ao relato; verificar a mecânica exige sua própria evidência.</p>
+      <div class="mp-tab-wrap">
+      <table class="mp-tab">
+        <thead><tr><th scope="col" data-en="When to use it">Quando usar</th><th scope="col" data-en="What it should deliver">Produto a conferir</th></tr></thead>
+        <tbody>
+          <tr><td data-en="Select sources">Selecionar fontes</td><td data-en="A catalogue, with gaps flagged">Catálogo e lacunas</td></tr>
+          <tr><td data-en="Reconstruct the map">Reconstruir o mapa</td><td data-en="States and transitions">Estados e transições</td></tr>
+          <tr><td data-en="Prepare the routes">Preparar as rotas</td><td data-en="A navigable route sheet">Roteiro navegável</td></tr>
+          <tr><td data-en="Segment">Segmentar</td><td data-en="Candidate episodes">Episódios candidatos</td></tr>
+          <tr><td data-en="Follow the products">Seguir os produtos</td><td data-en="Order and dependency">Ordem e dependência</td></tr>
+          <tr><td data-en="Audit">Auditar</td><td data-en="A revision note and a reproducible calculation">Nota de revisão e cálculo reprodutível</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p data-en="Concrete, copy-ready prompt templates for each of these live in the kit below.">Modelos concretos e prontos para copiar, para cada um desses passos, estão no kit logo abaixo.</p>
+    </div>
+  </details>
 
   <div class="mp-fig">
     <!-- Figura A expandida (página) -->
@@ -601,7 +626,7 @@ C02-P05  corrected  the barrier also opens with the fire spell
               </div>
             </fieldset>
             <fieldset class="bgrem-campo">
-              <legend data-en="2 · Assistance used (in order; more than one allowed)">2 · Assistência usada (em ordem; pode ser mais de uma)</legend>
+              <legend data-en="2 · Assistance source, in sequence (more than one allowed)">2 · Fonte de assistência, em sequência (pode ser mais de uma)</legend>
               <div class="bgrem-opcoes chips">
                 <label><input type="checkbox" name="bgrem-ass" value="none"><span data-en="Did not consult">Não consultei</span></label>
                 <label><input type="checkbox" name="bgrem-ass" value="map"><span data-en="Map">Mapa</span></label>
@@ -650,25 +675,83 @@ C02-P05  corrected  the barrier also opens with the fire spell
     <div><p class="nv"><i class="c"></i><i class="c"></i><i class="c"></i></p><h4 data-en="Intensive recording">Coleta intensiva</h4><p data-en="Use video, timestamps, frequency and duration measures when available.">Utilizar vídeos, timestamps, medidas de frequência e duração quando disponíveis.</p></div>
   </div>
   <div class="mp-nota"><b data-en="Assistance is a variable">A assistência é uma variável</b><span data-en="Consulting a map is not equivalent to receiving an explicit solution. Guide use may change the interaction being studied, so it must be recorded. The protocol allows unassisted play, map consultation, hints, explicit solutions, and adaptive AI guidance. Modes may occur in sequence and are not necessarily mutually exclusive. A recorded consultation does not demonstrate that the player followed the instruction.">Consultar um mapa não equivale a receber uma solução explícita. A consulta pode modificar a interação investigada, e por isso precisa ser registrada. O protocolo permite jogar sem assistência, consultar mapas, receber pistas, receber soluções ou usar orientação adaptativa da IA. As modalidades podem ocorrer em sequência e não são necessariamente mutuamente exclusivas. A consulta registrada não demonstra que o jogador seguiu a instrução.</span></div>
+
+  <h3 class="bgrem-h3" style="margin-top:44px" data-en="Two forms, if a player wants to go further">Dois formulários, para quem quiser ir além</h3>
+  <div class="mp-txt">
+    <p data-en="Consulting a walkthrough is free and requires no participation. Those who choose to collect data in depth can fill in two short forms. They always offer \"I'd rather not answer,\" and options for \"don't know/don't remember\" or \"not applicable\" — a blank answer is itself information.">Consultar um detonado é livre e não exige participação em pesquisa. Quem escolhe registrar em profundidade pode preencher dois formulários curtos. Eles sempre oferecem "Prefiro não responder", além de "não sei/não lembro" ou "não se aplica" — uma resposta em branco já é informação.</p>
+  </div>
+  <div class="mp-grade mp-form">
+    <div><h4 data-en="E · right after the choice">E · logo depois da escolha</h4>
+      <ul class="kit-lista">
+        <li data-en="E1 · What options did you notice at that moment?">E1 · Que opções você percebeu naquele momento?</li>
+        <li data-en="E2 · What, before choosing, seemed to show what to do?">E2 · O que, antes de escolher, pareceu indicar o que fazer?</li>
+        <li data-en="E3 · What did you do first?">E3 · O que você fez primeiro?</li>
+        <li data-en="E4 · What changed after that attempt?">E4 · O que mudou depois dessa tentativa?</li>
+        <li data-en="E5 · Any consequence outside the game too?">E5 · Houve alguma consequência fora do jogo também?</li>
+        <li data-en="E6 · What did you do next?">E6 · O que você fez em seguida?</li>
+      </ul>
+    </div>
+    <div><h4 data-en="S · after playing">S · depois de jogar</h4>
+      <ul class="kit-lista">
+        <li data-en="S1 · Where did more than one worthwhile path appear?">S1 · Onde apareceu mais de um caminho que valia a pena?</li>
+        <li data-en="S2 · What activity did you repeat this session?">S2 · Que atividade você repetiu nesta sessão?</li>
+        <li data-en="S3 · What were you trying to get when you went back to it?">S3 · O que você tentava conseguir ao voltar a ela?</li>
+        <li data-en="S4 · What was happening when you decided to stop or switch?">S4 · O que acontecia quando resolveu parar ou mudar?</li>
+        <li data-en="S5 · Did a goal outside the game shape a decision?">S5 · Alguma meta fora do jogo entrou numa decisão?</li>
+        <li data-en="S6 · Did you start seeking or avoiding something you used to face differently?">S6 · Passou a procurar ou evitar algo que antes enfrentava de outro jeito?</li>
+        <li data-en="S7 · Did two familiar activities combine in a way that changed what you needed to do?">S7 · Duas atividades conhecidas se combinaram de um jeito que mudou o que você precisava fazer?</li>
+      </ul>
+    </div>
+  </div>
+  <p class="mp-nota"><b data-en="Consent first">Consentimento antes de tudo</b><span data-en="Before any data-collection question, the Informed Consent Form is presented, with accessible reading, a way to keep a copy, contact, refusal, postponement and exit at any point. The demo on this page sends and keeps nothing; it is not this form.">Antes de qualquer pergunta de coleta, o Termo de Consentimento Livre e Esclarecido é apresentado, com leitura acessível, via para guardar, contato, recusa, adiamento e saída a qualquer momento. A demonstração desta página não envia nem guarda nada; não é esse termo.</span></p>
 </section>
 
 <!-- ======================================== 04 DADOS -->
 <section class="mp-sec" id="dados" aria-labelledby="t-dados">
   <div class="mp-sec-cab"><span class="n">04</span><p class="k" data-en="Data">Dados</p><h2 id="t-dados" data-en="What do we collect?">O que coletamos?</h2></div>
   <div class="mp-txt">
-    <p data-en="We distinguish what the video game makes available, what happened in a particular playthrough, information about how records were produced, and proposed behavioral interpretations. This makes it possible to study relations between the programmed environment and gameplay without conflating data and hypotheses.">Separamos o que o videogame disponibiliza, o que aconteceu em determinada campanha, os dados sobre como os registros foram produzidos e as interpretações comportamentais propostas. Essa separação torna possível estudar a relação entre ambiente programado e atividade de jogar sem confundir dados com hipóteses.</p>
+    <p data-en="The bank the playable guide builds has nine kinds of record: an edition of a game or a source, a possibility under specified conditions, an available piece of guidance, a person's playthrough, an opportunity encountered, a consultation of guidance, a player's answer, a trace plus how it was used, and a revisable interpretation. Each one answers a different question, and each stays in its own table instead of collapsing into a single flat log.">O banco que o guia jogável constrói tem nove tipos de registro: uma edição de um jogo ou de uma fonte, uma possibilidade sob condições especificadas, uma orientação disponível, a campanha de uma pessoa, uma oportunidade encontrada, uma consulta à orientação, a resposta de um jogador, um vestígio mais o seu uso, e uma interpretação revisável. Cada um responde a uma pergunta diferente, e cada um fica em sua própria tabela, em vez de se misturar num único registro corrido.</p>
   </div>
-  <table class="mp-tab">
-    <thead><tr><th scope="col" data-en="Category">Categoria</th><th scope="col" data-en="Example">Exemplo</th></tr></thead>
+  <div class="mp-tab-wrap">
+  <table class="mp-tab mp-tab-schema">
+    <thead><tr><th scope="col" data-en="Record set">Conjunto</th><th scope="col" data-en="Question it answers">Pergunta que permite responder</th></tr></thead>
     <tbody>
-      <tr><td data-en="Programmed architecture">Arquitetura programada</td><td data-en="Barrier, access condition, and tool">Barreira, condição de acesso e ferramenta</td></tr>
-      <tr><td data-en="Interaction episode">Episódio de interação</td><td data-en="Choice, attempt, outcome, and context">Escolha, tentativa, resultado e contexto</td></tr>
-      <tr><td data-en="Playthrough trajectory">Trajetória</td><td data-en="Sequence of states actually traversed">Sequência de estados efetivamente percorridos</td></tr>
-      <tr><td data-en="Rhythms">Ritmos</td><td data-en="Intervals and alternations between action classes">Intervalos e alternâncias entre classes de ações</td></tr>
-      <tr><td>Paradata</td><td data-en="Source, walkthrough version, assistance, and recording procedure">Fonte, versão do guia, assistência e procedimento de registro</td></tr>
-      <tr class="interp"><td data-en="Interpretation">Interpretação</td><td data-en="Hypothesis about stimulus control, reinforcement, or chaining">Hipótese sobre controle de estímulos, reforçamento ou encadeamento</td></tr>
+      <tr><td data-en="Edition and source">Edição e fonte</td><td data-en="Which edition, and which passage, did a claim come from?">De qual edição e de qual trecho veio a afirmação?</td></tr>
+      <tr><td data-en="Architecture">Arquitetura</td><td data-en="What could someone produce here?">O que alguém poderia produzir aqui?</td></tr>
+      <tr><td data-en="Guide">Guia</td><td data-en="What could be consulted on a given day?">O que era possível consultar naquele dia?</td></tr>
+      <tr><td data-en="Playthrough and session">Campanha e sessão</td><td data-en="Under what conditions was the area traversed?">Sob quais condições se percorreu a área?</td></tr>
+      <tr class="destaque"><td data-en="Episode">Episódio</td><td data-en="What happened at this opportunity?">O que aconteceu nessa oportunidade?</td></tr>
+      <tr><td data-en="Exposure to guidance">Exposição à orientação</td><td data-en="Did the hint come before the attempt, after an error, or during review?">A pista veio antes da tentativa, depois de um erro ou durante a revisão?</td></tr>
+      <tr><td data-en="Player report">Relato</td><td data-en="What does the person discriminate or report about their activity?">O que a pessoa discrimina ou relata sobre sua atividade?</td></tr>
+      <tr class="destaque"><td>Paradata</td><td data-en="How did we get from the playthrough to the published claim?">Como chegamos da partida à afirmação publicada?</td></tr>
+      <tr class="interp"><td data-en="Interpretation">Interpretação</td><td data-en="What behavioral effect was suggested, and what observation could refute it?">Que efeito comportamental foi sugerido e que observação poderia refutá-lo?</td></tr>
     </tbody>
   </table>
+  </div>
+
+  <div class="mp-paradado" role="note">
+    <b data-en="The same file can serve two of these at once">O mesmo arquivo pode servir a dois desses de uma vez</b>
+    <span data-en="In Triada, a player's remark about winning is data about the playthrough. The note that it was produced after the player read the solution — and was therefore classified as retrospective — is paradata about how that data was produced. One sentence, two different records.">Em Triada, a fala de um jogador sobre a vitória é dado sobre a campanha. A nota de que ela foi produzida depois de ele ler a solução — e que por isso foi classificada como retrospectiva — é paradado sobre a produção desse dado. Uma frase só, dois registros diferentes.</span>
+  </div>
+
+  <h3 class="bgrem-h3" style="margin-top:34px" data-en="A worked example, with real numbers (PSG1)">Um exemplo com números reais (PSG1)</h3>
+  <div class="mp-txt">
+    <p data-en="These come from the reference corpus of Phantasy Star Generation:1, our own Vol. 01 — preliminary indicators, not a claim about every JRPG. Each cell counts one episode with a presentation or increment, divided by episodes of that stage with a known consequence.">Vêm do corpus de referência de Phantasy Star Generation:1, nosso próprio Vol. 01 — indicadores preliminares, não uma afirmação sobre todo JRPG. Cada célula conta um episódio com apresentação ou incremento, dividido pelos episódios daquela etapa com consequência conhecida.</p>
+  </div>
+  <div class="mp-tab-wrap">
+  <table class="mp-tab mp-tab-numeros">
+    <thead><tr><th scope="col" data-en="Stage">Etapa</th><th scope="col" data-en="With presentation or increment / known consequence">Com apresentação ou incremento / consequência conhecida</th></tr></thead>
+    <tbody>
+      <tr><td data-en="Explore">Explorar</td><td>46/289</td></tr>
+      <tr><td data-en="Fight">Combater</td><td>9/18</td></tr>
+      <tr class="destaque"><td data-en="Accumulate">Acumular</td><td>187/188</td></tr>
+      <tr><td data-en="Strengthen">Fortalecer</td><td>0/11</td></tr>
+      <tr><td data-en="Prepare">Preparar</td><td>16/40</td></tr>
+      <tr><td data-en="Advance">Avançar</td><td>27/48</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="mp-nota"><b data-en="A number is only as good as its denominator">Um número só vale o que vale o seu denominador</b><span data-en="Of 615 reference positions, 343 show a change between two identified stages. explore→accumulate happened 83 times, accumulate→explore 89 — 172 of those 343. The six stages never occurred in the proposed circuit order in any of the 149 within-chapter entries into \"explore\" examined. What characterizes this route is the uneven recurrence of certain passages, not a fixed cycle.">Das 615 posições de referência, 343 mostram mudança entre duas etapas identificadas. Explorar→acumular ocorreu 83 vezes, acumular→explorar 89 — 172 das 343. As seis etapas nunca ocorreram na ordem do circuito proposto em nenhuma das 149 entradas em "explorar" examinadas dentro de capítulo. O que caracteriza esta rota é a recorrência desigual de certas passagens, não um ciclo fixo.</span></p>
 
   <!-- Figura D · ritmos em diferentes escalas (ilustrativo, sem dados) -->
   <figure class="bgrem-fig mp-fig" aria-labelledby="leg-ritmo">
@@ -677,24 +760,38 @@ C02-P05  corrected  the barrier also opens with the fire spell
       <span class="bgrem-esq" data-en="illustrative · not measured">ilustrativo · sem medidas</span>
     </div>
     <div class="bgrem-ritmo">
-      <div class="bgrem-ritmo-leg" role="group" aria-label="Destacar uma classe de eventos" data-en-aria="Highlight one class of events">
-        <button type="button" data-classe="ata" aria-pressed="false"><i class="c-ata"></i><span data-en="attack">ataque</span></button>
-        <button type="button" data-classe="rec" aria-pressed="false"><i class="c-rec"></i><span data-en="recovery">recuperação</span></button>
-        <button type="button" data-classe="exp" aria-pressed="false"><i class="c-exp"></i><span data-en="exploration">exploração</span></button>
-        <button type="button" data-classe="com" aria-pressed="false"><i class="c-com"></i><span data-en="combat">combate</span></button>
-        <button type="button" data-classe="mol" aria-pressed="false"><i class="c-mol"></i><span data-en="molar stage">etapa molar</span></button>
+      <div class="bgrem-ritmo-leg" role="group" aria-label="Destacar uma atividade" data-en-aria="Highlight one activity">
+        <button type="button" data-classe="exp" aria-pressed="false"><i class="c-exp"></i><span data-en="explore">explorar</span></button>
+        <button type="button" data-classe="com" aria-pressed="false"><i class="c-com"></i><span data-en="fight">combater</span></button>
+        <button type="button" data-classe="acu" aria-pressed="false"><i class="c-acu"></i><span data-en="accumulate">acumular</span></button>
+        <button type="button" data-classe="for" aria-pressed="false"><i class="c-for"></i><span data-en="strengthen">fortalecer</span></button>
+        <button type="button" data-classe="pre" aria-pressed="false"><i class="c-pre"></i><span data-en="prepare">preparar</span></button>
+        <button type="button" data-classe="ava" aria-pressed="false"><i class="c-ava"></i><span data-en="advance">avançar</span></button>
       </div>
-      <div class="bgrem-trilho"><span data-en="Molecular scale">Escala molecular</span>
-        <div class="bgrem-segs"><i class="c-ata" style="flex:1" data-en="attack">ataque</i><i class="c-rec" style="flex:1.3" data-en="recovery">recuperação</i><i class="c-ata" style="flex:1" data-en="attack">ataque</i><i class="c-rec" style="flex:1.3" data-en="recovery">recuperação</i><i class="c-ata" style="flex:1" data-en="attack">ataque</i></div></div>
-      <div class="bgrem-trilho"><span data-en="Intermediate scale">Escala intermediária</span>
-        <div class="bgrem-segs"><i class="c-exp" style="flex:3" data-en="exploration">exploração</i><i class="c-com" style="flex:2" data-en="combat">combate</i><i class="c-rec" style="flex:1.4" data-en="recovery">recuperação</i><i class="c-exp" style="flex:2.6" data-en="exploration">exploração</i></div></div>
-      <div class="bgrem-trilho"><span data-en="Molar scale">Escala molar</span>
+      <div class="bgrem-trilho"><span data-en="Episode">Episódio</span>
+        <div class="bgrem-segs"><i class="c-exp" style="flex:1" data-en="explore">explorar</i><i class="c-com" style="flex:1.3" data-en="fight">combater</i><i class="c-acu" style="flex:.8" data-en="accumulate">acumular</i></div></div>
+      <div class="bgrem-trilho"><span data-en="Session">Sessão</span>
+        <div class="bgrem-segs"><i class="c-exp" style="flex:2.4" data-en="explore">explorar</i><i class="c-pre" style="flex:1.2" data-en="prepare">preparar</i><i class="c-com" style="flex:1.6" data-en="fight">combater</i><i class="c-ava" style="flex:1.8" data-en="advance">avançar</i></div></div>
+      <div class="bgrem-trilho"><span data-en="Playthrough">Campanha</span>
         <div class="bgrem-segs molar"><i class="c-mol" style="flex:1" data-en="obstacle →">obstáculo →</i><i class="c-mol" style="flex:1.4" data-en="resource acquired →">aquisição do recurso →</i><i class="c-mol" style="flex:1" data-en="return →">retorno →</i><i class="c-mol" style="flex:1.1" data-en="progress">progressão</i></div></div>
     </div>
     <figcaption id="leg-ritmo" data-en="Cycles can overlap across time scales. Observed rhythms depend on programmed contingencies and the player's trajectory. Illustrative diagram, not measured data: segment widths mean nothing.">Ciclos podem ocorrer simultaneamente e em diferentes escalas. O ritmo observado depende das contingências programadas e da trajetória do jogador. Diagrama ilustrativo, sem dados mensurados: a largura dos segmentos não significa nada.</figcaption>
   </figure>
 
-  <p class="mp-nota"><b data-en="Units of analysis">Unidades de análise</b><span data-en="Units of analysis are adapted to the game and research question. We do not invent unobserved or unreported frequencies, times, or behaviors.">A unidade de análise é adaptável ao jogo e à pergunta de pesquisa. Não inventamos frequências, tempos ou comportamentos que não foram observados ou relatados.</span></p>
+  <div class="mp-tab-wrap">
+  <table class="mp-tab">
+    <thead><tr><th scope="col" data-en="Focal activity">Atividade focal</th><th scope="col" data-en="Relation to reconstruct">Relação a reconstruir</th><th scope="col" data-en="Possible measure in the playthrough">Medida possível na campanha</th></tr></thead>
+    <tbody>
+      <tr><td data-en="Explore">Explorar</td><td data-en="Moving or checking opens another area or informs the next choice">Deslocar-se ou consultar abre outra área ou informa a próxima escolha</td><td data-en="Paths actually available, detours, return to the choice point">Caminhos efetivamente disponíveis, desvios, retorno ao ponto de escolha</td></tr>
+      <tr><td data-en="Fight">Combater</td><td data-en="Selecting actions against an opponent changes the state of the encounter">Selecionar ações diante de um adversário altera o estado do confronto</td><td data-en="Voluntary starts per opportunity, flights when possible, choice latency">Inícios voluntários por oportunidade, fugas quando possíveis, latência da escolha</td></tr>
+      <tr><td data-en="Accumulate">Acumular</td><td data-en="Collecting or trading adds a usable resource">Coletar ou negociar acrescenta um recurso utilizável</td><td data-en="Collections per opportunity, amount, destination of the resource, new search">Coletas por oportunidade, quantidade, destino do recurso, nova procura</td></tr>
+      <tr><td data-en="Strengthen">Fortalecer</td><td data-en="Equipping or developing the party changes what it can do next">Equipar ou desenvolver o grupo altera o que pode fazer depois</td><td data-en="Equipment chosen among those available, verifiable effect on the next task">Equipamento escolhido entre os disponíveis e efeito verificável na tarefa seguinte</td></tr>
+      <tr><td data-en="Prepare">Preparar</td><td data-en="Healing, saving, disarming or looking for a clue changes the conditions for proceeding">Curar, salvar, desarmar ou procurar uma pista muda as condições de prosseguir</td><td data-en="Resources and risk before/after, return after preparing, gain in access">Recursos e risco antes/depois, retorno após preparar, ganho de acesso</td></tr>
+      <tr><td data-en="Advance">Avançar</td><td data-en="Delivering an item, recruiting or meeting a requirement enables another stretch">Entregar item, recrutar ou cumprir requisito habilita outro trecho</td><td data-en="First eligible occasion, attempts, access reached and new alternatives">Primeira ocasião elegível, tentativas, acesso alcançado e novas alternativas</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="mp-nota"><b data-en="A hypothesis, not a law">Uma hipótese, não uma lei</b><span data-en="These six activities are a hypothesis of organization for PSG1 — a turn-based JRPG. A fighting game may require units like approach, guard, punish an opening and reposition. We also record short cycles, shortcuts, repetitions and returns that escape this proposed order.">Essas seis atividades são uma hipótese de organização para PSG1, um JRPG por turnos. Um jogo de luta pode requerer unidades como aproximar, defender, punir uma abertura e reposicionar-se. Também registramos ciclos curtos, atalhos, repetições e retornos que escapem a essa ordem proposta.</span></p>
 
   <h3 class="bgrem-h3" style="margin-top:36px" data-en="Missing data do not mean absence of behavior">Dados ausentes não são ausência de comportamento</h3>
   <div class="mp-ausentes">
@@ -742,9 +839,42 @@ C02-P05  corrected  the barrier also opens with the fire spell
   <p class="mp-nota"><b>Status</b><span data-en="Documentary reconstruction and internal pilots are under development. Collaborative submissions are not open yet.">A reconstrução documental e os pilotos internos estão em desenvolvimento. A submissão coletiva ainda não está aberta.</span></p>
 </section>
 
-<!-- ======================================== 06 QUALIDADE -->
+<!-- ======================================== 06 COMPARAR GÊNEROS -->
+<section class="mp-sec" id="genero" aria-labelledby="t-genero">
+  <div class="mp-sec-cab"><span class="n">06</span><p class="k" data-en="Across games and genres">Entre jogos e gêneros</p><h2 id="t-genero" data-en="What counts as the same contingency, in two different games?">O que conta como a mesma contingência, em dois jogos diferentes?</h2></div>
+  <div class="mp-txt">
+    <p data-en="The first step in comparing two games is deciding what would count as the same relation in both. If the unit is \"strike,\" an attack in an arena and a blow that opens a path look alike. If the unit is \"produce access to a place,\" striking a barrier may be more comparable to handing in a document at a front desk. We keep two paired descriptions: the topography of the action, and the relation it realizes under those conditions.">O primeiro passo para comparar dois jogos é decidir o que contaria como a mesma relação nos dois. Se a unidade for "golpear", um ataque em arena e um golpe que abre caminho parecem iguais. Se a unidade for "produzir acesso a um lugar", golpear uma barreira pode ser mais comparável a entregar um documento numa portaria. Conservamos duas descrições emparelhadas: a topografia da ação e a relação que ela realiza sob aquelas condições.</p>
+  </div>
+  <ol class="mp-fases" style="margin-top:8px">
+    <li><b data-en="1 · Selection">1 · Seleção</b><p data-en="Define the question and inclusion criteria before picking titles. Start with two editions or games of the same genre to check the categories.">Definir a pergunta e os critérios de inclusão antes dos títulos. Começar com dois jogos do mesmo gênero para verificar as categorias.</p></li>
+    <li><b data-en="2 · Matched sampling">2 · Amostragem equivalente</b><p data-en="Define comparable excerpts by task (first obstacle, optional acquisition, return after failure) or by phase and time window. Count opportunities per player and game.">Definir trechos comparáveis por tarefa (primeiro obstáculo, aquisição opcional, retorno após falha) ou por fase e janela de tempo. Contar oportunidades por jogador e jogo.</p></li>
+    <li><b data-en="3 · Title profile">3 · Perfil do título</b><p data-en="For each class, report opportunities, responses, products, magnitude/delay, next activity, source, coverage and variation across playthroughs.">Para cada classe, relatar oportunidades, respostas, produtos, magnitude/atraso, próxima atividade, fonte, cobertura e variação entre campanhas.</p></li>
+    <li><b data-en="4 · Genre profile">4 · Perfil do gênero</b><p data-en="Compare titles individually first. When summarizing the genre, report how many titles, franchises, players and sessions support each estimate.">Comparar primeiro títulos individualmente. Ao resumir o gênero, informar quantos títulos, franquias, jogadores e sessões sustentam cada estimativa.</p></li>
+    <li><b data-en="5 · Functional validity">5 · Validade funcional</b><p data-en="A consistent association between gain and repetition points to the next test — ideally an experimental one, with exposure and magnitude held comparable.">Uma associação consistente entre ganho e repetição aponta o próximo teste — idealmente experimental, com exposição e magnitude mantidas comparáveis.</p></li>
+  </ol>
+
+  <h3 class="bgrem-h3" style="margin-top:36px" data-en="The \"DNA\" of a genre: what actually gets recombined">O "DNA" de um gênero: o que de fato se recombina</h3>
+  <div class="mp-txt">
+    <p data-en="The selectionist metaphor becomes investigable once we specify what reappears, what was changed, and what came to depend on that change. Two activities in the same game can coexist for hours without recombining. There is a candidate for functional recombination when the operation of one changes the alternatives, cost, or consequences of the other.">A metáfora selecionista se torna investigável quando especificamos o que reaparece, o que foi modificado e o que passou a depender dessa modificação. Duas atividades no mesmo jogo podem coexistir por horas sem se recombinar. Há um candidato a recombinação funcional quando a operação de uma muda as alternativas, o custo ou as consequências da outra.</p>
+  </div>
+  <div class="mp-tab-wrap">
+  <table class="mp-tab">
+    <thead><tr><th scope="col" data-en="Arrangement">Arranjo</th><th scope="col" data-en="Example">Exemplo</th><th scope="col" data-en="Decision criterion">Critério de decisão</th></tr></thead>
+    <tbody>
+      <tr><td data-en="Coexistence">Coexistência</td><td data-en="Combat and a puzzle in adjacent rooms, each reachable regardless of the other's outcome.">Combate e quebra-cabeça em salas sucessivas, acessíveis independentemente do resultado anterior.</td><td data-en="Proximity or alternation is enough to log the order; look for more evidence before logging dependency.">Proximidade ou alternância basta para registrar a ordem; buscar evidência adicional para registrar dependência.</td></tr>
+      <tr class="destaque"><td data-en="Recombination">Recombinação</td><td data-en="In PSG1, defeating Medusa unlocks the Laconian Axe, which can then be equipped on Odin. Combat changes the equipment alternatives.">Em PSG1, derrotar Medusa disponibiliza a Laconian Axe, que pode então ser equipada em Odin. O combate modifica as alternativas de equipamento.</td><td data-en="Link the product of the first relation to the requirement of the second. Its effect on future combat still needs its own record.">Ligar o produto da primeira relação ao requisito da segunda. O efeito em combates futuros ainda requer registro próprio.</td></tr>
+      <tr><td data-en="Overlap between systems">Sobreposição entre sistemas</td><td data-en="Winning before a rescue also satisfies an external achievement's rule. One choice, consequences in two systems.">Vencer antes do resgate também atende à regra de uma conquista externa. Uma escolha, consequências em dois sistemas.</td><td data-en="Identify which rule belongs to which system; compare the situation with and without the external layer.">Identificar qual regra pertence a cada sistema; comparar a situação com e sem a camada externa.</td></tr>
+      <tr><td data-en="Relative novelty">Novidade relativa</td><td data-en="Hypothetical: in one game, winning yields a coin; in another, the win also rearranges the next traversal's platforms.">Hipotético: num jogo, vencer libera moeda; noutro, a vitória também muda a disposição das plataformas da travessia seguinte.</td><td data-en="Document the new link against an explicit comparison set and test whether it opens or closes ways of acting.">Documentar o vínculo novo em relação a um conjunto explícito de comparação e testar se ele abre ou fecha possibilidades de agir.</td></tr>
+      <tr><td data-en="Historical transmission">Transmissão histórica</td><td data-en="Two games from different franchises show the same dependency between combat and traversal.">Dois jogos de franquias distintas exibem a mesma dependência entre combate e travessia.</td><td data-en="Similarity allows independent invention. Check production documentation, versions, interviews and chronology.">A semelhança admite invenção independente. Investigar documentação de produção, versões, entrevistas e cronologia.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="mp-nota"><b data-en="What a comparison card should say">O que uma ficha de comparação deve dizer</b><span data-en="“In X and Y the response produces the same resource; in Y, spending it also changes the set of available routes.” That claim can be refuted by inspecting the requirement or finding another path.">"Em X e Y a resposta produz o mesmo recurso; em Y, gastá-lo também muda o conjunto de rotas disponíveis." Essa descrição pode ser refutada inspecionando o requisito ou encontrando outra via.</span></p>
+</section>
+
+<!-- ======================================== 07 QUALIDADE -->
 <section class="mp-sec" id="qualidade" aria-labelledby="t-qual">
-  <div class="mp-sec-cab"><span class="n">06</span><p class="k" data-en="Quality and sources">Qualidade e fontes</p><h2 id="t-qual" data-en="Responsible use of AI">Uso responsável da IA</h2></div>
+  <div class="mp-sec-cab"><span class="n">07</span><p class="k" data-en="Quality and sources">Qualidade e fontes</p><h2 id="t-qual" data-en="Responsible use of AI">Uso responsável da IA</h2></div>
   <div class="mp-txt">
     <p data-en="AI assists with reconstruction, coding, and structuring player accounts. It is not a primary source of facts about the game, does not replace player observation, and does not automatically validate results. Each factual claim adopted into the corpus must identify its original source, credit its author, and point to the relevant passage. We do not copy protected texts, maps, or images in full. When sources disagree, we retain the discrepancy until it can be checked.">A IA auxilia a reconstrução, a codificação e a estruturação de relatos. Ela não é fonte primária de fatos sobre o jogo, não substitui a observação do jogador e não valida automaticamente os resultados. Cada informação utilizada em definitivo deve indicar sua fonte original, com crédito ao autor e vínculo ao trecho consultado. Não copiamos integralmente textos, mapas ou imagens protegidas. Em caso de desacordo entre fontes, mantemos a divergência até que ela possa ser verificada.</p>
   </div>
@@ -771,11 +901,17 @@ Estado: descrição documental / verificada em campanha / contestada.</pre>
       <p data-en="AI appears in the production history (model, date, procedure), never in place of the FAQ author.">A IA aparece no histórico de produção (modelo, data, procedimento), nunca no lugar do autor da FAQ.</p>
     </div>
   </details>
+
+  <h3 class="bgrem-h3" style="margin-top:36px" data-en="Audit and the condition for replication">Auditoria e a condição de réplica</h3>
+  <div class="mp-txt">
+    <p data-en="A second analyst, working from the same sources and the same codebook but blind to the first analyst's conclusions, reconstructs the architecture and segments a sample of episodes independently. We compare the two reconstructions and report where they agree and where they diverge, with the specific passage that explains each disagreement.">Um segundo analista, a partir das mesmas fontes e do mesmo livro de códigos, mas sem acesso às conclusões do primeiro, reconstrói a arquitetura e segmenta uma amostra de episódios de forma independente. Comparamos as duas reconstruções e relatamos onde concordam e onde divergem, com o trecho específico que explica cada divergência.</p>
+    <p data-en="The success criterion is not unanimity. It is that every disagreement can be traced to an identifiable, correctable cause — an ambiguous rule in the codebook, a missed passage, a different reading of the same screen — rather than to an unrecoverable judgment call. A deliverable is ready when the codebook, the two independent reconstructions, and the comparison are all available for inspection.">O critério de êxito não é unanimidade. É que toda divergência possa ser atribuída a uma causa identificável e corrigível — uma regra ambígua no livro de códigos, uma passagem não observada, uma leitura diferente da mesma tela — e não a um julgamento irrecuperável. Um entregável está pronto quando o livro de códigos, as duas reconstruções independentes e a comparação entre elas estão disponíveis para inspeção.</p>
+  </div>
 </section>
 
 <!-- ======================================== 07 ÉTICA -->
 <section class="mp-sec" id="etica" aria-labelledby="t-etica">
-  <div class="mp-sec-cab"><span class="n">07</span><p class="k" data-en="Participation and ethics">Participação e ética</p><h2 id="t-etica" data-en="Reading is free; contributing is voluntary">Ler é livre; contribuir é voluntário</h2></div>
+  <div class="mp-sec-cab"><span class="n">08</span><p class="k" data-en="Participation and ethics">Participação e ética</p><h2 id="t-etica" data-en="Reading is free; contributing is voluntary">Ler é livre; contribuir é voluntário</h2></div>
   <div class="mp-txt">
     <p data-en="Anyone can use the walkthroughs regardless of research participation. Data contribution, once implemented, will be voluntary and subject to appropriate information and authorization. The future platform must minimize personal data collection, protect identifiable records, establish access, storage and withdrawal rules, and undergo applicable ethics review. The demonstration on this page does not submit data or constitute research data collection.">Qualquer visitante poderá consultar os detonados independentemente de participar da pesquisa. A contribuição de dados, quando implementada, será voluntária e condicionada às informações e autorizações pertinentes. A futura plataforma deverá minimizar a coleta de dados pessoais, proteger registros identificáveis, definir regras de acesso, armazenamento e retirada e passar pelas avaliações éticas aplicáveis. A demonstração apresentada nesta página não envia dados nem constitui coleta de pesquisa.</p>
   </div>
@@ -783,7 +919,7 @@ Estado: descrição documental / verificada em campanha / contestada.</pre>
 
 <!-- ======================================== 08 REFERÊNCIAS -->
 <section class="mp-sec" id="referencias" aria-labelledby="t-refs">
-  <div class="mp-sec-cab"><span class="n">08</span><p class="k" data-en="References and credits">Referências e créditos</p><h2 id="t-refs" data-en="Where BGRE comes from">De onde vem o BGRE</h2></div>
+  <div class="mp-sec-cab"><span class="n">09</span><p class="k" data-en="References and credits">Referências e créditos</p><h2 id="t-refs" data-en="Where BGRE comes from">De onde vem o BGRE</h2></div>
   <div class="mp-txt">
     <p data-en="BGRE is a methodological development in progress. It draws on game analysis methods, video game paradata, and citizen-science data validation. The references below contextualize the proposal; they do not demonstrate that BGRE has already been validated or that all of its components are unprecedented.">O BGRE é um desdobramento metodológico em desenvolvimento. Dialogamos com metodologias de análise de jogos, paradata de videogames e validação de dados de ciência cidadã. As referências abaixo contextualizam a proposta; não demonstram que o protocolo BGRE já tenha sido validado ou que seja inédito em todos os seus componentes.</p>
   </div>
@@ -793,7 +929,13 @@ Estado: descrição documental / verificada em campanha / contestada.</pre>
     <li>Daneels, R., Denoo, M., Vandewalle, A., Dupont, B., &amp; Malliet, S. (2022). The Digital Game Analysis Protocol (DiGAP): Introducing a guide for reflexive and transparent game analyses. <i>Game Studies, 22</i>(2). <a href="https://gamestudies.org/2202/articles/gap_daneels_denoo_vandewalle_dupont_malliet" target="_blank" rel="noopener">https://gamestudies.org/2202/articles/gap_daneels_denoo_vandewalle_dupont_malliet</a><span data-en="Transparency and systematic game analysis procedures.">Transparência e sistematização de procedimentos de análise.</span></li>
     <li>Sköld, O. (2026). Making sense of videogame paradata. <i>Games and Culture</i>. <a href="https://doi.org/10.1177/15554120261512409" target="_blank" rel="noopener">https://doi.org/10.1177/15554120261512409</a><span data-en="Paradata: data about how interaction data were produced.">Paradata: dados sobre como os dados de interação foram produzidos.</span></li>
     <li>Kosmala, M., Wiggins, A., Swanson, A., &amp; Simmons, B. (2016). Assessing data quality in citizen science. <i>Frontiers in Ecology and the Environment, 14</i>(10), 551–560. <a href="https://doi.org/10.1002/fee.1436" target="_blank" rel="noopener">https://doi.org/10.1002/fee.1436</a><span data-en="Data quality in participatory projects.">Qualidade de dados em iniciativas participativas.</span></li>
+    <li>Chung, J., Kim, S., Lee, D., Moon, H., &amp; Lee, J. (2026). <i>Skinner's Game Space (SGS)</i>: a scale for describing operant structure in video games.<span data-en="A measurement proposal close to BGRE's own: describing a game's contingencies rather than its genre label.">Uma proposta de mensuração próxima à do BGRE: descrever as contingências de um jogo em vez de seu rótulo de gênero.</span></li>
+    <li>Costello, B. (2018). Rhythm, play and interaction design. Springer.<span data-en="Rhythm as an analytic unit for interaction, across time scales — the basis for Figure D.">O ritmo como unidade de análise da interação, em diferentes escalas de tempo — base da Figura D.</span></li>
+    <li>Dewey, J. (1934/2005). <i>Art as experience</i>. Perigee.<span data-en="An experience as a unified, structured whole — relevant to a playthrough read as a trajectory rather than a list of events.">A experiência como um todo unificado e estruturado — relevante para a leitura de uma campanha como trajetória, e não como lista de eventos.</span></li>
+    <li>Kalmanlehto, A. (2024). On game analysis as a method.<span data-en="A recent discussion of what counts as evidence in game-analysis methodology.">Uma discussão recente sobre o que conta como evidência em metodologia de análise de jogos.</span></li>
+    <li>Skinner, B. F. (1981). Selection by consequences. <i>Science, 213</i>(4507), 501–504.<span data-en="The selectionist framing behind \"the DNA of genres\": variation, consequence and differential retention, applied here to design elements rather than organisms.">A moldura selecionista por trás do "DNA dos gêneros": variação, consequência e retenção diferencial, aplicadas aqui a elementos de design, não a organismos.</span></li>
   </ul>
+  <p style="font-size:14.5px;color:var(--cinza);max-width:74ch" data-en="Internal project materials (field diary, working atlas, briefing notes) document our own process but are not public, citable sources.">Materiais internos do projeto (diário de bordo, atlas de trabalho, notas de briefing) documentam nosso próprio processo, mas não são fontes públicas e citáveis.</p>
   <p class="mp-nota"><b data-en="Credits">Créditos</b><span data-en="CRIACOM Walkthroughs · CRIAtividade &amp; COMportamento research group · Universidade Estadual de Londrina. AI-assisted reconstruction and analysis with human review. Contributions by FAQ, guide, and map authors are identified in the corresponding volumes.">Detonados CRIACOM · Grupo de pesquisa CRIAtividade &amp; COMportamento · Universidade Estadual de Londrina. Reconstrução e análise assistidas por IA, com revisão humana. As contribuições dos autores de FAQs, guias e mapas são identificadas nos respectivos volumes.</span></p>
 </section>
   </div>
