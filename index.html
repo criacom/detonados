@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detonados CRIACOM · a revista das contingências nos videogames</title>
-<meta name="description" content="Detonados CRIACOM: detonados completos de videogames com um laboratório de análise do comportamento em cada passo, e a metodologia BGRE (Behavioral Game Reverse Engineering). Vol. 01: Phantasy Star Generation 1; Vol. 02: Golden Axe Warrior; Vol. 03: Secret of Mana. Artigo-base: Behavior Analysis and Game Design (Perspectives on Behavior Science, 2026).">
+<meta name="description" content="Detonados CRIACOM: detonados completos de videogames com um laboratório de análise do comportamento em cada passo, e a metodologia BGRE (Behavioral Game Reverse Engineering). Vol. 01: Phantasy Star Generation 1; Vol. 02: Golden Axe Warrior; Vol. 03: Secret of Mana; Vol. 04: Death Duel. Artigo-base: Behavior Analysis and Game Design (Perspectives on Behavior Science, 2026).">
 <meta name="theme-color" content="#F3EEE4">
 <meta property="og:title" content="Detonados CRIACOM">
 <meta property="og:description" content="Detonados completos de videogames, com um laboratório de análise do comportamento em cada passo. Vol. 01: Phantasy Star Generation 1.">
@@ -259,7 +259,7 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
 /* ---------- EDIÇÕES ---------- */
 .ed-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px}
 .ed-cab .lead{font-size:18px;max-width:54ch}
-.estante{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3.2vw,48px);margin-top:clamp(26px,3vw,40px);align-items:start;padding-bottom:24px;border-bottom:12px solid var(--tinta);position:relative}
+.estante{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.6vw,40px);margin-top:clamp(26px,3vw,40px);align-items:start;padding-bottom:24px;border-bottom:12px solid var(--tinta);position:relative}
 .estante::after{content:"";position:absolute;left:0;right:0;bottom:-24px;height:12px;background:linear-gradient(rgba(22,19,14,.18),transparent)}
 .vcard{display:flex;flex-direction:column;gap:10px;position:relative}
 .vcard-capa{display:block;perspective:1000px;text-decoration:none;cursor:pointer}
@@ -296,6 +296,11 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
 .vres.algol{background:var(--esp)}
 .vres.gaw{background:#0A0A0A;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:24px 24px}
 .vres.som{background:#0E3324 url(hub/img/fundo-som.webp) center 30%/cover no-repeat}
+.vres.dd{background:#07050B url(death-duel/images/menu/titulo-02.webp) center 30%/cover no-repeat}
+.vres.dd::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,5,11,.97) 0,rgba(20,6,14,.9) 55%,rgba(255,43,74,.35))}
+.vres.dd .vol-tit{color:#C8FF3A}
+.vres.dd .kicker{color:#FF7A1F}
+.btn.acido{background:#C8FF3A;color:#0B1000;border-color:#C8FF3A;box-shadow:3px 3px 0 #FF2B4A}
 .vres.som::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,30,20,.96) 0,rgba(6,30,20,.86) 55%,rgba(6,30,20,.45))}
 .vres .kicker{color:var(--ouro);display:flex;align-items:center;gap:8px;margin:0}
 .vres-cab{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid rgba(236,242,246,.25)}
@@ -436,6 +441,7 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
   .trilha a:hover{transform:none}
   .rota-visor{display:none}
 }
+@media (min-width:641px) and (max-width:1060px){.estante{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
   body{font-size:17px}
   .topo .wrap{gap:10px}
@@ -584,6 +590,21 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
           <button type="button" class="btn vres-btn" aria-expanded="false" aria-controls="res-som"><span data-en="Summary">Resumo</span><i aria-hidden="true">▾</i></button>
         </div>
       </article>
+      <article class="vcard" data-vol="dd">
+        <a class="vcard-capa" data-volpasta="dd" aria-label="Vol. 04: Death Duel" data-en-aria="Vol. 04: Death Duel">
+          <span class="livro">
+            <img src="hub/img/capa-dd.webp" width="250" height="346" alt="Capa norte-americana de Death Duel para Sega Genesis: um robô de combate dispara um laser contra um alienígena verde" data-en-alt="North American Sega Genesis box art of Death Duel: a combat robot fires a laser at a green alien">
+            <span class="faixa"><b>Detonados</b><i>Nº 04</i></span>
+            <span class="brilho" aria-hidden="true"></span>
+          </span>
+        </a>
+        <p class="vcard-meta"><span>Vol. 04</span><span>Mega Drive</span><span data-en="First-person shooter">Tiro em 1ª pessoa</span></p>
+        <h3 class="vcard-tit">Death Duel</h3>
+        <div class="vcard-acoes">
+          <a class="btn pri pendente" data-volpasta="dd" aria-disabled="true" data-en="Open ▶">Abrir ▶</a>
+          <button type="button" class="btn vres-btn" aria-expanded="false" aria-controls="res-dd"><span data-en="Summary">Resumo</span><i aria-hidden="true">▾</i></button>
+        </div>
+      </article>
     </div>
 
     <!-- ----------------------------------------- resumos recolhíveis (um aberto por vez) -->
@@ -697,6 +718,31 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
       <div class="vol-fim">
         <p data-en="Vol. 03 · Detonados CRIACOM">Vol. 03 · Detonados CRIACOM</p>
         <a class="btn pri ouro pendente" data-volpasta="som" aria-disabled="true" data-en="Open Vol. 03 ▶">Abrir o Vol. 03 ▶</a>
+      </div>
+    </div>
+
+    <div class="vres dd" id="res-dd" role="region" aria-label="Resumo do Vol. 04" data-en-aria="Vol. 04 summary">
+      <div class="vres-cab">
+        <p class="kicker" data-en="Issue 04 · first-person shooter">Edição Nº 04 · tiro em primeira pessoa</p>
+        <button type="button" class="vres-fecha" aria-label="Fechar resumo" data-en-aria="Close summary">✕</button>
+      </div>
+      <div class="vres-grid">
+        <div>
+          <h3 class="vol-tit">Death Duel<small data-en="A tournament, nine opponents and an economy of consequences">Um torneio, nove adversários e uma economia de consequências</small></h3>
+          <p class="lead" data-en="RazorSoft's 1992 Mega Drive / Genesis duel shooter, a deep cut chosen to show the method at work: every fight pays out credits, a qualifying gallery adds or takes away points, and the shop turns credits into weapons and repairs for the next duel. The volume follows that loop across nine opponents and opens its contingency lab, with an interactive atlas and the full BGRE release.">O shooter de duelos da RazorSoft para Mega Drive / Genesis (1992), um título bem underground escolhido para ilustrar o método: cada luta rende créditos, a galeria de qualificação soma ou retira pontos, e a loja converte créditos em armas e reparos para o duelo seguinte. O volume percorre esse ciclo nos nove adversários e abre o laboratório de contingências, com atlas interativo e a release BGRE completa.</p>
+          <dl class="ficha">
+            <dt data-en="Game">Jogo</dt><dd>Death Duel</dd>
+            <dt data-en="Platform">Plataforma</dt><dd>Mega Drive / Genesis · 1992</dd>
+            <dt data-en="Credits">Créditos</dt><dd>RazorSoft · Punk Development</dd>
+            <dt data-en="Campaign">Campanha</dt><dd data-en="9/9 duels · 18/18 RetroAchievements · BGRE release 2.0">9/9 duelos · 18/18 RetroAchievements · release BGRE 2.0</dd>
+            <dt data-en="Access">Acesso</dt><dd class="vres-status" data-volstatus="dd" data-en="The volume link goes up on the hub soon.">O link do volume entra no hub em breve.</dd>
+          </dl>
+        </div>
+        <figure class="vres-caixa"><img src="hub/img/capa-dd.webp" width="250" height="346" loading="lazy" alt=""><figcaption data-en="North American Genesis box">Caixa norte-americana do Genesis</figcaption></figure>
+      </div>
+      <div class="vol-fim">
+        <p data-en="Vol. 04 · Detonados CRIACOM">Vol. 04 · Detonados CRIACOM</p>
+        <a class="btn pri acido pendente" data-volpasta="dd" aria-disabled="true" data-en="Open Vol. 04 ▶">Abrir o Vol. 04 ▶</a>
       </div>
     </div>
   </div>
@@ -900,9 +946,9 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
         <ul class="chamadas">
           <li><a href="#edicoes">
             <span class="num">01</span>
-            <span class="k" data-en="Three volumes">Três volumes</span>
-            <span class="t" data-en="PSG1, Golden Axe Warrior and Secret of Mana">PSG1, Golden Axe Warrior e Secret of Mana</span>
-            <span class="d" data-en="A turn-based JRPG and two action RPGs, from start to finish.">Um JRPG por turnos e dois action RPGs, do início ao fim.</span>
+            <span class="k" data-en="Four volumes">Quatro volumes</span>
+            <span class="t" data-en="PSG1, Golden Axe Warrior, Secret of Mana and Death Duel">PSG1, Golden Axe Warrior, Secret of Mana e Death Duel</span>
+            <span class="d" data-en="A turn-based JRPG, two action RPGs and a duel shooter, from start to finish.">Um JRPG por turnos, dois action RPGs e um shooter de duelos, do início ao fim.</span>
           </a></li>
           <li><a href="#metodologia">
             <span class="num">02</span>
@@ -935,9 +981,9 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
           <img class="prof" src="hub/img/professor-jogando-gato.webp" width="1100" height="879"
                alt="O Professor, de jaleco, joga videogame numa TV de tubo; em cima da TV, o gato preto pensa: S+, Sd, R."
                data-en-alt="The Professor, in a lab coat, plays a video game on a CRT TV; on top of the TV, the black cat thinks: S+, Sd, R.">
-          <a class="estrela" href="#edicoes" aria-label="Três volumes na banca" data-en-aria="Three volumes out now">
+          <a class="estrela" href="#edicoes" aria-label="Quatro volumes na banca" data-en-aria="Four volumes out now">
             <svg viewBox="-100 -100 200 200" aria-hidden="true"><polygon id="estrela-pol" fill="#FFC531" stroke="#16130E" stroke-width="5" stroke-linejoin="round"/></svg>
-            <span><b>3 vols.</b><em style="font-style:normal" data-en="out now!">na banca!</em></span>
+            <span><b>4 vols.</b><em style="font-style:normal" data-en="out now!">na banca!</em></span>
           </a>
         </figure>
 
@@ -1436,9 +1482,9 @@ trilha.addEventListener('mouseover', mostraCap); trilha.addEventListener('focusi
 trilha.addEventListener('mouseleave', visorPadrao); trilha.addEventListener('focusout', visorPadrao);
 
 /* ---------------------------------------------------------------- volumes: pastas, capas e resumos */
-// Pastas dos volumes 02 e 03 (o GitHub Pages diferencia maiúsculas: a pasta do Vol. 02 é GAW, a do Vol. 03 é som).
+// Pastas dos volumes 02 a 04 (o GitHub Pages diferencia maiúsculas: Vol. 02 em GAW, Vol. 03 em som, Vol. 04 em death-duel).
 // Enquanto ficarem vazias, os botões aparecem desativados e a capa abre o resumo.
-var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html' };
+var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html', dd: 'death-duel/index.html' };
 function atualizaVolumes(){
   $$('[data-volpasta]').forEach(function(a){
     var p = PASTAS_VOLUMES[a.dataset.volpasta], capa = a.classList.contains('vcard-capa');
