@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detonados CRIACOM · a revista das contingências nos videogames</title>
-<meta name="description" content="Detonados CRIACOM: detonados completos de videogames com um laboratório de análise do comportamento em cada passo, e a metodologia BGRE (Behavioral Game Reverse Engineering). Vol. 01: Phantasy Star Generation 1; Vol. 02: Golden Axe Warrior; Vol. 03: Secret of Mana; Vol. 04: Death Duel. Artigo-base: Behavior Analysis and Game Design (Perspectives on Behavior Science, 2026).">
+<meta name="description" content="Detonados CRIACOM: detonados completos de videogames com um laboratório de análise do comportamento em cada passo, e a metodologia BGRE (Behavioral Game Reverse Engineering). Vol. 01: Phantasy Star Generation 1; Vol. 02: Golden Axe Warrior; Vol. 03: Secret of Mana; Vol. 04: Death Duel; Vol. 07: Metal Gear Solid V: The Phantom Pain. Artigo-base: Behavior Analysis and Game Design (Perspectives on Behavior Science, 2026).">
 <meta name="theme-color" content="#F3EEE4">
 <meta property="og:title" content="Detonados CRIACOM">
 <meta property="og:description" content="Detonados completos de videogames, com um laboratório de análise do comportamento em cada passo. Vol. 01: Phantasy Star Generation 1.">
@@ -313,6 +313,44 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
 .vres .vol-fim .btn.ouro,.btn.ouro{background:var(--ouro);color:#120C00;border-color:var(--ouro);box-shadow:3px 3px 0 #fff}
 .vres .numeros{margin-top:clamp(28px,3vw,40px)}
 .vres .sumario a{color:#ECF2F6}
+/* volumes em breve */
+.vcard.breve .livro{background:var(--tinta);display:grid;place-items:center;box-shadow:8px 8px 0 rgba(22,19,14,.12)}
+.vcard.breve .livro::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(243,238,228,.12) 1.2px,transparent 1.6px);background-size:12px 12px}
+.vcard.breve .livro .n{position:relative;font:900 clamp(70px,8vw,110px)/.8 var(--f-mast);font-stretch:62%;color:transparent;-webkit-text-stroke:2px rgba(243,238,228,.45)}
+.vcard.breve .livro .carimbo{position:absolute;left:50%;top:62%;transform:translateX(-50%) rotate(-8deg);font:900 20px/1 var(--f-mast);font-stretch:70%;text-transform:uppercase;background:var(--amar);color:var(--tinta);padding:6px 10px 5px;box-shadow:3px 3px 0 var(--verm);white-space:nowrap}
+.vcard.breve .vcard-tit{color:var(--cinza)}
+.vcard.breve .vcard-meta span:first-child{color:var(--cinza)}
+.vcard-breve-txt{font-size:15px;line-height:1.45;color:var(--cinza)}
+/* Vol. 07 · MGSV */
+.vcard .livro svg{width:100%;height:100%;display:block}
+.vcard .faixa i.novo{background:var(--verm);color:#fff;padding:2px 5px 1px}
+.vres.mgsv{background:#0F0E0C;background-image:radial-gradient(900px 420px at 85% -10%,rgba(122,29,18,.55),transparent 65%),radial-gradient(700px 300px at 0% 110%,rgba(147,178,143,.10),transparent 60%)}
+.vres.mgsv .kicker{color:#E6A63C}
+.vres.mgsv .vol-tit{color:#ECE6DA;text-shadow:3px 3px 0 #000}
+.vres.mgsv .vol-tit em{font-style:normal;color:#E0553F;display:block}
+.vres.mgsv .lead{color:#C9C1B2}
+.vres.mgsv .ficha{border-top-color:#E6A63C}
+.vres.mgsv .ficha dt{color:#93B28F}
+.vres.mgsv .ficha dt,.vres.mgsv .ficha dd{border-bottom-color:#36312B}
+.vres.mgsv .numeros{border-top-color:#E6A63C;border-bottom-color:#36312B}
+.vres.mgsv .numeros li{border-right-color:#36312B}
+.vres.mgsv .numeros span{color:#A69D8E}
+.vres.mgsv .sumario a{border-bottom-color:#36312B}
+.vres.mgsv .sumario .p{color:#93B28F}
+.vres.mgsv .sumario .n::after{border-bottom-color:#4A443C}
+.vres.mgsv .sumario .ir{color:#E6A63C}
+.vres.mgsv .sumario .d{color:#A69D8E}
+.vres.mgsv .sumario a:hover .n,.vres.mgsv .sumario a:focus-visible .n{color:#FFCF7A}
+.vres.mgsv .vol-fim{border-top-color:#E6A63C}
+.vres.mgsv .vol-fim p{color:#A69D8E}
+.vres.mgsv .pergunta7{font:italic 400 clamp(19px,1.8vw,22px)/1.45 var(--f-txt);color:#ECE6DA;border-left:3px solid #E6A63C;padding-left:16px;margin-top:18px;max-width:46ch}
+.vres-caixa.mgsv7 img{width:100%;max-width:240px;height:auto;margin:0 auto;display:block;border-radius:3px;box-shadow:0 0 0 3px rgba(255,255,255,.1),12px 14px 0 rgba(0,0,0,.5);transform:rotate(1.5deg)}
+.vres-boatacon{margin:12px auto 0;text-align:center}
+.vres-boatacon img{width:120px;height:auto;image-rendering:pixelated;opacity:.85;filter:drop-shadow(0 4px 12px rgba(0,0,0,.6));transition:transform .3s ease}
+.vres-boatacon img:hover{transform:translateY(-4px) rotate(-2deg);opacity:1}
+.btn.brasa{background:#E6A63C;color:#120D05;border-color:#E6A63C;box-shadow:3px 3px 0 #E0553F}
+.btn.brasa:hover{box-shadow:5px 5px 0 #E0553F}
+
 /* ---------- VOL. 01 (página dupla em Algol) ---------- */
 .algol{background:var(--esp);color:#ECF2F6;position:relative;overflow:hidden}
 .algol::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.8;
@@ -411,6 +449,8 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
 /* ---------- responsivo ---------- */
 @media (max-width:1180px){.topo nav a.rede{display:none}}
 @media (max-width:1080px){
+  .vres.mgsv .numeros li:nth-child(3){border-right:0}
+  .vres.mgsv .numeros li:nth-child(-n+3){border-bottom:1px solid #36312B}
   .vres-grid{grid-template-columns:minmax(0,1fr) 200px}
   .myau{grid-column:1/-1;display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;text-align:left}
   .myau figcaption{margin-top:0}
@@ -531,7 +571,7 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
         <p class="kicker" data-en="Volumes · on the stand">Volumes · na banca</p>
         <h2 class="sec-tit" id="ed-tit" data-en="Pick a volume">Escolha o volume</h2>
       </div>
-      <p class="lead" data-en="Each volume is a site of its own: a complete walkthrough with a contingency lab. Open a volume, or read its summary right here.">Cada volume é um site próprio: um detonado completo com laboratório de contingências. Abra o volume ou leia o resumo aqui mesmo.</p>
+      <p class="lead" data-en="Each volume is a site of its own, with a contingency lab: complete walkthroughs and, from Vol. 07 on, interactive essays too. Open a volume, or read its summary right here.">Cada volume é um site próprio, com laboratório de contingências: detonados completos e, a partir do Vol. 07, também ensaios interativos. Abra o volume ou leia o resumo aqui mesmo.</p>
     </div>
 
     <!-- Estante. Para somar um volume: copie um <article class="vcard">, crie o painel .vres correspondente
@@ -597,6 +637,39 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
         <div class="vcard-acoes">
           <a class="btn pri pendente" data-volpasta="dd" aria-disabled="true" data-en="Open ▶">Abrir ▶</a>
           <button type="button" class="btn vres-btn" aria-expanded="false" aria-controls="res-dd"><span data-en="Summary">Resumo</span><i aria-hidden="true">▾</i></button>
+        </div>
+      </article>
+      <article class="vcard breve" data-vol="v05">
+        <span class="vcard-capa" aria-hidden="true">
+          <span class="livro"><span class="n">05</span><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 05</i></span></span>
+        </span>
+        <p class="vcard-meta"><span>Vol. 05</span><span data-en="coming soon">em breve</span></p>
+        <h3 class="vcard-tit" data-en="Coming soon">Em breve</h3>
+        <p class="vcard-breve-txt" data-en="In production. The volume goes up on the stand when it is ready.">Em produção. O volume entra na banca quando estiver pronto.</p>
+      </article>
+
+      <article class="vcard breve" data-vol="v06">
+        <span class="vcard-capa" aria-hidden="true">
+          <span class="livro"><span class="n">06</span><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 06</i></span></span>
+        </span>
+        <p class="vcard-meta"><span>Vol. 06</span><span data-en="coming soon">em breve</span></p>
+        <h3 class="vcard-tit" data-en="Coming soon">Em breve</h3>
+        <p class="vcard-breve-txt" data-en="In production. The volume goes up on the stand when it is ready.">Em produção. O volume entra na banca quando estiver pronto.</p>
+      </article>
+
+      <article class="vcard" data-vol="mgsv">
+        <a class="vcard-capa" data-volpasta="mgsv" aria-label="Vol. 07: Metal Gear Solid V: The Phantom Pain" data-en-aria="Vol. 07: Metal Gear Solid V: The Phantom Pain">
+          <span class="livro">
+            <img src="hub/img/mgsv-cover.webp" width="300" height="450" alt="Capa de Metal Gear Solid V: The Phantom Pain" data-en-alt="Metal Gear Solid V: The Phantom Pain cover art" style="width:100%;height:auto;display:block;border-radius:3px">
+            <span class="faixa"><b>Detonados</b><i class="novo" data-en="New · Nº 07">Novo · Nº 07</i></span>
+            <span class="brilho" aria-hidden="true"></span>
+          </span>
+        </a>
+        <p class="vcard-meta"><span>Vol. 07</span><span data-en="Interactive essay">Ensaio interativo</span><span>Stealth</span></p>
+        <h3 class="vcard-tit">Metal Gear Solid V</h3>
+        <div class="vcard-acoes">
+          <a class="btn pri pendente" data-volpasta="mgsv" aria-disabled="true" data-en="Open ▶">Abrir ▶</a>
+          <button type="button" class="btn vres-btn" aria-expanded="false" aria-controls="res-mgsv"><span data-en="Summary">Resumo</span><i aria-hidden="true">▾</i></button>
         </div>
       </article>
     </div>
@@ -737,6 +810,52 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
       <div class="vol-fim">
         <p data-en="Vol. 04 · Detonados CRIACOM">Vol. 04 · Detonados CRIACOM</p>
         <a class="btn pri acido pendente" data-volpasta="dd" aria-disabled="true" data-en="Open Vol. 04 ▶">Abrir o Vol. 04 ▶</a>
+      </div>
+    </div>
+    <div class="vres mgsv" id="res-mgsv" role="region" aria-label="Resumo do Vol. 07" data-en-aria="Vol. 07 summary">
+      <div class="vres-cab">
+        <p class="kicker" data-en="Issue 07 · interactive essay · no spoilers">Edição Nº 07 · ensaio interativo · sem spoilers</p>
+        <button type="button" class="vres-fecha" aria-label="Fechar resumo" data-en-aria="Close summary">✕</button>
+      </div>
+      <div class="vres-grid">
+        <div>
+          <h3 class="vol-tit"><span data-en="The behavioral engineering">A engenharia comportamental</span><em data-en="of violence">da violência</em><small data-en="The war game that teaches you not to kill">O jogo de guerra que ensina a não matar</small></h3>
+          <p class="pergunta7" data-en="What do you gain when you leave an enemy alive? And what do you stop gaining when you kill him?">O que você ganha quando deixa um inimigo vivo? E o que deixa de ganhar quando o mata?</p>
+          <p class="lead" data-en="Less a walkthrough, more an interactive scientific essay. In six acts, the volume follows how Metal Gear Solid V: The Phantom Pain distributes consequences over time (scores, recruitment, Codenames, Heroism and Demon Points) and how the narrative can draw on the history of play it built. The reader compares four answers to the same soldier and returns to that choice at the end.">Menos detonado, mais ensaio científico interativo. Em seis atos, o volume acompanha como Metal Gear Solid V: The Phantom Pain distribui consequências no tempo (notas, recrutamento, Codenames, Heroism e Demon Points) e como a narrativa pode se apoiar na história de jogo que ele mesmo construiu. O leitor compara quatro respostas diante do mesmo soldado e volta a essa escolha no final.</p>
+          <dl class="ficha">
+            <dt data-en="Game">Jogo</dt><dd>Metal Gear Solid V: The Phantom Pain</dd>
+            <dt data-en="Release">Lançamento</dt><dd>Kojima Productions · Konami · 2015</dd>
+            <dt data-en="Format">Formato</dt><dd data-en="Interactive essay in six acts, with eight labs and a functional atlas">Ensaio interativo em seis atos, com oito laboratórios e um atlas funcional</dd>
+            <dt data-en="Access">Acesso</dt><dd class="vres-status" data-volstatus="mgsv" data-en="The volume link goes up on the hub soon.">O link do volume entra no hub em breve.</dd>
+          </dl>
+        </div>
+        <figure class="vres-caixa mgsv7" aria-hidden="true"><img src="hub/img/mgsv-cover.webp" width="300" height="450" alt="Capa de Metal Gear Solid V: The Phantom Pain" data-en-alt="Metal Gear Solid V: The Phantom Pain cover art"><figcaption data-en="Tactical Espionage Operations">Tactical Espionage Operations</figcaption></figure>
+        <figure class="vres-boatacon mgsv7" aria-hidden="true"><img src="hub/img/boatacon-mgsv.webp" width="200" height="300" alt="Boatacon: gato pixel art numa caixa de papelão" data-en-alt="Boatacon: pixel art cat in a cardboard box"></figure>
+      </div>
+
+      <ul class="numeros">
+        <li><b data-n="6">6</b><span data-en="acts">atos</span></li>
+        <li><b data-n="8">8</b><span data-en="labs">laboratórios</span></li>
+        <li><b data-n="22">22</b><span data-en="contingencies">contingências</span></li>
+        <li><b data-n="11">11</b><span data-en="hypotheses">hipóteses</span></li>
+        <li><b data-n="5">5</b><span data-en="time scales">escalas de tempo</span></li>
+        <li><b data-n="0">0</b><span>spoilers</span></li>
+      </ul>
+
+      <div class="sumario">
+        <h4 class="sub-tit" data-en="In this volume">Neste volume</h4>
+        <a href="mgsv/index.html#escolha"><span class="p">E-01</span><span class="n" data-en="The same soldier, four futures">O mesmo soldado, quatro futuros</span><span class="ir">→</span><span class="d" data-en="Avoid, eliminate, neutralize or capture: what stays possible afterwards.">Evitar, eliminar, neutralizar ou capturar: o que continua possível depois.</span></a>
+        <a href="mgsv/index.html#economia"><span class="p">E-02</span><span class="n" data-en="A life has productive value">Uma vida tem valor produtivo</span><span class="ir">→</span><span class="d" data-en="The Fulton circuit and the economy of recruitment.">O circuito do Fulton e a economia do recrutamento.</span></a>
+        <a href="mgsv/index.html#nota"><span class="p">E-03</span><span class="n" data-en="One death, two possible losses">Uma morte, duas perdas possíveis</span><span class="ir">→</span><span class="d" data-en="The results screen and the price of the first death.">A tela de resultados e o preço da primeira morte.</span></a>
+        <a href="mgsv/index.html#identidade"><span class="p">E-04</span><span class="n" data-en="The game names your repertoire">O jogo dá nome ao seu repertório</span><span class="ir">→</span><span class="d" data-en="Three missions turn into a Codename.">Três missões viram um Codename.</span></a>
+        <a href="mgsv/index.html#corpo"><span class="p">E-05</span><span class="n" data-en="The body keeps a history">O corpo guarda uma história</span><span class="ir">→</span><span class="d" data-en="Heroism and Demon Points: two axes, no moral scale.">Heroism e Demon Points: dois eixos, nenhuma balança moral.</span></a>
+        <a href="mgsv/index.html#narrativa"><span class="p">E-06</span><span class="n" data-en="The game teaches, then changes the conditions">O jogo ensina, depois muda as condições</span><span class="ir">→</span><span class="d" data-en="Two histories of play meet the same scene.">Duas histórias de jogo chegam à mesma cena.</span></a>
+        <a class="destaque" href="mgsv/index.html#laboratorio"><span class="p">LAB</span><span class="n" data-en="Contingency Lab">Laboratório das Contingências</span><span class="ir">→</span><span class="d" data-en="Eight labs and the atlas of the five clocks.">Oito laboratórios e o atlas dos cinco relógios.</span></a>
+      </div>
+
+      <div class="vol-fim">
+        <p data-en="Hint: the back of the box hides a frequency">Dica: o verso da caixa esconde uma frequência</p>
+        <a class="btn pri brasa pendente" data-volpasta="mgsv" aria-disabled="true" data-en="Open Vol. 07 ▶">Abrir o Vol. 07 ▶</a>
       </div>
     </div>
   </div>
@@ -940,9 +1059,9 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
         <ul class="chamadas">
           <li><a href="#edicoes">
             <span class="num">01</span>
-            <span class="k" data-en="Four volumes">Quatro volumes</span>
-            <span class="t" data-en="PSG1, Golden Axe Warrior, Secret of Mana and Death Duel">PSG1, Golden Axe Warrior, Secret of Mana e Death Duel</span>
-            <span class="d" data-en="A turn-based JRPG, two action RPGs and a duel shooter, from start to finish.">Um JRPG por turnos, dois action RPGs e um shooter de duelos, do início ao fim.</span>
+            <span class="k" data-en="Five volumes out">Cinco volumes na banca</span>
+            <span class="t" data-en="From PSG1 to Metal Gear Solid V">Do PSG1 a Metal Gear Solid V</span>
+            <span class="d" data-en="A turn-based JRPG, two action RPGs, a duel shooter and an interactive essay on stealth and violence. Vols. 05 and 06 are coming soon.">Um JRPG por turnos, dois action RPGs, um shooter de duelos e um ensaio interativo sobre stealth e violência. Os Vols. 05 e 06 chegam em breve.</span>
           </a></li>
           <li><a href="#metodologia">
             <span class="num">02</span>
@@ -975,9 +1094,9 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
           <img class="prof" src="hub/img/professor-jogando-gato.webp" width="1100" height="879"
                alt="O Professor, de jaleco, joga videogame numa TV de tubo; em cima da TV, o gato preto pensa: S+, Sd, R."
                data-en-alt="The Professor, in a lab coat, plays a video game on a CRT TV; on top of the TV, the black cat thinks: S+, Sd, R.">
-          <a class="estrela" href="#edicoes" aria-label="Quatro volumes na banca" data-en-aria="Four volumes out now">
+          <a class="estrela" href="#edicoes" aria-label="Cinco volumes na banca" data-en-aria="Five volumes out now">
             <svg viewBox="-100 -100 200 200" aria-hidden="true"><polygon id="estrela-pol" fill="#FFC531" stroke="#16130E" stroke-width="5" stroke-linejoin="round"/></svg>
-            <span><b>4 vols.</b><em style="font-style:normal" data-en="out now!">na banca!</em></span>
+            <span><b>5 vols.</b><em style="font-style:normal" data-en="out now!">na banca!</em></span>
           </a>
         </figure>
 
@@ -1137,7 +1256,7 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
       </div>
       <div>
         <h3 data-en="Credits and privacy">Créditos e privacidade</h3>
-        <p data-en="Phantasy Star and the Phantasy Star Generation:1 cover art belong to SEGA and appear here to identify the game. The article is open access under CC BY 4.0. The video uses archive footage by O. H. Mowrer (1939), Internet Archive, public domain.">Phantasy Star e a arte da capa de Phantasy Star Generation:1 pertencem à SEGA e aparecem aqui para identificar o jogo. O artigo é de acesso aberto, sob licença CC BY 4.0. O vídeo usa filmagem histórica de O. H. Mowrer (1939), Internet Archive, domínio público.</p>
+        <p data-en="Phantasy Star and the Phantasy Star Generation:1 cover art belong to SEGA and appear here to identify the game. Metal Gear Solid V: The Phantom Pain and the promotional art used are trademarks and property of Konami Digital Entertainment; Vol. 07 is an independent academic analysis, with no affiliation. The article is open access under CC BY 4.0. The video uses archive footage by O. H. Mowrer (1939), Internet Archive, public domain.">Phantasy Star e a arte da capa de Phantasy Star Generation:1 pertencem à SEGA e aparecem aqui para identificar o jogo. Metal Gear Solid V: The Phantom Pain e a arte promocional utilizada são marcas e propriedade da Konami Digital Entertainment; o Vol. 07 é uma análise acadêmica independente, sem afiliação. O artigo é de acesso aberto, sob licença CC BY 4.0. O vídeo usa filmagem histórica de O. H. Mowrer (1939), Internet Archive, domínio público.</p>
         <p data-en="Static guide: no cookies, storage, accounts, submission forms or statistics. The methodology demo runs only in this page's memory: it sends and keeps nothing, and it is not a research form. The language choice lives only in the address (?lang=en).">Guia estático: sem cookies, armazenamento, contas, formulários de envio ou estatísticas. A demonstração da metodologia roda só na memória da página: não envia nem guarda nada e não é um formulário de pesquisa. A escolha de idioma fica só no endereço (?lang=en).</p>
       </div>
     </div>
@@ -1476,9 +1595,10 @@ trilha.addEventListener('mouseover', mostraCap); trilha.addEventListener('focusi
 trilha.addEventListener('mouseleave', visorPadrao); trilha.addEventListener('focusout', visorPadrao);
 
 /* ---------------------------------------------------------------- volumes: pastas, capas e resumos */
-// Pastas dos volumes 02 a 04 (o GitHub Pages diferencia maiúsculas: Vol. 02 em GAW, Vol. 03 em som, Vol. 04 em death-duel).
+// Pastas dos volumes (o GitHub Pages diferencia maiúsculas: Vol. 02 em GAW, Vol. 03 em som, Vol. 04 em death-duel, Vol. 07 em mgsv).
+// Vols. 05 e 06 ainda não têm pasta: aparecem na estante como "em breve", sem link.
 // Enquanto ficarem vazias, os botões aparecem desativados e a capa abre o resumo.
-var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html', dd: 'death-duel/index.html' };
+var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html', dd: 'death-duel/index.html', mgsv: 'mgsv/index.html' };
 function atualizaVolumes(){
   $$('[data-volpasta]').forEach(function(a){
     var p = PASTAS_VOLUMES[a.dataset.volpasta], capa = a.classList.contains('vcard-capa');
@@ -1497,7 +1617,7 @@ function abreResumo(btn, rolar){
   $$('.vres-btn').forEach(function(b){ b.setAttribute('aria-expanded', 'false'); b.closest('.vcard').classList.remove('aberto'); });
   if(!abrir) return;
   painel.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.closest('.vcard').classList.add('aberto');
-  if(id === 'res-psg1') $$('#numeros b[data-n]').forEach(conta);
+  $$('b[data-n]', painel).forEach(conta);
   if(rolar) painel.scrollIntoView({behavior: reduz ? 'auto' : 'smooth', block:'start'});
 }
 $$('.vres').forEach(function(p){ p.hidden = true; });   // sem JS, os resumos ficam abertos
