@@ -314,11 +314,11 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
 .vres .numeros{margin-top:clamp(28px,3vw,40px)}
 .vres .sumario a{color:#ECF2F6}
 /* volumes em breve */
-.vcard.breve .livro{background:var(--tinta);display:grid;place-items:center;box-shadow:8px 8px 0 rgba(22,19,14,.12)}
-.vcard.breve .livro::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(243,238,228,.12) 1.2px,transparent 1.6px);background-size:12px 12px}
-.vcard.breve .livro .n{position:relative;font:900 clamp(70px,8vw,110px)/.8 var(--f-mast);font-stretch:62%;color:transparent;-webkit-text-stroke:2px rgba(243,238,228,.45)}
-.vcard.breve .livro .carimbo{position:absolute;left:50%;top:62%;transform:translateX(-50%) rotate(-8deg);font:900 20px/1 var(--f-mast);font-stretch:70%;text-transform:uppercase;background:var(--amar);color:var(--tinta);padding:6px 10px 5px;box-shadow:3px 3px 0 var(--verm);white-space:nowrap}
-.vcard.breve .vcard-tit{color:var(--cinza)}
+.vcard.breve .livro{background:var(--tinta);display:block;box-shadow:8px 8px 0 rgba(22,19,14,.12)}
+.vcard.breve .livro::before{content:"";position:absolute;inset:0;background:rgba(15,14,12,.45);z-index:1}
+.vcard.breve .livro img{filter:grayscale(.6) brightness(.7)}
+.vcard.breve .livro .carimbo{position:absolute;left:50%;top:62%;transform:translateX(-50%) rotate(-8deg);font:900 20px/1 var(--f-mast);font-stretch:70%;text-transform:uppercase;background:var(--amar);color:var(--tinta);padding:6px 10px 5px;box-shadow:3px 3px 0 var(--verm);white-space:nowrap;z-index:2}
+.vcard.breve .vcard-tit{color:var(--papel)}
 .vcard.breve .vcard-meta span:first-child{color:var(--cinza)}
 .vcard-breve-txt{font-size:15px;line-height:1.45;color:var(--cinza)}
 /* Vol. 07 · MGSV */
@@ -641,19 +641,19 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
       </article>
       <article class="vcard breve" data-vol="v05">
         <span class="vcard-capa" aria-hidden="true">
-          <span class="livro"><span class="n">05</span><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 05</i></span></span>
+          <span class="livro"><img src="hub/img/octopath2-cover.webp" width="300" height="430" alt="Capa de Octopath Traveler II" data-en-alt="Octopath Traveler II cover art"><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 05</i></span></span>
         </span>
-        <p class="vcard-meta"><span>Vol. 05</span><span data-en="coming soon">em breve</span></p>
-        <h3 class="vcard-tit" data-en="Coming soon">Em breve</h3>
+        <p class="vcard-meta"><span>Vol. 05</span><span data-en="coming soon">em breve</span><span>JRPG</span></p>
+        <h3 class="vcard-tit">Octopath Traveler II</h3>
         <p class="vcard-breve-txt" data-en="In production. The volume goes up on the stand when it is ready.">Em produção. O volume entra na banca quando estiver pronto.</p>
       </article>
 
       <article class="vcard breve" data-vol="v06">
         <span class="vcard-capa" aria-hidden="true">
-          <span class="livro"><span class="n">06</span><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 06</i></span></span>
+          <span class="livro"><img src="hub/img/starocean2r-cover.webp" width="300" height="430" alt="Capa de Star Ocean: The Second Story R" data-en-alt="Star Ocean: The Second Story R cover art"><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 06</i></span></span>
         </span>
-        <p class="vcard-meta"><span>Vol. 06</span><span data-en="coming soon">em breve</span></p>
-        <h3 class="vcard-tit" data-en="Coming soon">Em breve</h3>
+        <p class="vcard-meta"><span>Vol. 06</span><span data-en="coming soon">em breve</span><span>JRPG</span></p>
+        <h3 class="vcard-tit">Star Ocean: The Second Story R</h3>
         <p class="vcard-breve-txt" data-en="In production. The volume goes up on the stand when it is ready.">Em produção. O volume entra na banca quando estiver pronto.</p>
       </article>
 
@@ -1061,7 +1061,7 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
             <span class="num">01</span>
             <span class="k" data-en="Five volumes out">Cinco volumes na banca</span>
             <span class="t" data-en="From PSG1 to Metal Gear Solid V">Do PSG1 a Metal Gear Solid V</span>
-            <span class="d" data-en="A turn-based JRPG, two action RPGs, a duel shooter and an interactive essay on stealth and violence. Vols. 05 and 06 are coming soon.">Um JRPG por turnos, dois action RPGs, um shooter de duelos e um ensaio interativo sobre stealth e violência. Os Vols. 05 e 06 chegam em breve.</span>
+            <span class="d" data-en="A turn-based JRPG, two action RPGs, a duel shooter and an interactive essay on stealth and violence. Octopath Traveler II (Vol. 05) and Star Ocean: The Second Story R (Vol. 06) are coming soon.">Um JRPG por turnos, dois action RPGs, um shooter de duelos e um ensaio interativo sobre stealth e violência. Octopath Traveler II (Vol. 05) e Star Ocean: The Second Story R (Vol. 06) chegam em breve.</span>
           </a></li>
           <li><a href="#metodologia">
             <span class="num">02</span>
@@ -1256,7 +1256,7 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
       </div>
       <div>
         <h3 data-en="Credits and privacy">Créditos e privacidade</h3>
-        <p data-en="Phantasy Star and the Phantasy Star Generation:1 cover art belong to SEGA and appear here to identify the game. Metal Gear Solid V: The Phantom Pain and the promotional art used are trademarks and property of Konami Digital Entertainment; Vol. 07 is an independent academic analysis, with no affiliation. The article is open access under CC BY 4.0. The video uses archive footage by O. H. Mowrer (1939), Internet Archive, public domain.">Phantasy Star e a arte da capa de Phantasy Star Generation:1 pertencem à SEGA e aparecem aqui para identificar o jogo. Metal Gear Solid V: The Phantom Pain e a arte promocional utilizada são marcas e propriedade da Konami Digital Entertainment; o Vol. 07 é uma análise acadêmica independente, sem afiliação. O artigo é de acesso aberto, sob licença CC BY 4.0. O vídeo usa filmagem histórica de O. H. Mowrer (1939), Internet Archive, domínio público.</p>
+        <p data-en="Phantasy Star and the Phantasy Star Generation:1 cover art belong to SEGA and appear here to identify the game. Octopath Traveler II and Star Ocean: The Second Story R are trademarks of Square Enix; cover art appears to identify the games. Metal Gear Solid V: The Phantom Pain and the promotional art used are trademarks and property of Konami Digital Entertainment; Vol. 07 is an independent academic analysis, with no affiliation. All volumes are independent academic analyses. The article is open access under CC BY 4.0. The video uses archive footage by O. H. Mowrer (1939), Internet Archive, public domain.">Phantasy Star e a arte da capa de Phantasy Star Generation:1 pertencem à SEGA e aparecem aqui para identificar o jogo. Octopath Traveler II e Star Ocean: The Second Story R são marcas da Square Enix; as artes de capa aparecem para identificar os jogos. Metal Gear Solid V: The Phantom Pain e a arte promocional utilizada são marcas e propriedade da Konami Digital Entertainment; o Vol. 07 é uma análise acadêmica independente, sem afiliação. Todos os volumes são análises acadêmicas independentes. O artigo é de acesso aberto, sob licença CC BY 4.0. O vídeo usa filmagem histórica de O. H. Mowrer (1939), Internet Archive, domínio público.</p>
         <p data-en="Static guide: no cookies, storage, accounts, submission forms or statistics. The methodology demo runs only in this page's memory: it sends and keeps nothing, and it is not a research form. The language choice lives only in the address (?lang=en).">Guia estático: sem cookies, armazenamento, contas, formulários de envio ou estatísticas. A demonstração da metodologia roda só na memória da página: não envia nem guarda nada e não é um formulário de pesquisa. A escolha de idioma fica só no endereço (?lang=en).</p>
       </div>
     </div>
