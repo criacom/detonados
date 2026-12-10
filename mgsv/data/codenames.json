@@ -1,0 +1,171 @@
+{
+  "status": "codigo_comunitario",
+  "sources": [
+    "F14",
+    "F22",
+    "F23",
+    "F06",
+    "F07"
+  ],
+  "window": 3,
+  "classes": [
+    {
+      "index": 0,
+      "style_id": 7,
+      "name": "PUMA",
+      "event": "Rendição",
+      "lethality": "não letal no evento"
+    },
+    {
+      "index": 1,
+      "style_id": 8,
+      "name": "BEAR",
+      "event": "CQC",
+      "lethality": "não letal no evento típico"
+    },
+    {
+      "index": 2,
+      "style_id": 9,
+      "name": "OCTOPUS",
+      "event": "Equipamentos não letais",
+      "lethality": "não letal no evento"
+    },
+    {
+      "index": 3,
+      "style_id": 10,
+      "name": "MANTIS",
+      "event": "CQC com faca",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 4,
+      "style_id": 11,
+      "name": "BEE",
+      "event": "Pistola letal",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 5,
+      "style_id": 12,
+      "name": "SCORPION",
+      "event": "Submetralhadora letal",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 6,
+      "style_id": 13,
+      "name": "PIRANHA",
+      "event": "Escopeta letal",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 7,
+      "style_id": 14,
+      "name": "DOBERMAN",
+      "event": "Fuzil de assalto",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 8,
+      "style_id": 15,
+      "name": "RAVEN",
+      "event": "Metralhadora",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 9,
+      "style_id": 16,
+      "name": "WOLF",
+      "event": "Rifle de precisão letal",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 10,
+      "style_id": 17,
+      "name": "SHARK",
+      "event": "Lançador",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 11,
+      "style_id": 18,
+      "name": "ORCA",
+      "event": "Granada",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 12,
+      "style_id": 19,
+      "name": "SPIDER",
+      "event": "Mina/explosivo colocado",
+      "lethality": "letal típica"
+    },
+    {
+      "index": 13,
+      "style_id": 20,
+      "name": "BUTTERFLY",
+      "event": "Quiet",
+      "lethality": "dependente do equipamento"
+    },
+    {
+      "index": 14,
+      "style_id": 21,
+      "name": "HOUND",
+      "event": "D-Dog",
+      "lethality": "dependente do equipamento"
+    },
+    {
+      "index": 15,
+      "style_id": 22,
+      "name": "HOG",
+      "event": "D-Horse",
+      "lethality": "não presumir desfecho"
+    },
+    {
+      "index": 16,
+      "style_id": 23,
+      "name": "OSTRICH",
+      "event": "D-Walker",
+      "lethality": "dependente do equipamento"
+    },
+    {
+      "index": 17,
+      "style_id": 24,
+      "name": "TORTOISE",
+      "event": "Veículo",
+      "lethality": "dependente do desfecho"
+    },
+    {
+      "index": 18,
+      "style_id": 26,
+      "name": "HAWK",
+      "event": "Helicóptero de suporte",
+      "lethality": "dependente do desfecho"
+    },
+    {
+      "index": 19,
+      "style_id": 27,
+      "name": "WHALE",
+      "event": "Assistência",
+      "lethality": "dependente do desfecho"
+    }
+  ],
+  "precedence": [
+    "CHICK",
+    "CHICKEN",
+    "FOXHOUND",
+    "FOX",
+    "EAGLE",
+    "unique_max",
+    "BAT"
+  ],
+  "headshot_ratio": 0.9,
+  "counter_range": [
+    0,
+    255
+  ],
+  "caveats": [
+    "FOX e CHICKEN: divergência entre guias e script; flags internos separados.",
+    "Classificação didática de registros hipotéticos; não inferir flags de telas incompletas."
+  ]
+}

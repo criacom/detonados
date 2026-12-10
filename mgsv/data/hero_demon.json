@@ -1,0 +1,165 @@
+{
+  "events": [
+    {
+      "id": "HD-01",
+      "event": "Morte contabilizada de inimigo comum",
+      "heroism": 0,
+      "demon": 60,
+      "source": "F14b, KILL_SOLDIER",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-02",
+      "event": "Extração Fulton de soldado inimigo fracassada",
+      "heroism": null,
+      "demon": 60,
+      "source": "F08/F21, comunitário provisório",
+      "status": "comunitario_provisorio"
+    },
+    {
+      "id": "HD-03",
+      "event": "Extração Fulton de inimigo criticamente ferido",
+      "heroism": 30,
+      "demon": -30,
+      "source": "F14b, FULTON_DYING_ENEMY",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-04",
+      "event": "Extração Fulton de prisioneiro vivo",
+      "heroism": 60,
+      "demon": -60,
+      "source": "F14b, FULTON_HOSTAGE / OnFultonHostage; alvos específicos podem ter registro temporário",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-05",
+      "event": "Interrogatório",
+      "heroism": 5,
+      "demon": 0,
+      "source": "F14b, ENEMY_INTERROGATE",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-06",
+      "event": "Início de combate",
+      "heroism": -10,
+      "demon": 0,
+      "source": "F14b, STARTED_COMBAT",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-07",
+      "event": "Recuperação de inimigo comum vivo, sem estado crítico",
+      "heroism": 0,
+      "demon": -30,
+      "source": "F14b, RECOVERED_SOLDIER / OnFultonSoldier",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-08",
+      "event": "Rendição obtida",
+      "heroism": 5,
+      "demon": 0,
+      "source": "F14b, ENEMY_HOLD_UP",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-09",
+      "event": "Recuperação de prisioneiro vivo comum por helicóptero",
+      "heroism": 120,
+      "demon": -120,
+      "source": "F14b, ON_HELI_HOSTAGE",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-10",
+      "event": "Recuperação de inimigo criticamente ferido por helicóptero",
+      "heroism": 60,
+      "demon": -60,
+      "source": "F14b, ON_HELI_DYING_ENEMY",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-11",
+      "event": "Morte contabilizada de prisioneiro",
+      "heroism": -60,
+      "demon": 100,
+      "source": "F14b, KILL_HOSTAGE",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-12",
+      "event": "Morte contabilizada de integrante dos Diamond Dogs",
+      "heroism": -60,
+      "demon": 180,
+      "source": "F14b, KILL_DD_SOLDIER; contexto e possibilidade de evento variam",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-13",
+      "event": "Inimigo entra em estado crítico",
+      "heroism": 0,
+      "demon": 30,
+      "source": "F14b, DYING_SOLDIER",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-14",
+      "event": "Abandono de missão",
+      "heroism": -50,
+      "demon": 0,
+      "source": "F14b, MISSION_ABORT",
+      "status": "codigo_comunitario"
+    },
+    {
+      "id": "HD-15",
+      "event": "Morte de integrante da base (evento de perda, não necessariamente causada pelo jogador)",
+      "heroism": -30,
+      "demon": 0,
+      "source": "F14b, DEAD_DD_SOLDIER",
+      "status": "codigo_comunitario"
+    }
+  ],
+  "rank_heroism": {
+    "S": 1600,
+    "A": 800,
+    "B": 400,
+    "C": 200,
+    "D": 100,
+    "E": 50
+  },
+  "rank_source": "F14b",
+  "thresholds_provisional": [
+    [
+      0,
+      25000,
+      50000
+    ],
+    [
+      1,
+      40000,
+      80000
+    ],
+    [
+      2,
+      55000,
+      110000
+    ],
+    [
+      3,
+      70000,
+      140000
+    ],
+    [
+      4,
+      85000,
+      170000
+    ]
+  ],
+  "threshold_sources": [
+    "F08",
+    "F21"
+  ],
+  "note": "Última linha: 4 ou mais reversões. Não inferir saldo de save ou aparência. Deltas são parcelas, não saldos; null = ND."
+}

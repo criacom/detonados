@@ -1,0 +1,5 @@
+{
+  "nota": "Molduras de arte oficial. Para ativar uma moldura, coloque o arquivo nesta pasta e acrescente a entrada em 'slots'. Veja ../../LEIA.md.",
+  "credito_padrao": "© Konami Digital Entertainment · arte oficial de divulgação",
+  "slots": {}
+}

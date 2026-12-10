@@ -1,0 +1,26 @@
+{
+  "status": "modelo_hipotetico",
+  "example": {
+    "n": 10,
+    "p": 0.8,
+    "q": 0.5,
+    "cost": 100,
+    "seconds": 15,
+    "eligible": true
+  },
+  "units": {
+    "cost": "GMP por tentativa",
+    "seconds": "segundos por tentativa",
+    "p": "probabilidade de sucesso estipulada",
+    "q": "probabilidade de ingresso ativo dado sucesso, estipulada ou null"
+  },
+  "sources": [
+    "F02",
+    "F03",
+    "F24"
+  ],
+  "notes": [
+    "Sem probabilidade real pré-carregada; exemplo identificado como sintético.",
+    "Contrato permanente não é imunidade à morte."
+  ]
+}

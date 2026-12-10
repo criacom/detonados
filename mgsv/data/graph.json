@@ -1,0 +1,133 @@
+{
+  "scales": [
+    "evento",
+    "missao",
+    "janela_movel",
+    "campanha",
+    "narrativa"
+  ],
+  "edges": [
+    {
+      "from": "neutralizacao",
+      "to": "score",
+      "sources": [
+        "F14",
+        "F15"
+      ],
+      "status": "codigo_comunitario"
+    },
+    {
+      "from": "morte_contabilizada",
+      "to": "elegibilidade_no_kills",
+      "sources": [
+        "F04",
+        "F14"
+      ],
+      "status": "codigo_comunitario"
+    },
+    {
+      "from": "captura",
+      "to": "tentativa_fulton",
+      "sources": [
+        "F02"
+      ],
+      "status": "condicional"
+    },
+    {
+      "from": "tentativa_fulton",
+      "to": "possivel_ingresso",
+      "sources": [
+        "F02",
+        "F03"
+      ],
+      "status": "condicional"
+    },
+    {
+      "from": "possivel_ingresso",
+      "to": "desenvolvimento",
+      "sources": [
+        "F03",
+        "F24"
+      ],
+      "status": "condicional"
+    },
+    {
+      "from": "desenvolvimento",
+      "to": "novas_possibilidades",
+      "sources": [
+        "F03",
+        "F24"
+      ],
+      "status": "condicional"
+    },
+    {
+      "from": "score",
+      "to": "rank",
+      "sources": [
+        "F04",
+        "F14"
+      ],
+      "status": "codigo_comunitario"
+    },
+    {
+      "from": "rank",
+      "to": "heroism",
+      "sources": [
+        "F14b"
+      ],
+      "status": "codigo_comunitario"
+    },
+    {
+      "from": "heroism",
+      "to": "possibilidade_voluntarios",
+      "sources": [
+        "F20"
+      ],
+      "status": "condicional"
+    },
+    {
+      "from": "historico_de_registros",
+      "to": "codename",
+      "sources": [
+        "F14",
+        "F22"
+      ],
+      "status": "codigo_comunitario"
+    },
+    {
+      "from": "codename",
+      "to": "possivel_emblema",
+      "sources": [
+        "F23"
+      ],
+      "status": "condicional"
+    },
+    {
+      "from": "evento_contabilizado",
+      "to": "demon_points",
+      "sources": [
+        "F14b"
+      ],
+      "status": "codigo_comunitario"
+    },
+    {
+      "from": "demon_points",
+      "to": "possivel_aparencia",
+      "sources": [
+        "F08",
+        "F21"
+      ],
+      "status": "comunitario_provisorio"
+    },
+    {
+      "from": "historia_de_recrutamento",
+      "to": "recontextualizacao_narrativa",
+      "sources": [
+        "F01",
+        "F27"
+      ],
+      "status": "hipotese"
+    }
+  ],
+  "note": "Arestas condicionais ou hipotéticas tracejadas e rotuladas. Não representar efeitos psicológicos demonstrados."
+}

@@ -1,0 +1,196 @@
+[
+  {
+    "id": "ECP-001",
+    "antecedent": "Inimigo acessível; ação letal disponível",
+    "response": "Eliminar",
+    "immediate": "Ameaça removida localmente",
+    "later": "Recrutamento impossível daquele alvo; elegibilidade a No Kills perdida se contabilizada",
+    "candidate_function": "SR− possível; custo de oportunidade; não entrega de bônus",
+    "source": "F02,F04; Demon Points em F14b"
+  },
+  {
+    "id": "ECP-002",
+    "antecedent": "Inimigo vulnerável; recurso não letal disponível",
+    "response": "Produzir sono",
+    "immediate": "Interrupção temporária de atividade",
+    "later": "Oportunidade de captura; ausência de morte preservada",
+    "candidate_function": "SR− possível; estímulo seguinte para captura",
+    "source": "F02"
+  },
+  {
+    "id": "ECP-003",
+    "antecedent": "Inimigo alcançável; CQC permitido",
+    "response": "Imobilizar sem matar",
+    "immediate": "Neutralização temporária",
+    "later": "Possibilidade de captura",
+    "candidate_function": "SR− possível",
+    "source": "F02"
+  },
+  {
+    "id": "ECP-004",
+    "antecedent": "Inimigo rendido/contido",
+    "response": "Interrogar",
+    "immediate": "Informação quando disponível",
+    "later": "Novas ações sob controle de pistas",
+    "candidate_function": "Informação potencialmente reforçadora e discriminativa",
+    "source": "F02"
+  },
+  {
+    "id": "ECP-005",
+    "antecedent": "Alvo sem resistência; extração disponível",
+    "response": "Extrair por Fulton",
+    "immediate": "Tentativa de extração, resultado dependente de condições",
+    "later": "Possível ingresso na organização e desenvolvimento",
+    "candidate_function": "SR+ potencial; encadeamento e atraso",
+    "source": "F02,F03"
+  },
+  {
+    "id": "ECP-006",
+    "antecedent": "Rota permite contornar inimigo",
+    "response": "Evitar confronto",
+    "immediate": "Prosseguimento",
+    "later": "Preservação de critérios de furtividade",
+    "candidate_function": "SR− possível por esquiva, sem recruta",
+    "source": "F04"
+  },
+  {
+    "id": "ECP-007",
+    "antecedent": "Objetivos e critérios de missão",
+    "response": "Concluir sem mortes",
+    "immediate": "Tela de resultados",
+    "later": "Bônus de 5.000, e possibilidade de bônus combinado",
+    "candidate_function": "Reforçamento diferencial candidato",
+    "source": "F04"
+  },
+  {
+    "id": "ECP-008",
+    "antecedent": "Histórico recente de três missões elegíveis",
+    "response": "Repetir padrão de jogo",
+    "immediate": "Codename",
+    "later": "Peça de emblema, possível valor simbólico",
+    "candidate_function": "SR+ condicionado candidato",
+    "source": "F06,F07"
+  },
+  {
+    "id": "ECP-009",
+    "antecedent": "Histórico de ações que somam Demon Points",
+    "response": "Ações contabilizadas",
+    "immediate": "Variação de contador oculto",
+    "later": "Mudança estética após limiar",
+    "candidate_function": "SP+ hipotética ou SR+ para quem prefere a aparência",
+    "source": "F08,F09"
+  },
+  {
+    "id": "ECP-010",
+    "antecedent": "Recursos e níveis da base suficientes",
+    "response": "Investir em desenvolvimento",
+    "immediate": "Consumo de recursos",
+    "later": "Novos equipamentos e possibilidades",
+    "candidate_function": "Consequências encadeadas",
+    "source": "F03"
+  },
+  {
+    "id": "ECP-013",
+    "antecedent": "Janela elegível; condições superiores não atendidas; categoria não letal predominante",
+    "response": "Manter repertório não letal",
+    "programmed_consequence": "OCTOPUS ou outra classe correspondente; possível peça inédita",
+    "candidate_function": "SR+ condicionado",
+    "source": "F14, F22, F23; §7.4"
+  },
+  {
+    "id": "ECP-014",
+    "antecedent": "Peça de categoria letal ainda não obtida",
+    "response": "Alterar repertório para categoria letal",
+    "programmed_consequence": "Possível novo título/peça, simultaneamente perda de elegibilidade de bônus e custos de recrutamento",
+    "candidate_function": "Consequências concorrentes",
+    "source": "F14, F22, F23; §7.4"
+  },
+  {
+    "id": "ECP-015",
+    "antecedent": "Emblema previamente adquirido",
+    "response": "Repetir padrão que produziu título",
+    "programmed_consequence": "Codename pode reaparecer; peça não é adicionada novamente",
+    "candidate_function": "Não entrega de nova peça, sem inferir extinção",
+    "source": "F14, F22, F23; §7.4"
+  },
+  {
+    "id": "ECP-016",
+    "antecedent": "Janela com critério superior atendido",
+    "response": "Neutralizar com qualquer método compatível",
+    "programmed_consequence": "Título de maior prioridade em vez de título específico da classe",
+    "candidate_function": "Competição entre critérios",
+    "source": "F14, F22, F23; §7.4"
+  },
+  {
+    "id": "ECP-017",
+    "antecedent": "Tutorial com instruções de Ocelot e pessoal elegível",
+    "response": "Extrair conforme instrução",
+    "immediate": "Treinamento e pessoal recuperado",
+    "later": "Desenvolvimento requerido e progressão",
+    "candidate_function": "Cadeia guiada por instrução; não prova modelagem",
+    "source": "F25–26"
+  },
+  {
+    "id": "ECP-018",
+    "antecedent": "Int-Scope aprimorado, alvo identificável",
+    "response": "Inspecionar atributos",
+    "immediate": "Informação sobre aptidões",
+    "later": "Seleção de captura condicionada à necessidade da base",
+    "candidate_function": "Informação potencialmente reforçadora/discriminativa",
+    "source": "F24"
+  },
+  {
+    "id": "ECP-019",
+    "antecedent": "Alvo elegível; chance e custo exibidos",
+    "response": "Tentar Fulton",
+    "immediate": "Consumo de recurso; sucesso ou fracasso",
+    "later": "Possível ingresso, ou perda/atraso",
+    "candidate_function": "Escolha sob risco; SR+ candidato, custo não equivale a punição",
+    "source": "F02,F24"
+  },
+  {
+    "id": "ECP-020",
+    "antecedent": "Recruta na brig/enfermaria/espera",
+    "response": "Acompanhar e/ou alocar quando possível",
+    "immediate": "Estado administrativo",
+    "later": "Ingresso ativo condicionado",
+    "candidate_function": "Atraso e disponibilidade; não imputar escolha se processo automático",
+    "source": "F24"
+  },
+  {
+    "id": "ECP-021",
+    "antecedent": "Pessoal com aptidão e vaga/requisito",
+    "response": "Alocar ou realocar",
+    "immediate": "Composição da equipe alterada",
+    "later": "Possível acesso a projeto específico",
+    "candidate_function": "Controle condicional, consequência instrumental",
+    "source": "F24"
+  },
+  {
+    "id": "ECP-022",
+    "antecedent": "Departamento cheio; novo pessoal superior",
+    "response": "Capturar e incorporar novo integrante",
+    "immediate": "Realocação/substituição possível",
+    "later": "Melhoria de capacidade; possível perda de pessoal anterior",
+    "candidate_function": "Ganhos e perdas concorrentes",
+    "source": "F24"
+  },
+  {
+    "id": "ECP-023",
+    "antecedent": "Integrante que jogador deseja preservar",
+    "response": "Atribuir contrato permanente",
+    "immediate": "Proteção contra desligamento automático",
+    "later": "Manutenção daquele indivíduo até revogação, não imunidade à morte",
+    "candidate_function": "Preservação de recurso; valor instrumental/afetivo hipotético",
+    "source": "F24"
+  },
+  {
+    "id": "ECP-024",
+    "antecedent": "Equipe e recursos disponíveis",
+    "response": "Ordenar expedição",
+    "immediate": "Pessoal empenhado",
+    "later": "Recompensas condicionais; risco de ferimento/morte",
+    "candidate_function": "Consequências atrasadas, risco e investimento",
+    "source": "F03,F24"
+  }
+]

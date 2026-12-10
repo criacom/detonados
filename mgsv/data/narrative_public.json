@@ -1,0 +1,21 @@
+{
+  "status": "hipotese",
+  "trajectories": [
+    {
+      "id": "A",
+      "description": "Prioriza recrutamento e administração de pessoal"
+    },
+    {
+      "id": "B",
+      "description": "Prioriza concluir missões, com pouca administração"
+    }
+  ],
+  "context": "Evento ficcional abstrato, não reproduz episódio",
+  "dimensions": [
+    "alternativas disponíveis",
+    "relação instrumental com recursos",
+    "identificação individual",
+    "avaliação formal"
+  ],
+  "limits": "Não inferir afeto, reação, moralidade ou efeito causal; ameaça não equivale a perda confirmada."
+}

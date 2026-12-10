@@ -1,0 +1,234 @@
+[
+  {
+    "id": "F01",
+    "label": "Artigo-base: Behavior Analysis and Game Design",
+    "status": "fundamento_conceitual",
+    "url": "https://doi.org/10.1007/s40614-026-00528-x",
+    "external_warning": false,
+    "note": "de Oliveira, M. A., Mazza, L. C., & Neves Filho, H. B. (2026). Perspectives on Behavior Science. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Análise de MGSV é adaptação conceitual nova."
+  },
+  {
+    "id": "F02",
+    "label": "Manual oficial: ações e Fulton",
+    "status": "documentado_oficial",
+    "url": "https://mgstpp-app.konamionline.com/manual/pc/na/pt/pc_12.html",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F03",
+    "label": "Manual oficial: fluxo do jogo",
+    "status": "documentado_oficial",
+    "url": "https://mgstpp-app.konamionline.com/manual/pc/na/pt/pc_07.html",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F04",
+    "label": "Guia oficial Piggyback: exemplo de pontuação (EN)",
+    "status": "documentado_oficial",
+    "url": "https://www.piggyback.com/us/wp-content/uploads/sites/6/2020/04/MGSV_UE_003-055_150903_ML.pdf#page=44",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F05",
+    "label": "Guia secundário: limiares e restrições",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F06",
+    "label": "Compilação comunitária: Codenames",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F07",
+    "label": "Discussão comunitária: Codenames",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F08",
+    "label": "Guia comunitário: Heroism e Demon Points",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F09",
+    "label": "Wiki comunitária: Demon Points",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F10",
+    "label": "Guia comunitário: divergência de pontuação",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F11",
+    "label": "Estudo acadêmico sobre moralidade (reservado)",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F12",
+    "label": "Green (2017): monografia sobre MGSV",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F13",
+    "label": "Manual oficial: preparação inimiga",
+    "status": "documentado_oficial",
+    "url": "https://mgstpp-app.konamionline.com/manual/pc/na/pt/pc_14.html",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F14",
+    "label": "Código comunitário: TppResult.lua",
+    "status": "codigo_comunitario",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F15",
+    "label": "Wiki de modding: pontuação",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F16",
+    "label": "Guia oficial Piggyback: exemplo de pontuação (ES)",
+    "status": "documentado_oficial",
+    "url": "https://www.piggyback.com/es/wp-content/uploads/sites/4/2020/04/MGSV_S_003-055_150908_CO.pdf#page=44",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F17",
+    "label": "Scheiding e Staines (2024): metassistemas",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F18",
+    "label": "Projeto acadêmico RPTU: MGSV",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F19",
+    "label": "Referência bibliográfica ainda em fichamento",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F20",
+    "label": "Suporte Konami: Mother Base",
+    "status": "documentado_oficial",
+    "url": "https://us-support.konami.com/hc/en-us/articles/4633926211607-Mother-Base",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F21",
+    "label": "Guia comunitário: limiares visuais",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F22",
+    "label": "Código comunitário: TppDefine.lua",
+    "status": "codigo_comunitario",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F23",
+    "label": "Código comunitário: TppEmblem.lua",
+    "status": "codigo_comunitario",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F24",
+    "label": "Guia oficial Piggyback: Mother Base",
+    "status": "documentado_oficial",
+    "url": "https://www.piggyback.com/us/wp-content/uploads/sites/6/2020/04/MGSV_UE_003-055_150903_ML.pdf#page=39",
+    "external_warning": true,
+    "note": "Consulta documental anterior; páginas externas podem conter conteúdo adicional."
+  },
+  {
+    "id": "F25",
+    "label": "Guia secundário: tutorial inicial",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F26",
+    "label": "Guia secundário: tutorial inicial",
+    "status": "comunitario_provisorio",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F27",
+    "label": "Green (2017): capítulo sobre expectativas do jogador",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F28",
+    "label": "Hall (2025): análise crítica de MGSV (reservado)",
+    "status": "leitura_parcial",
+    "url": null,
+    "external_warning": false,
+    "note": "Registro completo no corpus reservado; link omitido por prudência editorial."
+  },
+  {
+    "id": "F14b",
+    "label": "Código comunitário: TppHero.lua",
+    "status": "codigo_comunitario",
+    "url": null,
+    "external_warning": false,
+    "note": "Contém intervenções de modding; URL completa no corpus reservado."
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "H01",
+    "hypothesis": "Consequências diferenciais favorecem respostas não letais",
+    "indicator": "Proporção de neutralizações não letais por missão",
+    "alternative_or_refutation": "Aumento de mortes em condições comparáveis, ou preferência prévia estável"
+  },
+  {
+    "id": "H02",
+    "hypothesis": "O recrutamento altera funções do inimigo",
+    "indicator": "Capturas opcionais, procura por atributos altos",
+    "alternative_or_refutation": "Captura restrita a objetivos obrigatórios"
+  },
+  {
+    "id": "H03",
+    "hypothesis": "Bônus atrasados mantêm ausência de mortes",
+    "indicator": "No Kills em missões sucessivas; abandono de opção letal disponível",
+    "alternative_or_refutation": "Desconsideração dos bônus; ausência de oportunidade de matar"
+  },
+  {
+    "id": "H04",
+    "hypothesis": "Codenames competem com outras consequências",
+    "indicator": "Mudança de repertório após busca deliberada por emblemas",
+    "alternative_or_refutation": "Título incidental, sem mudança posterior"
+  },
+  {
+    "id": "H05",
+    "hypothesis": "Feedback estético pode adquirir função punitiva",
+    "indicator": "Redução subsequente de ações que produzem Demon Points, relato de preferência",
+    "alternative_or_refutation": "Busca deliberada da aparência, ausência de mudança"
+  },
+  {
+    "id": "H06",
+    "hypothesis": "Rapidez e recrutamento competem",
+    "indicator": "Tempo e extrações em repetições da mesma missão",
+    "alternative_or_refutation": "As duas estratégias coincidem em certos objetivos"
+  },
+  {
+    "id": "H07",
+    "hypothesis": "Efeito narrativo depende em parte da história de interação",
+    "indicator": "Relato contemporâneo e evidência de vínculo funcional com recursos/recrutas",
+    "alternative_or_refutation": "Reação determinada sobretudo pela cena ou experiência prévia"
+  },
+  {
+    "id": "H08",
+    "hypothesis": "Capacidade e aptidões alteram a seleção de capturas",
+    "indicator": "Proporção de capturas entre oportunidades opcionais comparáveis, estratificada por relevância e lotação",
+    "alternative_or_refutation": "Diferenças de distância, risco, desbloqueio, preferência anterior; ausência de oportunidades comparáveis"
+  },
+  {
+    "id": "H09",
+    "hypothesis": "Contratos permanentes podem expressar valor diferencial de indivíduos",
+    "indicator": "Contratos, motivo relatado e escolhas diante de substituição",
+    "alternative_or_refutation": "Uso meramente instrumental; proteção de especialistas; ausência de contratos"
+  },
+  {
+    "id": "H10",
+    "hypothesis": "Mudanças narrativas podem alterar a função de atributos e alternativas de resposta previamente estabelecidas",
+    "indicator": "Mudança documentada no contexto, comportamento discriminativo e gestão antes/depois",
+    "alternative_or_refutation": "Mudança meramente automática ou imposta, ausência de comparação, informação externa"
+  },
+  {
+    "id": "H11",
+    "hypothesis": "O impacto relatado de um episódio pode depender de investimento prévio e identificação de pessoal",
+    "indicator": "Relato contemporâneo, evidência de história individual e mudanças subsequentes",
+    "alternative_or_refutation": "Impacto similar sem história de recrutamento, reação à cena independente do investimento; caso único não permite inferência causal"
+  }
+]

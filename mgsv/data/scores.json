@@ -1,0 +1,159 @@
+{
+  "sources": [
+    "F04",
+    "F14",
+    "F15",
+    "F16"
+  ],
+  "status": "codigo_comunitario",
+  "rank_thresholds": {
+    "S": 130000,
+    "A": 100000,
+    "B": 60000,
+    "C": 30000,
+    "D": 10000,
+    "E": 0
+  },
+  "bonuses": [
+    {
+      "id": "SC-01",
+      "name": "No Kills",
+      "base": 5000,
+      "scaled": false,
+      "requires": [
+        "noKills"
+      ],
+      "included": true
+    },
+    {
+      "id": "SC-02",
+      "name": "Perfect Stealth, No Kills",
+      "base": 20000,
+      "scaled": true,
+      "requires": [
+        "noKills",
+        "noCombatAlert",
+        "noReflex"
+      ],
+      "included": true
+    },
+    {
+      "id": "SC-03",
+      "name": "No Enemy Combat Alerts",
+      "base": 5000,
+      "scaled": true,
+      "requires": [
+        "noCombatAlert"
+      ],
+      "included": true
+    },
+    {
+      "id": "SC-04",
+      "name": "No Reflex",
+      "base": 10000,
+      "scaled": false,
+      "requires": [
+        "noReflex"
+      ],
+      "included": true
+    },
+    {
+      "id": "SC-05",
+      "name": "No Retries",
+      "base": 5000,
+      "scaled": true,
+      "requires": [
+        "noRetries"
+      ],
+      "included": true
+    },
+    {
+      "id": "SC-16",
+      "name": "No Traces",
+      "base": 100000,
+      "scaled": true,
+      "requires": [
+        "perfect",
+        "internalFlag"
+      ],
+      "included": false
+    }
+  ],
+  "other_coefficients": [
+    {
+      "id": "SC-07",
+      "category": "Neutralização",
+      "base": 200,
+      "note": "Letal ou não letal conforme F15; distinguir contagem de evento e resultado final"
+    },
+    {
+      "id": "SC-08",
+      "category": "Headshot",
+      "base": 1000,
+      "note": "Contagem não equivale automaticamente a morte"
+    },
+    {
+      "id": "SC-09",
+      "category": "Interrogatório efetivo",
+      "base": 150,
+      "note": "Informação efetivamente obtida"
+    },
+    {
+      "id": "SC-10",
+      "category": "Marcação",
+      "base": 30,
+      "note": "Contador do jogo"
+    },
+    {
+      "id": "SC-11",
+      "category": "Resgate de prisioneiro",
+      "base": 5000,
+      "note": "Não é toda extração de soldado"
+    },
+    {
+      "id": "SC-12",
+      "category": "Tactical takedown",
+      "base": 1000,
+      "note": "Categoria própria; não confundir com neutralização"
+    },
+    {
+      "id": "SC-13",
+      "category": "Dano recebido",
+      "base": -100,
+      "note": "Por evento contabilizado"
+    },
+    {
+      "id": "SC-14",
+      "category": "Redescoberta",
+      "base": -500,
+      "note": "Distinta de alerta inicial"
+    },
+    {
+      "id": "SC-15",
+      "category": "Alerta de combate",
+      "base": -5000,
+      "note": "Distinto de estado de suspeita"
+    }
+  ],
+  "presets": [
+    {
+      "id": "F04",
+      "base": 124547,
+      "referenceSeconds": 600,
+      "duration": "7:46.706",
+      "score": 169547,
+      "counterfactual": 144547,
+      "codename": "PUMA"
+    },
+    {
+      "id": "F16",
+      "base": 143986,
+      "referenceSeconds": 600,
+      "duration": "2:20.729",
+      "score": 188986,
+      "counterfactual": 163986,
+      "codename": "FOXHOUND"
+    }
+  ],
+  "note": "Coeficientes gerais; k=max(1,T_S/600). No Traces excluído do modelo. Presets documentais não são observações do professor."
+}
