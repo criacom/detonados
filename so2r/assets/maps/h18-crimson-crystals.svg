@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 700" role="img" aria-labelledby="title desc">
+<title id="title">Cave of Crimson Crystals — BGRE H18</title><desc id="desc">Mapa esquemático com dez baús, Unique Spot, cartão de Chisato, ponto de salvamento e chefe. Numeração Altema.</desc>
+<rect width="1020" height="700" rx="20" fill="#0c1727"/>
+<g font-family="system-ui, sans-serif"><text x="35" y="39" font-size="24" font-weight="700" fill="#f1f5f9">H18 · Cave of Crimson Crystals</text><text x="35" y="65" font-size="13" fill="#a6bbd1">BGRE Vol. 06 · esquema cartográfico · numeração Altema</text>
+<g fill="none" stroke="#a3afbc" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 431 L370 402 L336 392 L240 397 L212 379 L193 349 L193 316 L260 289 L286 280 L340 300 L392 258 L414 294 L429 338 L450 345 L470 317"/>
+<path d="M340 300 L337 384 L371 400 L445 405 L471 355 L470 317"/>
+<path d="M193 316 L225 330 L250 316 L285 341 L337 338"/>
+<path d="M212 379 L244 369 L282 383 L337 372"/>
+<path d="M286 280 L280 251 L305 214 L330 203 L385 207 L457 235 L472 197 L432 191 L375 179 L313 191 L291 183 L311 157 L319 138 L345 115 L391 141 L420 145 L437 183"/>
+<path d="M472 197 L505 182 L557 184 L572 222 L601 222 L618 200 L603 174 L651 144 L685 119 L726 128 L772 143 L780 162"/>
+<path d="M520 226 L552 245 L597 252 L645 266 L674 285 L707 291 L735 270 L745 231 L757 195 L780 162"/>
+<path d="M618 200 L646 180 L699 179 L757 195 L793 215 L807 247 L827 262 L799 285 L755 270"/>
+<path d="M646 200 L660 229 L643 264 L643 310 L663 320 L707 291"/>
+<path d="M663 320 L634 333 L604 329 L616 356 L676 361 L726 342 L764 310 L799 285"/>
+<path d="M726 342 L752 325 L784 339 L804 306 L799 285"/>
+<path d="M699 179 L693 207 L719 201"/>
+</g>
+<g><title>CC05 — Amulet of Flexibility</title><circle cx="177" cy="306" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="177" y="311" text-anchor="middle" fill="white" font-size="14" font-weight="700">1</text></g>
+<g><title>CC03 — ?MINERAL ×7 → Moonstone</title><circle cx="226" cy="332" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="226" y="337" text-anchor="middle" fill="white" font-size="14" font-weight="700">2</text></g>
+<g><title>CC04 — ?MINERAL ×6 → Meteorite</title><circle cx="242" cy="369" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="242" y="374" text-anchor="middle" fill="white" font-size="14" font-weight="700">3</text></g>
+<g><title>CC02 — Dream Bracelet</title><circle cx="289" cy="332" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="289" y="337" text-anchor="middle" fill="white" font-size="14" font-weight="700">4</text></g>
+<g><title>CC06 — Theory of Symbology</title><circle cx="346" cy="220" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="346" y="225" text-anchor="middle" fill="white" font-size="14" font-weight="700">5</text></g>
+<g><title>CC07 — 15,000 FOL</title><circle cx="598" cy="176" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="598" y="181" text-anchor="middle" fill="white" font-size="14" font-weight="700">6</text></g>
+<g><title>CC10 — Eagle&#x27;s Shawl</title><circle cx="693" cy="207" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="693" y="212" text-anchor="middle" fill="white" font-size="14" font-weight="700">7</text></g>
+<g><title>CC08 — Spectacles ×8</title><circle cx="800" cy="159" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="800" y="164" text-anchor="middle" fill="white" font-size="14" font-weight="700">8</text></g>
+<g><title>CC09 — Fruit Syrup ×3</title><circle cx="630" cy="370" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="630" y="375" text-anchor="middle" fill="white" font-size="14" font-weight="700">9</text></g>
+<g><title>CC01 — Cinderella Glass</title><circle cx="470" cy="314" r="14" fill="#a65b21" stroke="#f5d4a1" stroke-width="2"/><text x="470" y="319" text-anchor="middle" fill="white" font-size="14" font-weight="700">10</text></g>
+<g font-size="13" font-weight="700"><circle cx="269" cy="355" r="9" fill="#efca60"/><text x="269" y="359" text-anchor="middle" font-size="11" fill="#172033">U</text><circle cx="252" cy="284" r="10" fill="#be79df"/><text x="252" y="288" text-anchor="middle" font-size="11" fill="#172033">C</text><text x="157" y="263" fill="#e2b8ff">Cartão (aprox.)</text><path d="M240 267 L250 274" stroke="#be79df"/><rect x="673" y="253" width="18" height="18" rx="4" fill="#62bbd6"/><text x="682" y="266" text-anchor="middle" font-size="11" fill="#172033">S</text><rect x="511" y="216" width="18" height="18" rx="4" fill="#d85b63"/><text x="520" y="229" text-anchor="middle" font-size="11" fill="white">B</text><text x="500" y="207" fill="#ffc0c0">Chefe / objetivo</text><text x="370" y="452" text-anchor="middle" fill="#d9e8f7">Entrada</text></g>
+<path d="M28 472H992" stroke="#36465d"/>
+<circle cx="49" cy="497" r="10" fill="#a65b21"/><text x="49" y="501" text-anchor="middle" font-size="11" fill="white">1</text><text x="68" y="502" font-size="15" fill="#e7eef7">Amulet of Flexibility</text>
+<circle cx="49" cy="524" r="10" fill="#a65b21"/><text x="49" y="528" text-anchor="middle" font-size="11" fill="white">2</text><text x="68" y="529" font-size="15" fill="#e7eef7">?MINERAL ×7 → Moonstone</text>
+<circle cx="49" cy="551" r="10" fill="#a65b21"/><text x="49" y="555" text-anchor="middle" font-size="11" fill="white">3</text><text x="68" y="556" font-size="15" fill="#e7eef7">?MINERAL ×6 → Meteorite</text>
+<circle cx="49" cy="578" r="10" fill="#a65b21"/><text x="49" y="582" text-anchor="middle" font-size="11" fill="white">4</text><text x="68" y="583" font-size="15" fill="#e7eef7">Dream Bracelet</text>
+<circle cx="49" cy="605" r="10" fill="#a65b21"/><text x="49" y="609" text-anchor="middle" font-size="11" fill="white">5</text><text x="68" y="610" font-size="15" fill="#e7eef7">Theory of Symbology</text>
+<circle cx="539" cy="497" r="10" fill="#a65b21"/><text x="539" y="501" text-anchor="middle" font-size="11" fill="white">6</text><text x="558" y="502" font-size="15" fill="#e7eef7">15,000 FOL</text>
+<circle cx="539" cy="524" r="10" fill="#a65b21"/><text x="539" y="528" text-anchor="middle" font-size="11" fill="white">7</text><text x="558" y="529" font-size="15" fill="#e7eef7">Eagle&#x27;s Shawl</text>
+<circle cx="539" cy="551" r="10" fill="#a65b21"/><text x="539" y="555" text-anchor="middle" font-size="11" fill="white">8</text><text x="558" y="556" font-size="15" fill="#e7eef7">Spectacles ×8</text>
+<circle cx="539" cy="578" r="10" fill="#a65b21"/><text x="539" y="582" text-anchor="middle" font-size="11" fill="white">9</text><text x="558" y="583" font-size="15" fill="#e7eef7">Fruit Syrup ×3</text>
+<circle cx="539" cy="605" r="10" fill="#a65b21"/><text x="539" y="609" text-anchor="middle" font-size="11" fill="white">10</text><text x="558" y="610" font-size="15" fill="#e7eef7">Cinderella Glass</text>
+<text x="40" y="650" font-size="13" fill="#e8ce82">U — Crimson Prisms</text><text x="255" y="650" font-size="13" fill="#e2b8ff">C — Chisato’s Card</text><text x="490" y="650" font-size="13" fill="#9bdef2">S — Save Point</text><text x="680" y="650" font-size="13" fill="#ffc0c0">B — Arachnovia ×2</text><text x="40" y="680" font-size="12" fill="#a6bbd1">Posições aproximadas; desníveis e saltos não representados em escala. Fontes: Altema, Eliteguias, ArrPeeGeeZ.</text></g></svg>
