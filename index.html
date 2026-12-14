@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detonados CRIACOM · a revista das contingências nos videogames</title>
-<meta name="description" content="Detonados CRIACOM: detonados completos de videogames com um laboratório de análise do comportamento em cada passo, e a metodologia BGRE (Behavioral Game Reverse Engineering). Vol. 01: Phantasy Star Generation 1; Vol. 02: Golden Axe Warrior; Vol. 03: Secret of Mana; Vol. 04: Death Duel; Vol. 07: Metal Gear Solid V: The Phantom Pain. Artigo-base: Behavior Analysis and Game Design (Perspectives on Behavior Science, 2026).">
+<meta name="description" content="Detonados CRIACOM: detonados completos de videogames com um laboratório de análise do comportamento em cada passo, e a metodologia BGRE (Behavioral Game Reverse Engineering). Vol. 01: Phantasy Star Generation 1; Vol. 02: Golden Axe Warrior; Vol. 03: Secret of Mana; Vol. 04: Death Duel; Vol. 06: Star Ocean: The Second Story R; Vol. 07: Metal Gear Solid V: The Phantom Pain. Artigo-base: Behavior Analysis and Game Design (Perspectives on Behavior Science, 2026).">
 <meta name="theme-color" content="#F3EEE4">
 <meta property="og:title" content="Detonados CRIACOM">
 <meta property="og:description" content="Detonados completos de videogames, com um laboratório de análise do comportamento em cada passo. Vol. 01: Phantasy Star Generation 1.">
@@ -321,6 +321,22 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
 .vcard.breve .vcard-tit{color:var(--papel)}
 .vcard.breve .vcard-meta span:first-child{color:var(--cinza)}
 .vcard-breve-txt{font-size:15px;line-height:1.45;color:var(--cinza)}
+/* Vol. 06 · Star Ocean */
+.vres.so2r{background:#050816;background-image:radial-gradient(900px 420px at 88% -10%,rgba(122,60,160,.45),transparent 65%),radial-gradient(700px 320px at 0% 110%,rgba(60,130,200,.25),transparent 60%),radial-gradient(1.2px 1.2px at 18% 22%,#fff 98%,transparent),radial-gradient(1px 1px at 72% 16%,#cfe 98%,transparent),radial-gradient(1.2px 1.2px at 52% 62%,#fff 98%,transparent),radial-gradient(1px 1px at 86% 78%,#9df 98%,transparent);background-size:auto,auto,420px 420px,420px 420px,420px 420px,420px 420px}
+.vres.so2r .kicker{color:#ffd166}
+.vres.so2r .vol-tit{color:#ffd166;text-shadow:3px 3px 0 #000}
+.vres.so2r .ficha{border-top-color:#ffd166}
+.vres.so2r .ficha dt{color:#8fd8ff}
+.vres.so2r .ficha dt,.vres.so2r .ficha dd{border-bottom-color:#22305c}
+.vres.so2r .numeros{border-top-color:#ffd166;border-bottom-color:#22305c}
+.vres.so2r .numeros li{border-right-color:#22305c}
+.vres.so2r .sumario a{border-bottom-color:#22305c}
+.vres.so2r .sumario .p{color:#8fd8ff}
+.vres.so2r .sumario .n::after{border-bottom-color:#3a4680}
+.vres.so2r .sumario .ir{color:#ffd166}
+.vres.so2r .vol-fim{border-top-color:#ffd166}
+.btn.cosmos{background:#ffd166;color:#120C00;border-color:#ffd166;box-shadow:3px 3px 0 #8fd8ff}
+.btn.cosmos:hover{box-shadow:5px 5px 0 #8fd8ff}
 /* Vol. 07 · MGSV */
 .vcard .livro svg{width:100%;height:100%;display:block}
 .vcard .faixa i.novo{background:var(--verm);color:#fff;padding:2px 5px 1px}
@@ -648,13 +664,20 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
         <p class="vcard-breve-txt" data-en="In production. The volume goes up on the stand when it is ready.">Em produção. O volume entra na banca quando estiver pronto.</p>
       </article>
 
-      <article class="vcard breve" data-vol="v06">
-        <span class="vcard-capa" aria-hidden="true">
-          <span class="livro"><img src="hub/img/starocean2r-cover.webp" width="300" height="430" alt="Capa de Star Ocean: The Second Story R" data-en-alt="Star Ocean: The Second Story R cover art"><span class="carimbo" data-en="Coming soon">Em breve</span><span class="faixa"><b>Detonados</b><i>Nº 06</i></span></span>
-        </span>
-        <p class="vcard-meta"><span>Vol. 06</span><span data-en="coming soon">em breve</span><span>JRPG</span></p>
+      <article class="vcard" data-vol="so2r">
+        <a class="vcard-capa" data-volpasta="so2r" aria-label="Vol. 06: Star Ocean: The Second Story R" data-en-aria="Vol. 06: Star Ocean: The Second Story R">
+          <span class="livro">
+            <img src="hub/img/starocean2r-cover.webp" width="300" height="430" alt="Capa de Star Ocean: The Second Story R" data-en-alt="Star Ocean: The Second Story R cover art">
+            <span class="faixa"><b>Detonados</b><i class="novo" data-en="New · Nº 06">Novo · Nº 06</i></span>
+            <span class="brilho" aria-hidden="true"></span>
+          </span>
+        </a>
+        <p class="vcard-meta"><span>Vol. 06</span><span data-en="Remake · PS4/PS5/Switch/PC">Remake · PS4/PS5/Switch/PC</span><span>JRPG</span></p>
         <h3 class="vcard-tit">Star Ocean: The Second Story R</h3>
-        <p class="vcard-breve-txt" data-en="In production. The volume goes up on the stand when it is ready.">Em produção. O volume entra na banca quando estiver pronto.</p>
+        <div class="vcard-acoes">
+          <a class="btn pri pendente" data-volpasta="so2r" aria-disabled="true" data-en="Open ▶">Abrir ▶</a>
+          <button type="button" class="btn vres-btn" aria-expanded="false" aria-controls="res-so2r"><span data-en="Summary">Resumo</span><i aria-hidden="true">▾</i></button>
+        </div>
       </article>
 
       <article class="vcard" data-vol="mgsv">
@@ -810,6 +833,49 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
       <div class="vol-fim">
         <p data-en="Vol. 04 · Detonados CRIACOM">Vol. 04 · Detonados CRIACOM</p>
         <a class="btn pri acido pendente" data-volpasta="dd" aria-disabled="true" data-en="Open Vol. 04 ▶">Abrir o Vol. 04 ▶</a>
+      </div>
+    </div>
+    <div class="vres so2r" id="res-so2r" role="region" aria-label="Resumo do Vol. 06" data-en-aria="Vol. 06 summary">
+      <div class="vres-cab">
+        <p class="kicker" data-en="Issue 06 · JRPG · complete walkthrough and lab">Edição Nº 06 · JRPG · detonado completo e laboratório</p>
+        <button type="button" class="vres-fecha" aria-label="Fechar resumo" data-en-aria="Close summary">✕</button>
+      </div>
+      <div class="vres-grid">
+        <div>
+          <h3 class="vol-tit">Star Ocean: The Second Story R<small data-en="The abundance of consequences and the economy of responses">A abundância de consequências e a economia das respostas</small></h3>
+          <p class="lead" data-en="Square Enix's 2023 remake of the 1998 PlayStation classic, played from start to finish on Claude's route. The volume is a magazine-style walkthrough in 29 parts, with an atlas of maps, a companions page, the 99 endings and a lab of twelve modules on how a game of many consequences prices each response.">O remake de 2023 do clássico de PlayStation de 1998, percorrido do início ao fim na rota de Claude. O volume é um detonado em formato de revista, com 29 partes, atlas de mapas, página de companheiros, os 99 finais e um laboratório de doze módulos sobre como um jogo de muitas consequências dá preço a cada resposta.</p>
+          <dl class="ficha">
+            <dt data-en="Game">Jogo</dt><dd>Star Ocean: The Second Story R</dd>
+            <dt data-en="Platforms">Plataformas</dt><dd>PS5 · PS4 · Switch · PC (Steam) · 2023</dd>
+            <dt>Original</dt><dd>PlayStation · 1998 · tri-Ace</dd>
+            <dt data-en="Campaign">Campanha</dt><dd data-en="Claude's route · Earth difficulty · level 112 · closed">Rota de Claude · dificuldade Earth · nível 112 · encerrada</dd>
+            <dt data-en="Access">Acesso</dt><dd class="vres-status" data-volstatus="so2r" data-en="The volume link goes up on the hub soon.">O link do volume entra no hub em breve.</dd>
+          </dl>
+        </div>
+        <figure class="vres-caixa"><img src="hub/img/starocean2r-cover.webp" width="300" height="430" loading="lazy" alt=""><figcaption data-en="Star Ocean: The Second Story R">Star Ocean: The Second Story R</figcaption></figure>
+      </div>
+
+      <ul class="numeros">
+        <li><b data-n="29">29</b><span data-en="parts">partes</span></li>
+        <li><b data-n="25">25</b><span data-en="boss sheets">fichas de chefe</span></li>
+        <li><b data-n="13">13</b><span data-en="characters">personagens</span></li>
+        <li><b data-n="99">99</b><span data-en="endings">finais</span></li>
+        <li><b data-n="12">12</b><span data-en="lab modules">módulos de laboratório</span></li>
+        <li><b data-n="112">112</b><span data-en="final level">nível final</span></li>
+      </ul>
+
+      <div class="sumario">
+        <h4 class="sub-tit" data-en="In this volume">Neste volume</h4>
+        <a href="so2r/index.html#detonado"><span class="p">01</span><span class="n" data-en="Walkthrough">Detonado</span><span class="ir">→</span><span class="d" data-en="29 parts with route, treasures, bosses and shops, plus a page for companions and a help page.">29 partes com caminho, tesouros, chefes e compras, mais a página de companheiros e a de ajuda.</span></a>
+        <a href="so2r/index.html#atlas"><span class="p">02</span><span class="n" data-en="Atlas">Atlas</span><span class="ir">→</span><span class="d" data-en="Maps with treasures, layers and route markers.">Mapas com tesouros, camadas e marcadores de rota.</span></a>
+        <a href="so2r/index.html#finais"><span class="p">03</span><span class="n" data-en="99 endings">99 finais</span><span class="ir">→</span><span class="d" data-en="The matrix of pairs, filters and a planner.">A matriz de pares, filtros e um planejador.</span></a>
+        <a href="so2r/index.html#colecao"><span class="p">04</span><span class="n" data-en="Collection">Coleção</span><span class="ir">→</span><span class="d" data-en="A checklist that stays in your browser.">Um checklist que fica no seu navegador.</span></a>
+        <a class="destaque" href="so2r/index.html#lab"><span class="p">LAB</span><span class="n" data-en="Contingency Lab">Laboratório das Contingências</span><span class="ir">→</span><span class="d" data-en="Twelve modules in three axes, with the Equip Wizard in focus.">Doze módulos em três eixos, com o Equip Wizard em foco.</span></a>
+      </div>
+
+      <div class="vol-fim">
+        <p data-en="Vol. 06 · Detonados CRIACOM">Vol. 06 · Detonados CRIACOM</p>
+        <a class="btn pri cosmos pendente" data-volpasta="so2r" aria-disabled="true" data-en="Open Vol. 06 ▶">Abrir o Vol. 06 ▶</a>
       </div>
     </div>
     <div class="vres mgsv" id="res-mgsv" role="region" aria-label="Resumo do Vol. 07" data-en-aria="Vol. 07 summary">
@@ -1059,9 +1125,9 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
         <ul class="chamadas">
           <li><a href="#edicoes">
             <span class="num">01</span>
-            <span class="k" data-en="Five volumes out">Cinco volumes na banca</span>
+            <span class="k" data-en="Six volumes out">Seis volumes na banca</span>
             <span class="t" data-en="From PSG1 to Metal Gear Solid V">Do PSG1 a Metal Gear Solid V</span>
-            <span class="d" data-en="A turn-based JRPG, two action RPGs, a duel shooter and an interactive essay on stealth and violence. Octopath Traveler II (Vol. 05) and Star Ocean: The Second Story R (Vol. 06) are coming soon.">Um JRPG por turnos, dois action RPGs, um shooter de duelos e um ensaio interativo sobre stealth e violência. Octopath Traveler II (Vol. 05) e Star Ocean: The Second Story R (Vol. 06) chegam em breve.</span>
+            <span class="d" data-en="A turn-based JRPG, two action RPGs, a duel shooter, an action JRPG remake and an interactive essay on stealth and violence. Octopath Traveler II (Vol. 05) is coming soon.">Um JRPG por turnos, dois action RPGs, um shooter de duelos, o remake de um JRPG de ação e um ensaio interativo sobre stealth e violência. Octopath Traveler II (Vol. 05) chega em breve.</span>
           </a></li>
           <li><a href="#metodologia">
             <span class="num">02</span>
@@ -1094,9 +1160,9 @@ sup{font-size:.62em;line-height:0;vertical-align:.62em}
           <img class="prof" src="hub/img/professor-jogando-gato.webp" width="1100" height="879"
                alt="O Professor, de jaleco, joga videogame numa TV de tubo; em cima da TV, o gato preto pensa: S+, Sd, R."
                data-en-alt="The Professor, in a lab coat, plays a video game on a CRT TV; on top of the TV, the black cat thinks: S+, Sd, R.">
-          <a class="estrela" href="#edicoes" aria-label="Cinco volumes na banca" data-en-aria="Five volumes out now">
+          <a class="estrela" href="#edicoes" aria-label="Seis volumes na banca" data-en-aria="Six volumes out now">
             <svg viewBox="-100 -100 200 200" aria-hidden="true"><polygon id="estrela-pol" fill="#FFC531" stroke="#16130E" stroke-width="5" stroke-linejoin="round"/></svg>
-            <span><b>5 vols.</b><em style="font-style:normal" data-en="out now!">na banca!</em></span>
+            <span><b>6 vols.</b><em style="font-style:normal" data-en="out now!">na banca!</em></span>
           </a>
         </figure>
 
@@ -1595,10 +1661,10 @@ trilha.addEventListener('mouseover', mostraCap); trilha.addEventListener('focusi
 trilha.addEventListener('mouseleave', visorPadrao); trilha.addEventListener('focusout', visorPadrao);
 
 /* ---------------------------------------------------------------- volumes: pastas, capas e resumos */
-// Pastas dos volumes (o GitHub Pages diferencia maiúsculas: Vol. 02 em GAW, Vol. 03 em som, Vol. 04 em death-duel, Vol. 07 em mgsv).
-// Vols. 05 e 06 ainda não têm pasta: aparecem na estante como "em breve", sem link.
+// Pastas dos volumes (o GitHub Pages diferencia maiúsculas: Vol. 02 em GAW, Vol. 03 em som, Vol. 04 em death-duel, Vol. 06 em so2r, Vol. 07 em mgsv).
+// Vol. 05 ainda não tem pasta: aparece na estante como "em breve", sem link.
 // Enquanto ficarem vazias, os botões aparecem desativados e a capa abre o resumo.
-var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html', dd: 'death-duel/index.html', mgsv: 'mgsv/index.html' };
+var PASTAS_VOLUMES = { gaw: 'GAW/index.html', som: 'som/index.html', dd: 'death-duel/index.html', so2r: 'so2r/index.html', mgsv: 'mgsv/index.html' };
 function atualizaVolumes(){
   $$('[data-volpasta]').forEach(function(a){
     var p = PASTAS_VOLUMES[a.dataset.volpasta], capa = a.classList.contains('vcard-capa');
